@@ -36,7 +36,11 @@
   catch { $("lcount").textContent = "단어장을 불러오지 못했어요. 새로고침해 주세요."; return; }
 
   const { flat, POS_KO, LV, lvName, pre } = C;
-  const mk = (i, w) => ({ i, ex: "", exKo: "", l: [], lw: [], d: "", ...w, k: `${w.hz}|${w.py}|${w.ko}`, fp: flat(w.py || w.hz) });
+  // 일본어는 한글 발음(사쿠라·아리가토)으로도 찾을 수 있게 가나 읽기의 '발음 열쇠'를 만들어 둬요 (assets/jahangul.js)
+  const HK = lang === "ja" && typeof JH !== "undefined";
+  const kanaOnly = s => /^[\u3040-\u30ffー・\s]+$/.test(s || "");
+  const hkOf = w => HK ? JH.kanaKeys(w.py || (kanaOnly(w.hz) ? w.hz : "")) : "";
+  const mk = (i, w) => ({ i, ex: "", exKo: "", l: [], lw: [], d: "", ...w, k: `${w.hz}|${w.py}|${w.ko}`, fp: flat(w.py || w.hz), hk: hkOf(w) });
   const W = D.words.map((a, i) => mk(i, { ...C.row(a), book: true }));
 
   // ---------- 강의 단어 합치기 ----------
@@ -130,13 +134,16 @@
   let rnd = new Map();
   function filtered({ useStatus = true } = {}) {
     const raw = $("q").value.trim(), f = raw.toLowerCase(), fp = flat(raw);
+    const hq = HK && JH.hasHangul(raw) ? JH.hangulKey(raw) : ""; // 한글 발음 검색
+    const hkHit = w => hq && w.hk && w.hk.includes(hq);
+    const hkExact = w => hq && w.hk && w.hk.split(" ").includes(hq);
     const pos = $("pos").value, st = $("st").value, ord = $("ord").value, src = $("src").value;
     let rows = W.filter(w => (!only || w.l.includes(only)) && (!selLv.size || selLv.has(w.lvl)) && (pos === "*" || w.pos === pos)
       && (src === "all" || (src === "lesson" ? w.l.length > 0 : w.book))
       && (!useStatus || st === "all" || (st === "known") === isKnown(w))
-      && (!raw || w.hz.includes(raw) || w.ko.includes(raw) || w.alt.includes(raw) || (fp && w.fp.includes(fp)) || w.py.toLowerCase().includes(f)));
+      && (!raw || w.hz.includes(raw) || w.ko.includes(raw) || w.alt.includes(raw) || (fp && w.fp.includes(fp)) || w.py.toLowerCase().includes(f) || hkHit(w)));
     if (raw) {
-      const r = w => w.hz === raw || w.fp === fp ? 0 : w.hz.startsWith(raw) || w.fp.startsWith(fp) ? 1 : 2;
+      const r = w => w.hz === raw || w.fp === fp || hkExact(w) ? 0 : w.hz.startsWith(raw) || w.fp.startsWith(fp) || (hq && w.hk && w.hk.split(" ").some(k => k.startsWith(hq))) ? 1 : 2;
       rows.sort((a, b) => r(a) - r(b) || a.i - b.i);
     } else if (ord === "py") rows.sort((a, b) => a.fp.localeCompare(b.fp, lang) || a.i - b.i);
     else if (ord === "recent") rows = [...rows.filter(w => w.l.length).sort((a, b) => (b.d > a.d) - (b.d < a.d) || a.i - b.i), ...rows.filter(w => !w.l.length)];
