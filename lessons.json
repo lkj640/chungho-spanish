@@ -1,6 +1,29 @@
 {
  "lessons": [
   {
+   "id": "es-2026-11-29-2",
+   "lang": "es",
+   "date": "2026-11-29",
+   "title": "의미 있는 삶의 네 기둥 — 스페인어 딥다이브",
+   "es": "Cuatro pilares para una vida con sentido",
+   "emoji": "🏛️",
+   "level": "A2–B1",
+   "channel": "Deep Dive 오디오",
+   "youtube": null,
+   "duration": "11:00",
+   "summary": "두 진행자가 유명한 TED 강연을 바탕으로, 행복(la felicidad)만 좇으면 왜 속이 비는지, 그리고 삶의 의미(el sentido de la vida)를 세우는 네 기둥을 쉬운 스페인어로 이야기해요. 소속감(pertenencia, 신문 파는 아저씨와 조너선), 목적(propósito, 남에게 주는 것), 초월(trascendencia, 거대한 나무를 1분 바라본 학생들), 자기 이야기(contar tu historia, 에메카의 회복 이야기), 그리고 수피 공동체, 범죄 집단의 위험, 수술 전 숫자 대신 아이들의 이름을 부른 아버지까지. 문장이 짧고 쉬워서 같은 주제의 영어 강의(11/29)와 함께 듣기 좋아요.",
+   "topics": [
+    "la felicidad (comodidad, pasa rápido) vs. el sentido de la vida",
+    "pilar 1 la pertenencia — Jonathan y el vendedor de periódicos",
+    "pilar 2 el propósito — lo que damos a otras personas",
+    "pilar 3 la trascendencia — los árboles gigantes",
+    "pilar 4 contar tu historia — Emeka y la historia de recuperación",
+    "문법: no se trata de… sino de… · fíjate que · ser como + 명사 · sentirse + 형용사 · para que + 접속법"
+   ],
+   "vocabCount": 52,
+   "lineCount": 178
+  },
+  {
    "id": "zh-2026-11-29",
    "lang": "zh",
    "date": "2026-11-29",
@@ -46,6 +69,29 @@
    ],
    "vocabCount": 59,
    "lineCount": 134
+  },
+  {
+   "id": "en-2026-11-29",
+   "lang": "en",
+   "date": "2026-11-29",
+   "title": "행복보다 의미 — 의미 있는 삶의 네 기둥",
+   "es": "Happiness is fleeting. Meaning is the anchor.",
+   "emoji": "🏛️",
+   "level": "B2–C1",
+   "channel": "Deep Dive 오디오",
+   "youtube": null,
+   "duration": "12:09",
+   "summary": "두 진행자가 5년 동안 심리학·신경과학·철학을 연구한 작가의 자료로, 행복을 좇을수록 왜 공허해지는지 이야기해요. 행복은 덧없는 편안함이고 의미는 닻이라는 구분(마틴 셀리그먼), 그리고 의미 있는 삶의 네 기둥인 소속감(신문 가판대의 조너선), 목적(받는 것이 아니라 주는 것), 초월(유칼립투스 나무를 1분 바라본 학생들), 이야기(마비된 에메카의 구원 서사)를 살펴봐요. 네 기둥이 갱단·사이비에 악용되는 어두운 면, 작가가 자란 몬트리올의 수피 공동체, 수술대에서 숫자 대신 아이들의 이름을 되뇐 아버지 이야기까지 이어져요. (같은 주제의 스페인어 강의와 함께 들어 보세요.)",
+   "topics": [
+    "happiness (comfort, fleeting) vs. meaning (connection, an anchor)",
+    "Pillar 1 belonging — Jonathan and the news vendor",
+    "Pillar 2 purpose — contribution over capital",
+    "Pillar 3 transcendence — the shrinking self, 200-foot eucalyptus trees",
+    "Pillar 4 storytelling — Emeka and the redemption story",
+    "구문: not A but B · rather than · as long as · if … then · Ask yourself, which …?"
+   ],
+   "vocabCount": 50,
+   "lineCount": 155
   },
   {
    "id": "zh-2026-11-28",

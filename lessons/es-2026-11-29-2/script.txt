@@ -1,0 +1,371 @@
+# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 한국어
+# 화자: A = Host A, B = Host B. 화자 구분은 대화 맥락에 맞춰 나눴어요. END = 오디오 끝 시각
+# 원본: 사용자 오디오를 Whisper(medium)로 받아쓰기. 인식 오류(charla de Ted→charla TED, más tristes→más tristeza, Meca/Imeca→Emeka, su niña es→su niñez, ayer se fue→ella se fue, Ese mero→Ese mismo 등)를 바로잡았어요. 같은 주제의 영어 강의(en-2026-11-29)와 함께 들어 보세요.
+# 시각은 Whisper 단어 시각으로 구한 문장별 시작 시각이에요.
+END 11:00
+
+## 도입 — 행복만 좇으면 속이 비는 이유
+[00:00.00]
+A | Hola a todos, qué gusto estar aquí hoy con un tema súper interesante. | 여러분 안녕하세요, 오늘 아주 흥미로운 주제로 함께하게 되어 정말 반가워요.
+[00:04.72]
+A | Fíjate que vivimos en un mundo donde todos queremos ser felices. | 생각해 봐, 우리는 모두가 행복해지고 싶어 하는 세상에 살고 있어.
+[00:08.04]
+B | Claro, es lo que todos buscamos. | 그럼, 그게 다들 찾는 거지.
+[00:09.58]
+A | Sí, pues queremos tener mucho éxito, ganar dinero, comprar una casa bonita, todo eso. | 응, 크게 성공하고, 돈을 벌고, 예쁜 집을 사고, 그런 것들 말이야.
+[00:14.72]
+B | Ajá, las cosas que nos hacen sentir cómodos. | 그렇지, 우리를 편하게 해 주는 것들.
+[00:17.10]
+A | Exacto. Pero hoy traemos una idea diferente. | 맞아. 그런데 오늘은 다른 생각을 가져왔어.
+[00:20.10]
+A | Hoy nos basamos en una charla TED muy famosa que dice algo sorprendente. | 오늘은 놀라운 이야기를 하는 아주 유명한 TED 강연을 바탕으로 해.
+[00:24.56]
+A | Dice que buscar la felicidad todo el tiempo nos puede hacer sentir vacíos por dentro. | 늘 행복만 좇으면 속이 텅 빈 느낌이 들 수 있다는 거야.
+[00:28.78]
+B | Es una idea muy fuerte, la verdad. | 정말 강렬한 생각이네.
+[00:31.02]
+A | Sí lo es. | 정말 그래.
+[00:32.32]
+A | Así que la misión de nuestra exploración profunda de hoy es entender qué es más importante que esa felicidad. | 그래서 오늘 딥다이브의 임무는 그 행복보다 더 중요한 게 뭔지 이해하는 거야.
+[00:38.06]
+A | Queremos descubrir qué es el sentido de la vida. | 삶의 의미가 무엇인지 알아보고 싶어.
+## 행복과 삶의 의미 — 사탕과 건강한 식사
+[00:41.74]
+B | Bueno, vamos a analizar esto, porque hay un problema grande hoy en día. | 좋아, 분석해 보자. 요즘 큰 문제가 있거든.
+[00:45.38]
+A | ¿A qué problema te refieres? | 무슨 문제 말이야?
+[00:46.64]
+B | Pues la vida de las personas mejora. Tenemos mejores cosas, más tecnología, | 사람들의 삶은 나아지고 있어. 더 좋은 물건, 더 많은 기술이 있지.
+[00:50.90]
+B | pero al mismo tiempo hay más tristeza en el mundo y los casos de suicidio suben. ¿Por qué pasa eso? | 그런데 동시에 세상엔 슬픔이 더 많아지고 자살도 늘고 있어. 왜 그럴까?
+[00:55.96]
+A | Es una pregunta muy triste, pero muy real. | 아주 슬프지만 아주 현실적인 질문이야.
+[00:58.00]
+B | Y la respuesta empieza por entender la diferencia entre dos cosas: la felicidad y el sentido de la vida. | 그리고 답은 두 가지의 차이를 이해하는 데서 시작해. 행복과 삶의 의미.
+[01:04.74]
+A | A ver, explícanos un poco más de eso. | 어디, 그걸 좀 더 설명해 줘.
+[01:06.48]
+B | Pues la felicidad es solo sentirse cómodo. | 음, 행복은 그냥 편안함을 느끼는 거야.
+[01:09.08]
+B | Es sentirte bien por un momento corto, como cuando te compras algo nuevo o comes algo rico. | 새 물건을 사거나 맛있는 걸 먹을 때처럼 잠깐 기분이 좋은 거지.
+[01:14.20]
+A | Ajá, es algo que pasa rápido. | 그렇구나, 금방 지나가는 거네.
+[01:16.10]
+B | Exacto. Pero el sentido de la vida es algo mucho más profundo. | 맞아. 그런데 삶의 의미는 훨씬 더 깊은 거야.
+[01:20.26]
+B | El psicólogo Martin Seligman estudió esto. | 심리학자 마틴 셀리그먼이 이걸 연구했어.
+[01:22.76]
+B | Y él dice que el sentido de la vida es conectar con otras personas y ayudar. | 그리고 삶의 의미란 다른 사람과 연결되고 돕는 거라고 해.
+[01:26.68]
+A | O sea, no se trata solo de uno mismo. | 그러니까 나 자신만의 문제가 아니라는 거네.
+[01:29.40]
+B | Para nada. | 전혀 아니지.
+[01:30.66]
+B | Y fíjate que las personas que tienen este sentido en su vida viven más años. | 그리고 삶에 이런 의미가 있는 사람들은 더 오래 산대.
+[01:34.68]
+B | Además, les va mucho mejor en la escuela y en el trabajo. | 게다가 학교와 직장에서도 훨씬 잘 지내고.
+[01:38.14]
+A | ¡Guau! ¡Qué interesante! | 와! 흥미롭다!
+[01:40.24]
+A | Se me ocurre una comparación. Creo que buscar la felicidad es como comer un dulce muy rico. | 비유가 하나 떠올랐어. 행복을 좇는 건 아주 맛있는 사탕을 먹는 것 같아.
+[01:45.32]
+B | Ajá. | 응.
+[01:45.72]
+A | Te gusta en el momento, sabe muy bien, pero el sabor se va rápido. | 그 순간엔 좋고 맛도 아주 좋은데, 맛이 금방 사라지지.
+[01:49.36]
+A | Y el sentido de la vida es como comer una comida sana que te da fuerza por mucho tiempo. | 그리고 삶의 의미는 오랫동안 힘을 주는 건강한 식사 같아.
+[01:53.88]
+B | Es un ejemplo perfecto. El dulce no te alimenta de verdad, pero la comida sana sí. | 완벽한 예야. 사탕은 진짜 영양이 되지 않지만, 건강한 음식은 되지.
+[01:59.18]
+A | Bien. Entonces, ¿cómo podemos tener ese sentido en la vida? | 좋아. 그럼 삶에서 그런 의미를 어떻게 가질 수 있을까?
+[02:02.44]
+A | Porque supongo que no es tan fácil como ir a la tienda a comprarlo. | 가게에 가서 사 오는 것만큼 쉽지는 않을 테니까.
+[02:05.30]
+B | No, claro que no. La persona que dio la charla TED explica que necesitamos construir cuatro pilares. | 물론 아니지. TED 강연자는 네 개의 기둥을 세워야 한다고 설명해.
+[02:11.68]
+A | ¿Cuatro pilares? OK. Como las bases de una casa. | 네 개의 기둥? 그렇구나. 집의 기초처럼.
+[02:14.64]
+B | Exacto. | 맞아.
+## 기둥 ① 소속감(pertenencia) — 신문 파는 아저씨 이야기
+[02:15.32]
+B | El primer pilar es la pertenencia. | 첫 번째 기둥은 소속감이야.
+[02:17.94]
+A | ¿Pertenencia? ¿Qué significa eso exactamente? | 소속감? 정확히 무슨 뜻이야?
+[02:20.56]
+B | Significa amar a las personas por lo que son, no por lo que tienen o por cómo se ven. | 사람을 가진 것이나 겉모습이 아니라, 그 사람 자체로 사랑하는 거야.
+[02:25.70]
+B | Es querer a alguien de verdad. | 누군가를 진심으로 아끼는 거지.
+[02:27.36]
+A | Ah, ya entiendo. Y esto me recuerda a una historia que leímos en las notas para hoy. La historia de Jonathan. | 아, 알겠다. 이거 오늘 노트에서 읽은 이야기가 생각나. 조너선 이야기.
+[02:33.88]
+B | Sí, la del vendedor de periódicos. Es un gran ejemplo. | 응, 신문 파는 사람 이야기. 아주 좋은 예야.
+[02:37.38]
+A | Fíjate que Jonathan compra un periódico todos los días en la misma calle. | 조너선은 매일 같은 길에서 신문을 사.
+[02:41.40]
+A | Y un día él no tiene el dinero exacto para pagar. | 그런데 어느 날 딱 맞는 돈이 없었어.
+[02:43.96]
+B | Solo tenía billetes grandes, ¿verdad? | 큰 지폐밖에 없었지?
+[02:46.02]
+A | Exacto. Entonces el vendedor, que ya lo conoce, le dice que no importa. | 맞아. 그러자 이미 그를 아는 신문 장수가 괜찮다고 해.
+[02:49.94]
+A | Le dice que se lleva el periódico gratis ese día. | 그날은 신문을 그냥 가져가라고 하지.
+[02:51.80]
+B | Fue muy amable de su parte. Quería ayudarlo. | 아주 친절했네. 돕고 싶었던 거야.
+[02:54.64]
+A | Sí, pero Jonathan dice que no. Él no acepta el regalo. | 응, 그런데 조너선은 거절해. 그 선물을 받지 않아.
+[02:57.68]
+A | Camina a otra tienda. Compra una cosa que no necesita solo para tener el dinero exacto. | 다른 가게로 걸어가서, 딱 맞는 돈을 만들려고 필요도 없는 걸 사.
+[03:01.90]
+A | Y luego regresa a pagarle al vendedor. | 그러고는 돌아와서 신문값을 내.
+[03:03.68]
+B | Ah. | 아.
+[03:04.16]
+A | Pero cuando hace eso, el vendedor se siente muy triste. | 그런데 그러자 신문 장수가 아주 서운해해.
+[03:07.24]
+A | Él voltea la cara porque Jonathan no aceptó su ayuda. La conexión entre ellos se rompió. | 조너선이 자기 호의를 받지 않아서 고개를 돌려 버려. 둘 사이의 연결이 끊어진 거야.
+[03:12.24]
+B | Claro, porque rechazar su ayuda fue como rechazar su amistad. | 그렇지, 호의를 거절한 건 우정을 거절한 거나 마찬가지니까.
+[03:17.18]
+A | Pero tengo una duda aquí. | 그런데 여기서 궁금한 게 있어.
+[03:18.90]
+B | A ver, dime. | 그래, 말해 봐.
+[03:19.96]
+A | Pero ¿no es normal ignorar un poco a las personas en la calle cuando estamos mirando el teléfono móvil y estamos muy ocupados? | 휴대폰을 보거나 바쁠 때 길에서 사람들을 좀 무시하는 건 보통 아니야?
+[03:26.08]
+A | Vivimos muy rápido hoy. | 요즘은 다들 정신없이 살잖아.
+[03:27.42]
+B | Pues es común, sí. Pero esos pequeños rechazos hacen sentir a otros que no son importantes. | 흔하긴 하지. 그런데 그런 작은 거절이 다른 사람에게 자기가 중요하지 않다고 느끼게 해.
+[03:33.64]
+B | Los hace sentir invisibles. | 투명 인간이 된 것처럼 느끼게 하지.
+[03:35.98]
+A | Y eso duele, claro. | 그건 아프겠다.
+[03:37.16]
+B | Sí, duele mucho. | 응, 아주 아파.
+[03:38.88]
+B | Si conectamos esto con el panorama general, vemos por qué hay tanta gente que se siente sola hoy en día. | 이걸 큰 그림과 연결하면, 요즘 왜 그렇게 많은 사람이 외로움을 느끼는지 알 수 있어.
+[03:44.46]
+A | Tienes toda la razón. | 네 말이 완전히 맞아.
+## 기둥 ② 목적(propósito) — 내가 필요한 사람이라는 느낌
+[03:46.16]
+A | Bueno, ese fue el primer pilar, la pertenencia. ¿Cuál es el segundo pilar? | 좋아, 그게 첫 번째 기둥, 소속감이었어. 두 번째 기둥은 뭐야?
+[03:51.28]
+B | El segundo pilar es el propósito. | 두 번째 기둥은 목적이야.
+[03:53.64]
+A | Propósito. O sea, lo que queremos lograr en la vida. | 목적. 그러니까 삶에서 이루고 싶은 것?
+[03:56.32]
+B | Más o menos. Pero hay un error común aquí. | 대충 그래. 그런데 여기엔 흔한 오해가 있어.
+[03:59.88]
+B | El propósito no es lo que queremos para nosotros mismos. Es lo que damos a otras personas. | 목적은 나를 위해 원하는 게 아니야. 다른 사람에게 주는 거야.
+[04:05.52]
+A | Ah, OK. Como dar nuestro tiempo o nuestro trabajo. | 아, 그렇구나. 우리 시간이나 노동을 내주는 것처럼.
+[04:09.18]
+B | Exactamente. Piensa en un doctor. Su propósito es curar a los enfermos. | 바로 그거야. 의사를 생각해 봐. 의사의 목적은 아픈 사람을 낫게 하는 거야.
+[04:14.02]
+B | O piensa en los padres de familia. Su propósito es cuidar a sus hijos. | 아니면 부모를 생각해 봐. 부모의 목적은 자녀를 돌보는 거지.
+[04:18.38]
+A | Usar nuestra fuerza para ayudar a otros. | 우리 힘을 써서 다른 사람을 돕는 거네.
+[04:20.68]
+B | Sí. No se trata solo de ganar mucho dinero. Se trata de sentir que somos necesarios. | 응. 돈을 많이 버는 게 다가 아니야. 우리가 필요한 존재라고 느끼는 거야.
+[04:26.40]
+A | Sentir que alguien nos necesita para estar bien. | 누군가 잘 지내려면 내가 필요하다고 느끼는 거구나.
+[04:29.06]
+B | Claro. Si nadie te necesita, te sientes inútil. | 그렇지. 아무도 나를 필요로 하지 않으면 쓸모없다고 느껴.
+[04:32.26]
+A | Así es. Sin este propósito, la gente se siente perdida. Sienten que su vida no importa. | 맞아. 이런 목적이 없으면 사람들은 길을 잃은 느낌이야. 자기 삶이 중요하지 않다고 느끼지.
+## 기둥 ③ 초월(trascendencia) — 거대한 나무 앞에서 작아지기
+[04:38.10]
+B | Bien. Llevamos dos pilares: pertenencia y propósito. | 좋아. 기둥 두 개를 봤어. 소속감과 목적.
+[04:41.82]
+A | Ayudar y querer a otros suena muy bien. Pero, este, me pregunto, ¿qué pasa con lo que sentimos dentro de nuestra propia cabeza? | 남을 돕고 아끼는 건 아주 좋게 들려. 그런데, 음, 궁금한 게 있어. 우리 머릿속에서 느끼는 건 어떻게 되는 거야?
+[04:48.20]
+B | Esa es una gran pregunta. Y nos lleva al tercer pilar, que es la trascendencia. | 좋은 질문이야. 그게 세 번째 기둥, 초월로 이어져.
+[04:52.94]
+A | Trascendencia. Es una palabra muy grande, ¿no? | 초월. 아주 거창한 단어네?
+[04:55.56]
+B | Suena complicada, pero es simple. Es ese momento en que nos olvidamos de nosotros mismos. | 복잡하게 들리지만 간단해. 우리가 자기 자신을 잊는 그 순간이야.
+[05:00.86]
+B | Nuestro ego desaparece y sentimos que somos parte de algo más grande. | 자아가 사라지고 더 큰 무언가의 일부라고 느끼는 거지.
+[05:04.70]
+A | Como cuando escuchas música o ves arte. | 음악을 듣거나 미술 작품을 볼 때처럼.
+[05:07.54]
+B | Exacto. Con el arte, escribiendo o incluso en la iglesia. Te olvidas de tus problemas pequeños por un rato. | 맞아. 예술이나 글쓰기, 심지어 교회에서도. 잠시 작은 문제들을 잊게 돼.
+[05:14.82]
+A | Fíjate que hay un estudio muy interesante sobre esto en nuestras notas. | 이거에 관해 우리 노트에 아주 흥미로운 연구가 있어.
+[05:18.42]
+A | Unos psicólogos hicieron un experimento con unos estudiantes. | 심리학자들이 학생들과 실험을 했어.
+[05:21.46]
+B | Ah, sí. El estudio de los árboles gigantes. | 아, 맞다. 거대한 나무 연구.
+[05:24.44]
+A | Ese mismo. Los estudiantes miraron árboles muy, muy altos, árboles de 200 pies de altura. | 바로 그거. 학생들이 아주아주 높은 나무, 60미터짜리 나무를 바라봤어.
+[05:30.78]
+A | Y solo los miraron por un minuto. | 그것도 딱 1분 동안만.
+[05:32.86]
+B | Un minuto es muy poco tiempo. | 1분은 아주 짧은 시간이네.
+[05:34.36]
+A | Sí, muy poco. Pero después de ver los árboles, los estudiantes fueron más amables y ayudaron más a otras personas. | 응, 아주 짧지. 그런데 나무를 보고 나서 학생들은 더 친절해지고 다른 사람을 더 많이 도왔어.
+[05:40.44]
+B | Es un cambio de actitud muy rápido. | 아주 빠른 태도 변화네.
+[05:42.94]
+A | Es aquí donde se pone muy interesante. Es como darse cuenta de que uno es solo una pequeña gota de agua en un océano gigante. | 여기서 정말 흥미로워져. 자기가 거대한 바다의 작은 물방울 하나일 뿐이라는 걸 깨닫는 것 같아.
+[05:50.46]
+B | Te hace menos egoísta. | 덜 이기적으로 만들어 주지.
+[05:52.06]
+A | Lo fascinante aquí es cómo la naturaleza cambia nuestra mente. | 흥미로운 건 자연이 우리 마음을 어떻게 바꾸느냐야.
+[05:55.60]
+A | Sentirnos pequeños nos quita el peso de nuestros problemas encima. | 우리가 작다고 느끼면 어깨 위 문제의 무게가 덜어져.
+[05:58.98]
+B | Totalmente. | 완전히.
+## 기둥 ④ 이야기(contar tu historia) — 에메카의 회복 이야기
+[06:00.18]
+B | Bueno, vamos al cuarto pilar. Tenemos pertenecer, tener un propósito y trascender. ¿Cuál falta? | 좋아, 네 번째 기둥으로 가자. 소속되기, 목적 갖기, 초월하기가 있어. 뭐가 남았지?
+[06:07.12]
+A | El cuarto pilar es contar tu historia. | 네 번째 기둥은 자기 이야기를 하는 거야.
+[06:10.28]
+B | ¿Contar tu historia? ¿Cómo escribir un libro sobre mi vida? | 자기 이야기를 한다고? 내 삶에 대한 책을 쓰는 것처럼?
+[06:15.10]
+A | No exactamente un libro de papel. Es la historia que te cuentas en tu propia cabeza. | 꼭 종이책은 아니야. 자기 머릿속에서 스스로에게 들려주는 이야기야.
+[06:19.78]
+A | Todos somos escritores de nuestra propia vida. | 우리는 모두 자기 삶의 작가야.
+[06:21.96]
+B | A ver, explícamelo un poco más. | 어디, 좀 더 설명해 줘.
+[06:23.44]
+A | Pues nosotros podemos cambiar cómo contamos nuestro pasado. | 우리는 과거를 이야기하는 방식을 바꿀 수 있어.
+[06:26.80]
+A | Podemos decidir cómo ver las cosas malas que nos pasaron. | 우리에게 일어난 나쁜 일을 어떻게 볼지 정할 수 있지.
+[06:29.82]
+B | Ah, ya. | 아, 그렇구나.
+[06:31.08]
+A | En la fuente cuentan la historia de Emeka, un jugador de fútbol americano. | 자료에 미식축구 선수 에메카 이야기가 나와.
+[06:34.62]
+B | Sí, una historia muy fuerte. Él tuvo un accidente, ¿verdad? | 응, 아주 강렬한 이야기지. 사고를 당했지?
+[06:38.58]
+A | Sí, él perdió el movimiento en sus piernas. Ya no podía caminar ni jugar. | 응, 다리를 움직이지 못하게 됐어. 더는 걷지도, 경기를 하지도 못했지.
+[06:43.40]
+A | Al principio, él decía algo muy triste. Decía: "Mi vida era perfecta, y ahora es muy mala." | 처음엔 아주 슬픈 말을 했어. '내 삶은 완벽했는데 이제는 너무 나빠.'
+[06:51.06]
+B | Es normal pensar así cuando te pasa algo tan terrible. | 그렇게 끔찍한 일을 당하면 그렇게 생각하는 게 당연하지.
+[06:53.78]
+A | Claro. Pero luego él cambió su historia. | 그렇지. 그런데 나중에 그는 자기 이야기를 바꿨어.
+[06:56.48]
+A | Él empezó a decir: "Antes yo era muy egoísta. Solo pensaba en mí. Esta herida me hizo un hombre mejor." | 이렇게 말하기 시작했어. '예전의 나는 아주 이기적이었어. 나만 생각했지. 이 부상이 나를 더 나은 사람으로 만들었어.'
+[07:02.40]
+B | Cambió su forma de ver el dolor. | 고통을 보는 방식을 바꾼 거네.
+[07:04.66]
+A | Sí. Y luego Emeka empezó a ayudar a los niños de su ciudad. Su nueva historia le dio una nueva vida. | 응. 그리고 에메카는 자기 도시의 아이들을 돕기 시작했어. 새 이야기가 새 삶을 준 거야.
+[07:10.82]
+B | A esto en psicología se le llama historia de recuperación. Es ir de algo malo a algo bueno. | 심리학에서는 이걸 회복(구원) 서사라고 해. 나쁜 일에서 좋은 일로 나아가는 거지.
+[07:16.66]
+A | No debe ser fácil hacer eso. | 그렇게 하는 게 쉽지는 않겠다.
+[07:18.10]
+B | Para nada. Toma mucho tiempo y duele bastante. Pero hacer esto te da mucha sabiduría para vivir en paz. | 전혀. 시간이 오래 걸리고 꽤 아파. 하지만 그렇게 하면 평화롭게 살 지혜를 많이 얻어.
+## 네 기둥이 함께할 때 — 수피 공동체와 위험한 무리
+[07:24.72]
+A | Entonces, ¿qué significa todo esto para las personas que nos escuchan? | 그럼 이게 우리 방송을 듣는 사람들에게 무슨 뜻일까?
+[07:28.36]
+A | Quiero saber cómo funcionan estos cuatro pilares juntos en la vida real. | 이 네 기둥이 실제 삶에서 함께 어떻게 작동하는지 알고 싶어.
+[07:31.98]
+B | Bueno, la mujer que dio la charla TED cuenta sobre su niñez para explicar esto. | 음, TED 강연을 한 여성이 이걸 설명하려고 자기 어린 시절 이야기를 해.
+[07:36.68]
+B | Ella creció en una casa de una religión que se llama sufí. | 그녀는 수피라는 종교 공동체의 집에서 자랐어.
+[07:40.64]
+A | ¿Y cómo era su vida ahí? | 거기서의 삶은 어땠어?
+[07:42.32]
+B | Muy rica en sentido. Tenían los cuatro pilares todos los días. | 의미가 아주 풍부했어. 매일 네 기둥이 다 있었지.
+[07:46.88]
+B | Tomaban té juntos, eso es pertenencia. Ayudaban a otros en la calle, eso es propósito. | 함께 차를 마셨으니 그게 소속감이고, 길에서 남을 도왔으니 그게 목적이야.
+[07:52.42]
+A | ¿Y la trascendencia? | 초월은?
+[07:53.58]
+B | Meditaban juntos. Y tenían una cultura muy clara que les daba su historia. | 함께 명상을 했어. 그리고 자기들의 이야기를 주는 아주 분명한 문화가 있었지.
+[07:57.94]
+A | Wow. Tenían la casa completa. | 와. 집이 완성돼 있었네.
+[07:59.94]
+B | Sí. Pero luego ella se fue de su casa para estudiar en otra ciudad. | 응. 그런데 나중에 그녀는 다른 도시로 공부하러 집을 떠났어.
+[08:03.98]
+B | Y al irse y dejar sus pilares, cuenta que se sintió muy perdida y vacía. | 그리고 떠나면서 그 기둥들을 두고 오자, 아주 길을 잃고 텅 빈 느낌이었대.
+[08:09.26]
+A | Eso nos pasa a muchos cuando nos mudamos o cambiamos de vida. | 이사하거나 삶이 바뀔 때 많은 사람이 그런 일을 겪지.
+[08:12.86]
+A | Pero leí algo en las notas que me asusta un poco. | 그런데 노트에서 좀 무서운 걸 읽었어.
+[08:15.96]
+B | ¿Sobre los grupos malos? | 나쁜 무리 이야기?
+[08:17.22]
+A | Sí, sobre los grupos de criminales. Dice que ellos también usan estos pilares. | 응, 범죄 집단 이야기. 그들도 이 기둥들을 쓴대.
+[08:21.24]
+B | Es verdad. Los grupos malos le dan a la gente, a los jóvenes sobre todo, una razón para vivir o para morir. | 사실이야. 나쁜 무리는 사람들, 특히 젊은이들에게 살 이유나 죽을 이유를 줘.
+[08:27.92]
+A | Les ofrecen pertenencia falsa y un propósito malo. | 가짜 소속감과 나쁜 목적을 주는 거구나.
+[08:31.32]
+B | Exactamente. Por eso es súper importante que la sociedad, las escuelas y las familias ofrezcan pilares buenos a las personas. | 바로 그거야. 그래서 사회, 학교, 가족이 사람들에게 좋은 기둥을 주는 게 아주 중요해.
+[08:38.54]
+B | Si no, buscarán pilares en lugares peligrosos. | 그렇지 않으면 위험한 곳에서 기둥을 찾을 거야.
+[08:40.80]
+A | Qué fuerte. | 정말 무섭다.
+## 아버지의 수술 — 숫자 대신 아이들의 이름
+[08:41.66]
+B | Bueno, quiero contar el momento más emotivo de nuestras notas para limpiar un poco esta idea. | 좋아, 분위기를 좀 바꾸려고 노트에서 가장 감동적인 순간을 이야기할게.
+[08:46.08]
+B | Es sobre el padre de la mujer de la charla TED. | TED 강연자의 아버지 이야기야.
+[08:48.58]
+A | Ah, sí. Una historia de vida o muerte muy hermosa. | 아, 맞다. 삶과 죽음에 관한 아주 아름다운 이야기.
+[08:51.96]
+B | Su padre casi muere por un problema del corazón. Tuvo que ir al hospital de emergencia. | 그녀의 아버지는 심장 문제로 거의 돌아가실 뻔했어. 응급실에 가야 했지.
+[08:56.18]
+B | Estaba a punto de entrar a una operación muy difícil. | 아주 어려운 수술에 들어가기 직전이었어.
+[08:58.48]
+A | Sí. | 응.
+[08:59.34]
+B | Y antes de la operación médica, los doctores le pidieron algo normal. | 그리고 수술 전에 의사들이 늘 하는 걸 부탁했어.
+[09:02.16]
+B | Le pidieron contar números hacia atrás, diez, nueve, ocho, para que se quedara dormido. | 잠들도록 숫자를 거꾸로 세라고 했지. 10, 9, 8.
+[09:07.42]
+A | Es lo que siempre hacen con la medicina. | 마취할 때 늘 하는 거지.
+[09:09.38]
+B | Pero él dijo que no. En lugar de contar números, él repetía los nombres de sus hijos. | 그런데 그는 거절했어. 숫자를 세는 대신 자녀들의 이름을 되뇌었어.
+[09:14.22]
+A | Como una meditación tranquila. Quería pensar en ellos. | 조용한 명상처럼. 아이들을 생각하고 싶었던 거구나.
+[09:17.32]
+B | Ajá. Él quería que sus últimas palabras en el mundo fueran los nombres de las personas que amaba. | 응. 세상에서의 마지막 말이 사랑하는 사람들의 이름이길 바랐어.
+[09:23.62]
+B | Su amor y su propósito de ser padre le dieron la fuerza para vivir ese momento sin miedo. | 사랑과 아버지로서의 목적이 그 순간을 두려움 없이 견딜 힘을 줬어.
+[09:28.36]
+A | Es un ejemplo precioso. Al decir sus nombres, usó todos sus pilares. | 정말 아름다운 예야. 아이들의 이름을 말하면서 모든 기둥을 다 쓴 거네.
+[09:33.16]
+A | El amor por ellos, su misión de cuidarlos, la paz al repetir las palabras y su historia como padre. | 아이들에 대한 사랑, 그들을 돌볼 사명, 말을 되뇌며 얻은 평화, 그리고 아버지로서의 이야기.
+[09:39.66]
+B | Todo junto para sostenerlo. Afortunadamente, despertó de la operación. | 그 모든 게 함께 그를 붙잡아 줬어. 다행히 그는 수술에서 깨어났어.
+[09:44.00]
+A | Qué bueno. | 다행이다.
+## 정리와 마지막 질문 — 미래의 이야기를 미리 써 볼까
+[09:45.70]
+B | Y para resumir un poco todo esto que platicamos, tenemos que recordar que la felicidad viene y va muy rápido. No dura para siempre. | 그리고 오늘 이야기한 걸 정리하자면, 행복은 아주 빨리 왔다 간다는 걸 기억해야 해. 영원히 가지 않아.
+[09:54.78]
+A | No, no dura. | 그래, 오래가지 않지.
+[09:55.80]
+B | Pero los cuatro pilares, pertenecer, tener un propósito, trascender y contar nuestra historia, son la fuerza real. | 하지만 네 기둥, 소속되기, 목적 갖기, 초월하기, 그리고 우리 이야기를 하기는 진짜 힘이야.
+[10:03.08]
+B | Son el acero que nos ayuda a estar de pie cuando la vida duele mucho. | 삶이 많이 아플 때 우리를 서 있게 해 주는 강철이야.
+[10:07.04]
+A | Exactamente. Son los que no dejan que nos caigamos. | 바로 그거야. 우리가 쓰러지지 않게 해 주는 거지.
+[10:10.22]
+B | Y esto plantea una pregunta importante para todos nosotros. Tenemos que revisar cuáles son nuestros propios pilares hoy en día. | 그리고 이건 우리 모두에게 중요한 질문을 던져. 지금 내 기둥이 무엇인지 점검해 봐야 해.
+[10:17.76]
+A | Claro. Y para terminar, quiero dejarles a las personas que nos escuchan una idea nueva para pensar. | 그렇지. 마지막으로, 들어 주시는 분들께 생각해 볼 새로운 아이디어를 남기고 싶어.
+[10:24.18]
+A | Hablamos de cómo Emeka cambió la historia de su pasado para vivir mejor. | 에메카가 더 잘 살려고 자기 과거의 이야기를 어떻게 바꿨는지 이야기했잖아.
+[10:27.14]
+B | Sí, la historia de recuperación. | 응, 회복 서사.
+[10:29.80]
+A | Pues, ¿qué pasa con el futuro? El futuro no ha pasado todavía. | 그럼 미래는 어떨까? 미래는 아직 오지 않았잖아.
+[10:33.98]
+A | ¿Será posible que todos podamos escribir una historia sobre el futuro que queremos antes de que pase? | 우리 모두가 원하는 미래에 대한 이야기를, 그 일이 일어나기 전에 미리 쓸 수 있을까?
+[10:39.18]
+B | Qué idea tan interesante. | 정말 흥미로운 생각이다.
+[10:41.36]
+A | ¿Verdad? Escribir en nuestra mente cómo vamos a ayudar, cómo vamos a amar mañana, para darnos fuerza hoy mismo. | 그렇지? 내일 어떻게 돕고 어떻게 사랑할지 마음속에 써 두고, 바로 오늘 그걸로 힘을 얻는 거야.
+[10:48.80]
+B | Es una forma muy bonita de crear un propósito nuevo desde hoy. | 오늘부터 새로운 목적을 만드는 아주 아름다운 방법이네.
+[10:52.88]
+A | Pues, ahí les dejamos esa idea para pensar. Busquen sus pilares y escriban una buena historia. | 그럼 생각해 볼 거리로 이 아이디어를 남길게요. 여러분의 기둥을 찾고 좋은 이야기를 써 보세요.
+[10:58.10]
+B | Muchas gracias por acompañarnos y nos vemos a la próxima. | 함께해 주셔서 정말 고마워요. 다음에 또 만나요.
