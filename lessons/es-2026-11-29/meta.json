@@ -1,0 +1,728 @@
+{
+ "lang": "es",
+ "date": "2026-11-29",
+ "title": "소셜 미디어가 사회에 미치는 영향 — 장점·위험·균형",
+ "es": "El equilibrio es la clave.",
+ "emoji": "📱",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "The impact of Social Media on Society (B1) | Learn español with Podcast | ep 67 | Easy Spanish",
+ "youtube": "DHynWb0dyDA",
+ "duration": "16:51",
+ "speakers": {
+  "S": "Sofía",
+  "M": "Mateo"
+ },
+ "hideCast": true,
+ "summary": "소피아와 마테오가 소셜 미디어가 사회에 미친 영향을 균형 있게 짚어요. 긍정적인 면(연결, 정보 접근, 사회 운동, 창업)과 부정적인 면(정신 건강·FOMO, 가짜 뉴스와 필터 버블, 사생활, 사이버 괴롭힘, 주의력 저하)을 차례로 살펴보고, 디지털 리터러시·자기 조절·현실 관계 강화를 해결책으로 이야기해요. 추상적인 사회 주제를 B1 수준으로 듣고 의견을 말하는 연습에 좋아요.",
+ "topics": [
+  "긍정적인 면: la conexión · el acceso a la información · el activismo social · el emprendimiento",
+  "부정적인 면: la salud mental · la desinformación · burbujas de filtro · la privacidad · el ciberacoso",
+  "주의력과 인간관계: la atención fragmentada · gratificación instantánea · contacto humano",
+  "해결책: alfabetización digital · autorregulación · exigir transparencia a las plataformas",
+  "문법: 접속법 현재(Debemos / Necesitamos…) · si bien · pensar/recordar + 동사원형 · 수동의 se · 현재완료",
+  "표현: una espada de doble filo · el otro lado de la moneda · la pregunta del millón"
+ ],
+ "grammar": [
+  {
+   "title": "① si bien … (비록 ~이긴 하지만)",
+   "lead": "<b>si bien + 직설법</b>은 '~이긴 하지만'이라는 양보 표현이에요. <b>aunque</b>보다 글말·토론에서 자주 써요.",
+   "examples": [
+    [
+     "Si bien tenemos acceso rápido a la información, ¿cómo discernimos lo que es verdad?",
+     "정보에 빠르게 접근할 수 있긴 하지만, 무엇이 진실인지 어떻게 가려내죠?"
+    ],
+    [
+     "Si bien han conectado al mundo, también han expuesto vulnerabilidades.",
+     "세상을 연결해 주긴 했지만, 취약점도 드러냈어요."
+    ],
+    [
+     "Si bien es útil, no es perfecto.",
+     "유용하긴 하지만 완벽하진 않아요."
+    ]
+   ],
+   "tip": "뒤에 también / pero 로 대비되는 내용을 이어 주면 자연스러워요."
+  },
+  {
+   "title": "② 수동의 se — 사람이 주어가 아닐 때",
+   "lead": "<b>se + 3인칭 동사</b>로 '~된다/~해진다'를 나타내요. 주어(사물)가 복수면 동사도 복수예요.",
+   "examples": [
+    [
+     "Las noticias falsas se propagan a la velocidad de la luz.",
+     "가짜 뉴스는 빛의 속도로 퍼져요."
+    ],
+    [
+     "Las noticias falsas y las teorías conspirativas se propagan rápido.",
+     "가짜 뉴스와 음모론이 빠르게 퍼져요. (주어가 복수 → se propagan)"
+    ],
+    [
+     "La seguridad de nuestros datos a menudo se ve comprometida.",
+     "우리 데이터의 안전은 종종 위협받아요."
+    ],
+    [
+     "Aquí se habla español.",
+     "여기서는 스페인어를 써요."
+    ]
+   ]
+  },
+  {
+   "title": "③ 접속법 현재 — 필요·바람·감정 뒤",
+   "lead": "<b>es fundamental que / creo que… para que</b> 같은 표현 뒤에는 접속법이 와요. 동사 어미의 모음이 바뀌는 게 핵심(-ar → -e, -er/-ir → -a).",
+   "table": {
+    "head": [
+     "표현",
+     "접속법 예",
+     "뜻"
+    ],
+    "rows": [
+     [
+      "es fundamental que",
+      "se enseñe a los niños",
+      "아이들에게 가르치는 것이 중요하다"
+     ],
+     [
+      "es importante que",
+      "(ellos) aprendan",
+      "그들이 배우는 것이 중요하다"
+     ],
+     [
+      "para que",
+      "pequeños negocios lleguen a su público",
+      "~하도록"
+     ],
+     [
+      "no creo que",
+      "sea suficiente",
+      "충분하다고 생각하지 않는다"
+     ]
+    ]
+   },
+   "tip": "creo que + 직설법(긍정) ↔ no creo que + 접속법(부정). Creo que el resultado dependerá… 처럼 긍정이면 직설법이에요."
+  },
+  {
+   "title": "④ 현재완료 — 지금까지의 영향",
+   "lead": "<b>haber(he/has/ha/hemos/han) + 과거분사</b>는 현재까지 이어지는 결과를 말할 때 써요. 이 에피소드에 가장 많이 나온 시제예요.",
+   "examples": [
+    [
+     "Las redes sociales han cambiado la forma en que vivimos.",
+     "소셜 미디어는 우리가 사는 방식을 바꿔 놓았어요."
+    ],
+    [
+     "Yo he encontrado grupos de lectura en línea.",
+     "저는 온라인 독서 모임을 찾았어요."
+    ],
+    [
+     "Han democratizado la protesta y la organización cívica.",
+     "시위와 시민 조직을 민주화했어요."
+    ],
+    [
+     "Hemos hablado de la conexión, la información y la privacidad.",
+     "연결, 정보, 사생활에 대해 이야기했어요."
+    ]
+   ],
+   "tip": "과거분사: cambiar→cambiado, hacer→hecho, ver→visto, poner→puesto 불규칙에 주의하세요."
+  },
+  {
+   "title": "⑤ 비교·최상 — 더/덜, el más",
+   "lead": "<b>más/menos … que</b>로 비교하고, <b>más … de</b> 또는 <b>una de las más …</b>로 '가장 ~한 것 중 하나'를 말해요.",
+   "examples": [
+    [
+     "La salud mental es una de las preocupaciones más grandes.",
+     "정신 건강은 가장 큰 걱정거리 중 하나예요."
+    ],
+    [
+     "Nuestra salud mental es más importante que la inmediatez digital.",
+     "우리의 정신 건강이 디지털의 즉시성보다 더 중요해요."
+    ],
+    [
+     "La alfabetización digital es tan importante como la tradicional.",
+     "디지털 리터러시는 전통적인 문해력만큼 중요해요. (tan … como = 같은 정도)"
+    ]
+   ]
+  },
+  {
+   "title": "⑥ Hablando de … / Volviendo a … (대화 이어 가기)",
+   "lead": "화제를 전환하거나 되돌릴 때 쓰는 <b>현재분사 표현</b>이에요. 회화에서 아주 유용해요.",
+   "examples": [
+    [
+     "Hablando de educación, creo que es fundamental…",
+     "교육 얘기가 나왔으니 말인데, ~가 핵심이라고 생각해요."
+    ],
+    [
+     "Pero, volviendo a lo positivo, también han sido una herramienta poderosa.",
+     "그래도 긍정적인 면으로 돌아가면, 강력한 도구이기도 했어요."
+    ],
+    [
+     "Y eso nos lleva a otro punto.",
+     "그리고 그건 또 다른 문제로 이어져요."
+    ],
+    [
+     "En resumen, el equilibrio es la clave.",
+     "요약하면 균형이 열쇠예요."
+    ]
+   ]
+  },
+  {
+   "title": "⑦ 담화 연결어 — 장단점 토론",
+   "lead": "의견을 정리할 때 쓰는 연결어 모음이에요.",
+   "table": {
+    "head": [
+     "연결어",
+     "뜻",
+     "예"
+    ],
+    "rows": [
+     [
+      "además",
+      "게다가",
+      "Además, está el tema de la desinformación."
+     ],
+     [
+      "sin embargo / pero",
+      "그러나",
+      "Pero ¿por dónde empezamos?"
+     ],
+     [
+      "por un lado … por otro",
+      "한편으로 … 다른 한편으로",
+      "(장단점을 나눠 말할 때)"
+     ],
+     [
+      "en resumen",
+      "요약하면",
+      "En resumen, son una herramienta potente."
+     ],
+     [
+      "sin duda",
+      "틀림없이",
+      "Sin duda, la salud mental es una preocupación."
+     ]
+    ]
+   }
+  }
+ ],
+ "phrases": [
+  [
+   "Las redes sociales han cambiado la forma en que vivimos.",
+   "소셜 미디어는 우리가 사는 방식을 바꿔 놓았어요."
+  ],
+  [
+   "Eso es una espada de doble filo.",
+   "그건 양날의 검이에요."
+  ],
+  [
+   "Y eso nos lleva al otro lado de la moneda.",
+   "그러면 동전의 다른 면으로 넘어가게 되죠."
+  ],
+  [
+   "Esa es la pregunta del millón.",
+   "그건 백만 달러짜리 질문이에요."
+  ],
+  [
+   "¿Estamos usando las redes o las redes nos están usando a nosotros?",
+   "우리가 SNS를 쓰는 걸까요, SNS가 우리를 쓰는 걸까요?"
+  ],
+  [
+   "Está bien desconectarse.",
+   "접속을 끊어도 괜찮아요."
+  ],
+  [
+   "El equilibrio es la clave.",
+   "균형이 열쇠예요."
+  ],
+  [
+   "Es el highlight real, no el detrás de cámaras.",
+   "그건 하이라이트일 뿐 무대 뒤가 아니에요."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "la red social",
+   "ko": "소셜 미디어, SNS",
+   "ex": "Las redes sociales han cambiado nuestras vidas.",
+   "exKo": "소셜 미디어는 우리 삶을 바꿨어요."
+  },
+  {
+   "es": "el impacto",
+   "ko": "영향, 충격",
+   "ex": "El impacto de las redes es enorme.",
+   "exKo": "SNS의 영향은 엄청나요."
+  },
+  {
+   "es": "la conexión",
+   "ko": "연결",
+   "ex": "Antes la conexión con amigos lejanos era difícil.",
+   "exKo": "예전에는 먼 친구와의 연결이 어려웠어요."
+  },
+  {
+   "es": "esporádico/a",
+   "ko": "드문드문한",
+   "ex": "La comunicación se volvía esporádica.",
+   "exKo": "연락이 드문드문해졌어요."
+  },
+  {
+   "es": "el logro",
+   "ko": "성과, 성취",
+   "ex": "Podemos celebrar sus logros.",
+   "exKo": "그들의 성과를 함께 축하할 수 있어요."
+  },
+  {
+   "es": "en tiempo real",
+   "ko": "실시간으로",
+   "ex": "Hablamos en tiempo real con él.",
+   "exKo": "그와 실시간으로 이야기해요."
+  },
+  {
+   "es": "el círculo social",
+   "ko": "인간관계 범위",
+   "ex": "Mantenemos nuestros círculos sociales.",
+   "exKo": "인간관계를 이어 가요."
+  },
+  {
+   "es": "disolverse",
+   "ko": "흩어지다, 사라지다",
+   "ex": "Algunas amistades se disuelven con la distancia.",
+   "exKo": "어떤 우정은 거리 때문에 사라져요."
+  },
+  {
+   "es": "enriquecedor/a",
+   "ko": "풍요롭게 하는",
+   "ex": "Fue una experiencia muy enriquecedora.",
+   "exKo": "아주 풍요로운 경험이었어요."
+  },
+  {
+   "es": "instantáneo/a",
+   "ko": "즉각적인",
+   "ex": "La información es instantánea.",
+   "exKo": "정보는 즉각적이에요."
+  },
+  {
+   "es": "enterarse de",
+   "ko": "~을 알게 되다",
+   "ex": "Me enteré de la noticia ayer.",
+   "exKo": "어제 그 소식을 알게 됐어요."
+  },
+  {
+   "es": "discernir",
+   "ko": "분별하다, 가려내다",
+   "ex": "Es difícil discernir lo verdadero de lo falso.",
+   "exKo": "진짜와 가짜를 가려내기 어려워요."
+  },
+  {
+   "es": "el activismo",
+   "ko": "사회 운동, 행동주의",
+   "ex": "Es una herramienta para el activismo social.",
+   "exKo": "사회 운동을 위한 도구예요."
+  },
+  {
+   "es": "ejercer presión",
+   "ko": "압력을 가하다",
+   "ex": "Ejercen presión sobre los gobiernos.",
+   "exKo": "정부에 압력을 가해요."
+  },
+  {
+   "es": "la protesta",
+   "ko": "시위, 항의",
+   "ex": "Han democratizado la protesta.",
+   "exKo": "시위를 민주화했어요."
+  },
+  {
+   "es": "movilizarse",
+   "ko": "결집하다, 행동에 나서다",
+   "ex": "La gente puede movilizarse rápido.",
+   "exKo": "사람들이 빠르게 결집할 수 있어요."
+  },
+  {
+   "es": "crear conciencia",
+   "ko": "인식을 일깨우다",
+   "ex": "Quieren crear conciencia sobre el problema.",
+   "exKo": "그 문제에 대한 인식을 일깨우고 싶어 해요."
+  },
+  {
+   "es": "el emprendimiento",
+   "ko": "창업",
+   "ex": "Las redes ayudan al emprendimiento.",
+   "exKo": "SNS는 창업을 도와요."
+  },
+  {
+   "es": "el artesano",
+   "ko": "장인, 수공예가",
+   "ex": "El artesano vende por Instagram.",
+   "exKo": "장인은 인스타그램으로 팔아요."
+  },
+  {
+   "es": "la barrera de entrada",
+   "ko": "진입 장벽",
+   "ex": "Se reducen las barreras de entrada.",
+   "exKo": "진입 장벽이 낮아져요."
+  },
+  {
+   "es": "el nicho",
+   "ko": "틈새시장",
+   "ex": "Encuentran su nicho.",
+   "exKo": "자기 틈새시장을 찾아요."
+  },
+  {
+   "es": "el creador de contenido",
+   "ko": "콘텐츠 크리에이터",
+   "ex": "Es creador de contenido en YouTube.",
+   "exKo": "유튜브 크리에이터예요."
+  },
+  {
+   "es": "la salud mental",
+   "ko": "정신 건강",
+   "ex": "La salud mental es una gran preocupación.",
+   "exKo": "정신 건강은 큰 걱정거리예요."
+  },
+  {
+   "es": "la comparación",
+   "ko": "비교",
+   "ex": "La comparación constante causa ansiedad.",
+   "exKo": "끊임없는 비교는 불안을 일으켜요."
+  },
+  {
+   "es": "idealizado/a",
+   "ko": "이상화된",
+   "ex": "Presentan una imagen idealizada de sí mismos.",
+   "exKo": "자신을 이상화된 모습으로 보여 줘요."
+  },
+  {
+   "es": "causar estragos",
+   "ko": "큰 피해를 주다",
+   "ex": "Está causando estragos entre los jóvenes.",
+   "exKo": "젊은이들에게 큰 피해를 주고 있어요."
+  },
+  {
+   "es": "desgarrador/a",
+   "ko": "가슴 찢어지는",
+   "ex": "Es desgarrador ver esto.",
+   "exKo": "이걸 보는 건 가슴이 찢어져요."
+  },
+  {
+   "es": "la validación",
+   "ko": "인정, 확인",
+   "ex": "Buscan validación con los me gusta.",
+   "exKo": "'좋아요'로 인정을 구해요."
+  },
+  {
+   "es": "efímero/a",
+   "ko": "덧없는, 일시적인",
+   "ex": "Es una validación efímera.",
+   "exKo": "덧없는 인정이에요."
+  },
+  {
+   "es": "el ciclo vicioso",
+   "ko": "악순환",
+   "ex": "Crea un ciclo vicioso.",
+   "exKo": "악순환을 만들어요."
+  },
+  {
+   "es": "la desinformación",
+   "ko": "허위 정보",
+   "ex": "La desinformación se vuelve viral.",
+   "exKo": "허위 정보가 순식간에 퍼져요."
+  },
+  {
+   "es": "la teoría conspirativa",
+   "ko": "음모론",
+   "ex": "Las teorías conspirativas se propagan rápido.",
+   "exKo": "음모론은 빨리 퍼져요."
+  },
+  {
+   "es": "volverse viral",
+   "ko": "입소문 나다, 바이럴되다",
+   "ex": "El video se volvió viral.",
+   "exKo": "그 영상은 바이럴됐어요."
+  },
+  {
+   "es": "enganchado/a",
+   "ko": "(중독처럼) 빠져 있는",
+   "ex": "Los algoritmos nos mantienen enganchados.",
+   "exKo": "알고리즘이 우리를 붙잡아 둬요."
+  },
+  {
+   "es": "sensacionalista",
+   "ko": "선정적인",
+   "ex": "Prefieren el contenido sensacionalista.",
+   "exKo": "선정적인 콘텐츠를 선호해요."
+  },
+  {
+   "es": "la burbuja de filtro",
+   "ko": "필터 버블",
+   "ex": "Vivimos en burbujas de filtro.",
+   "exKo": "우리는 필터 버블 속에 살아요."
+  },
+  {
+   "es": "la cámara de eco",
+   "ko": "에코 챔버",
+   "ex": "Las redes son cámaras de eco.",
+   "exKo": "SNS는 에코 챔버예요."
+  },
+  {
+   "es": "la polarización",
+   "ko": "양극화",
+   "ex": "La polarización social aumenta.",
+   "exKo": "사회적 양극화가 커져요."
+  },
+  {
+   "es": "la privacidad",
+   "ko": "사생활, 프라이버시",
+   "ex": "Hay que proteger la privacidad.",
+   "exKo": "사생활을 보호해야 해요."
+  },
+  {
+   "es": "el consentimiento",
+   "ko": "동의",
+   "ex": "Usan datos sin nuestro consentimiento.",
+   "exKo": "우리 동의 없이 데이터를 써요."
+  },
+  {
+   "es": "borroso/a",
+   "ko": "흐릿한",
+   "ex": "La línea entre lo público y lo privado es borrosa.",
+   "exKo": "공과 사의 경계가 흐릿해요."
+  },
+  {
+   "es": "el acoso en línea",
+   "ko": "온라인 괴롭힘",
+   "ex": "El acoso en línea afecta a los jóvenes.",
+   "exKo": "온라인 괴롭힘은 젊은이들에게 영향을 줘요."
+  },
+  {
+   "es": "la impunidad",
+   "ko": "처벌받지 않음",
+   "ex": "Sienten impunidad detrás de la pantalla.",
+   "exKo": "화면 뒤에서 처벌받지 않는다고 느껴요."
+  },
+  {
+   "es": "vulnerable",
+   "ko": "취약한",
+   "ex": "Protegen a los más vulnerables.",
+   "exKo": "가장 취약한 사람들을 보호해요."
+  },
+  {
+   "es": "la alfabetización digital",
+   "ko": "디지털 리터러시",
+   "ex": "La alfabetización digital es esencial.",
+   "exKo": "디지털 리터러시는 필수예요."
+  },
+  {
+   "es": "la autorregulación",
+   "ko": "자기 조절",
+   "ex": "La autorregulación ayuda mucho.",
+   "exKo": "자기 조절이 큰 도움이 돼요."
+  },
+  {
+   "es": "por inercia",
+   "ko": "습관적으로, 관성적으로",
+   "ex": "Reviso el móvil por inercia.",
+   "exKo": "습관적으로 휴대폰을 확인해요."
+  },
+  {
+   "es": "la notificación",
+   "ko": "알림",
+   "ex": "Las notificaciones nos interrumpen.",
+   "exKo": "알림이 우리를 방해해요."
+  },
+  {
+   "es": "el scroll infinito",
+   "ko": "무한 스크롤",
+   "ex": "El scroll infinito es adictivo.",
+   "exKo": "무한 스크롤은 중독적이에요."
+  },
+  {
+   "es": "la gratificación instantánea",
+   "ko": "즉각적 만족",
+   "ex": "Estamos acostumbrados a la gratificación instantánea.",
+   "exKo": "즉각적 만족에 익숙해졌어요."
+  },
+  {
+   "es": "fragmentado/a",
+   "ko": "조각난, 분열된",
+   "ex": "Nuestra atención está fragmentada.",
+   "exKo": "우리의 주의력은 조각나 있어요."
+  },
+  {
+   "es": "insustituible",
+   "ko": "대체할 수 없는",
+   "ex": "El contacto humano es insustituible.",
+   "exKo": "사람과의 접촉은 대체할 수 없어요."
+  },
+  {
+   "es": "complementario/a",
+   "ko": "보완적인",
+   "ex": "Es una herramienta complementaria.",
+   "exKo": "보완 도구예요."
+  },
+  {
+   "es": "la transparencia",
+   "ko": "투명성",
+   "ex": "Exigimos transparencia a las plataformas.",
+   "exKo": "플랫폼에 투명성을 요구해요."
+  },
+  {
+   "es": "vertiginoso/a",
+   "ko": "어지러울 만큼 빠른",
+   "ex": "La tecnología avanza a un ritmo vertiginoso.",
+   "exKo": "기술은 어지러울 만큼 빠르게 발전해요."
+  },
+  {
+   "es": "fuera de línea",
+   "ko": "오프라인의",
+   "ex": "Fortalecemos nuestras relaciones fuera de línea.",
+   "exKo": "오프라인 관계를 키워요."
+  },
+  {
+   "es": "curado/a",
+   "ko": "선별·편집된",
+   "ex": "Es una versión curada de la vida.",
+   "exKo": "선별된 삶의 모습이에요."
+  },
+  {
+   "es": "desconectarse",
+   "ko": "접속을 끊다, 쉬다",
+   "ex": "Está bien desconectarse de vez en cuando.",
+   "exKo": "가끔 접속을 끊어도 괜찮아요."
+  },
+  {
+   "es": "la inmediatez",
+   "ko": "즉시성",
+   "ex": "Valoramos la inmediatez digital.",
+   "exKo": "디지털의 즉시성을 중시해요."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿De qué tema hablan Sofía y Mateo en este episodio?",
+   "options": [
+    "La moda en España",
+    "El impacto de las redes sociales en la sociedad",
+    "Cómo aprender idiomas",
+    "El cambio climático"
+   ],
+   "answer": 1,
+   "explain": "El tema es el impacto de las redes sociales en nuestra sociedad."
+  },
+  {
+   "q": "Según Mateo, ¿de qué manera era la comunicación con un amigo en otro país antes de las redes?",
+   "options": [
+    "Instantánea y gratis",
+    "Esporádica, limitada a cartas o llamadas caras",
+    "Solo por correo electrónico",
+    "Inexistente"
+   ],
+   "answer": 1,
+   "explain": "Dice que la comunicación se volvía esporádica, limitada a cartas o llamadas caras."
+  },
+  {
+   "q": "¿Qué grupos en línea encontró Mateo?",
+   "options": [
+    "Grupos de cocina",
+    "Grupos de viaje",
+    "Grupos de lectura",
+    "Grupos de deporte"
+   ],
+   "answer": 2,
+   "explain": "Mateo encontró grupos de lectura en línea con personas de diferentes continentes."
+  },
+  {
+   "q": "¿Qué significa «una espada de doble filo»?",
+   "options": [
+    "Algo peligroso solo para otros",
+    "Algo con ventajas y desventajas a la vez",
+    "Algo muy antiguo",
+    "Algo muy caro"
+   ],
+   "answer": 1,
+   "explain": "Se refiere a algo que tiene un lado bueno y un lado malo, como el acceso rápido a la información."
+  },
+  {
+   "q": "¿Qué movimientos sociales mencionan como ejemplo de activismo?",
+   "options": [
+    "Fridays for Future y Occupy",
+    "Me Too y Black Lives Matter",
+    "Brexit y Arab Spring",
+    "Greenpeace y WWF"
+   ],
+   "answer": 1,
+   "explain": "Mencionan Me Too y Black Lives Matter."
+  },
+  {
+   "q": "¿Cómo puede vender un artesano de un pueblo remoto a clientes de todo el mundo?",
+   "options": [
+    "Con una tienda física",
+    "Con una simple página de Instagram o Facebook",
+    "Con la televisión",
+    "Con cartas"
+   ],
+   "answer": 1,
+   "explain": "Gracias a una simple página de Instagram o Facebook."
+  },
+  {
+   "q": "¿Qué significa FOMO según el episodio?",
+   "options": [
+    "El miedo a perderse algo",
+    "El deseo de dormir más",
+    "La alegría de compartir",
+    "El orgullo de ganar"
+   ],
+   "answer": 0,
+   "explain": "FOMO es el miedo a perderse algo (fear of missing out)."
+  },
+  {
+   "q": "¿Por qué se crean las burbujas de filtro?",
+   "options": [
+    "Porque los algoritmos muestran contenido que confirma nuestras creencias",
+    "Porque los usuarios pagan por ellas",
+    "Porque la ley lo exige",
+    "Porque hay pocos usuarios"
+   ],
+   "answer": 0,
+   "explain": "Los algoritmos nos muestran contenido que nos mantiene enganchados y confirma nuestras propias creencias."
+  },
+  {
+   "q": "¿Qué dicen sobre la privacidad?",
+   "options": [
+    "Nadie recopila datos",
+    "La línea entre lo público y lo privado se ha vuelto borrosa",
+    "Es un problema resuelto",
+    "Solo afecta a los adultos"
+   ],
+   "answer": 1,
+   "explain": "Dicen que nuestros datos se recopilan a menudo sin consentimiento y que la línea entre lo público y lo privado es borrosa."
+  },
+  {
+   "q": "¿Qué proponen para enseñar a los niños?",
+   "options": [
+    "Prohibir las redes",
+    "Enseñarles un uso responsable y crítico",
+    "Darles móviles gratis",
+    "No hablar del tema"
+   ],
+   "answer": 1,
+   "explain": "No podemos prohibirlas; hay que enseñar el uso responsable y crítico."
+  },
+  {
+   "q": "¿Qué pregunta hace Sofía sobre el uso de las redes?",
+   "options": [
+    "¿Cuánto cuesta cada aplicación?",
+    "¿Estamos usando las redes o las redes nos usan a nosotros?",
+    "¿Quién inventó las redes?",
+    "¿Dónde guardamos las fotos?"
+   ],
+   "answer": 1,
+   "explain": "Pregunta si usamos las redes o ellas nos usan a nosotros."
+  },
+  {
+   "q": "¿Cuál es la conclusión final del episodio?",
+   "options": [
+    "Hay que borrar todas las redes",
+    "Las redes no tienen riesgos",
+    "El equilibrio es la clave",
+    "Solo los jóvenes deben usarlas"
+   ],
+   "answer": 2,
+   "explain": "Concluyen que el equilibrio es la clave: uso consciente, crítico y responsable."
+  }
+ ]
+}
