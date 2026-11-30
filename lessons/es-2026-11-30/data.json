@@ -1,0 +1,1611 @@
+{
+ "id": "es-2026-11-30",
+ "lang": "es",
+ "date": "2026-11-30",
+ "title": "소셜 미디어 중독 — 건강하게 쓰는 법",
+ "es": "La clave es el equilibrio.",
+ "emoji": "📱",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "Talking about Social Media Addiction (B1) | Learn español with Podcast | episode 66 | Easy Spanish",
+ "youtube": "ec6144_TdzY",
+ "duration": "16:08",
+ "speakers": {
+  "S": "Sofía",
+  "M": "Mateo"
+ },
+ "hideCast": true,
+ "summary": "소피아와 마테오가 소셜 미디어 중독을 이야기해요. 도파민과 즉각적 보상, FOMO, 위험 신호, 끊임없는 비교와 집중력 저하, 디지털 디톡스(스크린 타임·알림 끄기·휴대폰 없는 구역), 전문가의 도움, 기업의 책임과 무한 스크롤, 그리고 ‘디지털 식단’이라는 균형까지. 6가지 조언으로 정리하는 B1 주제 대화예요.",
+ "topics": [
+  "중독의 정의: comportamiento adictivo · gratificación instantánea · dopamina",
+  "FOMO와 양날의 검: miedo a perderse algo · espada de doble filo",
+  "위험 신호: revisar las notificaciones · sentirse ansioso, irritado",
+  "비교와 생산성: nos comparamos con vidas perfectas · multitarea",
+  "디지털 디톡스: tiempo de pantalla · desactivar notificaciones · zonas libres de teléfono",
+  "문법: 현재완료 · encontrarse + 현재분사 · 접속법 · 명령형 · cuanto más…más"
+ ],
+ "grammar": [
+  {
+   "title": "① 현재완료 — se ha sentido / ha sido",
+   "lead": "<b>haber(he·has·ha·hemos·han) + 과거분사</b>는 지금까지의 경험·결과를 말해요. 분사: -ar→<b>-ado</b>, -er/-ir→<b>-ido</b>.",
+   "examples": [
+    [
+     "¿Quién no se ha sentido un poco enganchado alguna vez?",
+     "누구나 한 번쯤 좀 빠져 있다고 느껴 본 적 있지 않나요?"
+    ],
+    [
+     "Ha sido una conversación muy útil.",
+     "아주 유익한 대화였어요."
+    ],
+    [
+     "Lo he visto muchas veces.",
+     "그걸 여러 번 봤어요."
+    ],
+    [
+     "Ya hemos mencionado los beneficios.",
+     "장점은 이미 말씀드렸어요."
+    ],
+    [
+     "¿Has cruzado esa línea?",
+     "너는 그 선을 넘었어?"
+    ]
+   ],
+   "tip": "alguna vez(한 번쯤), ya(이미), nunca(한 번도) 같은 말과 자주 써요."
+  },
+  {
+   "title": "② 재귀 표현 — encontrarse + 현재분사",
+   "lead": "<b>me encuentro + -ando/-iendo</b> = ‘~하고 있는 나를 발견하다’. 무심코 하는 행동을 말할 때 써요.",
+   "examples": [
+    [
+     "A veces me encuentro revisando el teléfono sin un propósito claro.",
+     "가끔 뚜렷한 목적 없이 휴대폰을 확인하고 있는 나를 발견해요."
+    ],
+    [
+     "Me encuentro revisando el teléfono justo antes de dormir.",
+     "자기 직전에 휴대폰을 보고 있는 나를 발견해요."
+    ]
+   ],
+   "tip": "현재분사: revisar→revisando, leer→leyendo, hacer→haciendo."
+  },
+  {
+   "title": "③ 접속법 과거 — si redirigiéramos / si pudiéramos",
+   "lead": "<b>si + 접속법 불완료과거, 조건법(-ría)</b>은 ‘만약 ~한다면 …할 텐데’라는 가정이에요.",
+   "examples": [
+    [
+     "Imagina cuántas cosas podríamos lograr si redirigiéramos esa energía.",
+     "그 에너지를 돌린다면 얼마나 많은 걸 이룰 수 있을지 상상해 보세요."
+    ],
+    [
+     "Si tuviera más tiempo, leería más libros.",
+     "시간이 더 있다면 책을 더 읽을 텐데."
+    ]
+   ],
+   "tip": "-ar/-er/-ir의 ellos형 어간에 -ra를 붙여요: redirigieran→redirigiéramos."
+  },
+  {
+   "title": "④ 접속법 현재 — para que / cuando",
+   "lead": "<b>para que</b> 뒤와 미래 조건의 <b>cuando</b>, 소망·희망 표현 뒤에는 접속법을 써요.",
+   "examples": [
+    [
+     "Espero que nuestros oyentes puedan llevarse algo valioso.",
+     "청취자들이 가치 있는 것을 얻어 가면 좋겠어요."
+    ],
+    [
+     "No podemos esperar que las plataformas cambien por completo.",
+     "플랫폼이 완전히 바뀌기를 기대할 수는 없어요."
+    ],
+    [
+     "Desactiva las notificaciones para evitar interrupciones.",
+     "방해를 피하려고 알림을 꺼 두세요."
+    ],
+    [
+     "Espero que sí.",
+     "그러길 바라요."
+    ]
+   ],
+   "tip": "esperar que + 접속법: 바람. 주어가 같으면 esperar + 동사원형."
+  },
+  {
+   "title": "⑤ 명령형 — toma, establece, crea, reemplaza",
+   "lead": "<b>tú 긍정 명령형</b>은 대부분 현재 3인칭 단수와 같아요. <b>no + 접속법</b>이 부정 명령이에요.",
+   "examples": [
+    [
+     "Toma conciencia de tu tiempo de pantalla.",
+     "스크린 타임을 인식하세요."
+    ],
+    [
+     "Establece límites claros.",
+     "분명한 한도를 정하세요."
+    ],
+    [
+     "Desactiva las notificaciones.",
+     "알림을 끄세요."
+    ],
+    [
+     "No dudes en buscar ayuda profesional.",
+     "주저하지 말고 전문가의 도움을 구하세요."
+    ],
+    [
+     "Sé paciente contigo mismo.",
+     "자신에게 인내심을 가지세요. (ser의 명령형은 sé)"
+    ]
+   ],
+   "tip": "불규칙 명령형: ser→sé, ir→ve, hacer→haz, poner→pon, tener→ten, decir→di."
+  },
+  {
+   "title": "⑥ 비교 — cuanto más … más … / más … que",
+   "lead": "<b>cuanto más A, más B</b> = ‘A할수록 B’. <b>más … que / más … del que</b>는 비교예요.",
+   "examples": [
+    [
+     "Cuanto más tiempo pases en la plataforma, más anuncios verás.",
+     "플랫폼에 오래 머물수록 광고를 더 많이 봐요."
+    ],
+    [
+     "Pasas más tiempo del que pretendías.",
+     "의도했던 것보다 더 오래 보내요."
+    ],
+    [
+     "La calidad siempre supera a la cantidad.",
+     "질이 늘 양을 이겨요."
+    ],
+    [
+     "Es mejor tener pocas interacciones significativas que muchas superficiales.",
+     "의미 있는 교류가 적은 편이 피상적인 교류가 많은 것보다 나아요."
+    ]
+   ]
+  },
+  {
+   "title": "⑦ 전치사 por / para 정리",
+   "lead": "<b>por</b> = 원인·이유·수단, <b>para</b> = 목적·용도·기한이에요.",
+   "table": {
+    "head": [
+     "표현",
+     "뜻",
+     "예"
+    ],
+    "rows": [
+     [
+      "por costumbre",
+      "습관 때문에",
+      "Reviso el teléfono por costumbre."
+     ],
+     [
+      "por la ansiedad de…",
+      "~라는 불안 때문에",
+      "…por la ansiedad de perderme algo."
+     ],
+     [
+      "por la mañana / noche",
+      "아침/밤에",
+      "Quince minutos por la mañana."
+     ],
+     [
+      "para evitar…",
+      "~을 피하려고",
+      "Desactiva alertas para evitar interrupciones."
+     ],
+     [
+      "para cerrar",
+      "마무리하자면",
+      "Una reflexión importante para cerrar."
+     ],
+     [
+      "por ti mismo",
+      "혼자 힘으로",
+      "No puedes controlarlo por ti mismo."
+     ]
+    ]
+   }
+  }
+ ],
+ "phrases": [
+  [
+   "Es fácil caer en la trampa.",
+   "그 덫에 빠지기는 쉬워요."
+  ],
+  [
+   "Es una espada de doble filo.",
+   "양날의 검이에요."
+  ],
+  [
+   "Me encuentro revisando el teléfono sin un propósito claro.",
+   "뚜렷한 목적 없이 휴대폰을 확인하고 있어요."
+  ],
+  [
+   "Siento que mi atención se ha visto afectada.",
+   "내 집중력이 영향을 받았다고 느껴요."
+  ],
+  [
+   "La clave es el equilibrio.",
+   "핵심은 균형이에요."
+  ],
+  [
+   "No hay que avergonzarse de pedir ayuda.",
+   "도움을 청하는 걸 부끄러워할 필요 없어요."
+  ],
+  [
+   "Necesitamos una dieta digital equilibrada.",
+   "균형 잡힌 디지털 식단이 필요해요."
+  ],
+  [
+   "Desconéctense para reconectar con lo que realmente importa.",
+   "정말 중요한 것과 다시 이어지기 위해 연결을 끊으세요."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "la adicción",
+   "ko": "중독",
+   "ex": "La adicción a las redes sociales nos afecta a casi todos.",
+   "exKo": "소셜 미디어 중독은 거의 모두에게 영향을 줘요."
+  },
+  {
+   "es": "las redes sociales",
+   "ko": "소셜 미디어(SNS)",
+   "ex": "Las redes sociales pueden consumir mucho tiempo.",
+   "exKo": "소셜 미디어는 시간을 많이 잡아먹을 수 있어요."
+  },
+  {
+   "es": "enganchado/a",
+   "ko": "빠져 있는, 중독된",
+   "ex": "Me siento un poco enganchado al móvil.",
+   "exKo": "휴대폰에 좀 빠져 있는 느낌이에요."
+  },
+  {
+   "es": "caer en la trampa",
+   "ko": "덫에 빠지다",
+   "ex": "Es fácil caer en la trampa.",
+   "exKo": "덫에 빠지기 쉬워요."
+  },
+  {
+   "es": "la gratificación instantánea",
+   "ko": "즉각적인 만족",
+   "ex": "Busca la gratificación instantánea.",
+   "exKo": "즉각적인 만족을 찾아요."
+  },
+  {
+   "es": "la recompensa",
+   "ko": "보상",
+   "ex": "Los me gusta son una recompensa.",
+   "exKo": "좋아요는 하나의 보상이에요."
+  },
+  {
+   "es": "el me gusta",
+   "ko": "좋아요",
+   "ex": "Espero los me gusta después de publicar.",
+   "exKo": "올린 뒤 좋아요를 기다려요."
+  },
+  {
+   "es": "publicar",
+   "ko": "게시하다",
+   "ex": "Nadie publica sus días malos.",
+   "exKo": "아무도 나쁜 날을 올리지 않아요."
+  },
+  {
+   "es": "la dopamina",
+   "ko": "도파민",
+   "ex": "El cerebro libera dopamina.",
+   "exKo": "뇌가 도파민을 분비해요."
+  },
+  {
+   "es": "el cerebro",
+   "ko": "뇌",
+   "ex": "El cerebro necesita tiempo para enfocarse.",
+   "exKo": "뇌는 집중하는 데 시간이 필요해요."
+  },
+  {
+   "es": "interferir con",
+   "ko": "~을 방해하다",
+   "ex": "Interfiere con el sueño.",
+   "exKo": "수면을 방해해요."
+  },
+  {
+   "es": "el sueño",
+   "ko": "수면, 잠",
+   "ex": "La luz azul afecta al sueño.",
+   "exKo": "푸른빛은 수면에 영향을 줘요."
+  },
+  {
+   "es": "el propósito",
+   "ko": "목적",
+   "ex": "Reviso el móvil sin un propósito claro.",
+   "exKo": "뚜렷한 목적 없이 휴대폰을 봐요."
+  },
+  {
+   "es": "la costumbre",
+   "ko": "습관",
+   "ex": "Lo hago por costumbre.",
+   "exKo": "습관으로 그걸 해요."
+  },
+  {
+   "es": "la ansiedad",
+   "ko": "불안",
+   "ex": "Siento ansiedad si no lo reviso.",
+   "exKo": "확인하지 않으면 불안해요."
+  },
+  {
+   "es": "perderse algo",
+   "ko": "뭔가를 놓치다",
+   "ex": "Tengo miedo de perderme algo.",
+   "exKo": "뭔가를 놓칠까 봐 두려워요."
+  },
+  {
+   "es": "la espada de doble filo",
+   "ko": "양날의 검",
+   "ex": "Las redes son una espada de doble filo.",
+   "exKo": "SNS는 양날의 검이에요."
+  },
+  {
+   "es": "lejano/a",
+   "ko": "먼, 멀리 있는",
+   "ex": "Hablo con amigos lejanos.",
+   "exKo": "멀리 있는 친구들과 이야기해요."
+  },
+  {
+   "es": "desproporcionado/a",
+   "ko": "지나친, 불균형한",
+   "ex": "Consumen un tiempo desproporcionado.",
+   "exKo": "지나치게 많은 시간을 써요."
+  },
+  {
+   "es": "una señal de alerta",
+   "ko": "경고 신호",
+   "ex": "Hay señales de alerta que observar.",
+   "exKo": "살펴볼 경고 신호가 있어요."
+  },
+  {
+   "es": "las notificaciones",
+   "ko": "알림",
+   "ex": "Revisa las notificaciones constantemente.",
+   "exKo": "알림을 계속 확인해요."
+  },
+  {
+   "es": "irritado/a",
+   "ko": "짜증 난",
+   "ex": "Se siente irritado sin el móvil.",
+   "exKo": "휴대폰이 없으면 짜증이 나요."
+  },
+  {
+   "es": "descuidar",
+   "ko": "소홀히 하다",
+   "ex": "No descuides tus responsabilidades.",
+   "exKo": "책임을 소홀히 하지 마세요."
+  },
+  {
+   "es": "en línea",
+   "ko": "온라인에서",
+   "ex": "Pasa mucho tiempo en línea.",
+   "exKo": "온라인에서 시간을 많이 보내요."
+  },
+  {
+   "es": "el escape",
+   "ko": "도피",
+   "ex": "Usamos las redes como un escape.",
+   "exKo": "우리는 SNS를 도피처로 써요."
+  },
+  {
+   "es": "evadir",
+   "ko": "회피하다",
+   "ex": "Evade los problemas con el móvil.",
+   "exKo": "휴대폰으로 문제를 피해요."
+  },
+  {
+   "es": "la comparación",
+   "ko": "비교",
+   "ex": "La comparación constante duele.",
+   "exKo": "끊임없는 비교는 아파요."
+  },
+  {
+   "es": "la fachada",
+   "ko": "겉모습, 허울",
+   "ex": "Es solo una fachada.",
+   "exKo": "그저 겉모습일 뿐이에요."
+  },
+  {
+   "es": "la productividad",
+   "ko": "생산성",
+   "ex": "Baja la productividad.",
+   "exKo": "생산성이 떨어져요."
+  },
+  {
+   "es": "la multitarea",
+   "ko": "멀티태스킹",
+   "ex": "La multitarea reduce la concentración.",
+   "exKo": "멀티태스킹은 집중력을 떨어뜨려요."
+  },
+  {
+   "es": "la concentración",
+   "ko": "집중력",
+   "ex": "Pierdo la concentración.",
+   "exKo": "집중력을 잃어요."
+  },
+  {
+   "es": "distraer",
+   "ko": "방해하다, 주의를 흩뜨리다",
+   "ex": "Una notificación me distrae.",
+   "exKo": "알림 하나가 나를 방해해요."
+  },
+  {
+   "es": "la desintoxicación digital",
+   "ko": "디지털 디톡스",
+   "ex": "Recomiendo una desintoxicación digital.",
+   "exKo": "디지털 디톡스를 권해요."
+  },
+  {
+   "es": "tomar conciencia",
+   "ko": "의식하다, 자각하다",
+   "ex": "Toma conciencia de tu uso.",
+   "exKo": "자신의 사용 습관을 자각하세요."
+  },
+  {
+   "es": "el tiempo de pantalla",
+   "ko": "스크린 타임",
+   "ex": "Mira tu tiempo de pantalla.",
+   "exKo": "스크린 타임을 확인하세요."
+  },
+  {
+   "es": "establecer límites",
+   "ko": "한도를 정하다",
+   "ex": "Establece límites claros.",
+   "exKo": "분명한 한도를 정하세요."
+  },
+  {
+   "es": "desactivar",
+   "ko": "끄다, 비활성화하다",
+   "ex": "Desactivo las notificaciones.",
+   "exKo": "알림을 꺼 둬요."
+  },
+  {
+   "es": "el tirón de atención",
+   "ko": "주의를 끄는 끌림",
+   "ex": "Son pequeños tirones de atención.",
+   "exKo": "주의를 잡아당기는 작은 끌림이에요."
+  },
+  {
+   "es": "libre de teléfono",
+   "ko": "휴대폰 없는",
+   "ex": "Quiero un dormitorio libre de teléfono.",
+   "exKo": "휴대폰 없는 침실을 원해요."
+  },
+  {
+   "es": "el descanso",
+   "ko": "휴식",
+   "ex": "Mejora el descanso.",
+   "exKo": "휴식의 질을 높여요."
+  },
+  {
+   "es": "la melatonina",
+   "ko": "멜라토닌",
+   "ex": "La luz azul afecta a la melatonina.",
+   "exKo": "푸른빛은 멜라토닌에 영향을 줘요."
+  },
+  {
+   "es": "acostarse",
+   "ko": "잠자리에 들다",
+   "ex": "Deja el móvil antes de acostarte.",
+   "exKo": "자기 전에 휴대폰을 내려놓으세요."
+  },
+  {
+   "es": "alternativo/a",
+   "ko": "대체의",
+   "ex": "Busca actividades alternativas.",
+   "exKo": "대체 활동을 찾아보세요."
+  },
+  {
+   "es": "la ayuda profesional",
+   "ko": "전문가의 도움",
+   "ex": "Busca ayuda profesional si es grave.",
+   "exKo": "심각하면 전문가의 도움을 구하세요."
+  },
+  {
+   "es": "avergonzarse",
+   "ko": "부끄러워하다",
+   "ex": "No hay que avergonzarse.",
+   "exKo": "부끄러워할 필요 없어요."
+  },
+  {
+   "es": "el bienestar",
+   "ko": "웰빙, 안녕",
+   "ex": "Afecta a nuestro bienestar.",
+   "exKo": "우리의 웰빙에 영향을 줘요."
+  },
+  {
+   "es": "el incentivo",
+   "ko": "유인, 인센티브",
+   "ex": "Hay incentivos para maximizar el tiempo.",
+   "exKo": "시간을 최대화하려는 유인이 있어요."
+  },
+  {
+   "es": "el desplazamiento infinito",
+   "ko": "무한 스크롤",
+   "ex": "El desplazamiento infinito elimina las señales de fin.",
+   "exKo": "무한 스크롤은 끝 신호를 없애요."
+  },
+  {
+   "es": "la regulación",
+   "ko": "규제",
+   "ex": "Esperamos más regulaciones.",
+   "exKo": "더 많은 규제를 기대해요."
+  },
+  {
+   "es": "recaer en",
+   "ko": "~에게 돌아가다(책임이 ~에 있다)",
+   "ex": "La responsabilidad recae en nosotros.",
+   "exKo": "책임은 우리에게 있어요."
+  },
+  {
+   "es": "demonizar",
+   "ko": "악마화하다",
+   "ex": "No hay que demonizar las redes.",
+   "exKo": "SNS를 악마화할 필요는 없어요."
+  },
+  {
+   "es": "la analogía",
+   "ko": "비유",
+   "ex": "Es una analogía perfecta.",
+   "exKo": "완벽한 비유예요."
+  },
+  {
+   "es": "superficial",
+   "ko": "피상적인",
+   "ex": "Prefiero pocas interacciones que no sean superficiales.",
+   "exKo": "피상적이지 않은 교류가 적은 편이 좋아요."
+  },
+  {
+   "es": "enriquecer",
+   "ko": "풍요롭게 하다",
+   "ex": "Úsalas para enriquecer tu vida.",
+   "exKo": "삶을 풍요롭게 하는 데 쓰세요."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Cómo describen los expertos la adicción a las redes sociales?",
+   "options": [
+    "Como una adicción a una sustancia",
+    "Como un comportamiento adictivo",
+    "Como una enfermedad física",
+    "Como una moda pasajera"
+   ],
+   "answer": 1,
+   "explain": "Técnicamente no es una adicción clínica, pero muchos expertos la describen como un comportamiento adictivo."
+  },
+  {
+   "q": "¿Qué sustancia libera el cerebro con los me gusta?",
+   "options": [
+    "Melatonina",
+    "Adrenalina",
+    "Dopamina",
+    "Insulina"
+   ],
+   "answer": 2,
+   "explain": "El ciclo de anticipación y recompensa libera dopamina."
+  },
+  {
+   "q": "¿Qué significa FOMO según la conversación?",
+   "options": [
+    "Miedo a perderse algo",
+    "Falta de motivación",
+    "Amor por las redes",
+    "Deseo de dormir"
+   ],
+   "answer": 0,
+   "explain": "El miedo a perderse algo, el famoso FOMO."
+  },
+  {
+   "q": "¿Cuál NO es una señal de alerta mencionada?",
+   "options": [
+    "Revisar notificaciones en una cena",
+    "Pasar más tiempo del previsto",
+    "Sentir ansiedad sin acceso",
+    "Usar el móvil solo diez minutos al día"
+   ],
+   "answer": 3,
+   "explain": "Usar el móvil poco no es una señal de alerta."
+  },
+  {
+   "q": "¿Por qué es tan dañina la comparación constante?",
+   "options": [
+    "Porque cuesta dinero",
+    "Porque vemos solo las partes destacadas de la vida de otros",
+    "Porque gasta batería",
+    "Porque cambia la hora"
+   ],
+   "answer": 1,
+   "explain": "Olvidamos que son solo las partes destacadas, una versión curada de la vida de alguien."
+  },
+  {
+   "q": "¿Qué pasa con la concentración cuando recibimos notificaciones?",
+   "options": [
+    "Mejora",
+    "No cambia",
+    "Se reduce",
+    "Desaparece para siempre"
+   ],
+   "answer": 2,
+   "explain": "La multitarea con interrupciones reduce la concentración y la eficiencia."
+  },
+  {
+   "q": "¿Cuál es un primer paso recomendado para una desintoxicación digital?",
+   "options": [
+    "Tirar el móvil",
+    "Tomar conciencia del tiempo de pantalla",
+    "Comprar otro móvil",
+    "Abrir más aplicaciones"
+   ],
+   "answer": 1,
+   "explain": "Un primer paso es tomar conciencia de cuánto tiempo pasamos en las redes."
+  },
+  {
+   "q": "¿Qué efecto tiene la luz azul de las pantallas?",
+   "options": [
+    "Aumenta la melatonina",
+    "Interfiere con la melatonina",
+    "Cura el insomnio",
+    "Mejora la vista"
+   ],
+   "answer": 1,
+   "explain": "La luz azul interfiere con la producción de melatonina, la hormona del sueño."
+  },
+  {
+   "q": "¿Cuánto tiempo antes de acostarse conviene dejar el teléfono?",
+   "options": [
+    "Un minuto",
+    "Diez minutos",
+    "Al menos una hora",
+    "Una semana"
+   ],
+   "answer": 2,
+   "explain": "Lo ideal es dejarlo al menos una hora antes de acostarse."
+  },
+  {
+   "q": "¿Qué hace el scroll infinito según Mateo?",
+   "options": [
+    "Marca cuándo parar",
+    "Elimina las señales de fin",
+    "Apaga la pantalla",
+    "Borra los anuncios"
+   ],
+   "answer": 1,
+   "explain": "Elimina las señales de fin que nos dicen cuándo parar."
+  },
+  {
+   "q": "¿En quién recae la responsabilidad final según Mateo?",
+   "options": [
+    "Solo en las empresas",
+    "Solo en el gobierno",
+    "En los usuarios",
+    "En nadie"
+   ],
+   "answer": 2,
+   "explain": "En última instancia la responsabilidad recae en nosotros como usuarios."
+  },
+  {
+   "q": "¿Qué analogía usa Sofía para hablar de un uso equilibrado?",
+   "options": [
+    "Una dieta digital equilibrada",
+    "Un viaje en tren",
+    "Un partido de fútbol",
+    "Una clase de música"
+   ],
+   "answer": 0,
+   "explain": "Comparan con la comida y hablan de una dieta digital equilibrada."
+  }
+ ],
+ "sections": [
+  {
+   "title": "인사 — 오늘의 주제는 소셜 미디어 중독",
+   "lines": [
+    {
+     "t": 0.2,
+     "s": "S",
+     "es": "Hola a todos y bienvenidos a un nuevo episodio de Escucha y aprende.",
+     "ko": "여러분 안녕하세요, 「듣고 배우기」의 새 에피소드에 오신 걸 환영해요."
+    },
+    {
+     "t": 6.9,
+     "s": "S",
+     "es": "Soy Sofía y estoy muy emocionada de estar aquí hoy.",
+     "ko": "저는 소피아예요, 오늘 이 자리에 있게 되어 정말 설레요."
+    },
+    {
+     "t": 11.1,
+     "s": "M",
+     "es": "Y yo soy Mateo. Un placer acompañarlos en este viaje lingüístico y hoy en una conversación muy relevante para nuestro día a día.",
+     "ko": "저는 마테오예요. 이 언어 여행에 여러분과 함께하게 되어 기쁘고, 오늘은 우리 일상에 아주 와닿는 대화를 나눠요."
+    },
+    {
+     "t": 21.6,
+     "s": "S",
+     "es": "Así es, Mateo. Hoy vamos a hablar de un tema que nos afecta a casi todos en la sociedad moderna.",
+     "ko": "맞아요, 마테오. 오늘은 현대 사회에서 거의 모두에게 영향을 주는 주제를 이야기할 거예요."
+    },
+    {
+     "t": 28.7,
+     "s": "S",
+     "es": "La adicción a las redes sociales.",
+     "ko": "소셜 미디어 중독이에요."
+    },
+    {
+     "t": 31.6,
+     "s": "M",
+     "es": "Es un tema fascinante y al mismo tiempo un poco inquietante, ¿no crees, Sofía?",
+     "ko": "흥미로우면서도 동시에 좀 불안한 주제예요, 그렇지 않아, 소피아?"
+    },
+    {
+     "t": 38.6,
+     "s": "M",
+     "es": "Porque ¿quién no se ha sentido un poco enganchado alguna vez?",
+     "ko": "누구나 한 번쯤은 좀 빠져 있다고 느껴 봤잖아요?"
+    },
+    {
+     "t": 44.0,
+     "s": "S",
+     "es": "Absolutamente, es fácil caer en la trampa.",
+     "ko": "물론이죠, 그 덫에 빠지기는 쉬워요."
+    }
+   ]
+  },
+  {
+   "title": "소셜 미디어 중독이란? — 진짜 중독일까",
+   "lines": [
+    {
+     "t": 47.7,
+     "s": "S",
+     "es": "Pero antes de profundizar, Mateo, ¿qué entendemos por adicción a las redes sociales?",
+     "ko": "하지만 깊이 들어가기 전에, 마테오, 소셜 미디어 중독이란 정확히 무엇일까요?"
+    },
+    {
+     "t": 54.4,
+     "s": "S",
+     "es": "¿Es una adicción real como la conocemos?",
+     "ko": "우리가 아는 그런 진짜 중독인가요?"
+    },
+    {
+     "t": 57.6,
+     "s": "M",
+     "es": "Esa es una excelente pregunta para empezar, Sofía.",
+     "ko": "시작하기에 아주 좋은 질문이에요, 소피아."
+    },
+    {
+     "t": 61.7,
+     "s": "M",
+     "es": "Técnicamente no está clasificada como una adicción clínica en el mismo sentido que el alcohol o las drogas, pero muchos expertos la describen como un comportamiento adictivo.",
+     "ko": "엄밀히 말하면 알코올이나 마약처럼 임상적 중독으로 분류되지는 않지만, 많은 전문가가 이를 중독적 행동이라고 설명해요."
+    },
+    {
+     "t": 74.4,
+     "s": "S",
+     "es": "Entiendo. ¿Y cuál es la diferencia principal?",
+     "ko": "이해했어요. 그럼 가장 큰 차이는 뭐죠?"
+    },
+    {
+     "t": 78.1,
+     "s": "M",
+     "es": "Entonces, la diferencia radica en la sustancia.",
+     "ko": "그러니까 차이는 물질에 있어요."
+    },
+    {
+     "t": 81.9,
+     "s": "M",
+     "es": "Aquí no hay una sustancia química que genere dependencia física, sino un patrón de comportamiento compulsivo que busca la gratificación instantánea y la recompensa.",
+     "ko": "여기에는 신체적 의존을 일으키는 화학 물질이 없고, 즉각적인 만족과 보상을 찾는 강박적인 행동 패턴이 있을 뿐이에요."
+    },
+    {
+     "t": 95.1,
+     "s": "S",
+     "es": "Ah, la gratificación instantánea, eso tiene mucho sentido, como cuando publicas algo y esperas los me gusta o los comentarios.",
+     "ko": "아, 즉각적인 만족이라, 아주 말이 되네요. 뭔가를 올리고 좋아요나 댓글을 기다릴 때처럼요."
+    },
+    {
+     "t": 106.2,
+     "s": "M",
+     "es": "Exacto. Ese ciclo de anticipación, publicación y luego la recompensa de las interacciones libera dopamina en nuestro cerebro, que es el neurotransmisor asociado con el placer y la motivación.",
+     "ko": "맞아요. 기대하고, 올리고, 반응이라는 보상을 받는 그 사이클이 뇌에서 도파민을 분비시켜요. 도파민은 쾌감과 동기에 관련된 신경전달물질이죠."
+    },
+    {
+     "t": 120.6,
+     "s": "S",
+     "es": "Dopamina. Claro, es lo mismo que ocurre con otras adicciones, ¿verdad?",
+     "ko": "도파민이군요. 그렇구나, 다른 중독에서 일어나는 일과 같네요, 맞죠?"
+    },
+    {
+     "t": 128.3,
+     "s": "M",
+     "es": "Sí. El mecanismo cerebral es similar en muchos aspectos.",
+     "ko": "네. 뇌의 작동 방식은 여러 면에서 비슷해요."
+    },
+    {
+     "t": 132.4,
+     "s": "M",
+     "es": "El problema surge cuando este comportamiento empieza a interferir negativamente con nuestra vida diaria, como el trabajo, los estudios, las relaciones personales o incluso el sueño.",
+     "ko": "문제는 이런 행동이 일, 공부, 인간관계, 심지어 수면 같은 일상에 나쁜 영향을 주기 시작할 때 생겨요."
+    }
+   ]
+  },
+  {
+   "title": "FOMO와 양날의 검",
+   "lines": [
+    {
+     "t": 145.2,
+     "s": "S",
+     "es": "Y creo que muchos de nosotros podemos identificar eso.",
+     "ko": "우리 중 많은 사람이 그걸 공감할 수 있을 것 같아요."
+    },
+    {
+     "t": 149.4,
+     "s": "S",
+     "es": "Yo misma a veces me encuentro revisando el teléfono sin un propósito claro, solo por costumbre o por la ansiedad de no perderme algo.",
+     "ko": "저도 가끔 뚜렷한 목적 없이 그냥 습관으로, 혹은 뭔가를 놓칠까 봐 불안해서 휴대폰을 확인하고 있어요."
+    },
+    {
+     "t": 160.0,
+     "s": "M",
+     "es": "Esa sensación de miedo a perderse algo, el famoso FOMO, es un factor enorme en la adicción a las redes sociales.",
+     "ko": "뭔가를 놓칠지 모른다는 그 두려움, 유명한 FOMO가 소셜 미디어 중독의 아주 큰 요인이에요."
+    },
+    {
+     "t": 169.8,
+     "s": "M",
+     "es": "Nos mantiene conectados constantemente, incluso cuando preferiríamos no estarlo.",
+     "ko": "우리는 연결되고 싶지 않을 때조차 계속 연결돼 있게 되죠."
+    },
+    {
+     "t": 176.5,
+     "s": "S",
+     "es": "Es curioso porque al principio las redes sociales prometían conectarnos y en muchos aspectos lo hicieron, pero ahora parece que también nos desconectan de lo que es realmente importante.",
+     "ko": "신기하죠, 처음에 소셜 미디어는 우리를 이어 주겠다고 약속했고 여러 면에서 실제로 그랬는데, 지금은 정말 중요한 것에서 우리를 떼어 놓기도 하는 것 같아요."
+    },
+    {
+     "t": 192.6,
+     "s": "M",
+     "es": "Es una espada de doble filo.",
+     "ko": "양날의 검이에요."
+    },
+    {
+     "t": 194.8,
+     "s": "M",
+     "es": "Por un lado, nos permiten mantener el contacto con amigos y familiares lejanos, aprender cosas nuevas, seguir noticias, pero por el otro pueden consumir una cantidad desproporcionada de nuestro tiempo y energía.",
+     "ko": "한편으로는 멀리 있는 친구와 가족과 연락하고, 새로운 것을 배우고, 뉴스를 따라갈 수 있지만, 다른 한편으로는 우리의 시간과 에너지를 지나치게 많이 잡아먹을 수 있어요."
+    }
+   ]
+  },
+  {
+   "title": "위험 신호 — 어디부터 지나친 걸까",
+   "lines": [
+    {
+     "t": 211.8,
+     "s": "S",
+     "es": "¿Crees que hay una línea clara entre un uso saludable y un uso adictivo?",
+     "ko": "건강한 사용과 중독적인 사용 사이에 분명한 선이 있다고 생각해?"
+    },
+    {
+     "t": 218.3,
+     "s": "S",
+     "es": "¿Cómo podemos saber si hemos cruzado esa línea?",
+     "ko": "그 선을 넘었는지 어떻게 알 수 있을까?"
+    },
+    {
+     "t": 222.9,
+     "s": "M",
+     "es": "Esa línea es bastante subjetiva para cada persona, Sofía, pero hay algunas señales de alerta que podemos observar.",
+     "ko": "그 선은 사람마다 꽤 주관적이에요, 소피아. 그래도 살펴볼 만한 경고 신호가 몇 가지 있어요."
+    },
+    {
+     "t": 231.1,
+     "s": "M",
+     "es": "Por ejemplo, si sientes una necesidad constante de revisar tus notificaciones, incluso en momentos inapropiados, como en una cena familiar o mientras conduces,",
+     "ko": "예를 들어 가족 저녁 식사나 운전 중처럼 어울리지 않는 순간에도 알림을 계속 확인해야 할 것 같은 느낌이 든다면,"
+    },
+    {
+     "t": 244.2,
+     "s": "S",
+     "es": "lo he visto muchas veces.",
+     "ko": "그런 모습을 많이 봤어요."
+    },
+    {
+     "t": 246.5,
+     "s": "M",
+     "es": "O si pasas más tiempo del que pretendías en las redes, o si te sientes ansioso, irritado o deprimido cuando no puedes acceder a ellas.",
+     "ko": "혹은 계획보다 더 오래 소셜 미디어에 머물거나, 접속할 수 없을 때 불안하고 짜증 나고 우울해진다면요."
+    },
+    {
+     "t": 258.3,
+     "s": "M",
+     "es": "También si descuidas otras actividades o responsabilidades por estar en línea.",
+     "ko": "온라인에 있느라 다른 활동이나 책임을 소홀히 하는 경우도 그래요."
+    },
+    {
+     "t": 265.1,
+     "s": "M",
+     "es": "Esas son señales bastante claras.",
+     "ko": "이런 건 꽤 분명한 신호예요."
+    }
+   ]
+  },
+  {
+   "title": "비교와 생산성 — 완벽해 보이는 남의 삶",
+   "lines": [
+    {
+     "t": 267.9,
+     "s": "S",
+     "es": "Me hace pensar en cómo a veces usamos las redes como un escape, quizás para evitar la realidad o las emociones difíciles.",
+     "ko": "우리가 가끔 소셜 미디어를 도피처로 쓰는 게 떠올라요, 아마 현실이나 힘든 감정을 피하려고요."
+    },
+    {
+     "t": 277.6,
+     "s": "M",
+     "es": "Definitivamente, las redes sociales pueden ser una forma de evadir problemas, pero solo temporalmente.",
+     "ko": "물론이에요, 소셜 미디어는 문제를 피하는 방법이 될 수 있지만 일시적일 뿐이에요."
+    },
+    {
+     "t": 286.3,
+     "s": "M",
+     "es": "A largo plazo pueden empeorar la ansiedad y la depresión porque nos comparamos constantemente con las vidas perfectas que vemos en línea.",
+     "ko": "장기적으로는 온라인에서 보이는 완벽한 삶과 끊임없이 자신을 비교하기 때문에 불안과 우울을 악화시킬 수 있어요."
+    },
+    {
+     "t": 298.0,
+     "s": "S",
+     "es": "Ah, la comparación constante. Ese es un punto muy doloroso para muchas personas, especialmente los jóvenes.",
+     "ko": "아, 끊임없는 비교. 많은 사람, 특히 젊은 사람들에게 아주 아픈 지점이에요."
+    },
+    {
+     "t": 306.8,
+     "s": "S",
+     "es": "Ver fotos de viajes exóticos, cuerpos esculturales, vidas aparentemente sin problemas.",
+     "ko": "이국적인 여행 사진, 조각 같은 몸매, 겉보기에 아무 문제 없는 삶을 보게 되죠."
+    },
+    {
+     "t": 315.4,
+     "s": "M",
+     "es": "Sí. Y olvidamos que esas son solo las partes destacadas, la curated version de la vida de alguien.",
+     "ko": "맞아요. 그리고 그것들이 한 사람 삶의 하이라이트, 즉 잘 다듬어진 버전일 뿐이라는 걸 잊어요."
+    },
+    {
+     "t": 324.5,
+     "s": "M",
+     "es": "Nadie publica sus momentos de lucha o sus días malos.",
+     "ko": "아무도 힘겹게 버틴 순간이나 나쁜 날을 올리지 않아요."
+    },
+    {
+     "t": 329.0,
+     "s": "M",
+     "es": "Es una fachada en muchos casos.",
+     "ko": "많은 경우 겉모습일 뿐이에요."
+    },
+    {
+     "t": 331.4,
+     "s": "S",
+     "es": "¿Y qué pasa con la productividad?",
+     "ko": "그럼 생산성은 어떨까요?"
+    },
+    {
+     "t": 333.9,
+     "s": "S",
+     "es": "Siento que mi atención se ha visto afectada por el uso constante del teléfono.",
+     "ko": "계속 휴대폰을 쓰다 보니 제 집중력이 영향을 받았다는 느낌이 들어요."
+    },
+    {
+     "t": 339.9,
+     "s": "M",
+     "es": "Eso es un hecho, Sofía.",
+     "ko": "그건 사실이에요, 소피아."
+    },
+    {
+     "t": 341.8,
+     "s": "M",
+     "es": "Estudios demuestran que la multitarea, especialmente con interrupciones del teléfono, reduce nuestra capacidad de concentración y la eficiencia en las tareas.",
+     "ko": "연구에 따르면 특히 휴대폰 때문에 끊기는 멀티태스킹은 집중력과 업무 효율을 떨어뜨려요."
+    },
+    {
+     "t": 352.8,
+     "s": "M",
+     "es": "Cada vez que una notificación nos distrae, nuestro cerebro necesita tiempo para volver a enfocarse y ese tiempo se acumula.",
+     "ko": "알림이 우리를 방해할 때마다 뇌가 다시 집중하는 데 시간이 필요하고, 그 시간이 쌓여요."
+    },
+    {
+     "t": 363.5,
+     "s": "S",
+     "es": "Horas perdidas al final del día.",
+     "ko": "하루가 끝나면 잃어버린 시간이 몇 시간이에요."
+    },
+    {
+     "t": 367.0,
+     "s": "M",
+     "es": "Exactamente. Imagina cuántas cosas podríamos lograr si redirigiéramos esa energía y tiempo.",
+     "ko": "맞아요. 그 에너지와 시간을 다른 데로 돌리면 얼마나 많은 걸 이룰 수 있을지 상상해 보세요."
+    }
+   ]
+  },
+  {
+   "title": "디지털 디톡스 — 한도 정하기와 알림 끄기",
+   "lines": [
+    {
+     "t": 375.9,
+     "s": "S",
+     "es": "Es un desafío, sin duda.",
+     "ko": "확실히 도전이에요."
+    },
+    {
+     "t": 378.0,
+     "s": "S",
+     "es": "Entonces, si reconocemos algunos de estos síntomas en nosotros mismos, ¿qué podemos hacer?",
+     "ko": "그럼 이런 증상 중 몇 가지가 우리에게 있다고 느낀다면 어떻게 해야 할까요?"
+    },
+    {
+     "t": 386.0,
+     "s": "S",
+     "es": "¿Existe algo como una desintoxicación digital?",
+     "ko": "디지털 디톡스 같은 게 있나요?"
+    },
+    {
+     "t": 390.4,
+     "s": "M",
+     "es": "Por supuesto, y es algo que recomiendo a menudo.",
+     "ko": "물론이죠, 제가 자주 권하는 방법이에요."
+    },
+    {
+     "t": 394.3,
+     "s": "M",
+     "es": "Un primer paso es tomar conciencia de cuánto tiempo pasamos realmente en las redes.",
+     "ko": "첫걸음은 우리가 실제로 소셜 미디어에 얼마나 시간을 쓰는지 인식하는 거예요."
+    },
+    {
+     "t": 400.1,
+     "s": "M",
+     "es": "Muchos teléfonos tienen herramientas que te muestran el tiempo de pantalla.",
+     "ko": "많은 휴대폰에 스크린 타임을 보여 주는 기능이 있어요."
+    },
+    {
+     "t": 405.4,
+     "s": "S",
+     "es": "Sí, es verdad. Y a veces los números son impactantes.",
+     "ko": "맞아요. 그리고 가끔은 숫자가 충격적이죠."
+    },
+    {
+     "t": 411.6,
+     "s": "M",
+     "es": "Lo son. Una vez que eres consciente, puedes empezar a establecer límites.",
+     "ko": "그렇죠. 일단 의식하게 되면 한도를 정하기 시작할 수 있어요."
+    },
+    {
+     "t": 418.2,
+     "s": "M",
+     "es": "Por ejemplo, designar momentos específicos del día para revisar las redes o establecer un límite de tiempo para cada aplicación.",
+     "ko": "예를 들어 하루 중 소셜 미디어를 확인하는 특정 시간을 정하거나 앱마다 시간 제한을 두는 거예요."
+    },
+    {
+     "t": 428.1,
+     "s": "S",
+     "es": "Me gusta esa idea, como decir: solo revisaré Instagram durante quince minutos por la mañana y quince por la noche.",
+     "ko": "그 아이디어 좋아요. 예를 들면 “인스타그램은 아침에 15분, 밤에 15분만 볼 거야”라고 정하는 거죠."
+    },
+    {
+     "t": 437.4,
+     "s": "M",
+     "es": "Precisamente. Otra estrategia eficaz es desactivar las notificaciones push.",
+     "ko": "바로 그거예요. 또 다른 효과적인 전략은 푸시 알림을 끄는 거예요."
+    },
+    {
+     "t": 442.9,
+     "s": "M",
+     "es": "Esas pequeñas alertas son las que nos sacan constantemente de lo que estamos haciendo.",
+     "ko": "그 작은 알림들이 우리가 하던 일에서 끊임없이 우리를 끌어내요."
+    },
+    {
+     "t": 449.8,
+     "s": "S",
+     "es": "Ah, sí, son como pequeños tirones de atención.",
+     "ko": "아, 맞아요, 주의를 잡아당기는 작은 끌림 같아요."
+    },
+    {
+     "t": 454.0,
+     "s": "S",
+     "es": "Yo las tengo casi todas desactivadas y ayuda muchísimo.",
+     "ko": "저는 거의 다 꺼 놨는데 정말 많이 도움이 돼요."
+    },
+    {
+     "t": 459.2,
+     "s": "M",
+     "es": "Es un gran paso también.",
+     "ko": "그것도 큰 한 걸음이에요."
+    },
+    {
+     "t": 461.6,
+     "s": "M",
+     "es": "Crear zonas libres de teléfono en tu hogar, como el dormitorio o la mesa del comedor, puede fomentar interacciones más significativas y un mejor descanso.",
+     "ko": "침실이나 식탁처럼 집 안에 휴대폰 없는 구역을 만들면 더 의미 있는 교류와 더 나은 휴식을 도울 수 있어요."
+    },
+    {
+     "t": 473.6,
+     "s": "S",
+     "es": "Me gusta la idea de un dormitorio libre de teléfono.",
+     "ko": "휴대폰 없는 침실이라는 생각이 마음에 들어요."
+    },
+    {
+     "t": 479.1,
+     "s": "S",
+     "es": "A veces me encuentro revisando el teléfono justo antes de dormir y sé que eso afecta la calidad de mi sueño.",
+     "ko": "가끔 자기 직전에 휴대폰을 보고 있는데, 그게 수면의 질에 영향을 준다는 걸 알아요."
+    },
+    {
+     "t": 485.5,
+     "s": "M",
+     "es": "Sí. La luz azul de las pantallas interfiere con la producción de melatonina, la hormona del sueño.",
+     "ko": "맞아요. 화면의 푸른빛은 수면 호르몬인 멜라토닌 생성을 방해해요."
+    },
+    {
+     "t": 492.5,
+     "s": "M",
+     "es": "Lo ideal es dejar el teléfono al menos una hora antes de acostarse.",
+     "ko": "이상적으로는 잠자리에 들기 최소 한 시간 전에는 휴대폰을 내려놓는 거예요."
+    },
+    {
+     "t": 497.4,
+     "s": "S",
+     "es": "Un buen objetivo.",
+     "ko": "좋은 목표예요."
+    },
+    {
+     "t": 499.0,
+     "s": "S",
+     "es": "¿Y qué pasa si sentimos que no podemos desconectar? Que la necesidad es demasiado fuerte.",
+     "ko": "그럼 도저히 끊을 수 없다고 느끼면요? 충동이 너무 강하면요."
+    }
+   ]
+  },
+  {
+   "title": "대안 활동과 전문가의 도움, 기업의 책임",
+   "lines": [
+    {
+     "t": 507.4,
+     "s": "M",
+     "es": "En esos casos puede ser útil buscar actividades alternativas que disfrutes, cosas que te ofrezcan la misma sensación de recompensa o conexión, pero de una manera más saludable.",
+     "ko": "그럴 때는 같은 보상감이나 연결감을 주되 더 건강한 방식으로 즐길 수 있는 대체 활동을 찾는 게 도움이 될 수 있어요."
+    },
+    {
+     "t": 519.8,
+     "s": "M",
+     "es": "Leer un libro, hacer ejercicio, pasar tiempo en la naturaleza o socializar en persona.",
+     "ko": "책 읽기, 운동하기, 자연에서 시간 보내기, 직접 만나서 어울리기 같은 거요."
+    },
+    {
+     "t": 526.8,
+     "s": "S",
+     "es": "Esos son excelentes consejos: reemplazar un hábito malo con uno bueno.",
+     "ko": "아주 좋은 조언이에요, 나쁜 습관을 좋은 습관으로 바꾸는 거네요."
+    },
+    {
+     "t": 533.7,
+     "s": "S",
+     "es": "Y si la adicción es realmente severa, ¿hay ayuda profesional disponible?",
+     "ko": "그리고 중독이 정말 심하다면 전문가의 도움을 받을 수 있나요?"
+    },
+    {
+     "t": 540.5,
+     "s": "M",
+     "es": "Por supuesto, si sientes que el uso de las redes sociales está afectando gravemente tu bienestar y no puedes controlarlo por ti mismo, buscar la ayuda de un terapeuta o un psicólogo puede ser muy beneficioso.",
+     "ko": "물론이죠. 소셜 미디어 사용이 웰빙에 심각한 영향을 주고 혼자서는 통제할 수 없다고 느낀다면, 치료사나 심리학자의 도움을 구하는 게 큰 도움이 될 수 있어요."
+    },
+    {
+     "t": 556.1,
+     "s": "M",
+     "es": "Ellos pueden ofrecer estrategias personalizadas y apoyo.",
+     "ko": "그들은 맞춤형 전략과 지원을 줄 수 있어요."
+    },
+    {
+     "t": 560.7,
+     "s": "S",
+     "es": "Es importante recordar que no hay que avergonzarse de pedir ayuda.",
+     "ko": "도움을 청하는 걸 부끄러워할 필요가 없다는 걸 기억하는 게 중요해요."
+    },
+    {
+     "t": 565.6,
+     "s": "S",
+     "es": "La salud mental es tan importante como la física.",
+     "ko": "정신 건강은 신체 건강만큼 중요해요."
+    },
+    {
+     "t": 569.5,
+     "s": "M",
+     "es": "Totalmente de acuerdo. Y es un problema cada vez más reconocido.",
+     "ko": "전적으로 동의해요. 그리고 점점 더 널리 인정받는 문제예요."
+    },
+    {
+     "t": 575.7,
+     "s": "M",
+     "es": "Hace unos años la idea de ser adicto a internet sonaba extraña, pero ahora es algo que afecta a millones de personas.",
+     "ko": "몇 년 전만 해도 인터넷 중독이라는 말이 이상하게 들렸지만, 지금은 수백만 명에게 영향을 주는 일이에요."
+    },
+    {
+     "t": 584.7,
+     "s": "S",
+     "es": "Es el precio de la conectividad constante, supongo.",
+     "ko": "끊임없이 연결되어 있는 것의 대가겠죠."
+    },
+    {
+     "t": 589.4,
+     "s": "S",
+     "es": "Mateo, ¿crees que las empresas de redes sociales tienen alguna responsabilidad en esto?",
+     "ko": "마테오, 소셜 미디어 회사들에게도 이 문제에 책임이 있다고 생각해?"
+    },
+    {
+     "t": 596.9,
+     "s": "S",
+     "es": "¿Están diseñadas para ser adictivas?",
+     "ko": "중독되도록 설계된 걸까?"
+    },
+    {
+     "t": 599.9,
+     "s": "M",
+     "es": "Esa es una pregunta compleja, Sofía.",
+     "ko": "복잡한 질문이에요, 소피아."
+    },
+    {
+     "t": 602.3,
+     "s": "M",
+     "es": "Es innegable que sus modelos de negocio se basan en la atención del usuario.",
+     "ko": "그들의 비즈니스 모델이 사용자의 관심에 기반한다는 건 부인할 수 없어요."
+    },
+    {
+     "t": 607.3,
+     "s": "M",
+     "es": "Cuanto más tiempo pases en la plataforma, más anuncios verás, más datos se recopilarán.",
+     "ko": "플랫폼에서 시간을 많이 보낼수록 광고를 더 많이 보고 데이터도 더 많이 수집돼요."
+    },
+    {
+     "t": 613.7,
+     "s": "M",
+     "es": "Así que sí hay incentivos para maximizar nuestro tiempo de pantalla y usan la psicología humana para lograrlo.",
+     "ko": "그래서 우리의 스크린 타임을 최대한 늘리려는 유인이 있고, 그걸 위해 인간 심리를 이용해요."
+    },
+    {
+     "t": 623.2,
+     "s": "M",
+     "es": "Las notificaciones, los me gusta, los desplazamientos infinitos. Son trucos psicológicos muy efectivos.",
+     "ko": "알림, 좋아요, 무한 스크롤 같은 거요. 아주 효과적인 심리적 속임수예요."
+    },
+    {
+     "t": 632.8,
+     "s": "M",
+     "es": "El scroll infinito, por ejemplo, elimina las señales de fin que nos dicen cuándo parar, como el final de un libro o un programa de televisión.",
+     "ko": "예를 들어 무한 스크롤은 책의 끝이나 TV 프로그램의 끝처럼 언제 멈출지 알려 주는 끝 신호를 없애 버려요."
+    },
+    {
+     "t": 644.0,
+     "s": "M",
+     "es": "Siempre hay algo más que ver.",
+     "ko": "언제나 볼거리가 더 있어요."
+    },
+    {
+     "t": 647.5,
+     "s": "S",
+     "es": "Ah, es una trampa bien diseñada.",
+     "ko": "아, 잘 설계된 덫이네요."
+    },
+    {
+     "t": 651.3,
+     "s": "S",
+     "es": "Entonces, ¿crees que veremos más regulaciones o cambios en el diseño de estas plataformas en el futuro?",
+     "ko": "그럼 앞으로 이런 플랫폼에 규제나 디자인 변화가 더 생길 거라고 생각해?"
+    },
+    {
+     "t": 660.6,
+     "s": "M",
+     "es": "Espero que sí.",
+     "ko": "그러길 바라요."
+    },
+    {
+     "t": 661.9,
+     "s": "M",
+     "es": "Ya estamos viendo discusiones sobre la protección de datos y el bienestar digital y es probable que esto se intensifique, pero en última instancia la responsabilidad recae en nosotros como usuarios para ser conscientes y tomar el control.",
+     "ko": "이미 데이터 보호와 디지털 웰빙에 대한 논의가 나오고 있고 앞으로 더 커질 가능성이 높지만, 결국 책임은 사용자인 우리에게 있어요. 의식하고 통제권을 쥐어야 하죠."
+    }
+   ]
+  },
+  {
+   "title": "긍정적 측면과 균형 — 디지털 식단",
+   "lines": [
+    {
+     "t": 678.7,
+     "s": "S",
+     "es": "Absolutamente. No podemos esperar que las plataformas cambien por completo, pero podemos cambiar nuestros hábitos.",
+     "ko": "그럼요. 플랫폼이 완전히 바뀌기를 기대할 수는 없지만 우리 습관은 바꿀 수 있어요."
+    },
+    {
+     "t": 687.8,
+     "s": "S",
+     "es": "Y no se trata de demonizar las redes sociales por completo.",
+     "ko": "소셜 미디어를 완전히 악마화하자는 것도 아니에요."
+    },
+    {
+     "t": 692.0,
+     "s": "S",
+     "es": "Tienen muchos beneficios, como ya mencionamos.",
+     "ko": "앞서 말했듯 장점도 많아요."
+    },
+    {
+     "t": 695.2,
+     "s": "M",
+     "es": "La clave es el equilibrio.",
+     "ko": "핵심은 균형이에요."
+    },
+    {
+     "t": 697.5,
+     "s": "S",
+     "es": "Equilibrio y conciencia.",
+     "ko": "균형과 의식이죠."
+    },
+    {
+     "t": 699.7,
+     "s": "M",
+     "es": "Recuerdo que dijiste que las redes pueden ser una herramienta para conectar con gente lejana.",
+     "ko": "소셜 미디어가 멀리 있는 사람들과 연결되는 도구가 될 수 있다고 했던 게 기억나요."
+    },
+    {
+     "t": 707.1,
+     "s": "M",
+     "es": "¿Hay algún aspecto positivo que te guste especialmente?",
+     "ko": "특히 마음에 드는 긍정적인 면이 있어요?"
+    },
+    {
+     "t": 711.0,
+     "s": "S",
+     "es": "Sí, claro. Para mí la posibilidad de mantener contacto con amigos que viven en otros países es invaluable.",
+     "ko": "그럼요. 저한테는 다른 나라에 사는 친구들과 연락을 이어 갈 수 있다는 게 값을 매길 수 없을 만큼 소중해요."
+    },
+    {
+     "t": 718.3,
+     "s": "S",
+     "es": "También el acceso a información y a comunidades de intereses específicos.",
+     "ko": "정보와 특정 관심사 커뮤니티에 접근할 수 있다는 점도요."
+    },
+    {
+     "t": 723.5,
+     "s": "S",
+     "es": "Si te interesa la fotografía de aves, puedes encontrar grupos de personas que comparten esa pasión.",
+     "ko": "새 사진에 관심이 있다면 그 열정을 나누는 사람들의 모임을 찾을 수 있어요."
+    },
+    {
+     "t": 729.8,
+     "s": "M",
+     "es": "Eso es cierto. Para mí la parte de aprendizaje es muy valiosa.",
+     "ko": "맞아요. 저한테는 배우는 부분이 아주 소중해요."
+    },
+    {
+     "t": 734.5,
+     "s": "M",
+     "es": "Sigo a muchos creadores de contenido que comparten recetas, consejos de idiomas o documentales cortos.",
+     "ko": "레시피, 언어 학습 팁, 짧은 다큐멘터리를 공유하는 콘텐츠 크리에이터를 많이 팔로우해요."
+    },
+    {
+     "t": 742.7,
+     "s": "S",
+     "es": "Son herramientas poderosas cuando se usan con intención y moderación.",
+     "ko": "의도를 갖고 적당히 쓰면 강력한 도구예요."
+    },
+    {
+     "t": 748.2,
+     "s": "S",
+     "es": "El problema es cuando pasamos del uso intencional al uso impulsivo y sin control.",
+     "ko": "문제는 의도적인 사용에서 충동적이고 통제 불능인 사용으로 넘어갈 때예요."
+    },
+    {
+     "t": 755.2,
+     "s": "S",
+     "es": "Es como con la comida.",
+     "ko": "음식과 같아요."
+    },
+    {
+     "t": 757.4,
+     "s": "S",
+     "es": "Una comida sana es buena, pero comer en exceso puede ser perjudicial.",
+     "ko": "건강한 식사는 좋지만 과식은 해로울 수 있죠."
+    },
+    {
+     "t": 764.0,
+     "s": "M",
+     "es": "Una analogía perfecta, Sofía. Necesitamos una dieta digital equilibrada.",
+     "ko": "완벽한 비유예요, 소피아. 우리에게는 균형 잡힌 디지털 식단이 필요해요."
+    },
+    {
+     "t": 771.3,
+     "s": "S",
+     "es": "Me gusta eso, una dieta digital.",
+     "ko": "마음에 드네요, 디지털 식단."
+    }
+   ]
+  },
+  {
+   "title": "여섯 가지 요약 — 건강한 관계를 위한 조언",
+   "lines": [
+    {
+     "t": 775.2,
+     "s": "S",
+     "es": "Así que para resumir nuestros consejos para una relación más saludable con las redes sociales, primero, toma conciencia de tu tiempo de pantalla.",
+     "ko": "그럼 소셜 미디어와 더 건강한 관계를 맺기 위한 조언을 정리해 볼게요. 첫째, 자신의 스크린 타임을 인식하세요."
+    },
+    {
+     "t": 788.2,
+     "s": "S",
+     "es": "Segundo, establece límites claros y horarios específicos para su uso.",
+     "ko": "둘째, 사용에 대해 분명한 한도와 정해진 시간을 두세요."
+    },
+    {
+     "t": 795.2,
+     "s": "S",
+     "es": "Tercero, desactiva las notificaciones para evitar interrupciones constantes.",
+     "ko": "셋째, 끊임없는 방해를 피하도록 알림을 끄세요."
+    },
+    {
+     "t": 801.8,
+     "s": "S",
+     "es": "Cuarto, crea zonas libres de tecnología en tu hogar.",
+     "ko": "넷째, 집 안에 기술 없는 구역을 만드세요."
+    },
+    {
+     "t": 806.8,
+     "s": "S",
+     "es": "Quinto, reemplaza el tiempo en pantalla con actividades significativas y saludables.",
+     "ko": "다섯째, 화면 보는 시간을 의미 있고 건강한 활동으로 바꾸세요."
+    },
+    {
+     "t": 816.6,
+     "s": "S",
+     "es": "Y sexto, no dudes en buscar ayuda profesional si sientes que no puedes manejarlo por tu cuenta.",
+     "ko": "그리고 여섯째, 혼자 감당할 수 없다고 느끼면 주저하지 말고 전문가의 도움을 구하세요."
+    },
+    {
+     "t": 825.1,
+     "s": "M",
+     "es": "Son pasos muy concretos y alcanzables y es un proceso, no algo que se logra de la noche a la mañana.",
+     "ko": "아주 구체적이고 해낼 수 있는 단계들이고, 하룻밤에 이뤄지는 게 아니라 과정이에요."
+    },
+    {
+     "t": 834.0,
+     "s": "S",
+     "es": "Exactly. Sé paciente contigo mismo y celebra cada pequeño progreso.",
+     "ko": "맞아요(Exactly). 자신에게 인내심을 갖고 작은 진전 하나하나를 축하하세요."
+    }
+   ]
+  },
+  {
+   "title": "젊은 세대와 질 높은 교류, 마무리",
+   "lines": [
+    {
+     "t": 839.8,
+     "s": "S",
+     "es": "Me hace pensar en cómo esta generación, la que ha crecido con las redes sociales, está lidiando con esto.",
+     "ko": "소셜 미디어와 함께 자란 이 세대가 이 문제를 어떻게 다루고 있는지 생각하게 돼요."
+    },
+    {
+     "t": 848.5,
+     "s": "S",
+     "es": "Es un desafío único para ellos.",
+     "ko": "그들에게는 특별한 도전이에요."
+    },
+    {
+     "t": 851.4,
+     "s": "M",
+     "es": "Lo es. La presión social para estar siempre conectado es inmensa para los jóvenes.",
+     "ko": "그래요. 항상 연결돼 있어야 한다는 사회적 압박은 젊은이들에게 엄청나요."
+    },
+    {
+     "t": 857.4,
+     "s": "M",
+     "es": "Por eso es tan importante que los padres y educadores hablen abiertamente sobre estos temas y modelen un uso saludable.",
+     "ko": "그래서 부모와 교육자가 이런 주제를 터놓고 이야기하고 건강한 사용의 본보기가 되어 주는 게 아주 중요해요."
+    },
+    {
+     "t": 866.7,
+     "s": "S",
+     "es": "Educar y ser un buen ejemplo es fundamental.",
+     "ko": "교육하고 좋은 본보기가 되는 것이 핵심이에요."
+    },
+    {
+     "t": 870.6,
+     "s": "S",
+     "es": "También la calidad de las interacciones en línea.",
+     "ko": "온라인 교류의 질도 중요하고요."
+    },
+    {
+     "t": 875.1,
+     "s": "S",
+     "es": "¿Es mejor tener pocas interacciones significativas que muchas superficiales?",
+     "ko": "의미 있는 교류가 적은 편이 피상적인 교류가 많은 것보다 나을까요?"
+    },
+    {
+     "t": 881.5,
+     "s": "M",
+     "es": "Sin duda, Sofía, la calidad siempre supera a la cantidad, tanto en la vida real como en línea.",
+     "ko": "물론이죠, 소피아. 현실에서든 온라인에서든 질이 늘 양을 이겨요."
+    },
+    {
+     "t": 888.9,
+     "s": "M",
+     "es": "Las interacciones profundas y auténticas son las que realmente nutren nuestro bienestar emocional y esas son las que a menudo se pierden en el mar de me gusta y comentarios rápidos.",
+     "ko": "깊고 진정성 있는 교류가 우리의 정서적 웰빙을 진짜로 채워 주는데, 그런 교류는 좋아요와 짧은 댓글의 바다 속에서 자주 사라져요."
+    },
+    {
+     "t": 902.0,
+     "s": "S",
+     "es": "Es un buen recordatorio de lo que realmente valoramos.",
+     "ko": "우리가 진짜로 무엇을 소중히 여기는지 상기시켜 주는 좋은 이야기예요."
+    },
+    {
+     "t": 906.4,
+     "s": "M",
+     "es": "Así es. Al final, las redes sociales son herramientas, depende de nosotros cómo las usemos, si las dejamos controlar nuestra vida o si las usamos para enriquecerla.",
+     "ko": "맞아요. 결국 소셜 미디어는 도구이고, 어떻게 쓸지는 우리에게 달려 있어요. 우리 삶을 통제하게 두느냐, 삶을 풍요롭게 하는 데 쓰느냐죠."
+    },
+    {
+     "t": 921.0,
+     "s": "S",
+     "es": "Una reflexión muy importante para cerrar, Mateo.",
+     "ko": "마무리하기에 아주 중요한 성찰이에요, 마테오."
+    },
+    {
+     "t": 925.2,
+     "s": "S",
+     "es": "Ha sido una conversación increíblemente esclarecedora y útil.",
+     "ko": "정말 깨우침을 주고 유익한 대화였어요."
+    },
+    {
+     "t": 930.5,
+     "s": "S",
+     "es": "Gracias por compartir tus conocimientos.",
+     "ko": "지식을 나눠 줘서 고마워요."
+    },
+    {
+     "t": 933.4,
+     "s": "M",
+     "es": "El placer ha sido mío, Sofía.",
+     "ko": "저야말로 즐거웠어요, 소피아."
+    },
+    {
+     "t": 935.5,
+     "s": "M",
+     "es": "Espero que nuestros oyentes puedan llevarse algo valioso de esta discusión.",
+     "ko": "청취자 여러분이 이 토론에서 가치 있는 무언가를 얻어 가시길 바라요."
+    },
+    {
+     "t": 941.6,
+     "s": "S",
+     "es": "Estoy segura de que sí.",
+     "ko": "분명 그럴 거예요."
+    },
+    {
+     "t": 943.6,
+     "s": "S",
+     "es": "Y a todos ustedes, nuestros queridos oyentes, les animamos a reflexionar sobre su propia relación con las redes sociales.",
+     "ko": "그리고 사랑하는 청취자 여러분, 소셜 미디어와 자신의 관계를 돌아보시길 권해요."
+    },
+    {
+     "t": 952.9,
+     "s": "S",
+     "es": "¿Hay algo que puedan cambiar hoy para un uso más saludable?",
+     "ko": "오늘 더 건강한 사용을 위해 바꿀 수 있는 게 있을까요?"
+    },
+    {
+     "t": 957.8,
+     "s": "S",
+     "es": "Desconéctense para reconectar con lo que realmente importa.",
+     "ko": "정말 중요한 것과 다시 이어지기 위해 연결을 끊어 보세요."
+    },
+    {
+     "t": 962.9,
+     "s": "S",
+     "es": "Hasta la próxima.",
+     "ko": "다음에 만나요."
+    },
+    {
+     "t": 964.4,
+     "s": "M",
+     "es": "Hasta la próxima, y gracias por escuchar.",
+     "ko": "다음에 만나요, 들어 주셔서 감사해요."
+    }
+   ]
+  }
+ ]
+}
