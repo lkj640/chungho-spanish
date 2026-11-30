@@ -1,0 +1,798 @@
+{
+ "lang": "es",
+ "date": "2026-12-01",
+ "title": "언어의 심리학 — 왜 누구는 3개 국어를 하고 누구는 하나도 버거울까",
+ "es": "Saber un idioma no es conocer el mapa; es poder moverte por la ciudad sin pensarlo.",
+ "emoji": "🗺️",
+ "level": "B1–B2",
+ "channel": "Mentes de Papel",
+ "videoTitle": "Psicología De Los Idiomas: Por Qué Algunos Hablan Tres Y Otros No Pueden Con Uno",
+ "youtube": "71u2J5m0d7A",
+ "duration": "26:27",
+ "speakers": {
+  "N": "Narrador"
+ },
+ "hideCast": true,
+ "summary": "심리학 채널 Mentes de Papel의 내레이션 영상이에요. 이탈리아를 떠난 적 없이 30개 언어를 했다는 추기경 메초판티 이야기로 시작해, \"어른은 아이보다 느리게 배운다\"는 나이의 신화를 연구로 뒤집어요. 언어를 하나의 도시(거리=단어, 문법=지도)에 비유하며, 지도만 보게 만드는 네 가지 함정 — ① 틀리는 두려움 ② 사람 없이 배우기 ③ 받기만 하기 ④ 시간 얕잡아 보기 — 과, 억양보다 중요한 것·화석화(fosilización)를 짚어요. 그리고 다섯 가지 도구 — 거의 알아듣는 인풋, 첫날부터 대화, 단어 대신 덩어리 표현, 고쳐 달라고 부탁하기, 그 언어를 쓰는 미래의 나 — 를 소개하고, 메초판티가 부상병들과 대화하며 배운 진짜 비결로 마무리해요. 또박또박한 중남미 표준 발음이라 듣기 좋고, 가정법 과거완료(si hubieras seguido, habrías…)·접속법 등 B1–B2 문법이 자연스럽게 나와요.",
+ "topics": [
+  "도입·메초판티: equivocarse · quedarse en blanco · tener un don · no servir para",
+  "나이의 신화: mito · avanzar · alcanzar · a largo plazo · sonar como un nativo",
+  "도시와 지도: quedarse atascado · perderse · darse cuenta · dejar de necesitar",
+  "네 가지 함정: miedo a equivocarte · ansiedad · inmersión · idioma pasivo · subestimar",
+  "불편한 진실: acento · comprensible · paradoja · fosilización",
+  "다섯 가지 도구: casi entender · conversar · frases hechas · corregir · el yo ideal",
+  "마무리: aptitud · retroceder · esquivar · reto"
+ ],
+ "grammar": [
+  {
+   "title": "① 네 가지 함정과 다섯 가지 도구",
+   "lead": "영상 전체 구조를 한눈에 정리해요. 각 항목 끝에는 늘 「El costo…(대가는…)」가 붙어요.",
+   "table": {
+    "head": [
+     "#",
+     "스페인어",
+     "뜻",
+     "대가 (el costo)"
+    ],
+    "rows": [
+     [
+      "함정 1",
+      "el miedo a equivocarte",
+      "틀리는 두려움",
+      "아는 것과 말하는 것의 거리가 해마다 벌어짐"
+     ],
+     [
+      "함정 2",
+      "aprender sin personas",
+      "사람 없이 배우기",
+      "대화가 아니라 시험을 위해 훈련함"
+     ],
+     [
+      "함정 3",
+      "solo recibir",
+      "받기만 하기",
+      "수동적인 언어(idioma pasivo)만 남음"
+     ],
+     [
+      "함정 4",
+      "subestimar el tiempo",
+      "시간 얕잡아 보기",
+      "느린 과정을 개인의 실패로 착각"
+     ],
+     [
+      "도구 1",
+      "escuchar y leer mucho de lo que casi entiendes",
+      "거의 알아듣는 것 많이 듣고 읽기",
+      "처음엔 답답함"
+     ],
+     [
+      "도구 2",
+      "conversar desde el primer día",
+      "첫날부터 대화하기",
+      "불편하고 서툴게 느껴짐"
+     ],
+     [
+      "도구 3",
+      "aprender frases, no palabras",
+      "단어 말고 문장(덩어리)으로",
+      "목록이 길어지고 느려짐"
+     ],
+     [
+      "도구 4",
+      "pedir que te corrijan",
+      "고쳐 달라고 부탁하기",
+      "자존심이 조금 아픔"
+     ],
+     [
+      "도구 5",
+      "imaginar a la persona que vas a ser",
+      "그 언어 속 미래의 나 그리기",
+      "솔직함이 필요함"
+     ]
+    ]
+   },
+   "tip": "「Es como…(~와 같아요)」 비유가 계속 나와요: Es como querer conocer una ciudad sin salir del hotel."
+  },
+  {
+   "title": "② 가정법 과거완료 — \"그랬더라면 ~했을 텐데\"",
+   "lead": "과거 사실과 반대되는 가정은 <b>si + hubiera + 과거분사</b>, 결과는 <b>habría + 과거분사</b>예요.",
+   "table": {
+    "head": [
+     "형태",
+     "예문",
+     "뜻"
+    ],
+    "rows": [
+     [
+      "si + hubiera/hubieras + p.p.",
+      "si hubieras seguido",
+      "계속했더라면"
+     ],
+     [
+      "habría/habrías + p.p.",
+      "habrías empezado a notar el cambio",
+      "변화를 느끼기 시작했을 텐데"
+     ],
+     [
+      "직설법 대과거 (비교)",
+      "bebés que habían crecido en Taiwán",
+      "대만에서 자랐던 아기들"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Abandonas justo en el tramo donde, si hubieras seguido, habrías empezado a notar el cambio.",
+     "계속했더라면 변화를 느끼기 시작했을 바로 그 구간에서 포기해요."
+    ],
+    [
+     "Si hubiera hablado más, habría aprendido más rápido.",
+     "더 많이 말했더라면 더 빨리 배웠을 텐데."
+    ]
+   ],
+   "tip": "hubiera 대신 hubiese도 같은 뜻이에요. 회화에서는 결과절에도 hubiera를 쓰는 경우가 많아요(hubiera aprendido)."
+  },
+  {
+   "title": "③ 접속법이 필요한 자리",
+   "lead": "바람·목적·부정·요청 뒤의 que절, 미래의 cuando절에는 <b>접속법</b>이 와요.",
+   "table": {
+    "head": [
+     "틀",
+     "예문",
+     "뜻"
+    ],
+    "rows": [
+     [
+      "pedir que + 접속법",
+      "pedir que te corrijan",
+      "고쳐 달라고 부탁하다"
+     ],
+     [
+      "para que + 접속법 (과거)",
+      "para que la encontrara él mismo",
+      "스스로 찾도록"
+     ],
+     [
+      "no significa que + 접속법",
+      "no significa que un adulto no pueda…",
+      "어른이 ~할 수 없다는 뜻은 아니다"
+     ],
+     [
+      "cuando + 접속법 (미래)",
+      "cuando aprendas una palabra nueva",
+      "새 단어를 배울 때(앞으로)"
+     ],
+     [
+      "aunque + 접속법",
+      "aunque solo sepas 50 palabras",
+      "50단어만 알더라도"
+     ],
+     [
+      "mientras + 접속법",
+      "mientras tengan acento",
+      "억양이 있는 한"
+     ],
+     [
+      "el que + 접속법",
+      "un compañero que esté aprendiendo lo mismo",
+      "같은 걸 배우고 있을 동료"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Dejaron que los niños los leyeran.",
+     "아이들이 그 책을 읽게 두었다."
+    ],
+    [
+     "Tienes que darles permiso para que te corrijan.",
+     "고쳐 주도록 허락해 줘야 해요."
+    ]
+   ],
+   "tip": "「No esperes a estar listo」처럼 주어가 같으면 접속법 대신 동사원형을 써요."
+  },
+  {
+   "title": "④ 동사 + 전치사 덩어리 (frases hechas)",
+   "lead": "영상이 권하듯 단어만 외우지 말고 덩어리로 외워 두세요.",
+   "table": {
+    "head": [
+     "표현",
+     "뜻",
+     "예문"
+    ],
+    "rows": [
+     [
+      "quedarse en blanco",
+      "머릿속이 하얘지다",
+      "Tu mente se quedó en blanco."
+     ],
+     [
+      "no servir para algo",
+      "~에 소질이 없다",
+      "Yo no sirvo para los idiomas."
+     ],
+     [
+      "quedarse atascado",
+      "막히다, 정체되다",
+      "¿Qué separa a quienes se quedan atascados?"
+     ],
+     [
+      "dejar de + 원형",
+      "~을 그만두다",
+      "Dejan de necesitar el mapa."
+     ],
+     [
+      "atreverse a + 원형",
+      "감히 ~하다",
+      "lo que te atreves a decir"
+     ],
+     [
+      "darse cuenta de",
+      "~을 깨닫다",
+      "Te das cuenta de que entendiste un chiste."
+     ],
+     [
+      "tener ganas de",
+      "~하고 싶다",
+      "No tengo ganas de salir."
+     ],
+     [
+      "poner a prueba",
+      "시험하다, 검증하다",
+      "Pusieron a prueba esas ideas."
+     ],
+     [
+      "hacer falta",
+      "필요하다",
+      "No le hizo falta viajar."
+     ]
+    ]
+   },
+   "tip": "「me da igual(아무래도 상관없어)」「no tengo ni idea(전혀 모르겠어)」「¿Qué tal si…?(~하면 어때?)」는 영상이 예로 든 덩어리 표현이에요."
+  },
+  {
+   "title": "⑤ cuanto más…, más… — \"~할수록 더 ~\"",
+   "lead": "비례 관계는 <b>cuanto más/menos + A, más/menos + B</b>. 명사 앞에서는 cuanto가 성·수를 맞춰요(cuanta ansiedad).",
+   "examples": [
+    [
+     "Cuanta más ansiedad sentían, peores resultados tenían.",
+     "불안을 많이 느낄수록 결과가 나빴다."
+    ],
+    [
+     "Cuanto más clara era la imagen, más esfuerzo estaban dispuestos a invertir.",
+     "이미지가 선명할수록 더 많은 노력을 쏟으려 했다."
+    ],
+    [
+     "Cuanto más hablas, menos miedo tienes.",
+     "말을 많이 할수록 두려움이 줄어든다."
+    ]
+   ],
+   "tip": "peor(더 나쁜)·mejor(더 좋은)는 más malo/más bueno 대신 쓰는 비교급이에요."
+  }
+ ],
+ "phrases": [
+  [
+   "Los mejores aprendices de idiomas no tienen un oído especial. Tienen una forma distinta de equivocarse.",
+   "언어를 가장 잘 배우는 사람은 특별한 귀가 아니라, 다른 방식으로 틀린다."
+  ],
+  [
+   "Saber un idioma no es conocer el mapa; es poder moverte por la ciudad sin pensarlo.",
+   "언어를 안다는 건 지도를 아는 게 아니라, 생각 없이 도시를 다닐 수 있는 것이다."
+  ],
+  [
+   "Lo que impide que te entiendan es no hablar.",
+   "사람들이 당신을 이해하지 못하게 막는 건 말하지 않는 것이다."
+  ],
+  [
+   "Escuchar una conversación no es lo mismo que tenerla.",
+   "대화를 듣는 것과 하는 것은 다르다."
+  ],
+  [
+   "Corrígeme, por favor. De verdad quiero mejorar.",
+   "제 말 좀 고쳐 주세요. 정말 늘고 싶어요."
+  ],
+  [
+   "Sin correcciones, tus errores se convierten en hábitos.",
+   "교정이 없으면 실수는 습관이 된다."
+  ],
+  [
+   "El objetivo no es sonar como un nativo; es poder vivir en otro idioma.",
+   "목표는 원어민처럼 들리는 게 아니라 다른 언어 속에서 사는 것이다."
+  ],
+  [
+   "Quizás no le falta talento; quizás solo le falta salir a caminar por la ciudad.",
+   "부족한 건 재능이 아니라 도시를 걸으러 나가는 것뿐일지도."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "el aprendiz",
+   "ko": "학습자, 배우는 사람",
+   "ex": "Los mejores aprendices de idiomas no tienen un oído especial.",
+   "exKo": "언어를 가장 잘 배우는 사람들은 특별한 귀가 있는 게 아니다."
+  },
+  {
+   "es": "equivocarse",
+   "ko": "틀리다, 실수하다",
+   "ex": "Tienen una forma distinta de equivocarse.",
+   "exKo": "그들은 틀리는 방식이 다르다."
+  },
+  {
+   "es": "quedarse en blanco",
+   "ko": "머릿속이 하얘지다",
+   "ex": "Tu mente se quedó en blanco.",
+   "exKo": "머릿속이 하얘졌다."
+  },
+  {
+   "es": "seguido",
+   "ko": "연속된",
+   "ex": "Llevas 300 días seguidos sin fallar.",
+   "exKo": "300일 연속으로 빠짐없이 해 왔다."
+  },
+  {
+   "es": "el subtítulo",
+   "ko": "자막",
+   "ex": "Ves una serie sin subtítulos.",
+   "exKo": "자막 없이 드라마를 본다."
+  },
+  {
+   "es": "quedarse callado",
+   "ko": "말없이 있다, 입을 다물다",
+   "ex": "Aun así te quedas callado.",
+   "exKo": "그래도 입을 다물고 있다."
+  },
+  {
+   "es": "tener un don",
+   "ko": "재능을 타고나다",
+   "ex": "Ese tiene un don.",
+   "exKo": "저 사람은 타고났다."
+  },
+  {
+   "es": "no servir para",
+   "ko": "~에 소질이 없다, 쓸모없다",
+   "ex": "Yo no sirvo para los idiomas.",
+   "exKo": "나는 언어에 소질이 없다."
+  },
+  {
+   "es": "el sacerdote",
+   "ko": "사제, 신부",
+   "ex": "Se convirtió en sacerdote.",
+   "exKo": "그는 사제가 되었다."
+  },
+  {
+   "es": "el biógrafo",
+   "ko": "전기 작가",
+   "ex": "Según su biógrafo, hablaba 30 lenguas.",
+   "exKo": "전기 작가에 따르면 그는 30개 언어를 했다."
+  },
+  {
+   "es": "poner a prueba",
+   "ko": "시험하다, 검증하다",
+   "ex": "Los investigadores pusieron a prueba esas ideas.",
+   "exKo": "연구자들은 그 생각들을 검증했다."
+  },
+  {
+   "es": "sumergirse",
+   "ko": "몰입하다, 잠기다",
+   "ex": "Nunca se sumergió en otra cultura.",
+   "exKo": "다른 문화에 빠져 본 적이 없다."
+  },
+  {
+   "es": "el mito",
+   "ko": "신화, 근거 없는 믿음",
+   "ex": "Empecemos por el mito de la edad.",
+   "exKo": "나이의 신화부터 시작하자."
+  },
+  {
+   "es": "alcanzar",
+   "ko": "따라잡다, 이르다",
+   "ex": "Los niños fueron alcanzando a los demás.",
+   "exKo": "아이들은 다른 사람들을 따라잡아 갔다."
+  },
+  {
+   "es": "a largo plazo",
+   "ko": "장기적으로",
+   "ex": "A largo plazo, llegan más lejos.",
+   "exKo": "장기적으로는 더 멀리 간다."
+  },
+  {
+   "es": "sonar",
+   "ko": "~처럼 들리다",
+   "ex": "Sonar exactamente como un nativo es difícil.",
+   "exKo": "원어민과 똑같이 들리는 건 어렵다."
+  },
+  {
+   "es": "quedarse atascado",
+   "ko": "막히다, 정체되다",
+   "ex": "¿Qué separa a quienes se quedan atascados?",
+   "exKo": "막히는 사람들을 가르는 건 뭘까?"
+  },
+  {
+   "es": "la esquina",
+   "ko": "모퉁이",
+   "ex": "Se pierden en la primera esquina.",
+   "exKo": "첫 모퉁이에서 길을 잃는다."
+  },
+  {
+   "es": "darse cuenta",
+   "ko": "깨닫다, 알아차리다",
+   "ex": "Sin darse cuenta, dejan de necesitar el mapa.",
+   "exKo": "자기도 모르게 지도가 필요 없어진다."
+  },
+  {
+   "es": "la trampa",
+   "ko": "함정",
+   "ex": "Estas son las cuatro trampas.",
+   "exKo": "이게 네 가지 함정이다."
+  },
+  {
+   "es": "la ansiedad",
+   "ko": "불안",
+   "ex": "Un tipo especial de ansiedad aparece al aprender otra lengua.",
+   "exKo": "다른 언어를 배울 때 특별한 불안이 나타난다."
+  },
+  {
+   "es": "bloquearse",
+   "ko": "얼어붙다, 막히다",
+   "ex": "Se bloqueaban en la clase de idiomas.",
+   "exKo": "언어 수업에서 얼어붙었다."
+  },
+  {
+   "es": "la vergüenza",
+   "ko": "부끄러움, 창피함",
+   "ex": "Te da vergüenza perderte.",
+   "exKo": "길을 잃는 게 창피하다."
+  },
+  {
+   "es": "atreverse a",
+   "ko": "감히 ~하다, 용기 내어 ~하다",
+   "ex": "lo que te atreves a decir",
+   "exKo": "감히 말하는 것"
+  },
+  {
+   "es": "distinguir",
+   "ko": "구별하다",
+   "ex": "Aprendieron a distinguir los sonidos del mandarín.",
+   "exKo": "중국어 소리를 구별하게 되었다."
+  },
+  {
+   "es": "desconcertante",
+   "ko": "당혹스러운",
+   "ex": "Encontró algo desconcertante.",
+   "exKo": "당혹스러운 것을 발견했다."
+  },
+  {
+   "es": "adivinar",
+   "ko": "짐작하다, 알아맞히다",
+   "ex": "Para entender puedes adivinar.",
+   "exKo": "이해할 때는 짐작할 수 있다."
+  },
+  {
+   "es": "saltarse",
+   "ko": "건너뛰다",
+   "ex": "Puedes saltarte palabras.",
+   "exKo": "단어를 건너뛸 수 있다."
+  },
+  {
+   "es": "subestimar",
+   "ko": "과소평가하다",
+   "ex": "La cuarta trampa es subestimar el tiempo.",
+   "exKo": "네 번째 함정은 시간을 과소평가하는 것이다."
+  },
+  {
+   "es": "el tramo",
+   "ko": "구간",
+   "ex": "Abandonas justo en ese tramo.",
+   "exKo": "바로 그 구간에서 포기한다."
+  },
+  {
+   "es": "el fracaso",
+   "ko": "실패",
+   "ex": "Confundes un proceso lento con un fracaso personal.",
+   "exKo": "느린 과정을 개인의 실패로 착각한다."
+  },
+  {
+   "es": "exponerse",
+   "ko": "드러내다, 노출되다",
+   "ex": "Prefieren no hablar para no exponerse.",
+   "exKo": "드러나지 않으려고 말하지 않는 쪽을 택한다."
+  },
+  {
+   "es": "comprensible",
+   "ko": "이해할 수 있는",
+   "ex": "Eran perfectamente comprensibles.",
+   "exKo": "완벽하게 알아들을 수 있었다."
+  },
+  {
+   "es": "la fosilización",
+   "ko": "화석화 (오류가 굳어지는 현상)",
+   "ex": "Lo llamó fosilización.",
+   "exKo": "그는 그것을 화석화라고 불렀다."
+  },
+  {
+   "es": "el descuidado",
+   "ko": "대충 하는 사람, 부주의한",
+   "ex": "El descuidado camina siempre por las mismas tres calles.",
+   "exKo": "대충 하는 사람은 늘 같은 세 거리만 걷는다."
+  },
+  {
+   "es": "la inundación",
+   "ko": "홍수, 범람",
+   "ex": "Los llamaron inundaciones de libros.",
+   "exKo": "그것을 책 홍수라고 불렀다."
+  },
+  {
+   "es": "negociar",
+   "ko": "조율하다, 협상하다",
+   "ex": "Tenían que negociar significados.",
+   "exKo": "뜻을 조율해야 했다."
+  },
+  {
+   "es": "torpe",
+   "ko": "서툰, 어설픈",
+   "ex": "Vas a sentirte torpe.",
+   "exKo": "서툴게 느껴질 것이다."
+  },
+  {
+   "es": "ahorrar",
+   "ko": "아끼다, 절약하다",
+   "ex": "Cada conversación te ahorra meses de estudio.",
+   "exKo": "대화 하나가 몇 달의 공부를 아껴 준다."
+  },
+  {
+   "es": "el ladrillo",
+   "ko": "벽돌",
+   "ex": "Aprender palabras sueltas es como tener ladrillos.",
+   "exKo": "낱말을 배우는 건 벽돌을 갖는 것과 같다."
+  },
+  {
+   "es": "la pista",
+   "ko": "힌트, 단서",
+   "ex": "Darle una pista para que la encontrara él mismo.",
+   "exKo": "스스로 찾도록 힌트를 주다."
+  },
+  {
+   "es": "el orgullo",
+   "ko": "자존심, 자부심",
+   "ex": "Que te corrijan toca el orgullo.",
+   "exKo": "고침을 받으면 자존심이 상한다."
+  },
+  {
+   "es": "arrastrar",
+   "ko": "질질 끌다",
+   "ex": "pasar años arrastrando algo que no quieres",
+   "exKo": "원하지 않는 걸 몇 년씩 질질 끄는 것"
+  },
+  {
+   "es": "la aptitud",
+   "ko": "적성",
+   "ex": "Existen diferencias de aptitud.",
+   "exKo": "적성의 차이는 존재한다."
+  },
+  {
+   "es": "retroceder",
+   "ko": "뒤로 가다, 퇴보하다",
+   "ex": "No significa que estés retrocediendo.",
+   "exKo": "뒤로 가고 있다는 뜻이 아니다."
+  },
+  {
+   "es": "el chiste",
+   "ko": "농담",
+   "ex": "Entendiste un chiste en otro idioma.",
+   "exKo": "다른 언어로 된 농담을 알아들었다."
+  },
+  {
+   "es": "herido",
+   "ko": "다친, 부상당한",
+   "ex": "soldados heridos que venían de todas partes",
+   "exKo": "사방에서 온 부상병들"
+  },
+  {
+   "es": "el atajo",
+   "ko": "지름길",
+   "ex": "No buscaba un atajo.",
+   "exKo": "그는 지름길을 찾지 않았다."
+  },
+  {
+   "es": "esquivar",
+   "ko": "피하다",
+   "ex": "Las esquivó sin proponérselo.",
+   "exKo": "의도하지 않고 그것들을 피했다."
+  },
+  {
+   "es": "el reto",
+   "ko": "도전, 과제",
+   "ex": "Te dejo un reto.",
+   "exKo": "도전 과제를 하나 줄게."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "영상 첫 문장에 따르면 언어를 가장 잘 배우는 사람들의 특징은?",
+   "options": [
+    "특별한 귀를 가졌다",
+    "틀리는 방식이 다르다",
+    "어릴 때 시작했다",
+    "외국에서 살았다"
+   ],
+   "answer": 1,
+   "explain": "\"No tienen un oído especial. Tienen una forma distinta de equivocarse.\""
+  },
+  {
+   "q": "메초판티 이야기에서 \"가장 신기한 점\"은?",
+   "options": [
+    "30개 언어를 했다",
+    "추기경이 되었다",
+    "이탈리아를 한 번도 떠나지 않았다",
+    "바이런을 만났다"
+   ],
+   "answer": 2,
+   "explain": "\"Mezzofanti nunca salió de Italia.\""
+  },
+  {
+   "q": "스노와 후프나헐회얼레의 네덜란드 연구에서 첫해에 가장 빨리 늘었던 집단은?",
+   "options": [
+    "3~5살 아이",
+    "청소년",
+    "노인",
+    "모두 같았다"
+   ],
+   "answer": 1,
+   "explain": "\"Los que avanzaron más rápido fueron los adolescentes.\" 가장 느린 건 3~5살 아이였어요."
+  },
+  {
+   "q": "하츠혼·테넨바움·핑커(2018) 연구가 말하는 것은?",
+   "options": [
+    "어른은 언어를 잘할 수 없다",
+    "원어민과 똑같은 문법은 어릴수록 유리하지만, 어른도 아주 잘 말할 수 있다",
+    "문법 능력은 평생 같다",
+    "아이는 문법을 못 배운다"
+   ],
+   "answer": 1,
+   "explain": "\"Eso no significa que un adulto no pueda llegar a hablar muy bien.\""
+  },
+  {
+   "q": "영상의 비유에서 \"문법\"은 무엇에 해당하나요?",
+   "options": [
+    "거리",
+    "동네",
+    "지도",
+    "버스"
+   ],
+   "answer": 2,
+   "explain": "\"La gramática es el mapa que explica cómo se conectan todas esas calles.\""
+  },
+  {
+   "q": "쿨(Kuhl)의 아기 실험에서 중국어 소리를 구별하게 된 아기들은?",
+   "options": [
+    "영상을 본 아기",
+    "소리만 들은 아기",
+    "실제 사람과 함께한 아기",
+    "세 그룹 모두"
+   ],
+   "answer": 2,
+   "explain": "\"La única diferencia era que había alguien ahí.\""
+  },
+  {
+   "q": "캐나다 프랑스어 몰입 학생들(Swain)의 문제는?",
+   "options": [
+    "듣기를 못 했다",
+    "말하기·쓰기가 듣기 수준에 한참 못 미쳤다",
+    "수학을 못 했다",
+    "프랑스어를 싫어했다"
+   ],
+   "answer": 1,
+   "explain": "\"Su francés hablado no estaba ni cerca de su francés escuchado.\""
+  },
+  {
+   "q": "하루 10분씩이면 600시간에 이르기까지 얼마나 걸린다고 했나요?",
+   "options": [
+    "1년",
+    "3년",
+    "10년",
+    "30일"
+   ],
+   "answer": 2,
+   "explain": "\"10 minutos al día son unas 60 horas al año. A ese ritmo llegar a 600 horas tomaría 10 años.\""
+  },
+  {
+   "q": "먼로와 더윙(1995)의 연구 결과는?",
+   "options": [
+    "억양이 강하면 알아듣기 어렵다",
+    "억양이 강해도 완벽하게 알아들을 수 있는 경우가 많다",
+    "억양은 고칠 수 없다",
+    "원어민은 억양을 못 알아챈다"
+   ],
+   "answer": 1,
+   "explain": "\"Tener un acento fuerte no significaba ser difícil de entender.\""
+  },
+  {
+   "q": "\"fosilización(화석화)\"란?",
+   "options": [
+    "억양이 사라지는 것",
+    "소통은 되지만 같은 실수가 굳어져 더 늘지 않는 것",
+    "단어를 잊어버리는 것",
+    "문법만 공부하는 것"
+   ],
+   "answer": 1,
+   "explain": "\"Se comunican, sí, pero dejan de mejorar.\""
+  },
+  {
+   "q": "크라센이 말한 좋은 인풋은?",
+   "options": [
+    "아주 쉬운 것",
+    "아주 어려운 것",
+    "거의 알아듣는 것(70~80%)",
+    "모국어 자막"
+   ],
+   "answer": 2,
+   "explain": "\"Ni tan fácil que no aprendas nada ni tan difícil que no entiendas nada: algo que casi entiendes.\""
+  },
+  {
+   "q": "세 번째 도구에서 \"ganas\" 대신 외우라고 한 것은?",
+   "options": [
+    "ganar",
+    "no tengo ganas de",
+    "las ganas",
+    "con ganas"
+   ],
+   "answer": 1,
+   "explain": "\"No aprendas ganas. Aprende no tengo ganas de.\""
+  },
+  {
+   "q": "라이스터와 사이토(2010)에 따르면 특히 효과적인 교정은?",
+   "options": [
+    "맞는 형태를 바로 말해 주기",
+    "스스로 찾도록 힌트 주기",
+    "글로만 고쳐 주기",
+    "고쳐 주지 않기"
+   ],
+   "answer": 1,
+   "explain": "\"No simplemente decirle la forma correcta, sino darle una pista para que la encontrara él mismo.\""
+  },
+  {
+   "q": "되르녜이의 \"yo ideal en el segundo idioma\"를 키우는 방법으로 알맞은 것은?",
+   "options": [
+    "\"영어를 해야 해\"라고 되뇌기",
+    "\"이 드라마를 자막 없이 보고 싶다\"처럼 구체적으로 그리기",
+    "시험 점수만 목표로 삼기",
+    "남과 비교하기"
+   ],
+   "answer": 1,
+   "explain": "\"Haz que esa imagen sea concreta.\""
+  },
+  {
+   "q": "\"Si ___ seguido, habrías empezado a notar el cambio.\"",
+   "options": [
+    "hubieras",
+    "habías",
+    "has",
+    "hayas"
+   ],
+   "answer": 0,
+   "explain": "가정법 과거완료: si + hubiera(s) + 과거분사, habría(s) + 과거분사."
+  },
+  {
+   "q": "\"Pide a la gente que te ___.\" (고쳐 달라고 부탁해)",
+   "options": [
+    "corrige",
+    "corrijan",
+    "corrigen",
+    "corregir"
+   ],
+   "answer": 1,
+   "explain": "pedir que + 접속법 → corrijan."
+  },
+  {
+   "q": "메초판티가 언어를 배운 진짜 이유로 영상이 꼽은 것은?",
+   "options": [
+    "타고난 재능",
+    "여행을 많이 해서",
+    "틀리는 두려움보다 큰, 말해야 할 이유가 있어서",
+    "좋은 교재가 있어서"
+   ],
+   "answer": 2,
+   "explain": "\"Tenía una razón para hablar que era más grande que su miedo a equivocarse.\""
+  }
+ ]
+}
