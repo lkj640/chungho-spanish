@@ -1,0 +1,724 @@
+{
+ "lang": "es",
+ "date": "2026-12-01",
+ "title": "미루는 습관 고치기 — 5초 규칙과 작은 단계",
+ "es": "No dejes para mañana lo que puedas hacer hoy.",
+ "emoji": "⏳",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "How to Stop Procrastination (B1) | Learn español with Podcast | episode 64 | Easy Spanish",
+ "youtube": "3W4-cZC1pBI",
+ "duration": "27:40",
+ "speakers": {
+  "M": "Mateo",
+  "S": "Sofía"
+ },
+ "hideCast": true,
+ "summary": "마테오와 소피아가 일을 미루는 습관을 어떻게 고칠지 자기 경험으로 이야기해요. 세금 서류를 마지막 날까지 미룬 일, 아침에 휴대폰만 본 30분, 헬스장 핑계, 완벽주의와 어학원 등록 두려움을 나누고, 작은 단계로 나누기·15분 타이머·5초 규칙·보상·공부 친구·책상과 휴대폰 정리 같은 해결책을 알려 줘요. 과거 시제(부정과거·불완료과거)와 감정 표현, 명령법을 듣고 따라 말하기 좋은 B1 에피소드예요.",
+ "topics": [
+  "미루는 이유: 시작이 두렵다 · 완벽주의 · 지루함과 감정 관리",
+  "작은 단계로 나누기 · 15분 타이머 · 5초 규칙",
+  "환경 정리: 빈 책상 · 휴대폰을 다른 방에 · 탭 닫기",
+  "보상(초콜릿)과 공부 친구 · 쉬는 날 계획하기",
+  "진짜 피로 vs 게으름 구별하기",
+  "스페인어 공부도 하루 10분 · 속담 No dejes para mañana lo que puedas hacer hoy",
+  "문법: sentirse + 형용사 · en lugar de · 명령법 · 과거 시제 · si 조건문"
+ ],
+ "grammar": [
+  {
+   "title": "① 일 미루기 표현 — posponer · dejar para mañana",
+   "lead": "'미루다'는 <b>posponer</b>, <b>dejar … para</b> + 시점, <b>procrastinar</b> 등으로 말해요. dejar para는 일상에서 가장 많이 써요.",
+   "table": {
+    "head": [
+     "표현",
+     "뜻",
+     "예"
+    ],
+    "rows": [
+     [
+      "posponer algo",
+      "~을 미루다",
+      "Pospongo buscar una escuela."
+     ],
+     [
+      "dejar algo para mañana",
+      "~을 내일로 미루다",
+      "No dejes para mañana lo que puedas hacer hoy."
+     ],
+     [
+      "dejar algo para el último momento",
+      "마지막 순간까지 미루다",
+      "Lo dejé para el último día."
+     ],
+     [
+      "procrastinar",
+      "(습관적으로) 미루다",
+      "Procrastinar no es un problema de tiempo."
+     ],
+     [
+      "tener pereza",
+      "귀찮다·게으름이 나다",
+      "Solo tenía pereza."
+     ]
+    ]
+   },
+   "tip": "속담 'No dejes para mañana lo que puedas hacer hoy.' = 오늘 할 일을 내일로 미루지 마라."
+  },
+  {
+   "title": "② 감정 표현 — sentirse + 형용사",
+   "lead": "감정 상태는 <b>sentirse + 형용사</b>로 말해요. 주어의 성(남/여)에 맞춰 형용사 어미가 바뀌어요: -o/-a.",
+   "examples": [
+    [
+     "Me sentí fatal.",
+     "기분이 최악이었어요."
+    ],
+    [
+     "Me sentí muy frustrada.",
+     "아주 답답했어요. (여성 화자)"
+    ],
+    [
+     "Ahora me siento aliviada y contenta.",
+     "이제는 마음이 놓이고 기분 좋아요."
+    ],
+    [
+     "Nos sentimos muy culpables.",
+     "우리는 죄책감을 크게 느껴요."
+    ],
+    [
+     "Me sentí muy desanimado.",
+     "의욕이 많이 꺾였어요. (남성 화자)"
+    ]
+   ]
+  },
+  {
+   "title": "③ 부정사 ‘~하는 대신’ — en lugar de + 동사원형",
+   "lead": "<b>en lugar de</b> + 동사원형/명사 = '~하는 대신'. <b>antes de</b>(~하기 전에), <b>después de</b>(~한 뒤에)와 같은 틀이에요.",
+   "examples": [
+    [
+     "En lugar de pensar en el trabajo gigante, empecé a dividir la tarea.",
+     "거대한 일을 생각하는 대신 일을 나누기 시작했어요."
+    ],
+    [
+     "Prefiero ver la televisión antes que hacer la cena.",
+     "저녁을 만드느니 TV를 보는 게 좋아요."
+    ],
+    [
+     "Después de empezar con mi primera tarea, me sentí mejor.",
+     "첫 일을 시작하고 나니 기분이 나아졌어요."
+    ],
+    [
+     "Antes de dormir, preparo la ropa de deporte.",
+     "자기 전에 운동복을 준비해요."
+    ]
+   ],
+   "tip": "prefiero A antes que B = B하느니 A가 좋다."
+  },
+  {
+   "title": "④ 감정 주어 동사 — me ayuda · me cuesta · me da pereza",
+   "lead": "gustar처럼 <b>간접목적어(me/te/le…) + 동사</b> 구조예요. 하는 일 쪽이 주어라서 동사는 그 일에 맞춰 3인칭으로 써요.",
+   "examples": [
+    [
+     "Me ayuda mucho tener la mesa vacía.",
+     "책상을 비워 두는 게 큰 도움이 돼요."
+    ],
+    [
+     "A mí me cuesta mantener la mirada en un solo documento.",
+     "나는 한 문서에 시선을 두는 게 힘들어요."
+    ],
+    [
+     "Me daba vergüenza escuchar mi voz grabada.",
+     "녹음된 내 목소리를 듣는 게 부끄러웠어요."
+    ],
+    [
+     "Os da pereza responder ese correo.",
+     "그 이메일에 답하기 귀찮죠."
+    ]
+   ]
+  },
+  {
+   "title": "⑤ 지시·권유 — 명령법 (vosotros / ustedes / nosotros)",
+   "lead": "팟캐스트에서는 청취자에게 말해서 <b>명령법</b>이 많이 나와요. vosotros는 -ar→<b>-ad</b>, -er→<b>-ed</b>, -ir→<b>-id</b>. ustedes는 접속법 형태, nosotros 권유는 <b>-emos</b>.",
+   "examples": [
+    [
+     "Pensad en esa tarea aburrida y hacedla hoy.",
+     "그 지루한 일을 생각하고 오늘 하세요. (vosotros)"
+    ],
+    [
+     "Buscad vuestro propio premio.",
+     "여러분만의 보상을 찾으세요."
+    ],
+    [
+     "Identifiquen qué emoción les da miedo y afróntenla con calma.",
+     "어떤 감정이 두려운지 찾아 차분히 맞서세요. (ustedes)"
+    ],
+    [
+     "Hablemos del equilibrio diario.",
+     "하루의 균형에 대해 이야기해 봐요. (nosotros)"
+    ],
+    [
+     "Levántate y muévete sin pensar.",
+     "생각하지 말고 일어나서 움직여. (tú, 재귀)"
+    ]
+   ],
+   "tip": "재귀 + 명령: levántate, muévete / 부정은 no te levantes."
+  },
+  {
+   "title": "⑥ 과거 3종 — 부정과거 · 불완료과거 · 현재완료",
+   "lead": "이야기 속 사건은 <b>부정과거</b>(끝난 한 번의 일), 습관·배경은 <b>불완료과거</b>, 오늘과 이어지는 일은 <b>현재완료</b>를 써요.",
+   "examples": [
+    [
+     "Lo dejé para el último día.",
+     "마지막 날로 미뤘어요. (부정과거)"
+    ],
+    [
+     "Antes pensaba que la inspiración llegaría por arte de magia.",
+     "예전에는 영감이 마법처럼 올 거라고 생각했어요. (불완료과거)"
+    ],
+    [
+     "Antes habría seguido mirando recetas durante dos horas.",
+     "예전 같으면 두 시간 동안 레시피를 계속 봤을 거예요. (가능법 완료)"
+    ],
+    [
+     "He aprendido a actuar primero y pensar después.",
+     "먼저 행동하고 나중에 생각하는 법을 배웠어요. (현재완료)"
+    ],
+    [
+     "¿Qué ha pasado, Mateo?",
+     "무슨 일이 있었어, 마테오? (현재완료)"
+    ]
+   ]
+  },
+  {
+   "title": "⑦ 조건문 — si + 직설법 현재, 미래/현재",
+   "lead": "실현 가능성이 있는 조건은 <b>si + 현재</b>, 결과는 <b>현재·미래·명령</b>으로 말해요.",
+   "table": {
+    "head": [
+     "조건 (si + 현재)",
+     "결과",
+     "뜻"
+    ],
+    "rows": [
+     [
+      "Si miras un paso pequeño,",
+      "la mente no siente tanto miedo.",
+      "작은 단계만 보면 마음이 덜 겁먹어요."
+     ],
+     [
+      "Si lo piensas más de 5 segundos,",
+      "tu cerebro empieza a buscar razones.",
+      "5초 넘게 생각하면 뇌가 이유를 찾아요."
+     ],
+     [
+      "Si escribo tres páginas,",
+      "me tomo un trozo de chocolate.",
+      "세 쪽을 쓰면 초콜릿을 먹어요."
+     ],
+     [
+      "Si es pereza,",
+      "muévete.",
+      "게으름이면 움직이세요."
+     ],
+     [
+      "Si es cansancio real,",
+      "acuéstate y recupera tu salud.",
+      "진짜 피로면 누워서 회복하세요."
+     ]
+    ]
+   }
+  }
+ ],
+ "phrases": [
+  [
+   "No dejes para mañana lo que puedas hacer hoy.",
+   "오늘 할 수 있는 일을 내일로 미루지 마."
+  ],
+  [
+   "Divido mis grandes proyectos en pasos pequeños y fáciles de cumplir.",
+   "큰 프로젝트를 작고 해내기 쉬운 단계로 나눠요."
+  ],
+  [
+   "Cuenta hacia atrás: 5, 4, 3, 2, 1. Levántate y muévete.",
+   "거꾸로 세요. 5, 4, 3, 2, 1. 일어나서 움직이세요."
+  ],
+  [
+   "El perfeccionismo es el mejor amigo de la procrastinación.",
+   "완벽주의는 미루는 습관의 단짝이에요."
+  ],
+  [
+   "Prefiero hacer un trabajo aceptable hoy que un trabajo perfecto nunca.",
+   "영영 못 하는 완벽한 일보다 오늘 하는 괜찮은 일이 좋아요."
+  ],
+  [
+   "Lo importante es dar el primer paso.",
+   "중요한 건 첫걸음을 떼는 거예요."
+  ],
+  [
+   "Hay que ponérselo difícil a la pereza.",
+   "게으름에게는 어렵게 만들어 줘야 해요."
+  ],
+  [
+   "La unión hace la fuerza.",
+   "뭉치면 강해져요."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "posponer",
+   "ko": "미루다",
+   "ex": "Vamos a hablar sobre cómo dejar de posponer las cosas.",
+   "exKo": "미루는 걸 어떻게 멈출지 이야기할 거예요."
+  },
+  {
+   "es": "la procrastinación",
+   "ko": "미루는 습관",
+   "ex": "El perfeccionismo es el mejor amigo de la procrastinación.",
+   "exKo": "완벽주의는 미루는 습관의 단짝이에요."
+  },
+  {
+   "es": "procrastinar",
+   "ko": "(할 일을) 미루다",
+   "ex": "Procrastinar no es un problema de gestión del tiempo.",
+   "exKo": "미루는 건 시간 관리 문제가 아니에요."
+  },
+  {
+   "es": "la pereza",
+   "ko": "게으름·귀찮음",
+   "ex": "Queremos que se sientan capaces de vencer la pereza.",
+   "exKo": "여러분이 게으름을 이겨 낼 수 있다고 느끼길 바라요."
+  },
+  {
+   "es": "el último momento",
+   "ko": "마지막 순간",
+   "ex": "¿Dejas las cosas importantes para el último momento?",
+   "exKo": "중요한 일을 마지막 순간까지 미뤄?"
+  },
+  {
+   "es": "los impuestos",
+   "ko": "세금",
+   "ex": "Tenía que preparar los papeles para los impuestos.",
+   "exKo": "세금 서류를 준비해야 했어요."
+  },
+  {
+   "es": "culpable",
+   "ko": "죄책감을 느끼는",
+   "ex": "A veces nos sentimos muy culpables cuando el tiempo se pasa.",
+   "exKo": "시간이 지나면 죄책감을 크게 느낄 때가 있어요."
+  },
+  {
+   "es": "la ansiedad",
+   "ko": "불안",
+   "ex": "Me imagino que te sentiste con mucha ansiedad.",
+   "exKo": "많이 불안했을 것 같아."
+  },
+  {
+   "es": "el estrés",
+   "ko": "스트레스",
+   "ex": "No quería volver a sufrir ese estrés nunca más.",
+   "exKo": "그 스트레스를 다시는 겪고 싶지 않았어요."
+  },
+  {
+   "es": "la pantalla en blanco",
+   "ko": "빈 화면",
+   "ex": "Miraba la pantalla en blanco y prefería limpiar la casa.",
+   "exKo": "빈 화면을 보다가 집 청소를 택했어요."
+  },
+  {
+   "es": "la parálisis",
+   "ko": "마비·얼어붙음",
+   "ex": "¿Qué hiciste para salir de ese estado de parálisis?",
+   "exKo": "그 얼어붙은 상태에서 벗어나려고 뭘 했어?"
+  },
+  {
+   "es": "la mentalidad",
+   "ko": "마음가짐",
+   "ex": "Decidí cambiar mi mentalidad.",
+   "exKo": "마음가짐을 바꾸기로 했어요."
+  },
+  {
+   "es": "dividir",
+   "ko": "나누다",
+   "ex": "Empecé a dividir la tarea en pasos muy pequeños.",
+   "exKo": "일을 아주 작은 단계로 나누기 시작했어요."
+  },
+  {
+   "es": "engañar al cerebro",
+   "ko": "뇌를 속이다",
+   "ex": "El truco es engañar al cerebro para que empiece sin dolor.",
+   "exKo": "요령은 뇌를 속여 고통 없이 시작하게 하는 거예요."
+  },
+  {
+   "es": "arruinar",
+   "ko": "망치다",
+   "ex": "Empezar el día procrastinando nos arruina toda la jornada.",
+   "exKo": "미루면서 하루를 시작하면 하루를 망쳐요."
+  },
+  {
+   "es": "la jornada",
+   "ko": "하루(일과)",
+   "ex": "Esos hábitos arruinan toda la jornada.",
+   "exKo": "그런 습관은 하루 전체를 망쳐요."
+  },
+  {
+   "es": "frustrado/a",
+   "ko": "좌절한·답답한",
+   "ex": "Me sentí muy frustrada.",
+   "exKo": "아주 답답했어요."
+  },
+  {
+   "es": "la derrota",
+   "ko": "패배",
+   "ex": "Es una pequeña derrota, pero te levantaste rápido.",
+   "exKo": "작은 패배지만 빨리 일어났어요."
+  },
+  {
+   "es": "no ser para tanto",
+   "ko": "그렇게 대단하지 않다",
+   "ex": "Me di cuenta de que no era para tanto.",
+   "exKo": "별거 아니라는 걸 깨달았어요."
+  },
+  {
+   "es": "buscar excusas",
+   "ko": "핑계를 찾다",
+   "ex": "Empecé a buscar excusas en mi cabeza.",
+   "exKo": "머릿속으로 핑계를 찾기 시작했어요."
+  },
+  {
+   "es": "cumplir con el objetivo",
+   "ko": "목표를 이행하다",
+   "ex": "No habías cumplido con tu objetivo de salud.",
+   "exKo": "건강 목표를 지키지 못했네."
+  },
+  {
+   "es": "de mal humor",
+   "ko": "기분이 나쁜",
+   "ex": "Pasé la tarde de mal humor.",
+   "exKo": "오후 내내 기분이 안 좋았어요."
+  },
+  {
+   "es": "ropa de deporte",
+   "ko": "운동복",
+   "ex": "Preparo la ropa de deporte la noche antes.",
+   "exKo": "운동복을 전날 밤에 준비해요."
+  },
+  {
+   "es": "pensárselo dos veces",
+   "ko": "두 번 생각하다",
+   "ex": "Cualquiera se lo piensa dos veces si hace frío.",
+   "exKo": "추우면 누구나 두 번 생각해요."
+  },
+  {
+   "es": "ponérselo fácil",
+   "ko": "쉽게 만들어 주다",
+   "ex": "Necesito ponérselo fácil a mi cuerpo.",
+   "exKo": "내 몸이 쉽게 하도록 만들어야 해요."
+  },
+  {
+   "es": "ponerlo en bandeja",
+   "ko": "떠먹여 주다·쉽게 해 주다",
+   "ex": "Ponerlo en bandeja es una buena solución.",
+   "exKo": "쉽게 만들어 두는 건 좋은 해결책이에요."
+  },
+  {
+   "es": "irresponsable",
+   "ko": "무책임한",
+   "ex": "Antes era mucho más irresponsable.",
+   "exKo": "예전에는 훨씬 무책임했어요."
+  },
+  {
+   "es": "ingenuo/a",
+   "ko": "순진한",
+   "ex": "Somos muy ingenuos si pensamos que los problemas se solucionan solos.",
+   "exKo": "문제가 저절로 풀린다고 생각하면 순진한 거예요."
+  },
+  {
+   "es": "por arte de magia",
+   "ko": "마법처럼",
+   "ex": "La inspiración llegaría por arte de magia.",
+   "exKo": "영감이 마법처럼 올 줄 알았어요."
+  },
+  {
+   "es": "la tentación",
+   "ko": "유혹",
+   "ex": "No me dejes con la duda de cómo venciste la tentación.",
+   "exKo": "유혹을 어떻게 이겼는지 궁금하게 두지 마."
+  },
+  {
+   "es": "el temporizador",
+   "ko": "타이머",
+   "ex": "Puse un temporizador de 15 minutos.",
+   "exKo": "15분 타이머를 맞췄어요."
+  },
+  {
+   "es": "obligarse a",
+   "ko": "억지로 ~하다",
+   "ex": "Me obligué a escribir sin parar.",
+   "exKo": "쉬지 않고 쓰도록 스스로 밀어붙였어요."
+  },
+  {
+   "es": "el perfeccionismo",
+   "ko": "완벽주의",
+   "ex": "Antes me bloqueaba por culpa del perfeccionismo.",
+   "exKo": "예전엔 완벽주의 때문에 막혔어요."
+  },
+  {
+   "es": "la matrícula",
+   "ko": "등록",
+   "ex": "Dejo la matrícula para el mes que viene.",
+   "exKo": "등록을 다음 달로 미뤄요."
+  },
+  {
+   "es": "rellenar el formulario",
+   "ko": "양식을 작성하다",
+   "ex": "Mañana voy a rellenar el formulario de inscripción.",
+   "exKo": "내일 신청서를 작성할 거예요."
+  },
+  {
+   "es": "quedarse parado/a",
+   "ko": "멈춰 서 있다",
+   "ex": "El único fracaso real es quedarse parado.",
+   "exKo": "진짜 실패는 멈춰 서 있는 거예요."
+  },
+  {
+   "es": "el reto",
+   "ko": "도전 과제",
+   "ex": "Me gustaría proponer un reto a nuestros oyentes.",
+   "exKo": "청취자들에게 도전 과제를 제안하고 싶어요."
+  },
+  {
+   "es": "el cansancio",
+   "ko": "피로",
+   "ex": "El cansancio destruye la autodisciplina.",
+   "exKo": "피로는 자기 절제력을 무너뜨려요."
+  },
+  {
+   "es": "agotado/a",
+   "ko": "기진맥진한",
+   "ex": "Llego a casa agotada por la tarde.",
+   "exKo": "오후에 지쳐서 집에 와요."
+  },
+  {
+   "es": "la fuerza de voluntad",
+   "ko": "의지력",
+   "ex": "Mi fuerza de voluntad es cero.",
+   "exKo": "내 의지력은 제로예요."
+  },
+  {
+   "es": "el amanecer",
+   "ko": "새벽·동틀 녘",
+   "ex": "El amanecer es un momento fantástico para concentrarse.",
+   "exKo": "새벽은 집중하기 좋은 시간이에요."
+  },
+  {
+   "es": "el círculo vicioso",
+   "ko": "악순환",
+   "ex": "Eso te lleva a un círculo vicioso.",
+   "exKo": "그러면 악순환에 빠져요."
+  },
+  {
+   "es": "la distracción",
+   "ko": "방해·딴짓",
+   "ex": "Hay que alejar la tentación y las distracciones.",
+   "exKo": "유혹과 방해 요소를 멀리해야 해요."
+  },
+  {
+   "es": "la pestaña",
+   "ko": "(브라우저) 탭",
+   "ex": "Cierro todas las pestañas que no necesito.",
+   "exKo": "필요 없는 탭은 모두 닫아요."
+  },
+  {
+   "es": "perder el hilo",
+   "ko": "흐름을 놓치다",
+   "ex": "¿Te ayuda eso a no perder el hilo?",
+   "exKo": "그게 흐름을 놓치지 않게 도와줘?"
+  },
+  {
+   "es": "compasivo/a",
+   "ko": "너그러운·연민 어린",
+   "ex": "Nos ayuda a ser más compasivos con nosotros mismos.",
+   "exKo": "우리 자신에게 더 너그러워지게 도와줘요."
+  },
+  {
+   "es": "la recompensa",
+   "ko": "보상",
+   "ex": "Hablemos de las recompensas.",
+   "exKo": "보상에 대해 이야기해 봐요."
+  },
+  {
+   "es": "hacer trampa",
+   "ko": "반칙하다",
+   "ex": "Tomar la recompensa antes sería hacer trampa.",
+   "exKo": "보상을 먼저 받으면 반칙이에요."
+  },
+  {
+   "es": "el compromiso",
+   "ko": "약속·책임",
+   "ex": "El compromiso social es más fuerte que la pereza individual.",
+   "exKo": "사회적 약속은 개인의 게으름보다 강해요."
+  },
+  {
+   "es": "tirar la toalla",
+   "ko": "포기하다",
+   "ex": "Es mucho más difícil tirar la toalla con un compañero.",
+   "exKo": "동료가 있으면 포기하기 훨씬 어려워요."
+  },
+  {
+   "es": "fustigarse",
+   "ko": "스스로를 몰아세우다",
+   "ex": "Nos fustigamos pensando que somos vagos.",
+   "exKo": "우리가 게으르다고 생각하며 스스로를 몰아세워요."
+  },
+  {
+   "es": "tachar",
+   "ko": "(목록에서) 지우다",
+   "ex": "¿Cómo te sientes cuando tachas la última tarea de tu lista?",
+   "exKo": "목록의 마지막 일을 지울 때 기분이 어때?"
+  },
+  {
+   "es": "las tareas pendientes",
+   "ko": "밀린 일·남은 할 일",
+   "ex": "Vivir sin tareas pendientes acumuladas.",
+   "exKo": "밀린 일 없이 사는 것."
+  },
+  {
+   "es": "ponerse manos a la obra",
+   "ko": "본격적으로 일에 착수하다",
+   "ex": "Tenemos ganas de ponernos manos a la obra.",
+   "exKo": "본격적으로 시작하고 싶어요."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Qué le pasó a Mateo el año pasado con los impuestos?",
+   "options": [
+    "Los pagó con mucha anticipación",
+    "Dejó los papeles para el último día y pasó la noche sin dormir",
+    "Perdió los documentos",
+    "Pidió ayuda a Sofía"
+   ],
+   "answer": 1,
+   "explain": "Dejó los papeles para el último día y pasó toda la noche sin dormir, muy estresado."
+  },
+  {
+   "q": "¿Qué hizo Mateo para dejar de sentirse paralizado ante un trabajo enorme?",
+   "options": [
+    "Lo escondió en un cajón",
+    "Se lo pidió a un amigo",
+    "Dividió la tarea en pasos muy pequeños",
+    "Dejó de trabajar una semana"
+   ],
+   "answer": 2,
+   "explain": "Empezó a dividir la tarea en pasos muy pequeños, uno por día."
+  },
+  {
+   "q": "¿Cuánto tiempo perdió Sofía mirando videos esta mañana?",
+   "options": [
+    "5 minutos",
+    "30 minutos",
+    "dos horas",
+    "toda la mañana"
+   ],
+   "answer": 1,
+   "explain": "Se quedó mirando videos en el móvil durante 30 minutos nada más levantarse."
+  },
+  {
+   "q": "¿Cómo evita Mateo las excusas para ir al gimnasio?",
+   "options": [
+    "Va por la tarde",
+    "Se apunta a otro gimnasio",
+    "Prepara la ropa de deporte la noche antes",
+    "Paga un entrenador"
+   ],
+   "answer": 2,
+   "explain": "Prepara la ropa de deporte la noche antes y así va al gimnasio sin pensar."
+  },
+  {
+   "q": "¿Qué técnica usó Sofía ayer para escribir un informe?",
+   "options": [
+    "Un temporizador de 15 minutos",
+    "Escuchar música",
+    "Pedir ayuda",
+    "Esperar la inspiración"
+   ],
+   "answer": 0,
+   "explain": "Puso un temporizador de 15 minutos y se obligó a escribir sin parar."
+  },
+  {
+   "q": "Según Sofía, ¿por qué el perfeccionismo es amigo de la procrastinación?",
+   "options": [
+    "Porque da energía",
+    "Porque da una excusa para no empezar nunca",
+    "Porque acelera el trabajo",
+    "Porque mejora la memoria"
+   ],
+   "answer": 1,
+   "explain": "Te da una excusa para no empezar nunca: «si no va a ser perfecto, mejor mañana»."
+  },
+  {
+   "q": "¿Qué miedo tiene Sofía al buscar una escuela de idiomas?",
+   "options": [
+    "Que sea cara",
+    "Que esté lejos",
+    "Ser la peor de la clase y cometer muchos errores",
+    "No tener tiempo"
+   ],
+   "answer": 2,
+   "explain": "Pospone la matrícula por miedo a ser la peor de la clase y sentirse ridícula."
+  },
+  {
+   "q": "¿Cuándo es mejor hacer las tareas más difíciles, según los dos?",
+   "options": [
+    "Por la noche",
+    "Por la mañana, con la energía completa",
+    "Después de comer",
+    "Los fines de semana"
+   ],
+   "answer": 1,
+   "explain": "Por la mañana la «batería de energía» está completa y no hay ruidos ni mensajes."
+  },
+  {
+   "q": "¿Qué hace Sofía con su móvil para no distraerse?",
+   "options": [
+    "Lo apaga y lo tira",
+    "Lo deja en el bolsillo",
+    "Lo guarda en otra habitación dentro de un cajón",
+    "Lo pone en modo avión"
+   ],
+   "answer": 2,
+   "explain": "Prefiere guardar el móvil en otra habitación dentro de un cajón cerrado."
+  },
+  {
+   "q": "¿Cuál es el problema real de procrastinar según el artículo que leyó Mateo?",
+   "options": [
+    "La gestión del tiempo",
+    "La falta de dinero",
+    "La gestión de emociones tristes o aburridas",
+    "La falta de sueño"
+   ],
+   "answer": 2,
+   "explain": "No es un problema de tiempo, sino de gestión de emociones como aburrimiento, miedo o frustración."
+  },
+  {
+   "q": "¿En qué consiste la regla de los 5 segundos?",
+   "options": [
+    "Esperar 5 segundos antes de actuar",
+    "Contar hacia atrás 5, 4, 3, 2, 1 y moverse sin pensar",
+    "Trabajar 5 segundos",
+    "Respirar 5 veces"
+   ],
+   "answer": 1,
+   "explain": "Se cuenta hacia atrás y te levantas sin pensar para romper el bucle de la duda."
+  },
+  {
+   "q": "¿Qué consejo dan a los estudiantes de español sobre el tiempo de estudio?",
+   "options": [
+    "2 horas un solo día a la semana",
+    "Solo estudiar los sábados",
+    "10 minutos al día son mejores que 2 horas una vez por semana",
+    "Estudiar solo con libros gigantes"
+   ],
+   "answer": 2,
+   "explain": "La constancia diaria en pequeñas dosis crea el hábito real del idioma."
+  }
+ ]
+}
