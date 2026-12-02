@@ -1,0 +1,886 @@
+# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 한국어
+# 화자: M = Mateo, S = Sofía.  END = 영상 끝 시각
+# 원본: 유튜브 스페인어 자막(es-ES). 붙어 버린 문장을 나누고 tr meses→tres meses, olv→olvidé, justrar→juzgar, quequeñas→pequeñas, modificaciones→notificaciones, errores dramaticales→errores dramáticos, "Así,"→"Así que,", 'zona de confort miedo'→'zona de confort por miedo', video→vídeo 등을 바로잡았어요.
+# 시각은 자막 구간 시각을 글자 위치로 나눠 구한 문장별 시작 시각이에요. 화자는 대화 맥락(호칭·성별 어미)으로 구분했어요.
+END 27:38
+
+## 인사 — 오늘의 주제는 실패
+[00:00.32]
+M | Hola a todos, bienvenidos a un nuevo episodio de Easy Spanish Podcast. | 여러분 안녕하세요, 이지 스패니시 팟캐스트의 새 에피소드에 오신 걸 환영해요.
+[00:06.71]
+M | Yo soy Mateo y estoy muy feliz de estar aquí con vosotros hoy. | 저는 마테오예요, 오늘 여러분과 함께하게 되어 정말 기뻐요.
+[00:12.11]
+S | Hola, Mateo y hola a todos nuestros oyentes. | 안녕, 마테오, 그리고 청취자 여러분 모두 안녕하세요.
+[00:15.83]
+S | Yo soy Sofía. | 저는 소피아예요.
+[00:16.99]
+S | Hoy me siento con muchísima energía y con muchas ganas de hablar con todos vosotros. | 오늘은 에너지가 넘치고 여러분 모두와 이야기하고 싶은 마음이 가득해요.
+[00:22.77]
+M | Qué bien, Sofía, me alegra mucho escuchar eso. | 잘됐다, 소피아, 그 말 들으니 정말 기뻐.
+[00:26.20]
+M | Hoy tenemos un tema que a todos nos toca el corazón en la vida diaria. | 오늘은 일상에서 우리 모두의 마음을 건드리는 주제가 있어요.
+[00:31.14]
+S | Así que, ¿de qué vamos a hablar hoy? | 그래서 오늘은 무슨 이야기를 할까요?
+[00:33.98]
+S | Me encantan los temas que nos ayudan a pensar y a mejorar. | 나는 생각하고 나아지게 도와주는 주제가 정말 좋아.
+[00:37.96]
+M | Vamos a hablar sobre cómo gestionar el fracaso y qué hacer cuando las cosas no salen como queremos. | 실패를 어떻게 다루고, 일이 원하는 대로 되지 않을 때 어떻게 해야 하는지 이야기할 거예요.
+[00:46.36]
+M | Es algo fundamental para el nivel B1. | B1 수준에서는 아주 중요한 주제예요.
+[00:49.45]
+S | Eso es muy necesario, Mateo. | 그건 정말 필요한 일이에요, 마테오.
+[00:51.81]
+S | Todos cometemos errores y a veces queremos dejarlo todo cuando algo sale mal. | 우리 모두 실수를 하고, 가끔은 뭔가 잘못되면 다 내려놓고 싶어져요.
+[00:57.93]
+M | Exactamente. | 맞아요.
+[00:58.93]
+M | Por eso queremos hablar de esto hoy. | 그래서 오늘 이 이야기를 하고 싶은 거예요.
+[01:01.81]
+M | Queremos que los oyentes se sientan capaces de superar cualquier bache en su camino. | 청취자 여러분이 가는 길의 어떤 걸림돌도 넘을 수 있다고 느끼게 해 드리고 싶어요.
+## 마테오의 온라인 가게 실패
+[01:08.86]
+S | Bueno, entonces vamos a por ello. | 좋아요, 그럼 시작해 봐요.
+[01:11.51]
+S | Mateo, ¿tú alguna vez has sentido que has fracasado en algo importante? | 마테오, 너는 중요한 일에서 실패했다고 느낀 적 있어?
+[01:17.04]
+M | La verdad es que sí, muchas veces. | 사실 응, 여러 번 있어.
+[01:19.72]
+M | Por ejemplo, el año pasado intenté abrir una pequeña tienda en línea y fue un desastre total. | 예를 들어 작년에 작은 온라인 가게를 열어 보려 했는데 완전히 엉망이었어.
+[01:27.09]
+S | ¿En serio? | 정말?
+[01:27.90]
+S | Pero si tú eres muy organizado, ¿qué pasó con ese proyecto? | 너는 아주 체계적이잖아, 그 프로젝트는 어떻게 된 거야?
+[01:32.77]
+M | Al principio estaba muy ilusionado, pero no calculé bien los gastos. | 처음엔 아주 기대에 부풀어 있었는데 비용을 제대로 계산하지 못했어.
+[01:38.31]
+M | Perdí bastante dinero y tuve que cerrar a los tres meses. | 돈을 꽤 잃었고 석 달 만에 문을 닫아야 했어.
+[01:42.91]
+S | Oh, lo siento mucho. | 아, 정말 안됐다.
+[01:44.64]
+S | Me imagino que te sentiste muy triste y frustrado en ese momento. | 그때 아주 슬프고 좌절했을 것 같아.
+[01:50.03]
+M | Sí, me sentí muy mal. | 응, 기분이 아주 안 좋았어.
+[01:51.81]
+M | Pensé que no servía para los negocios y estuve un mes sin querer hacer nada nuevo. | 나는 사업에 소질이 없다고 생각했고, 한 달 동안 새로운 걸 아무것도 하고 싶지 않았어.
+## 소피아의 운전면허 — 수치심
+[01:58.37]
+S | Es una reacción normal. | 정상적인 반응이야.
+[02:00.23]
+S | A mí me pasó algo parecido cuando suspendí el examen de conducir por tercera vez. | 나도 비슷한 일이 있었어, 운전면허 시험에 세 번째로 떨어졌을 때야.
+[02:07.05]
+M | Tres veces. | 세 번이나.
+[02:08.08]
+M | Vaya, Sofía, no sabía eso. | 와, 소피아, 그건 몰랐어.
+[02:10.40]
+M | ¿Cómo te sentiste al ver el resultado negativo de nuevo? | 또 불합격 결과를 보고 어떤 기분이었어?
+[02:14.51]
+S | Sentí mucha vergüenza. | 창피함이 컸어.
+[02:16.12]
+S | Pensaba que todo el mundo me miraba y que era menos inteligente que los demás. | 모두가 나를 쳐다보고 내가 남들보다 덜 똑똑하다고 생각했어.
+[02:21.67]
+M | La vergüenza es un sentimiento horrible cuando fallamos, pero la verdad es que todo el mundo fracasa a veces, aunque nadie lo publique en internet. | 실패했을 때 수치심은 끔찍한 감정이지만, 사실 누구나 가끔 실패해, 아무도 인터넷에 올리지 않을 뿐이야.
+[02:32.44]
+S | ¿Y qué hiciste para salir de ese estado de tristeza por tu tienda? | 그럼 가게 일로 인한 슬픔에서 벗어나려고 넌 뭘 했어?
+## 실수에서 배우기 — 우회로
+[02:38.16]
+M | Bueno, decidí cambiar mi mentalidad. | 음, 마음가짐을 바꾸기로 했어.
+[02:41.28]
+M | En lugar de pensar "soy un fracasado", empecé a pensar, "¿qué puedo aprender de este error?" | '나는 실패자야'라고 생각하는 대신 '이 실수에서 뭘 배울 수 있을까?' 하고 생각하기 시작했어.
+[02:48.58]
+S | Ah, claro, eso cambia las cosas. | 아, 그렇구나, 그러면 달라지지.
+[02:51.16]
+S | Si miras el error como una lección, deja de doler tanto. | 실수를 교훈으로 보면 그렇게 아프지 않게 되니까.
+[02:56.04]
+M | Exacto. | 맞아.
+[02:56.76]
+M | Aprendí mucho sobre marketing y finanzas. | 마케팅과 재무에 대해 많이 배웠어.
+[03:00.56]
+M | Gracias a ese fallo, hoy puedo gestionar mejor mis proyectos actuales. | 그 실패 덕분에 지금은 현재 프로젝트들을 더 잘 관리할 수 있어.
+[03:06.38]
+S | Qué bien, ese es el secreto. | 잘됐네, 그게 비결이야.
+[03:08.64]
+S | El fracaso no es el final del camino, sino un desvío que te enseña cosas nuevas. | 실패는 길의 끝이 아니라 새로운 걸 가르쳐 주는 우회로야.
+## 오늘 아침의 작은 사고
+[03:14.80]
+M | Hablemos un poco de nuestras mañanas. | 우리 아침에 대해 잠깐 이야기해 봐요.
+[03:17.81]
+M | A veces empezar el día con mal pie nos hace sentir que todo va a salir mal. | 가끔은 하루를 안 좋게 시작하면 모든 게 잘못될 것 같은 기분이 들어요.
+[03:23.70]
+S | Es verdad. | 맞아요.
+[03:24.50]
+S | Esta mañana, por ejemplo, se me cayó la taza de café al suelo nada más levantarme. | 예를 들어 오늘 아침에는 일어나자마자 커피잔을 바닥에 떨어뜨렸어요.
+[03:30.83]
+M | Qué desastre. | 이런 난장판이네.
+[03:32.08]
+M | Vaya comienzo. | 시작이 참 그렇네.
+[03:33.42]
+M | ¿Y te enfadaste mucho o pudiste mantener la calma? | 그래서 많이 화났어, 아니면 침착함을 유지할 수 있었어?
+[03:37.97]
+S | La verdad es que al principio me sentí muy frustrada. | 사실 처음엔 아주 좌절했어요.
+[03:41.62]
+S | Sentí ganas de volver a la cama y no salir hoy. | 다시 침대로 돌아가 오늘은 나가지 않고 싶었어요.
+[03:44.80]
+M | Te entiendo perfectamente. | 충분히 이해해.
+[03:46.96]
+M | Esos pequeños accidentes domésticos te roban la energía desde temprano. | 그런 사소한 집안 사고는 아침부터 에너지를 빼앗아 가지.
+[03:52.83]
+S | Sí, pero luego pensé en el episodio de hoy. | 응, 그런데 그러다가 오늘 에피소드가 떠올랐어요.
+[03:56.12]
+S | Me dije a mí misma, "Sofía, limpia el suelo, prepara otro café y sonríe." | 스스로에게 말했죠, "소피아, 바닥을 닦고, 커피를 다시 내리고, 웃자."
+[04:01.92]
+M | Eso es. | 바로 그거야.
+[04:02.67]
+M | Una taza rota no puede arruinar un día entero. | 깨진 컵 하나가 하루 전체를 망칠 수는 없어.
+[04:07.13]
+M | Es una pequeña derrota, pero te levantaste rápido. | 작은 패배지만 넌 빨리 일어났잖아.
+[04:11.35]
+S | Exacto. | 맞아요.
+[04:11.93]
+S | Después de limpiar todo, me di cuenta de que no era para tanto. | 다 치우고 나서 그렇게 큰일이 아니라는 걸 깨달았어요.
+[04:16.61]
+S | Ahora me siento aliviada y contenta. | 지금은 홀가분하고 기분 좋아요.
+## 마테오의 면접 날 — 자명종 없는 아침
+[04:19.63]
+M | A mí me pasó algo peor la semana pasada. | 나는 지난주에 더 안 좋은 일이 있었어.
+[04:22.98]
+M | Me desperté tarde porque el móvil se quedó sin batería por la noche. | 밤에 휴대폰 배터리가 다 나가서 늦게 일어났어.
+[04:28.26]
+S | No me digas. | 설마.
+[04:29.24]
+S | ¿Y tenías alguna reunión importante ese día por la mañana? | 그날 아침에 중요한 약속이라도 있었어?
+[04:33.69]
+M | Sí, tenía una entrevista de trabajo en línea a las 9 de la mañana. | 응, 아침 9시에 온라인 취업 면접이 있었어.
+[04:38.84]
+M | Me desperté a las 9:10. | 9시 10분에 깼어.
+[04:40.86]
+S | ¡Qué horror, Mateo! | 끔찍하다, 마테오!
+[04:42.54]
+S | Me imagino los nervios y las prisas en ese momento tan tenso. | 그 긴장된 순간의 초조함과 서두름이 상상이 돼.
+[04:47.76]
+M | Corrí al ordenador, me puse una camisa limpia rápido y me conecté. | 컴퓨터로 달려가서 깨끗한 셔츠를 빨리 입고 접속했어.
+[04:53.38]
+M | Estaba sudando de la angustia. | 불안해서 땀이 흘렀어.
+[04:55.89]
+S | ¿Y qué tal salió la entrevista? | 그래서 면접은 어땠어?
+[04:58.38]
+S | ¿Pudiste disimular el estrés? | 스트레스를 감출 수 있었어?
+[05:00.64]
+M | La verdad es que no. | 사실 아니었어.
+[05:02.28]
+M | Estaba tan nervioso que olvidé algunas palabras y no respondí bien a las preguntas. | 너무 긴장해서 몇몇 단어를 잊어버렸고 질문에 제대로 대답하지 못했어.
+[05:08.65]
+M | Sentí que fracasé completamente. | 완전히 실패했다고 느꼈어.
+[05:11.21]
+S | Bueno, no te culpes. | 음, 자책하지 마.
+[05:12.83]
+S | Las circunstancias eran muy difíciles. | 상황이 아주 어려웠잖아.
+[05:15.83]
+S | Cualquiera se habría bloqueado en tu lugar. | 누구든 네 입장이었다면 얼어붙었을 거야.
+[05:19.28]
+M | Sí, ahora lo veo así. | 응, 이제는 그렇게 보여.
+[05:21.01]
+M | Al principio me sentí muy desanimado, pero luego entendí que necesito comprar un despertador clásico. | 처음엔 아주 낙담했지만, 그다음엔 옛날식 자명종을 사야겠다는 걸 깨달았어.
+[05:29.33]
+S | Un despertador de los antiguos. | 옛날 방식의 자명종이구나.
+[05:31.94]
+S | Esos nunca se quedan sin batería. | 그런 건 절대 배터리가 안 나가지.
+[05:34.57]
+S | Es una buena solución para el futuro. | 앞으로를 위한 좋은 해결책이야.
+[05:37.52]
+M | Sí, ahora ya no confío solo en el teléfono. | 응, 이제는 전화기만 믿지 않아.
+[05:40.85]
+M | He aprendido a tener un plan B para las cosas importantes de la rutina. | 일상의 중요한 일에는 플랜 B를 둬야 한다는 걸 배웠어.
+## 예전과 지금 — 롤러코스터
+[05:46.24]
+S | Hablemos del pasado, Mateo. | 과거 이야기를 해 보자, 마테오.
+[05:48.30]
+S | ¿Cómo reaccionabas antes ante los problemas en comparación con ahora? | 예전에는 문제에 어떻게 반응했고, 지금과 비교하면 어때?
+[05:53.44]
+M | Antes era mucho más dramático. | 예전에는 훨씬 더 극적이었어.
+[05:55.81]
+M | Si un trabajo me salía mal, me enfadaba con todo el mundo y me ponía de mal humor. | 일이 잘못되면 모두에게 화를 내고 기분이 나빠졌어.
+[06:02.16]
+S | Creo que a todos nos ha pasado eso de jóvenes. | 젊을 때는 우리 모두 그랬던 것 같아.
+[06:05.78]
+S | Somos muy duros con nosotros mismos cuando no tenemos experiencia. | 경험이 없으면 스스로에게 아주 가혹해지니까.
+[06:11.08]
+M | Sí. | 응.
+[06:11.40]
+M | Antes pensaba que el éxito era una línea recta. | 예전에는 성공이 일직선이라고 생각했어.
+[06:15.24]
+M | Ahora sé que la vida es más bien como una montaña rusa con subidas y bajadas. | 이제는 인생이 오르막과 내리막이 있는 롤러코스터에 더 가깝다는 걸 알아.
+[06:21.42]
+S | Montaña rusa. | 롤러코스터라.
+[06:22.53]
+S | Esa es una imagen perfecta. | 완벽한 비유야.
+[06:24.71]
+M | Ayer mismo cometí un error en el trabajo y me acordé de eso. | 바로 어제 직장에서 실수를 했는데 그게 떠올랐어.
+[06:29.44]
+M | ¿Qué pasó ayer? | 어제 무슨 일이 있었는데?
+[06:30.68]
+M | Cuéntame, Mateo. | 말해 줘, 마테오.
+[06:31.87]
+M | No me dejes con la duda. | 궁금하게 만들지 마.
+## 잘못 보낸 이메일
+[06:33.61]
+M | Envié un correo electrónico muy importante a un cliente equivocado. | 아주 중요한 이메일을 엉뚱한 고객에게 보냈어.
+[06:38.51]
+M | Cuando me di cuenta, me subió un sudor frío por la espalda. | 알아챘을 때 등골에 식은땀이 흘렀어.
+[06:43.45]
+S | ¡Uf! | 으!
+[06:43.86]
+S | ¡Qué momento de estrés! | 얼마나 스트레스였겠어!
+[06:45.84]
+S | Eso nos puede pasar a cualquiera por trabajar rápido. | 빨리 일하다 보면 누구에게나 일어날 수 있는 일이야.
+[06:49.16]
+S | ¿Qué hiciste entonces? | 그래서 어떻게 했어?
+[06:50.58]
+M | Antes me habría puesto a llorar o a quejarme. | 예전 같으면 울거나 불평하기 시작했을 거야.
+[06:53.83]
+M | Ayer simplemente respiré profundo, llamé al cliente correcto y le pedí disculpas. | 어제는 그냥 깊게 숨을 쉬고, 맞는 고객에게 전화해서 사과했어.
+[06:60.00]
+S | Muy bien hecho. | 아주 잘했어.
+[07:01.15]
+S | Aceptar el error con madurez es el primer paso para solucionarlo. | 실수를 성숙하게 받아들이는 게 해결의 첫걸음이야.
+[07:05.92]
+S | ¿Cómo reaccionó el cliente? | 고객은 어떻게 반응했어?
+[07:07.87]
+M | Fue muy amable. | 아주 친절했어.
+[07:08.98]
+M | Me dijo que no pasaba nada y que él también comete errores. | 괜찮다고, 자기도 실수를 한다고 말해 줬어.
+[07:13.29]
+M | Al final me sentí muy aliviado. | 결국 아주 마음이 놓였어.
+[07:15.73]
+S | Qué alivio. | 정말 다행이다.
+[07:16.59]
+S | A veces creamos una montaña de un grano de arena en nuestra cabeza y luego el mundo real es más comprensivo. | 가끔 우리는 머릿속에서 모래알 하나로 산을 만들지만, 현실 세계는 훨씬 더 이해심이 많아.
+[07:24.67]
+M | Eso es verdad. | 맞는 말이야.
+[07:25.75]
+M | Nos asusta mucho el juicio de los demás, pero la gente suele ser empática si eres honesto. | 남들의 평가가 아주 두렵지만, 솔직하게 대하면 사람들은 대개 공감해 줘.
+## 두려움 다루기 — 물 없는 수영장
+[07:32.21]
+S | Pensemos en los planes futuros. | 앞으로의 계획을 생각해 봐요.
+[07:34.44]
+S | ¿Cómo manejas el miedo a fracasar cuando quieres empezar algo nuevo ahora? | 지금 새로운 걸 시작하고 싶을 때 실패에 대한 두려움은 어떻게 다뤄?
+[07:39.46]
+M | Ahora intento planificar las cosas con más calma. | 이제는 더 차분하게 계획을 세우려고 해.
+[07:43.31]
+M | Antes me lanzaba a la piscina sin mirar si había agua. | 예전에는 물이 있는지 보지도 않고 수영장에 뛰어들었어.
+[07:47.76]
+S | Qué buena expresión. | 멋진 표현이야.
+[07:49.24]
+S | Lanzarse a la piscina sin agua significa hacer algo arriesgado, sin preparación, ¿verdad? | 물 없는 수영장에 뛰어든다는 건 준비 없이 위험한 일을 한다는 뜻이지, 맞지?
+[07:55.49]
+M | Sí, exactamente. | 응, 맞아.
+[07:56.88]
+M | Ahora prefiero analizar los riesgos antes de empezar un proyecto nuevo. | 이제는 새 프로젝트를 시작하기 전에 위험을 분석하는 걸 선호해.
+[08:02.76]
+M | Me da más seguridad. | 그러면 더 안심이 돼.
+## 소피아의 이직 걱정 — 청취자에게 주는 도전
+[08:04.10]
+S | A mí me gustaría cambiar de trabajo el próximo año, pero confieso que tengo un poco de miedo a no dar la talla. | 나는 내년에 직장을 옮기고 싶은데, 솔직히 기대에 못 미칠까 봐 조금 무서워.
+[08:11.50]
+M | No dar la talla. | '기대에 못 미치다'라.
+[08:12.70]
+M | ¿Qué quieres decir exactamente con esa expresión, Sofía? | 그 표현은 정확히 무슨 뜻이야, 소피아?
+[08:16.75]
+S | Me refiero a no ser lo suficientemente buena para el puesto. | 그 자리에 충분히 훌륭하지 못하다는 뜻이야.
+[08:21.15]
+S | Temo empezar un trabajo nuevo y fracasar porque es muy difícil. | 새 일을 시작했다가 너무 어려워서 실패할까 봐 두려워.
+[08:26.02]
+M | No pienses eso, Sofía. | 그런 생각 하지 마, 소피아.
+[08:27.82]
+M | Tienes mucha experiencia y eres muy trabajadora. | 넌 경험도 많고 아주 성실하잖아.
+[08:31.57]
+M | Si te contratan es porque confían en ti. | 너를 뽑는다면 널 믿기 때문이야.
+[08:34.49]
+S | Gracias por tus palabras, Mateo. | 말해 줘서 고마워, 마테오.
+[08:36.84]
+S | Me hacen sentir más motivada. | 의욕이 더 생기는 것 같아.
+[08:39.06]
+S | Si sale mal, al menos sabré que lo intenté. | 잘못되더라도 적어도 시도했다는 건 알게 되겠지.
+[08:42.36]
+M | Ese es el espíritu correcto. | 바로 그런 자세야.
+[08:44.53]
+M | El único fracaso real es no intentarlo por miedo a fallar. | 진짜 실패는 실패가 두려워서 시도하지 않는 것뿐이야.
+[08:49.10]
+M | Lo demás es solo aprendizaje. | 나머지는 그저 배움일 뿐이야.
+[08:51.42]
+S | Tienes toda la razón. | 네 말이 완전히 맞아.
+[08:53.04]
+S | Si te quedas en tu zona de confort por miedo, nunca vas a descubrir de qué eres capaz. | 두려움 때문에 안전지대에 머물면 네가 무엇을 할 수 있는지 영영 알 수 없어.
+[08:59.00]
+S | Me gustaría proponer un reto a nuestros oyentes. | 청취자 여러분께 도전 과제를 하나 제안하고 싶어요.
+[09:02.43]
+S | Pensad en algo que os dé miedo hacer en español y hacedlo esta semana. | 스페인어로 하기가 두려운 일을 하나 생각해서 이번 주에 해 보세요.
+[09:07.31]
+M | Qué buena idea. | 좋은 생각이에요.
+[09:08.37]
+M | Por ejemplo, escribir un comentario en nuestro vídeo o hablar con un nativo durante 5 minutos. | 예를 들어 우리 영상에 댓글을 쓰거나 원어민과 5분 동안 이야기하는 거예요.
+[09:15.13]
+S | Sí, da igual si cometéis errores. | 네, 실수해도 상관없어요.
+[09:17.87]
+S | Lo importante es romper el hielo y perder ese miedo inicial al fallo. | 중요한 건 어색함을 깨고 실패에 대한 처음의 두려움을 없애는 거예요.
+[09:23.02]
+S | Al principio os sentiréis nerviosos, pero después os vais a sentir muy orgullosos de vosotros mismos. | 처음엔 긴장하겠지만 나중엔 스스로가 아주 자랑스러워질 거예요.
+[09:30.08]
+S | Os lo aseguro. | 장담해요.
+## 피로와 균형 — 지친 날엔 결정하지 않기
+[09:31.15]
+M | Hablemos del equilibrio diario. | 하루의 균형에 대해 이야기해 봐요.
+[09:33.43]
+M | A veces el cansancio nos hace ver los fallos más grandes de lo que son. | 가끔 피로 때문에 실수가 실제보다 더 크게 보여요.
+[09:38.48]
+S | Totalmente. | 완전히 그래요.
+[09:39.32]
+S | Cuando llego a casa agotada por la tarde, cualquier pequeño problema me parece el fin del mundo. | 저녁에 녹초가 되어 집에 오면 사소한 문제도 세상의 끝처럼 느껴져요.
+[09:46.36]
+M | Sí. | 맞아요.
+[09:46.65]
+M | El cansancio nubla la mente. | 피로는 정신을 흐리게 하죠.
+[09:48.82]
+M | Si cocinas algo y se te quema la comida cuando estás cansado, te dan ganas de llorar. | 피곤할 때 요리하다가 음식을 태우면 울고 싶어져요.
+[09:55.53]
+S | Es verdad. | 맞아요.
+[09:56.31]
+S | El otro día se me cayó un vaso de agua al suelo por la noche y me sentí la persona más torpe del planeta. | 며칠 전 밤에 물컵을 바닥에 떨어뜨렸는데 지구에서 제일 서툰 사람이 된 기분이었어요.
+[10:03.64]
+M | Por eso es mejor no tomar decisiones importantes ni juzgar nuestros resultados cuando tenemos poca energía. | 그래서 에너지가 부족할 때는 중요한 결정을 내리거나 우리 결과를 평가하지 않는 게 좋아요.
+[10:11.51]
+S | Es un gran consejo. | 좋은 조언이에요.
+[10:13.07]
+S | Yo ahora, cuando noto que estoy estresada o bloqueada, decido parar y dejar el problema para el día siguiente. | 저는 요즘 스트레스를 받거나 막혔다고 느끼면 멈추고 문제를 다음 날로 미뤄요.
+[10:21.14]
+M | Eso es muy inteligente. | 아주 현명해요.
+[10:22.83]
+M | Por la mañana, después de dormir bien y con un buen café, los problemas parecen mucho más pequeños. | 아침에 푹 자고 좋은 커피를 마시면 문제가 훨씬 작아 보이죠.
+[10:30.26]
+S | Sí, la almohada es una buena consejera. | 맞아요, 베개는 좋은 상담가예요. (자고 나면 답이 보인다는 뜻)
+[10:32.87]
+S | Muchas veces la solución aparece sola cuando dejamos de pensar en el problema de forma obsesiva. | 문제를 집착적으로 생각하지 않으면 해결책이 저절로 나타날 때가 많아요.
+[10:39.21]
+M | Exacto. | 맞아요.
+[10:39.75]
+M | Nuestro cerebro sigue trabajando en segundo plano mientras descansamos. | 우리가 쉬는 동안에도 뇌는 백그라운드에서 계속 일해요.
+[10:44.65]
+M | Hay que darle tiempo. | 시간을 줘야 해요.
+[10:46.22]
+M | A veces nos exigimos demasiado en el trabajo. | 가끔 우리는 일에서 스스로에게 너무 많은 걸 요구해요.
+[10:49.52]
+M | Queremos ser perfectos y hacer todo bien a la primera. | 완벽해지고 모든 걸 단번에 잘하고 싶어 하죠.
+[10:54.52]
+S | Sí. | 네.
+[10:54.83]
+S | Y eso genera un estrés crónico muy peligroso. | 그리고 그건 아주 위험한 만성 스트레스를 만들어요.
+[10:58.45]
+M | Yo antes trabajaba 12 horas al día y me sentía vacío por dentro. | 저는 예전에 하루 12시간씩 일했고 속이 텅 빈 느낌이었어요.
+[11:03.73]
+S | Qué duro, Mateo. | 힘들었겠다, 마테오.
+[11:05.11]
+S | Eso te lleva al agotamiento físico y mental. | 그러면 몸도 마음도 탈진하게 돼.
+[11:08.26]
+S | No se puede vivir solo para trabajar. | 일하기 위해서만 살 수는 없어.
+[11:10.84]
+M | Por eso ahora tengo un horario estricto. | 그래서 지금은 엄격한 시간표가 있어요.
+[11:13.81]
+M | A las 6 de la tarde apago el ordenador y salgo a pasear. | 저녁 6시에 컴퓨터를 끄고 산책을 나가요.
+[11:18.27]
+M | Pase lo que pase. | 무슨 일이 있어도요.
+[11:19.68]
+S | Te felicito por esa decisión. | 그 결정을 축하해.
+[11:21.55]
+S | Tu salud vale mucho más que cualquier éxito profesional o cualquier cantidad de dinero. | 네 건강은 어떤 직업적 성공이나 돈보다 훨씬 더 가치 있어.
+## 나쁜 하루 뒤에 푸는 법
+[11:27.02]
+S | Pasemos ahora a hablar de cómo relajarse después de un día donde las cosas no han salido bien. | 이제 일이 잘 풀리지 않은 날 이후에 어떻게 긴장을 푸는지 이야기해 봐요.
+[11:32.96]
+S | ¿Qué haces tú, Mateo? | 너는 뭘 해, 마테오?
+[11:34.45]
+M | A mí me ayuda mucho hacer deporte. | 나는 운동이 큰 도움이 돼.
+[11:36.95]
+M | Salgo a correr por el parque para quemar toda esa energía negativa de la frustración. | 좌절감에서 나온 부정적인 에너지를 태우려고 공원으로 달리러 나가.
+[11:42.80]
+S | El deporte es fantástico para limpiar la mente. | 운동은 마음을 비우는 데 아주 좋아.
+[11:46.04]
+S | Yo prefiero dar un paseo largo escuchando mi música favorita para desconectar. | 나는 좋아하는 음악을 들으며 오래 산책하면서 머리를 식히는 걸 선호해.
+[11:51.32]
+M | Lo importante es salir del entorno donde ocurrió el problema. | 중요한 건 문제가 일어난 환경에서 벗어나는 거야.
+[11:55.48]
+M | Si fallas en la oficina, no te quedes ahí mirando la pantalla. | 사무실에서 실패했다면 거기서 화면만 쳐다보고 있지 마.
+[11:59.65]
+S | Sí, cambiar de aire te ayuda a relativizar. | 맞아, 환기를 하면 상황을 상대적으로 보는 데 도움이 돼.
+[12:02.53]
+S | También me gusta hablar con una amiga y contarle lo que me pasa. | 친구에게 내게 일어난 일을 털어놓는 것도 좋아해.
+[12:06.12]
+M | ¿Te alivia compartir tus problemas con otras personas? | 다른 사람들과 문제를 나누면 마음이 편해져?
+[12:09.03]
+M | A mí a veces me da un poco de reparo hablar de mis fallos. | 나는 가끔 내 실수를 말하는 게 조금 꺼려져.
+[12:12.54]
+S | Al principio cuesta, pero cuando tu amiga te dice, "A mí también me pasó eso la semana pasada", te sientes reconfortada. | 처음엔 힘들지만 친구가 "나도 지난주에 그랬어"라고 말해 주면 위로가 돼.
+[12:19.68]
+M | Ah, claro. | 아, 그렇구나.
+[12:20.36]
+M | Te das cuenta de que no eres el único que comete errores en este mundo. | 이 세상에서 실수하는 사람이 나 혼자만이 아니라는 걸 알게 되니까.
+[12:24.83]
+M | Eso rebaja mucho la presión. | 그러면 부담이 많이 줄어.
+[12:26.76]
+S | Exacto. | 맞아.
+[12:27.30]
+S | Compartir el peso hace que sea más ligero. | 짐을 나누면 더 가벼워져.
+[12:30.19]
+S | No tenemos que ser perfectos ni superhéroes todo el tiempo. | 우리가 늘 완벽하거나 슈퍼히어로일 필요는 없어.
+[12:34.03]
+M | Qué gran verdad, Sofía. | 정말 맞는 말이야, 소피아.
+[12:35.54]
+M | La imperfección es lo que nos hace humanos. | 불완전함이 우리를 인간답게 만들어.
+[12:38.06]
+M | Hay que aprender a abrazar nuestros errores con cariño. | 우리의 실수를 애정으로 끌어안는 법을 배워야 해.
+[12:40.94]
+M | Ayer leí un libro que decía que las personas con éxito son las que más veces han fracasado en su vida. | 어제 읽은 책에서 성공한 사람들은 살면서 가장 많이 실패한 사람들이라고 하더라.
+[12:46.94]
+S | Qué interesante. | 흥미롭네.
+[12:47.96]
+S | Supongo que es porque son las que más veces lo han intentado, ¿no crees? | 가장 많이 시도해 봤기 때문일 거야, 그렇지 않아?
+[12:52.12]
+M | Exactamente. | 바로 그거야.
+[12:52.86]
+M | Si lo intentas 100 veces, es normal fallar 90, pero vas a acertar 10 veces. | 100번 시도하면 90번 실패하는 건 당연하지만 10번은 성공할 거야.
+[12:57.76]
+M | Eso es lo que cuenta. | 중요한 건 그거야.
+[12:59.24]
+S | Me gusta mucho esa estadística. | 그 통계가 정말 마음에 들어.
+[13:01.28]
+S | Nos da una perspectiva muy realista sobre el esfuerzo y el aprendizaje constante. | 노력과 꾸준한 배움에 대해 아주 현실적인 시각을 주니까.
+[13:06.04]
+M | Por eso, si hoy habéis tenido un mal día, no os preocupéis, mañana sale el sol otra vez y tenéis una nueva oportunidad. | 그러니 오늘 힘든 하루였더라도 걱정 마세요, 내일 해가 다시 뜨고 새로운 기회가 있어요.
+## 중간 정리
+[13:12.96]
+S | Madre mía, qué conversación tan profunda estamos teniendo hoy sobre el éxito y el fracaso. | 세상에, 오늘 성공과 실패에 대해 정말 깊은 대화를 하고 있네요.
+[13:18.21]
+M | Es verdad, hemos repasado nuestras propias experiencias del pasado y cómo vemos las cosas ahora con más madurez. | 맞아요, 우리의 과거 경험과 지금 더 성숙하게 바라보는 방식을 되짚어 봤어요.
+[13:25.08]
+S | Sí, recordamos que es normal sentir frustración o vergüenza al principio, pero que no podemos quedarnos atrapados en esos sentimientos. | 네, 처음에 좌절감이나 수치심을 느끼는 건 정상이지만 그 감정에 갇혀 있으면 안 된다는 걸 되새겼어요.
+[13:32.97]
+M | También comentamos que el cansancio diario exagera los problemas y que es vital descansar antes de buscar soluciones. | 또 일상의 피로가 문제를 부풀리니 해결책을 찾기 전에 쉬는 게 필수라고도 이야기했어요.
+[13:40.43]
+S | Y vimos que hablar con amigos o hacer deporte son herramientas maravillosas para limpiar la mente después de un mal día. | 그리고 친구와 이야기하거나 운동하는 게 안 좋은 날 이후 마음을 비우는 훌륭한 도구라는 것도 봤어요.
+[13:47.47]
+M | Son pautas muy sencillas que todos podemos aplicar. | 우리 모두 적용할 수 있는 아주 간단한 지침이에요.
+[13:50.53]
+M | Esperamos que ayuden a los oyentes en sus momentos difíciles. | 청취자분들이 힘든 순간에 도움이 되길 바라요.
+[13:54.43]
+S | Así es. | 그래요.
+[13:54.95]
+S | No pasa nada por caerse. | 넘어지는 건 아무 문제 없어요.
+[13:56.58]
+S | Lo importante es tener la fuerza y la paciencia para levantarse otra vez poco a poco. | 중요한 건 천천히 다시 일어날 힘과 인내를 갖는 거예요.
+[14:02.04]
+M | Muy bien dicho, Sofía. | 아주 좋은 말이에요, 소피아.
+[14:03.48]
+M | La constancia y la actitud positiva son las mejores armas contra cualquier contratiempo de la vida. | 꾸준함과 긍정적인 태도는 인생의 어떤 차질에도 맞서는 최고의 무기예요.
+## 언어 학습과 실수
+[14:09.39]
+S | Mateo, enfocando esto hacia nuestros oyentes que están aprendiendo español, ¿cómo crees que se aplica esto al idioma? | 마테오, 스페인어를 배우는 청취자들에게 초점을 맞추면, 이게 언어에는 어떻게 적용된다고 생각해?
+[14:16.02]
+M | Es el ejemplo perfecto, Sofía. | 완벽한 예시야, 소피아.
+[14:18.06]
+M | Muchos estudiantes sienten que fracasan cuando no entienden una palabra o cuando cometen un error de gramática. | 많은 학생들이 단어를 이해하지 못하거나 문법 실수를 하면 자신이 실패하고 있다고 느껴.
+[14:25.16]
+S | Es verdad. | 맞아.
+[14:25.84]
+S | Se ponen muy nerviosos al hablar con nativos porque tienen miedo de parecer tontos o de equivocarse con los verbos. | 원어민과 이야기할 때 바보처럼 보이거나 동사를 틀릴까 봐 아주 긴장해.
+[14:32.52]
+M | Yo les digo siempre, cometer errores en español no es un fracaso. | 나는 늘 말해, 스페인어로 실수하는 건 실패가 아니라고.
+[14:36.85]
+M | Es la única manera de aprender de verdad. | 진짜로 배우는 유일한 방법이야.
+[14:39.64]
+S | Claro que sí. | 물론이지.
+[14:40.57]
+S | Si no te equivocas, no sabes qué parte necesitas repasar. | 틀리지 않으면 어느 부분을 복습해야 하는지 모르잖아.
+[14:44.41]
+S | Cada error es una señal luminosa que te ayuda a mejorar. | 모든 실수는 나아지도록 도와주는 환한 신호야.
+[14:48.72]
+M | Exacto. | 맞아.
+[14:49.38]
+M | Si dices "la mapa" en lugar de "el mapa", no pasa nada. | "el mapa" 대신 "la mapa"라고 해도 아무 문제 없어.
+[14:53.67]
+M | El nativo te va a entender igual y tú vas a recordar la regla para la próxima vez. | 원어민은 똑같이 알아들을 거고 너는 다음번을 위해 규칙을 기억하게 될 거야.
+[14:58.19]
+S | Yo, cuando aprendía inglés, me sentía muy frustrada si no entendía una película sin subtítulos. | 나는 영어를 배울 때 자막 없이 영화를 이해하지 못하면 아주 좌절했어.
+[15:03.72]
+S | Sentía que perdía el tiempo. | 시간을 낭비하는 것 같았어.
+[15:05.41]
+M | Pero eso es un error de perspectiva. | 하지만 그건 시각의 오류야.
+[15:07.48]
+M | Tu cerebro necesita tiempo para adaptarse a los sonidos nuevos. | 뇌가 새로운 소리에 적응하는 데는 시간이 필요해.
+[15:11.23]
+M | Hay que ser pacientes con el proceso. | 과정에 인내심을 가져야 해.
+[15:13.78]
+S | Sí, ahora lo sé. | 응, 이제는 알아.
+[15:14.92]
+S | Cambié mi forma de estudiar y empecé a celebrar cada pequeña frase que entendía de forma natural. | 공부 방식을 바꿔서 자연스럽게 이해한 작은 문장 하나하나를 기뻐하기 시작했어.
+[15:21.12]
+M | Esa es la clave del éxito en los idiomas. | 그게 언어에서 성공하는 열쇠야.
+[15:23.71]
+M | No mires la montaña que te falta por subir. | 아직 올라야 할 산을 보지 마.
+[15:26.41]
+M | Mira todo el camino que ya has recorrido. | 이미 걸어온 길 전체를 봐.
+[15:29.03]
+S | Qué bonito eso, Mateo. | 참 멋진 말이야, 마테오.
+[15:30.50]
+S | Todos los que están escuchando este podcast hoy ya tienen un nivel B1. | 오늘 이 팟캐스트를 듣는 모든 분은 이미 B1 수준이에요.
+[15:35.09]
+S | Eso es un éxito tremendo. | 그건 엄청난 성공이에요.
+[15:36.81]
+M | Por supuesto que sí. | 물론이죠.
+[15:38.21]
+M | Deben sentirse muy orgullosos de su progreso. | 자신의 발전을 아주 자랑스러워해야 해요.
+[15:41.21]
+M | Entender esta conversación ya es un gran logro personal. | 이 대화를 이해하는 것만으로도 큰 개인적 성취예요.
+## 말하기 두려움 — 혼잣말과 고양이
+[15:44.75]
+S | Para terminar esta parte, ¿qué consejo práctico les darías para perder el miedo a hablar en público? | 이 부분을 마무리하며, 사람들 앞에서 말하는 두려움을 없애려면 어떤 실용적인 조언을 주겠어?
+[15:50.53]
+M | El mejor truco es hablar contigo mismo en voz alta en casa. | 최고의 요령은 집에서 혼잣말을 소리 내어 하는 거야.
+[15:54.06]
+M | Nadie te escucha, así que no hay riesgo de fracasar ni de sentir vergüenza. | 아무도 듣지 않으니 실패하거나 창피할 위험이 없어.
+[15:58.66]
+S | Yo hacía eso. | 나도 그랬어.
+[15:59.52]
+S | Hablaba con mi gato en inglés mientras limpiaba la cocina. | 부엌을 청소하면서 고양이에게 영어로 말을 걸었어.
+[16:03.16]
+S | Mi gato nunca me juzgaba por los errores dramáticos. | 우리 고양이는 엄청난 실수를 해도 절대 나를 평가하지 않았지.
+[16:06.86]
+M | Qué buena idea. | 좋은 생각이야.
+[16:07.93]
+M | Los amigos animales son un público excelente y muy agradecido. | 동물 친구들은 훌륭하고 고마워하는 관객이야.
+[16:12.04]
+M | Te escuchan con atención y no te corrigen. | 주의 깊게 들어 주고 고쳐 주지도 않아.
+[16:14.79]
+S | Bromas aparte, hacer eso te ayuda a ganar confianza con los músculos de la boca y a soltar la lengua antes de hablar con humanos. | 농담은 그만하고, 그렇게 하면 입 근육에 자신감이 붙고 사람과 말하기 전에 혀가 풀려.
+[16:22.54]
+M | Totalmente. | 완전히 그래.
+[16:23.30]
+M | La confianza se construye paso a paso con pequeñas acciones diarias en un entorno seguro. | 자신감은 안전한 환경에서 작은 행동을 매일 하며 한 걸음씩 쌓여.
+[16:28.81]
+S | Así que, queridos oyentes, la próxima vez que cometan un error hablando español, sonrían y digan, "Estoy aprendiendo." | 그러니 사랑하는 청취자 여러분, 다음에 스페인어로 말하다 실수하면 웃으면서 "배우는 중이에요"라고 말하세요.
+[16:36.13]
+M | Me encanta ese consejo, Sofía. | 그 조언 정말 좋아, 소피아.
+[16:38.13]
+M | Una sonrisa cambia tu estado de ánimo y reduce el estrés del momento de forma inmediata. | 미소는 기분을 바꾸고 그 순간의 스트레스를 즉시 줄여 줘.
+## 장기 목표 — 작고 현실적인 목표
+[16:43.92]
+M | Hablemos de los objetivos a largo plazo. | 장기 목표에 대해 이야기해 봐요.
+[16:47.13]
+M | A veces nos ponemos metas demasiado altas y por eso fracasamos. | 가끔 너무 높은 목표를 세워서 실패하게 돼요.
+[16:52.15]
+S | Tienes razón. | 맞아요.
+[16:53.26]
+S | Si tu meta es hablar como un nativo en tres meses, te vas a frustrar seguro porque es imposible. | 목표가 석 달 안에 원어민처럼 말하는 거라면 불가능하니까 분명 좌절하게 될 거예요.
+[17:00.90]
+M | Exacto. | 그래요.
+[17:01.57]
+M | Es mucho mejor ponerse metas pequeñas y realistas. | 작고 현실적인 목표를 세우는 게 훨씬 나아요.
+[17:05.91]
+M | Por ejemplo, aprender 10 verbos nuevos cada semana. | 예를 들어 매주 새 동사 10개를 배우는 거예요.
+[17:09.98]
+S | Eso es mucho más fácil de cumplir. | 그게 훨씬 달성하기 쉬워요.
+[17:12.65]
+S | Te hace sentir exitoso cada semana y mantiene tu motivación muy alta. | 매주 성공했다고 느끼게 해 주고 동기를 아주 높게 유지해 줘요.
+[17:18.09]
+M | La motivación es como el motor de un coche. | 동기는 자동차 엔진 같아요.
+[17:21.52]
+M | Si no la cuidas con pequeños éxitos, el motor se para y te rindes. | 작은 성공으로 돌보지 않으면 엔진이 멈추고 포기하게 되죠.
+[17:26.58]
+S | Qué buena metáfora, Mateo. | 멋진 비유야, 마테오.
+[17:28.61]
+S | Yo antes quería leer un libro entero en inglés en un fin de semana. | 나는 예전에 주말 동안 영어책 한 권을 다 읽고 싶었어.
+[17:34.46]
+S | Un error total. | 완전한 실수였지.
+[17:35.84]
+M | Eso es una locura. | 그건 말도 안 돼.
+[17:37.48]
+M | ¿Te dolería la cabeza después de la página 10 debido al esfuerzo? | 10페이지 후엔 애쓰느라 머리가 아팠겠지?
+[17:42.79]
+S | Sí, terminé cansadísima y dejé el libro en la estantería durante un año. | 응, 너무 지쳐서 책을 책장에 1년 동안 놔뒀어.
+[17:48.60]
+S | Me sentí incapaz y muy frustrada. | 내가 무능하다고 느꼈고 아주 좌절했어.
+[17:51.30]
+M | Luego cambiaste de estrategia, ¿verdad? | 그러고 나서 전략을 바꿨지, 맞지?
+[17:54.31]
+M | Cuéntanos, ¿qué hiciste diferente la segunda vez? | 말해 줘, 두 번째엔 뭘 다르게 했어?
+[17:57.89]
+S | Decidí leer solo dos páginas al día antes de dormir. | 자기 전에 하루 두 페이지만 읽기로 했어.
+[18:01.89]
+S | Tardé meses en terminar el libro, pero lo disfruté muchísimo. | 책을 끝내는 데 몇 달이 걸렸지만 정말 즐겁게 읽었어.
+[18:06.72]
+M | Eso es un éxito real. | 그게 진짜 성공이야.
+[18:08.25]
+M | No importa la velocidad, lo que importa es la constancia en el camino del aprendizaje. | 속도는 중요하지 않아, 배움의 길에서는 꾸준함이 중요해.
+[18:14.45]
+S | Sí, la paciencia es nuestra mejor amiga en este viaje. | 맞아, 인내심은 이 여정에서 우리의 가장 좋은 친구야.
+[18:18.76]
+S | Roma no se construyó en un día, ¿no? | 로마는 하루아침에 이루어지지 않았잖아, 그렇지?
+[18:21.67]
+M | Así es. | 그래.
+[18:22.31]
+M | Y vuestro español tampoco se va a perfeccionar en un día. | 여러분의 스페인어도 하루 만에 완벽해지지는 않을 거예요.
+[18:26.92]
+M | Pero cada paso cuenta y es valioso. | 하지만 한 걸음 한 걸음이 중요하고 가치 있어요.
+## 억양 — 놀림에 대처하기
+[18:29.75]
+S | Mateo, ¿qué pasa cuando el fracaso viene de fuera? | 마테오, 실패가 밖에서 올 땐 어떻게 해?
+[18:33.74]
+S | Por ejemplo, si alguien se burla de tu acento al hablar. | 예를 들어 누군가 네가 말할 때 억양을 놀린다면.
+[18:38.06]
+M | Eso es una situación muy dolorosa y difícil de gestionar. | 그건 아주 아프고 다루기 어려운 상황이야.
+[18:42.40]
+M | A mí me pasó una vez en un viaje al extranjero. | 나는 해외여행 중에 한 번 겪었어.
+[18:45.76]
+S | Qué mala educación por parte de esa persona. | 그 사람 정말 예의가 없네.
+[18:48.90]
+S | ¿Cómo reaccionaste en ese momento tan incómodo? | 그 불편한 순간에 어떻게 반응했어?
+[18:52.29]
+M | Me sentí muy pequeño y pasé el resto del viaje sin querer hablar con nadie. | 아주 작아진 느낌이었고 여행 내내 아무와도 말하고 싶지 않았어.
+[18:57.73]
+M | Me cerré por completo debido a la vergüenza. | 창피함 때문에 완전히 닫혀 버렸지.
+[19:01.04]
+S | Es una reacción muy natural. | 아주 자연스러운 반응이야.
+[19:03.18]
+S | El rechazo nos asusta mucho porque somos seres sociales. | 우리는 사회적 존재라서 거절은 우리를 아주 두렵게 해.
+[19:07.02]
+S | Queremos conectar con los demás. | 우리는 다른 사람들과 연결되고 싶어 하니까.
+[19:09.88]
+M | Ahora, con los años, entiendo que el problema no era mi acento, sino la falta de empatía de esa persona. | 이제 세월이 지나 문제는 내 억양이 아니라 그 사람의 공감 부족이었다는 걸 알아.
+[19:17.56]
+S | Exactamente. | 맞아.
+[19:18.64]
+S | Tener acento es algo hermoso. | 억양이 있다는 건 아름다운 일이야.
+[19:21.12]
+S | Significa que hablas más de un idioma y que has hecho un esfuerzo por aprender. | 한 가지 이상의 언어를 말하고 배우려고 노력했다는 뜻이니까.
+[19:27.41]
+M | Sí. | 응.
+[19:27.72]
+M | Ahora llevo mi acento con orgullo. | 이제 나는 내 억양을 자랑스럽게 지니고 다녀.
+[19:30.38]
+M | Es mi identidad y muestra mi historia personal al mundo. | 그건 내 정체성이고 내 개인의 이야기를 세상에 보여 줘.
+[19:34.66]
+S | Bravo, Mateo. | 브라보, 마테오.
+[19:35.71]
+S | Así debe ser. | 그래야지.
+[19:36.76]
+S | Si alguien se burla de tu acento, el problema es suyo, no vuestro. | 누가 여러분의 억양을 놀린다면 문제는 그 사람에게 있지, 여러분에게 있지 않아요.
+[19:41.85]
+S | No tengáis vergüenza. | 부끄러워하지 마세요.
+[19:43.54]
+S | Seguid hablando con fuerza. | 힘 있게 계속 말하세요.
+[19:45.68]
+S | La mayoría de los nativos agradecemos mucho vuestro esfuerzo por hablar nuestra lengua. | 우리 원어민 대부분은 우리 말을 하려는 여러분의 노력에 정말 감사해요.
+[19:51.57]
+M | Sí, a mí me encanta escuchar a la gente hablar español con acentos diferentes. | 맞아요, 저는 사람들이 다양한 억양으로 스페인어를 말하는 걸 듣는 게 정말 좋아요.
+[19:56.65]
+M | Me parece muy interesante y enriquecedor. | 아주 흥미롭고 풍요롭게 느껴져요.
+## 공부하기 싫은 날, 쉬는 것도 과정
+[19:59.54]
+M | Hablemos de los días en los que simplemente no tenemos ganas de estudiar. | 그냥 공부하기 싫은 날들에 대해 이야기해 봐요.
+[20:05.16]
+M | ¿Eso se considera un fracaso en la rutina? | 그것도 일상 루틴에서의 실패로 볼 수 있을까요?
+[20:07.94]
+S | Yo creo que no. | 저는 아니라고 생각해요.
+[20:09.00]
+S | El descanso también es parte del proceso de aprendizaje. | 휴식도 배움의 과정의 일부예요.
+[20:12.92]
+S | No podemos ser máquinas perfectas siempre. | 우리가 늘 완벽한 기계일 수는 없어요.
+[20:16.15]
+M | Menos mal que dices eso, Sofía. | 그렇게 말해 줘서 다행이에요, 소피아.
+[20:18.56]
+M | A veces me siento culpable si paso un domingo entero viendo películas sin hacer nada productivo. | 가끔 일요일을 통째로 영화만 보며 생산적인 일을 하나도 안 하면 죄책감이 들어요.
+[20:25.68]
+S | No te sientas culpable. | 죄책감 느끼지 마.
+[20:27.26]
+S | Tu cerebro necesita desconectar para poder procesar la información que ha recibido durante la semana. | 뇌는 한 주 동안 받아들인 정보를 처리하려면 쉬어야 해.
+[20:33.93]
+M | Es verdad, he notado que los lunes tengo más claridad mental si he descansado bien el fin de semana. | 맞아, 주말에 잘 쉬면 월요일에 정신이 더 맑다는 걸 느꼈어.
+[20:41.50]
+S | Claro, la mente se refresca. | 그럼, 마음이 상쾌해지니까.
+[20:43.71]
+S | Estudiar cansado es perder el tiempo porque no vas a recordar nada al día siguiente. | 피곤할 때 공부하는 건 시간 낭비야, 다음 날 아무것도 기억하지 못할 테니까.
+[20:50.34]
+M | Así es. | 그래.
+[20:50.98]
+M | Es mejor calidad que cantidad. | 양보다 질이 나아.
+[20:53.44]
+M | 20 minutos con la mente fresca valen más que 2 horas con la mente agotada. | 맑은 정신으로 20분이 지친 정신으로 2시간보다 가치 있어.
+[20:58.60]
+S | Por eso les decimos a nuestros oyentes, si hoy estáis muy cansados, escuchad solo 5 minutos de este podcast y descansad. | 그래서 청취자분들께 말해요, 오늘 너무 피곤하면 이 팟캐스트를 5분만 듣고 쉬세요.
+[21:08.34]
+M | Sí, no os obliguéis a hacer cosas imposibles. | 네, 불가능한 일을 억지로 하지 마세요.
+[21:11.43]
+M | Escuchad a vuestro cuerpo y respetad vuestros propios ritmos diarios. | 몸의 소리를 듣고 자신만의 하루 리듬을 존중하세요.
+[21:16.15]
+M | El camino del aprendizaje debe ser divertido, no una obligación pesada que os cause estrés o ansiedad. | 배움의 길은 재미있어야지, 스트레스나 불안을 주는 무거운 의무여서는 안 돼요.
+## 사회의 기대와 SNS
+[21:23.80]
+S | Hablemos de las expectativas de la sociedad. | 사회의 기대에 대해 이야기해 봐요.
+[21:27.11]
+S | A veces la sociedad nos exige tener éxito en todo siempre. | 가끔 사회는 우리에게 언제나 모든 면에서 성공하길 요구해요.
+[21:31.80]
+M | Sí, en las redes sociales todo el mundo parece feliz, rico y exitoso. | 네, SNS에서는 모두가 행복하고 부유하고 성공한 것처럼 보여요.
+[21:38.02]
+M | Es una realidad falsa que hace mucho daño. | 큰 해를 끼치는 가짜 현실이에요.
+[21:41.52]
+M | Yo a veces miro internet y me siento un poco inferior. | 저는 가끔 인터넷을 보면 조금 열등하게 느껴져요.
+[21:45.92]
+M | Veo a gente de mi edad con casas enormes y viajes de lujo. | 제 또래 사람들이 큰 집에서 살고 호화 여행을 다니는 걸 봐요.
+[21:50.35]
+S | Es un peligro compararse con las pantallas. | 화면 속 모습과 비교하는 건 위험해요.
+[21:53.64]
+S | La gente solo muestra lo mejor de su vida. | 사람들은 자기 삶의 가장 좋은 부분만 보여 줘요.
+[21:56.84]
+S | Nunca muestran sus fracasos ni sus días tristes. | 실패나 슬픈 날은 절대 보여 주지 않죠.
+[22:00.48]
+M | Exacto. | 맞아요.
+[22:01.08]
+M | Nadie sube una foto llorando porque ha suspendido un examen o porque tiene problemas con su pareja. | 시험에 떨어졌거나 연인과 문제가 있어서 우는 사진을 올리는 사람은 없어요.
+[22:07.52]
+M | Por eso es tan importante desconectar de las redes sociales de vez en cuando para valorar nuestra vida real. | 그래서 가끔 SNS에서 벗어나 우리의 현실 삶을 소중히 여기는 게 아주 중요해요.
+[22:14.29]
+S | Sí, yo los fines de semana intento apagar las notificaciones. | 네, 저는 주말에 알림을 끄려고 해요.
+[22:19.06]
+S | Me ayuda a centrarme en lo que tengo delante de mí. | 눈앞에 있는 것에 집중하는 데 도움이 돼요.
+[22:22.78]
+M | Es una costumbre excelente. | 훌륭한 습관이에요.
+[22:24.67]
+M | Te permite disfrutar del presente sin la presión de tener que demostrar nada a nadie. | 누구에게도 아무것도 증명해야 한다는 압박 없이 현재를 즐길 수 있게 해 주죠.
+[22:30.84]
+M | Al final, el único éxito real es estar en paz contigo mismo y con las decisiones que tomas cada día en tu rutina. | 결국 유일한 진짜 성공은 자신과, 그리고 일상에서 매일 내리는 결정들과 평화롭게 지내는 거예요.
+[22:39.12]
+S | Qué profundo y qué verdad es eso, Mateo. | 참 깊고 맞는 말이야, 마테오.
+[22:42.04]
+S | La paz interior no se puede comprar con dinero ni con seguidores en internet. | 마음의 평화는 돈이나 인터넷 팔로워로 살 수 없어.
+## 올해의 목표 — 팟캐스트와 책
+[22:47.84]
+S | Mateo, ¿cuál es tu mayor meta para este año respecto al podcast? | 마테오, 팟캐스트와 관련해 올해 가장 큰 목표는 뭐야?
+[22:52.20]
+S | ¿Tienes miedo a no conseguirla? | 이루지 못할까 봐 두려워?
+[22:54.31]
+M | Mi meta es llegar a más países de todo el mundo. | 내 목표는 전 세계 더 많은 나라에 닿는 거야.
+[22:57.55]
+M | Me da un poco de miedo no saber conectar con culturas diferentes a la mía. | 나와 다른 문화와 연결되는 법을 모를까 봐 조금 두려워.
+[23:02.72]
+S | No tengas miedo. | 두려워하지 마.
+[23:04.02]
+S | El deseo de aprender es universal. | 배우고 싶은 마음은 보편적이야.
+[23:06.70]
+S | Da igual si un oyente está en Japón, en Alemania o en Brasil. | 청취자가 일본에 있든 독일에 있든 브라질에 있든 상관없어.
+[23:11.59]
+M | Tienes razón, Sofía. | 네 말이 맞아, 소피아.
+[23:13.29]
+M | Al final, a todos nos unen las mismas ganas de mejorar y de comunicarnos en este idioma tan bonito. | 결국 우리 모두를 이어 주는 건 나아지고 이 아름다운 언어로 소통하고 싶은 같은 마음이야.
+[23:20.93]
+S | Claro que sí. | 물론이야.
+[23:21.98]
+M | Y tu meta para este año, Sofía. | 그럼 네 올해 목표는, 소피아?
+[23:24.32]
+M | ¿Cuál es tu gran reto personal? | 개인적으로 가장 큰 도전은 뭐야?
+[23:26.49]
+S | Me gustaría escribir un libro de historias cortas en español para estudiantes de nivel B1. | B1 수준 학생들을 위한 스페인어 단편 소설집을 쓰고 싶어.
+[23:33.04]
+S | Es un proyecto largo y difícil. | 길고 어려운 프로젝트야.
+[23:35.60]
+M | Qué gran proyecto. | 대단한 프로젝트네.
+[23:37.12]
+M | A mí me parece una idea maravillosa. | 나는 멋진 아이디어 같아.
+[23:39.59]
+M | Los estudiantes necesitan lecturas adaptadas a su nivel. | 학생들에게는 자기 수준에 맞는 읽을거리가 필요하니까.
+[23:43.88]
+S | Sí, pero tengo miedo de que a nadie le guste o de que no sea lo suficientemente interesante. | 응, 하지만 아무도 좋아하지 않거나 충분히 재미있지 않을까 봐 두려워.
+[23:50.24]
+M | El miedo al rechazo está ahí. | 거절에 대한 두려움이 있는 거지.
+[23:52.44]
+M | No dejes que ese miedo te pare, Sofía. | 그 두려움이 널 멈추게 하지 마, 소피아.
+[23:55.33]
+M | Empieza a escribir una página hoy. | 오늘 한 페이지부터 쓰기 시작해.
+[23:57.92]
+M | Poco a poco tendrás el libro terminado. | 조금씩 하다 보면 책이 완성될 거야.
+[24:00.52]
+S | Gracias por el ánimo, Mateo. | 응원 고마워, 마테오.
+[24:02.40]
+S | Voy a intentar escribir un poco cada tarde después de cenar con tranquilidad. | 매일 저녁 식사 후에 여유롭게 조금씩 써 보려고 해.
+[24:07.89]
+M | Así se hace. | 그렇게 하는 거야.
+[24:08.84]
+M | El éxito de un libro no se mide por las ventas, sino por el esfuerzo y el cariño que pones al escribirlo. | 책의 성공은 판매량이 아니라 쓸 때 쏟는 노력과 애정으로 재는 거야.
+[24:16.76]
+S | Eso es verdad. | 맞는 말이야.
+[24:17.89]
+S | Si una sola persona disfruta de mi libro, ya habrá valido la pena todo el trabajo duro de los meses anteriores. | 단 한 사람이라도 내 책을 즐긴다면 지난 몇 달의 힘든 작업이 이미 가치가 있었던 거야.
+## 마무리 — 오늘 이야기 정리
+[24:25.17]
+M | Estamos llegando al tramo final de nuestro episodio de hoy, Sofía. | 오늘 에피소드의 마지막 구간에 다가오고 있어요, 소피아.
+[24:29.68]
+M | Qué rápido pasa el tiempo cuando la charla es agradable. | 대화가 즐거우면 시간이 참 빨리 가요.
+[24:33.69]
+S | Es verdad. | 맞아요.
+[24:34.48]
+S | Hemos hablado del fracaso comercial, de los exámenes suspendidos y de los errores cotidianos en el trabajo. | 사업의 실패, 시험 불합격, 직장에서의 일상적인 실수에 대해 이야기했어요.
+[24:42.14]
+M | Sí, recordamos que el fracaso es una fuente de información valiosa y que nos ayuda a mejorar nuestros planes de cara al futuro. | 네, 실패가 귀중한 정보의 원천이고 앞으로의 계획을 개선하도록 돕는다는 걸 되새겼어요.
+[24:50.24]
+S | También comentamos el peligro de las redes sociales y la importancia de no compararse con las vidas perfectas de las pantallas. | 또 SNS의 위험과 화면 속 완벽한 삶과 비교하지 않는 것의 중요성도 이야기했어요.
+[24:58.60]
+M | Y vimos que tener acento al hablar un idioma es motivo de orgullo y muestra el esfuerzo personal del estudiante, sin olvidar la necesidad de ponerse metas pequeñas y realistas para mantener la motivación alta en el día a día de la rutina. | 그리고 언어를 말할 때 억양이 있는 건 자랑거리이고 학습자의 노력을 보여 준다는 것, 일상에서 동기를 높게 유지하려면 작고 현실적인 목표를 세워야 한다는 점도 봤어요.
+[25:14.84]
+S | Esperamos que este episodio os haya servido para reflexionar sobre vuestra propia relación con el error y el aprendizaje. | 이번 에피소드가 여러분 자신과 실수, 그리고 배움의 관계를 돌아보는 데 도움이 되었길 바라요.
+[25:22.58]
+M | Sí, recordad que cometer fallos en español es señal de que lo estáis intentando con fuerza. | 네, 스페인어로 실수하는 건 열심히 시도하고 있다는 신호라는 걸 기억하세요.
+[25:29.50]
+M | No os rindáis nunca por un tropiezo. | 걸려 넘어졌다고 절대 포기하지 마세요.
+[25:32.25]
+M | La constancia vence al miedo siempre. | 꾸준함은 언제나 두려움을 이겨요.
+[25:35.04]
+M | Poco a poco vais a notar que cada vez tenéis más fluidez y confianza al hablar. | 조금씩 말할 때 점점 더 유창해지고 자신감이 붙는 걸 느낄 거예요.
+[25:41.36]
+S | Vamos cerrando este espacio de hoy con una sensación de paz y de optimismo para toda la semana. | 이제 오늘의 이 시간을 평온함과 한 주 내내 이어질 낙관으로 마무리해 봐요.
+[25:47.46]
+M | Sí, ha sido un verdadero placer compartir este tiempo con todos vosotros, queridos oyentes, desde vuestros hogares o trabajos. | 네, 집이나 일터에서 함께해 주신 사랑하는 청취자 여러분과 이 시간을 나눌 수 있어 정말 즐거웠어요.
+[25:56.63]
+S | Recuerden que su esfuerzo tiene un gran valor. | 여러분의 노력은 큰 가치가 있다는 걸 기억하세요.
+[25:59.95]
+S | Cada minuto que pasan escuchando este podcast está ayudando a su cerebro a crecer. | 이 팟캐스트를 듣는 매 분이 여러분의 뇌가 성장하도록 돕고 있어요.
+[26:05.88]
+S | En español tenemos un refrán que dice, "Quien lo intenta ya está ganando." | 스페인어에는 "시도하는 사람은 이미 이기고 있다"라는 속담이 있어요.
+[26:11.16]
+S | Piensen en ello cuando tengan dudas sobre su nivel de español. | 스페인어 실력에 의문이 들 때 이 말을 떠올려 보세요.
+[26:15.64]
+M | Es una frase muy sabia que nos recuerda que la acción de intentar algo ya es una victoria en sí misma sobre el miedo. | 뭔가를 시도하는 행동 자체가 이미 두려움에 대한 승리라는 걸 일깨워 주는 아주 지혜로운 말이에요.
+## 파워 문장 따라 말하기
+[26:23.93]
+S | Ahora, como es tradición en Easy Spanish Podcast, os pedimos que repitan algunas frases de poder con nosotros en voz alta. | 이제 이지 스패니시 팟캐스트의 전통대로, 몇 가지 힘이 되는 문장을 저희와 함께 소리 내어 따라 해 달라고 부탁드려요.
+[26:32.68]
+S | Buscad un momento de calma en vuestra rutina. | 일상 속에서 고요한 순간을 찾으세요.
+[26:35.82]
+S | Respirad hondo y repetid después de mí con una sonrisa en los labios. | 깊게 숨을 쉬고 입가에 미소를 띤 채 저를 따라 반복하세요.
+[26:41.23]
+S | Acepto mis errores como parte natural de mi camino de aprendizaje. | 나는 내 실수를 배움의 길의 자연스러운 일부로 받아들여요.
+[26:46.00]
+S | Llevo mi acento español con total orgullo y confianza en mí mismo. | 나는 내 스페인어 억양을 완전한 자부심과 자신감으로 지니고 다녀요.
+[26:50.65]
+S | Poco a poco, con paciencia y constancia, voy a lograr mis objetivos personales. | 조금씩, 인내와 꾸준함으로 내 개인적인 목표를 이룰 거예요.
+[26:56.83]
+S | El fracaso de hoy es solo la lección que necesito para el éxito de mañana. | 오늘의 실패는 내일의 성공을 위해 필요한 교훈일 뿐이에요.
+[27:02.08]
+M | Excelente pronunciación a todos los que habéis participado desde vuestras casas. | 집에서 참여해 주신 모든 분들, 발음이 훌륭했어요.
+[27:08.02]
+M | Nos hacéis sentir muy felices y valorados. | 여러분 덕분에 저희는 아주 행복하고 존중받는다고 느껴요.
+[27:11.29]
+S | Sí, muchas gracias por su tiempo, por su cariño semanal y por formar parte de esta gran familia de estudiantes de todo el mundo. | 네, 시간 내 주시고 매주 보내 주시는 애정과 전 세계 학습자들의 이 큰 가족이 되어 주셔서 정말 감사해요.
+[27:20.13]
+S | Cuiden mucho su salud mental, sean amables con ustedes mismos en su rutina diaria y sigan adelante con ilusión siempre. | 정신 건강을 잘 돌보시고, 일상에서 스스로에게 친절하시며, 늘 설렘을 갖고 계속 나아가세요.
+[27:28.83]
+M | Hasta el próximo episodio de Easy Spanish Podcast. | 다음 이지 스패니시 팟캐스트 에피소드에서 만나요.
+[27:32.95]
+M | Un abrazo inmenso para todos y que tengan una semana genial. | 모두에게 크나큰 포옹을 보내요, 멋진 한 주 보내세요.
+[27:38.34]
+M | Adiós. | 안녕히 가세요.
