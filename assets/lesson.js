@@ -20,6 +20,8 @@
   document.documentElement.dataset.lang = lang;
   $("backLink").href = `./?lang=${lang}`;
   $("backLink").textContent = `‹ ${LG.flag} ${LG.name}`;
+  // meta.json의 "translation": "en" 이면 번역이 영어예요
+  if (L.translation === "en") { $("optKo").nextElementSibling.textContent = "영어 번역 보기"; document.body.classList.add("tr-en"); }
   // 재생 바의 ↩: 이 사이트의 다른 페이지에서 왔으면 그 페이지로, 아니면(링크로 바로 열었을 때) 언어별 강의 목록으로
   $("goBack").onclick = () => {
     let same = false;

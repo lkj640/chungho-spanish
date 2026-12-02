@@ -30,45 +30,45 @@
    "lead": "끝난 사건은 <b>부정과거</b>로 말해요. -ar: <b>-é, -aste, -ó</b> / -er·-ir: <b>-í, -iste, -ió</b>.",
    "table": {
     "head": [
-     "동사",
+     "verb",
      "yo",
-     "뜻"
+     "meaning"
     ],
     "rows": [
      [
       "intentar",
       "intenté",
-      "시도했다"
+      "I tried"
      ],
      [
       "perder",
       "perdí",
-      "잃었다"
+      "I lost"
      ],
      [
       "cerrar",
       "cerré",
-      "닫았다"
+      "I closed"
      ],
      [
       "decidir",
       "decidí",
-      "결심했다"
+      "I decided"
      ],
      [
       "sentirse",
       "me sentí",
-      "느꼈다"
+      "I felt"
      ],
      [
       "enviar",
       "envié",
-      "보냈다"
+      "I sent"
      ],
      [
       "aprender",
       "aprendí",
-      "배웠다"
+      "I learned"
      ]
     ]
    },
@@ -80,23 +80,23 @@
    "examples": [
     [
      "Antes era mucho más dramático.",
-     "예전에는 훨씬 더 극적이었어요."
+     "I used to be much more dramatic."
     ],
     [
      "Antes pensaba que el éxito era una línea recta.",
-     "예전엔 성공이 일직선이라고 생각했어요."
+     "I used to think success was a straight line."
     ],
     [
      "Antes trabajaba 12 horas al día.",
-     "예전엔 하루 12시간 일했어요."
+     "I used to work 12 hours a day."
     ],
     [
      "Ahora sé que la vida es una montaña rusa.",
-     "이제는 인생이 롤러코스터라는 걸 알아요."
+     "Now I know life is a roller coaster."
     ],
     [
      "Ahora prefiero analizar los riesgos.",
-     "이제는 위험을 분석하는 걸 선호해요."
+     "Now I prefer to analyze the risks."
     ]
    ]
   },
@@ -106,15 +106,15 @@
    "examples": [
     [
      "Antes me habría puesto a llorar o a quejarme.",
-     "예전 같으면 울거나 불평하기 시작했을 거예요."
+     "Before, I would have started crying or complaining."
     ],
     [
      "Cualquiera se habría bloqueado en tu lugar.",
-     "누구든 네 입장이었다면 얼어붙었을 거예요."
+     "Anyone would have frozen in your place."
     ],
     [
      "Si hubiera dormido más, no habría llegado tarde.",
-     "더 잤더라면 늦지 않았을 거예요."
+     "If I had slept more, I wouldn't have been late."
     ]
    ],
    "tip": "-ría 단순 조건법(¿Te dolería la cabeza?)은 '~일 것이다'라는 추측·정중한 표현이에요."
@@ -125,19 +125,19 @@
    "examples": [
     [
      "Se me cayó la taza de café al suelo.",
-     "커피잔이 내 손에서 바닥으로 떨어졌어요."
+     "I dropped my cup of coffee on the floor (it fell from me)."
     ],
     [
      "Se me quemó la comida.",
-     "음식을 태웠어요."
+     "I burned the food (it got burned on me)."
     ],
     [
      "Se me cayó un vaso de agua.",
-     "물컵을 떨어뜨렸어요."
+     "I dropped a glass of water."
     ],
     [
      "Se me olvidaron las llaves.",
-     "열쇠를 깜빡했어요."
+     "I forgot my keys."
     ]
    ],
    "tip": "떨어진 물건이 주어라서 caer·quemar 동사가 물건에 일치해요(se me cayeron las llaves)."
@@ -147,38 +147,38 @@
    "lead": "긍정 vosotros 명령은 <b>원형의 -r → -d</b>, 부정은 접속법(<b>no + -éis/-áis</b>). ustedes는 접속법 3인칭 복수예요.",
    "table": {
     "head": [
-     "뜻",
+     "meaning",
      "vosotros",
      "ustedes"
     ],
     "rows": [
      [
-      "생각하세요",
+      "Think",
       "Pensad",
       "Piensen"
      ],
      [
-      "하세요",
+      "Do it",
       "Hacedlo",
       "Háganlo"
      ],
      [
-      "반복하세요",
+      "Repeat",
       "Repetid",
       "Repitan"
      ],
      [
-      "포기하지 마세요",
+      "Don't give up",
       "No os rindáis",
       "No se rindan"
      ],
      [
-      "걱정 마세요",
+      "Don't worry",
       "No os preocupéis",
       "No se preocupen"
      ],
      [
-      "웃으세요",
+      "Smile",
       "Sonreíd",
       "Sonrían"
      ]
@@ -192,19 +192,19 @@
    "examples": [
     [
      "Si miras el error como una lección, deja de doler tanto.",
-     "실수를 교훈으로 보면 그렇게 아프지 않아요."
+     "If you see the mistake as a lesson, it stops hurting so much."
     ],
     [
      "Si te quedas en tu zona de confort, nunca vas a descubrir de qué eres capaz.",
-     "안전지대에 머물면 네 능력을 영영 알 수 없을 거예요."
+     "If you stay in your comfort zone, you'll never discover what you're capable of."
     ],
     [
      "Si lo intentas 100 veces, es normal fallar 90.",
-     "100번 시도하면 90번 실패하는 건 당연해요."
+     "If you try 100 times, it's normal to fail 90."
     ],
     [
      "Si sale mal, al menos sabré que lo intenté.",
-     "잘못되더라도 적어도 시도했다는 건 알겠죠."
+     "If it goes wrong, at least I'll know I tried."
     ]
    ]
   },
@@ -214,23 +214,23 @@
    "examples": [
     [
      "Me sentí muy mal.",
-     "기분이 아주 안 좋았어요."
+     "I felt really bad."
     ],
     [
      "Sentí mucha vergüenza.",
-     "창피함이 컸어요."
+     "I felt really embarrassed."
     ],
     [
      "Te dan ganas de llorar.",
-     "울고 싶어져요."
+     "It makes you feel like crying."
     ],
     [
      "Me da un poco de miedo no saber conectar.",
-     "연결하는 법을 모를까 봐 조금 두려워요."
+     "I'm a little afraid of not knowing how to connect."
     ],
     [
      "Me hacen sentir más motivada.",
-     "그 말들이 날 더 의욕 있게 해 줘요."
+     "They make me feel more motivated."
     ]
    ]
   }
@@ -238,379 +238,379 @@
  "phrases": [
   [
    "Todos cometemos errores y a veces queremos dejarlo todo.",
-   "누구나 실수를 하고 가끔은 다 내려놓고 싶어져요."
+   "We all make mistakes, and sometimes we want to give up on everything."
   ],
   [
    "En lugar de pensar «soy un fracasado», empecé a pensar «¿qué puedo aprender de este error?»",
-   "'나는 실패자야' 대신 '이 실수에서 뭘 배울 수 있지?'라고 생각하기 시작했어요."
+   "Instead of thinking \"I'm a failure,\" I started thinking \"What can I learn from this mistake?\""
   ],
   [
    "El fracaso no es el final del camino, sino un desvío que te enseña cosas nuevas.",
-   "실패는 길의 끝이 아니라 새로운 걸 가르쳐 주는 우회로예요."
+   "Failure isn't the end of the road, but a detour that teaches you new things."
   ],
   [
    "Una taza rota no puede arruinar un día entero.",
-   "깨진 컵 하나가 하루 전체를 망칠 수는 없어요."
+   "A broken cup can't ruin a whole day."
   ],
   [
    "Aceptar el error con madurez es el primer paso para solucionarlo.",
-   "실수를 성숙하게 받아들이는 게 해결의 첫걸음이에요."
+   "Accepting a mistake maturely is the first step to fixing it."
   ],
   [
    "El único fracaso real es no intentarlo por miedo a fallar.",
-   "진짜 실패는 실패가 두려워 시도하지 않는 것뿐이에요."
+   "The only real failure is not trying because you're afraid of failing."
   ],
   [
    "Si no te equivocas, no sabes qué parte necesitas repasar.",
-   "틀리지 않으면 어느 부분을 복습해야 할지 알 수 없어요."
+   "If you don't make mistakes, you don't know which part you need to review."
   ],
   [
    "Quien lo intenta ya está ganando.",
-   "시도하는 사람은 이미 이기고 있어요."
+   "Whoever tries is already winning."
   ]
  ],
  "vocab": [
   {
    "es": "el fracaso",
-   "ko": "실패",
+   "ko": "failure",
    "ex": "El fracaso no es el final del camino.",
-   "exKo": "실패는 길의 끝이 아니에요."
+   "exKo": "Failure isn't the end of the road."
   },
   {
    "es": "fracasar",
-   "ko": "실패하다",
+   "ko": "to fail",
    "ex": "Tenía miedo de fracasar.",
-   "exKo": "실패할까 봐 두려웠어요."
+   "exKo": "I was afraid of failing."
   },
   {
    "es": "el error",
-   "ko": "실수, 오류",
+   "ko": "mistake, error",
    "ex": "Cada error es una señal que te ayuda a mejorar.",
-   "exKo": "모든 실수는 나아지게 돕는 신호예요."
+   "exKo": "Every mistake is a signal that helps you improve."
   },
   {
    "es": "cometer un error",
-   "ko": "실수를 하다",
+   "ko": "to make a mistake",
    "ex": "Todos cometemos errores.",
-   "exKo": "우리 모두 실수를 해요."
+   "exKo": "We all make mistakes."
   },
   {
    "es": "el fallo",
-   "ko": "실패, 결함",
+   "ko": "failure, flaw",
    "ex": "Gracias a ese fallo, gestiono mejor mis proyectos.",
-   "exKo": "그 실패 덕분에 프로젝트를 더 잘 관리해요."
+   "exKo": "Thanks to that failure, I manage my projects better."
   },
   {
    "es": "fallar",
-   "ko": "실패하다, 틀리다",
+   "ko": "to fail, to get wrong",
    "ex": "Es normal fallar 90 veces.",
-   "exKo": "90번 실패하는 건 당연해요."
+   "exKo": "It's normal to fail 90 times."
   },
   {
    "es": "gestionar",
-   "ko": "관리하다, 다루다",
+   "ko": "to manage, to handle",
    "ex": "Vamos a hablar de cómo gestionar el fracaso.",
-   "exKo": "실패를 어떻게 다룰지 이야기할 거예요."
+   "exKo": "We're going to talk about how to handle failure."
   },
   {
    "es": "el bache",
-   "ko": "걸림돌, 난관",
+   "ko": "bump, rough patch",
    "ex": "Superamos cualquier bache en el camino.",
-   "exKo": "길의 어떤 난관도 넘어요."
+   "exKo": "We get over any bump in the road."
   },
   {
    "es": "el desastre",
-   "ko": "재앙, 엉망",
+   "ko": "disaster, mess",
    "ex": "Fue un desastre total.",
-   "exKo": "완전히 엉망이었어요."
+   "exKo": "It was a total disaster."
   },
   {
    "es": "ilusionado/a",
-   "ko": "기대에 부푼",
+   "ko": "excited, hopeful",
    "ex": "Al principio estaba muy ilusionado.",
-   "exKo": "처음엔 기대가 컸어요."
+   "exKo": "At first I was really excited."
   },
   {
    "es": "los gastos",
-   "ko": "비용, 지출",
+   "ko": "costs, expenses",
    "ex": "No calculé bien los gastos.",
-   "exKo": "비용을 제대로 계산하지 못했어요."
+   "exKo": "I didn't calculate the costs properly."
   },
   {
    "es": "frustrado/a",
-   "ko": "좌절한",
+   "ko": "frustrated",
    "ex": "Me sentí muy frustrada.",
-   "exKo": "아주 좌절했어요."
+   "exKo": "I felt really frustrated."
   },
   {
    "es": "la vergüenza",
-   "ko": "수치심, 창피함",
+   "ko": "shame, embarrassment",
    "ex": "Sentí mucha vergüenza.",
-   "exKo": "창피함이 컸어요."
+   "exKo": "I felt really embarrassed."
   },
   {
    "es": "suspender un examen",
-   "ko": "시험에 떨어지다",
+   "ko": "to fail an exam",
    "ex": "Suspendí el examen de conducir.",
-   "exKo": "운전면허 시험에 떨어졌어요."
+   "exKo": "I failed my driving test."
   },
   {
    "es": "la mentalidad",
-   "ko": "마음가짐",
+   "ko": "mindset",
    "ex": "Decidí cambiar mi mentalidad.",
-   "exKo": "마음가짐을 바꾸기로 했어요."
+   "exKo": "I decided to change my mindset."
   },
   {
    "es": "el desvío",
-   "ko": "우회로",
+   "ko": "detour",
    "ex": "El fracaso es un desvío que te enseña cosas.",
-   "exKo": "실패는 뭔가를 가르쳐 주는 우회로예요."
+   "exKo": "Failure is a detour that teaches you things."
   },
   {
    "es": "la lección",
-   "ko": "교훈, 수업",
+   "ko": "lesson",
    "ex": "Mira el error como una lección.",
-   "exKo": "실수를 교훈으로 보세요."
+   "exKo": "See the mistake as a lesson."
   },
   {
    "es": "mantener la calma",
-   "ko": "침착함을 유지하다",
+   "ko": "to stay calm",
    "ex": "¿Pudiste mantener la calma?",
-   "exKo": "침착함을 유지할 수 있었어?"
+   "exKo": "Were you able to stay calm?"
   },
   {
    "es": "arruinar",
-   "ko": "망치다",
+   "ko": "to ruin",
    "ex": "Una taza rota no puede arruinar un día entero.",
-   "exKo": "깨진 컵이 하루 전체를 망칠 수는 없어요."
+   "exKo": "A broken cup can't ruin a whole day."
   },
   {
    "es": "no ser para tanto",
-   "ko": "그렇게 큰일이 아니다",
+   "ko": "not to be a big deal",
    "ex": "Me di cuenta de que no era para tanto.",
-   "exKo": "그렇게 큰일이 아니란 걸 깨달았어요."
+   "exKo": "I realized it wasn't a big deal."
   },
   {
    "es": "aliviado/a",
-   "ko": "안도한, 홀가분한",
+   "ko": "relieved",
    "ex": "Ahora me siento aliviada y contenta.",
-   "exKo": "이제 홀가분하고 기뻐요."
+   "exKo": "Now I feel relieved and happy."
   },
   {
    "es": "la entrevista de trabajo",
-   "ko": "취업 면접",
+   "ko": "job interview",
    "ex": "Tenía una entrevista de trabajo a las nueve.",
-   "exKo": "9시에 취업 면접이 있었어요."
+   "exKo": "I had a job interview at nine."
   },
   {
    "es": "las prisas",
-   "ko": "서두름",
+   "ko": "rush, hurry",
    "ex": "Me imagino los nervios y las prisas.",
-   "exKo": "초조함과 서두름이 상상돼요."
+   "exKo": "I can imagine the nerves and the rush."
   },
   {
    "es": "disimular",
-   "ko": "(감정을) 감추다",
+   "ko": "to hide (feelings)",
    "ex": "¿Pudiste disimular el estrés?",
-   "exKo": "스트레스를 감출 수 있었어?"
+   "exKo": "Were you able to hide the stress?"
   },
   {
    "es": "bloquearse",
-   "ko": "(긴장해서) 얼어붙다",
+   "ko": "to freeze up (from nerves)",
    "ex": "Cualquiera se habría bloqueado.",
-   "exKo": "누구든 얼어붙었을 거예요."
+   "exKo": "Anyone would have frozen."
   },
   {
    "es": "desanimado/a",
-   "ko": "낙담한",
+   "ko": "discouraged",
    "ex": "Me sentí muy desanimado.",
-   "exKo": "아주 낙담했어요."
+   "exKo": "I felt really discouraged."
   },
   {
    "es": "el despertador",
-   "ko": "자명종",
+   "ko": "alarm clock",
    "ex": "Necesito comprar un despertador clásico.",
-   "exKo": "옛날식 자명종을 사야 해요."
+   "exKo": "I need to buy a classic alarm clock."
   },
   {
    "es": "el plan B",
-   "ko": "플랜 B",
+   "ko": "plan B",
    "ex": "Tengo un plan B para las cosas importantes.",
-   "exKo": "중요한 일에는 플랜 B가 있어요."
+   "exKo": "I have a plan B for important things."
   },
   {
    "es": "la montaña rusa",
-   "ko": "롤러코스터",
+   "ko": "roller coaster",
    "ex": "La vida es como una montaña rusa.",
-   "exKo": "인생은 롤러코스터 같아요."
+   "exKo": "Life is like a roller coaster."
   },
   {
    "es": "el sudor frío",
-   "ko": "식은땀",
+   "ko": "cold sweat",
    "ex": "Me subió un sudor frío por la espalda.",
-   "exKo": "등골에 식은땀이 올랐어요."
+   "exKo": "A cold sweat ran down my back."
   },
   {
    "es": "pedir disculpas",
-   "ko": "사과하다",
+   "ko": "to apologize",
    "ex": "Llamé al cliente y le pedí disculpas.",
-   "exKo": "고객에게 전화해 사과했어요."
+   "exKo": "I called the client and apologized."
   },
   {
    "es": "con madurez",
-   "ko": "성숙하게",
+   "ko": "maturely",
    "ex": "Aceptar el error con madurez es el primer paso.",
-   "exKo": "실수를 성숙하게 받아들이는 게 첫걸음이에요."
+   "exKo": "Accepting a mistake maturely is the first step."
   },
   {
    "es": "empático/a",
-   "ko": "공감하는",
+   "ko": "empathetic",
    "ex": "La gente suele ser empática si eres honesto.",
-   "exKo": "솔직하면 사람들은 대개 공감해 줘요."
+   "exKo": "People tend to be empathetic if you're honest."
   },
   {
    "es": "lanzarse a la piscina",
-   "ko": "(준비 없이) 뛰어들다",
+   "ko": "to jump right in (without preparing)",
    "ex": "Antes me lanzaba a la piscina sin mirar si había agua.",
-   "exKo": "예전엔 물이 있는지 보지도 않고 뛰어들었어요."
+   "exKo": "I used to jump into the pool without checking if there was water."
   },
   {
    "es": "no dar la talla",
-   "ko": "기대에 못 미치다",
+   "ko": "not to measure up",
    "ex": "Tengo miedo a no dar la talla.",
-   "exKo": "기대에 못 미칠까 봐 두려워요."
+   "exKo": "I'm afraid of not measuring up."
   },
   {
    "es": "la zona de confort",
-   "ko": "안전지대",
+   "ko": "comfort zone",
    "ex": "Si te quedas en tu zona de confort, no descubrirás de qué eres capaz.",
-   "exKo": "안전지대에 머물면 자신의 능력을 알 수 없어요."
+   "exKo": "If you stay in your comfort zone, you won't discover what you're capable of."
   },
   {
    "es": "romper el hielo",
-   "ko": "어색함을 깨다",
+   "ko": "to break the ice",
    "ex": "Lo importante es romper el hielo.",
-   "exKo": "중요한 건 어색함을 깨는 거예요."
+   "exKo": "The important thing is to break the ice."
   },
   {
    "es": "agotado/a",
-   "ko": "녹초가 된",
+   "ko": "exhausted",
    "ex": "Llego a casa agotada.",
-   "exKo": "녹초가 되어 집에 와요."
+   "exKo": "I get home exhausted."
   },
   {
    "es": "el agotamiento",
-   "ko": "탈진",
+   "ko": "exhaustion",
    "ex": "Eso te lleva al agotamiento físico y mental.",
-   "exKo": "그건 몸과 마음의 탈진으로 이어져요."
+   "exKo": "That leads to physical and mental exhaustion."
   },
   {
    "es": "desconectar",
-   "ko": "머리를 식히다, 연결을 끊다",
+   "ko": "to switch off, to disconnect",
    "ex": "Doy un paseo para desconectar.",
-   "exKo": "머리를 식히려고 산책해요."
+   "exKo": "I go for a walk to switch off."
   },
   {
    "es": "relativizar",
-   "ko": "상대적으로 보다",
+   "ko": "to put into perspective",
    "ex": "Cambiar de aire te ayuda a relativizar.",
-   "exKo": "환기를 하면 상대적으로 보게 돼요."
+   "exKo": "A change of scenery helps you put things in perspective."
   },
   {
    "es": "el reparo",
-   "ko": "꺼림, 거리낌",
+   "ko": "reluctance, hesitation",
    "ex": "Me da un poco de reparo hablar de mis fallos.",
-   "exKo": "내 실수를 말하는 게 좀 꺼려져요."
+   "exKo": "I feel a bit hesitant about talking about my failures."
   },
   {
    "es": "reconfortado/a",
-   "ko": "위로받은",
+   "ko": "comforted",
    "ex": "Te sientes reconfortada.",
-   "exKo": "위로가 돼요."
+   "exKo": "You feel comforted."
   },
   {
    "es": "abrazar",
-   "ko": "끌어안다, 포용하다",
+   "ko": "to embrace",
    "ex": "Hay que abrazar nuestros errores con cariño.",
-   "exKo": "실수를 애정으로 끌어안아야 해요."
+   "exKo": "We have to embrace our mistakes with kindness."
   },
   {
    "es": "la constancia",
-   "ko": "꾸준함",
+   "ko": "consistency, perseverance",
    "ex": "La constancia vence al miedo.",
-   "exKo": "꾸준함이 두려움을 이겨요."
+   "exKo": "Consistency beats fear."
   },
   {
    "es": "burlarse de",
-   "ko": "~을 놀리다",
+   "ko": "to make fun of",
    "ex": "Alguien se burla de tu acento.",
-   "exKo": "누군가 네 억양을 놀려요."
+   "exKo": "Someone makes fun of your accent."
   },
   {
    "es": "el acento",
-   "ko": "억양, 악센트",
+   "ko": "accent",
    "ex": "Llevo mi acento con orgullo.",
-   "exKo": "나는 내 억양을 자랑스럽게 지니고 있어요."
+   "exKo": "I wear my accent with pride."
   },
   {
    "es": "el rechazo",
-   "ko": "거절, 배척",
+   "ko": "rejection",
    "ex": "El rechazo nos asusta porque somos seres sociales.",
-   "exKo": "우리는 사회적 존재라서 거절이 두려워요."
+   "exKo": "Rejection scares us because we're social beings."
   },
   {
    "es": "enriquecedor/a",
-   "ko": "풍요롭게 하는",
+   "ko": "enriching",
    "ex": "Me parece muy interesante y enriquecedor.",
-   "exKo": "아주 흥미롭고 풍요롭다고 생각해요."
+   "exKo": "I find it very interesting and enriching."
   },
   {
    "es": "sentirse culpable",
-   "ko": "죄책감을 느끼다",
+   "ko": "to feel guilty",
    "ex": "No te sientas culpable por descansar.",
-   "exKo": "쉬는 것에 죄책감 느끼지 마."
+   "exKo": "Don't feel guilty about resting."
   },
   {
    "es": "la meta",
-   "ko": "목표",
+   "ko": "goal",
    "ex": "Es mejor ponerse metas pequeñas y realistas.",
-   "exKo": "작고 현실적인 목표를 세우는 게 나아요."
+   "exKo": "It's better to set small, realistic goals."
   },
   {
    "es": "rendirse",
-   "ko": "포기하다",
+   "ko": "to give up",
    "ex": "Si no cuidas la motivación, te rindes.",
-   "exKo": "동기를 돌보지 않으면 포기하게 돼요."
+   "exKo": "If you don't look after your motivation, you give up."
   },
   {
    "es": "la almohada",
-   "ko": "베개",
+   "ko": "pillow",
    "ex": "La almohada es una buena consejera.",
-   "exKo": "베개는 좋은 상담가예요."
+   "exKo": "The pillow is a good adviser (sleep on it)."
   },
   {
    "es": "a la primera",
-   "ko": "한 번에",
+   "ko": "the first time, at the first try",
    "ex": "Queremos hacer todo bien a la primera.",
-   "exKo": "모든 걸 한 번에 잘하고 싶어 해요."
+   "exKo": "We want to do everything right the first time."
   },
   {
    "es": "valer la pena",
-   "ko": "가치가 있다",
+   "ko": "to be worth it",
    "ex": "Habrá valido la pena todo el trabajo duro.",
-   "exKo": "그 힘든 노력이 모두 가치 있었을 거예요."
+   "exKo": "All the hard work will have been worth it."
   },
   {
    "es": "el refrán",
-   "ko": "속담",
+   "ko": "saying, proverb",
    "ex": "Tenemos un refrán que dice así.",
-   "exKo": "이렇게 말하는 속담이 있어요."
+   "exKo": "We have a saying that goes like this."
   },
   {
    "es": "el tropiezo",
-   "ko": "걸려 넘어짐, 차질",
+   "ko": "stumble, setback",
    "ex": "No os rindáis nunca por un tropiezo.",
-   "exKo": "걸려 넘어졌다고 절대 포기하지 마세요."
+   "exKo": "Never give up because of one stumble."
   }
  ],
  "quiz": [
@@ -746,5 +746,6 @@
    "answer": 1,
    "explain": "Quien lo intenta ya está ganando."
   }
- ]
+ ],
+ "translation": "en"
 }

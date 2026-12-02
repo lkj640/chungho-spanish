@@ -31,45 +31,45 @@
    "lead": "끝난 사건은 <b>부정과거</b>로 말해요. -ar: <b>-é, -aste, -ó</b> / -er·-ir: <b>-í, -iste, -ió</b>.",
    "table": {
     "head": [
-     "동사",
+     "verb",
      "yo",
-     "뜻"
+     "meaning"
     ],
     "rows": [
      [
       "intentar",
       "intenté",
-      "시도했다"
+      "I tried"
      ],
      [
       "perder",
       "perdí",
-      "잃었다"
+      "I lost"
      ],
      [
       "cerrar",
       "cerré",
-      "닫았다"
+      "I closed"
      ],
      [
       "decidir",
       "decidí",
-      "결심했다"
+      "I decided"
      ],
      [
       "sentirse",
       "me sentí",
-      "느꼈다"
+      "I felt"
      ],
      [
       "enviar",
       "envié",
-      "보냈다"
+      "I sent"
      ],
      [
       "aprender",
       "aprendí",
-      "배웠다"
+      "I learned"
      ]
     ]
    },
@@ -81,23 +81,23 @@
    "examples": [
     [
      "Antes era mucho más dramático.",
-     "예전에는 훨씬 더 극적이었어요."
+     "I used to be much more dramatic."
     ],
     [
      "Antes pensaba que el éxito era una línea recta.",
-     "예전엔 성공이 일직선이라고 생각했어요."
+     "I used to think success was a straight line."
     ],
     [
      "Antes trabajaba 12 horas al día.",
-     "예전엔 하루 12시간 일했어요."
+     "I used to work 12 hours a day."
     ],
     [
      "Ahora sé que la vida es una montaña rusa.",
-     "이제는 인생이 롤러코스터라는 걸 알아요."
+     "Now I know life is a roller coaster."
     ],
     [
      "Ahora prefiero analizar los riesgos.",
-     "이제는 위험을 분석하는 걸 선호해요."
+     "Now I prefer to analyze the risks."
     ]
    ]
   },
@@ -107,15 +107,15 @@
    "examples": [
     [
      "Antes me habría puesto a llorar o a quejarme.",
-     "예전 같으면 울거나 불평하기 시작했을 거예요."
+     "Before, I would have started crying or complaining."
     ],
     [
      "Cualquiera se habría bloqueado en tu lugar.",
-     "누구든 네 입장이었다면 얼어붙었을 거예요."
+     "Anyone would have frozen in your place."
     ],
     [
      "Si hubiera dormido más, no habría llegado tarde.",
-     "더 잤더라면 늦지 않았을 거예요."
+     "If I had slept more, I wouldn't have been late."
     ]
    ],
    "tip": "-ría 단순 조건법(¿Te dolería la cabeza?)은 '~일 것이다'라는 추측·정중한 표현이에요."
@@ -126,19 +126,19 @@
    "examples": [
     [
      "Se me cayó la taza de café al suelo.",
-     "커피잔이 내 손에서 바닥으로 떨어졌어요."
+     "I dropped my cup of coffee on the floor (it fell from me)."
     ],
     [
      "Se me quemó la comida.",
-     "음식을 태웠어요."
+     "I burned the food (it got burned on me)."
     ],
     [
      "Se me cayó un vaso de agua.",
-     "물컵을 떨어뜨렸어요."
+     "I dropped a glass of water."
     ],
     [
      "Se me olvidaron las llaves.",
-     "열쇠를 깜빡했어요."
+     "I forgot my keys."
     ]
    ],
    "tip": "떨어진 물건이 주어라서 caer·quemar 동사가 물건에 일치해요(se me cayeron las llaves)."
@@ -148,38 +148,38 @@
    "lead": "긍정 vosotros 명령은 <b>원형의 -r → -d</b>, 부정은 접속법(<b>no + -éis/-áis</b>). ustedes는 접속법 3인칭 복수예요.",
    "table": {
     "head": [
-     "뜻",
+     "meaning",
      "vosotros",
      "ustedes"
     ],
     "rows": [
      [
-      "생각하세요",
+      "Think",
       "Pensad",
       "Piensen"
      ],
      [
-      "하세요",
+      "Do it",
       "Hacedlo",
       "Háganlo"
      ],
      [
-      "반복하세요",
+      "Repeat",
       "Repetid",
       "Repitan"
      ],
      [
-      "포기하지 마세요",
+      "Don't give up",
       "No os rindáis",
       "No se rindan"
      ],
      [
-      "걱정 마세요",
+      "Don't worry",
       "No os preocupéis",
       "No se preocupen"
      ],
      [
-      "웃으세요",
+      "Smile",
       "Sonreíd",
       "Sonrían"
      ]
@@ -193,19 +193,19 @@
    "examples": [
     [
      "Si miras el error como una lección, deja de doler tanto.",
-     "실수를 교훈으로 보면 그렇게 아프지 않아요."
+     "If you see the mistake as a lesson, it stops hurting so much."
     ],
     [
      "Si te quedas en tu zona de confort, nunca vas a descubrir de qué eres capaz.",
-     "안전지대에 머물면 네 능력을 영영 알 수 없을 거예요."
+     "If you stay in your comfort zone, you'll never discover what you're capable of."
     ],
     [
      "Si lo intentas 100 veces, es normal fallar 90.",
-     "100번 시도하면 90번 실패하는 건 당연해요."
+     "If you try 100 times, it's normal to fail 90."
     ],
     [
      "Si sale mal, al menos sabré que lo intenté.",
-     "잘못되더라도 적어도 시도했다는 건 알겠죠."
+     "If it goes wrong, at least I'll know I tried."
     ]
    ]
   },
@@ -215,23 +215,23 @@
    "examples": [
     [
      "Me sentí muy mal.",
-     "기분이 아주 안 좋았어요."
+     "I felt really bad."
     ],
     [
      "Sentí mucha vergüenza.",
-     "창피함이 컸어요."
+     "I felt really embarrassed."
     ],
     [
      "Te dan ganas de llorar.",
-     "울고 싶어져요."
+     "It makes you feel like crying."
     ],
     [
      "Me da un poco de miedo no saber conectar.",
-     "연결하는 법을 모를까 봐 조금 두려워요."
+     "I'm a little afraid of not knowing how to connect."
     ],
     [
      "Me hacen sentir más motivada.",
-     "그 말들이 날 더 의욕 있게 해 줘요."
+     "They make me feel more motivated."
     ]
    ]
   }
@@ -239,379 +239,379 @@
  "phrases": [
   [
    "Todos cometemos errores y a veces queremos dejarlo todo.",
-   "누구나 실수를 하고 가끔은 다 내려놓고 싶어져요."
+   "We all make mistakes, and sometimes we want to give up on everything."
   ],
   [
    "En lugar de pensar «soy un fracasado», empecé a pensar «¿qué puedo aprender de este error?»",
-   "'나는 실패자야' 대신 '이 실수에서 뭘 배울 수 있지?'라고 생각하기 시작했어요."
+   "Instead of thinking \"I'm a failure,\" I started thinking \"What can I learn from this mistake?\""
   ],
   [
    "El fracaso no es el final del camino, sino un desvío que te enseña cosas nuevas.",
-   "실패는 길의 끝이 아니라 새로운 걸 가르쳐 주는 우회로예요."
+   "Failure isn't the end of the road, but a detour that teaches you new things."
   ],
   [
    "Una taza rota no puede arruinar un día entero.",
-   "깨진 컵 하나가 하루 전체를 망칠 수는 없어요."
+   "A broken cup can't ruin a whole day."
   ],
   [
    "Aceptar el error con madurez es el primer paso para solucionarlo.",
-   "실수를 성숙하게 받아들이는 게 해결의 첫걸음이에요."
+   "Accepting a mistake maturely is the first step to fixing it."
   ],
   [
    "El único fracaso real es no intentarlo por miedo a fallar.",
-   "진짜 실패는 실패가 두려워 시도하지 않는 것뿐이에요."
+   "The only real failure is not trying because you're afraid of failing."
   ],
   [
    "Si no te equivocas, no sabes qué parte necesitas repasar.",
-   "틀리지 않으면 어느 부분을 복습해야 할지 알 수 없어요."
+   "If you don't make mistakes, you don't know which part you need to review."
   ],
   [
    "Quien lo intenta ya está ganando.",
-   "시도하는 사람은 이미 이기고 있어요."
+   "Whoever tries is already winning."
   ]
  ],
  "vocab": [
   {
    "es": "el fracaso",
-   "ko": "실패",
+   "ko": "failure",
    "ex": "El fracaso no es el final del camino.",
-   "exKo": "실패는 길의 끝이 아니에요."
+   "exKo": "Failure isn't the end of the road."
   },
   {
    "es": "fracasar",
-   "ko": "실패하다",
+   "ko": "to fail",
    "ex": "Tenía miedo de fracasar.",
-   "exKo": "실패할까 봐 두려웠어요."
+   "exKo": "I was afraid of failing."
   },
   {
    "es": "el error",
-   "ko": "실수, 오류",
+   "ko": "mistake, error",
    "ex": "Cada error es una señal que te ayuda a mejorar.",
-   "exKo": "모든 실수는 나아지게 돕는 신호예요."
+   "exKo": "Every mistake is a signal that helps you improve."
   },
   {
    "es": "cometer un error",
-   "ko": "실수를 하다",
+   "ko": "to make a mistake",
    "ex": "Todos cometemos errores.",
-   "exKo": "우리 모두 실수를 해요."
+   "exKo": "We all make mistakes."
   },
   {
    "es": "el fallo",
-   "ko": "실패, 결함",
+   "ko": "failure, flaw",
    "ex": "Gracias a ese fallo, gestiono mejor mis proyectos.",
-   "exKo": "그 실패 덕분에 프로젝트를 더 잘 관리해요."
+   "exKo": "Thanks to that failure, I manage my projects better."
   },
   {
    "es": "fallar",
-   "ko": "실패하다, 틀리다",
+   "ko": "to fail, to get wrong",
    "ex": "Es normal fallar 90 veces.",
-   "exKo": "90번 실패하는 건 당연해요."
+   "exKo": "It's normal to fail 90 times."
   },
   {
    "es": "gestionar",
-   "ko": "관리하다, 다루다",
+   "ko": "to manage, to handle",
    "ex": "Vamos a hablar de cómo gestionar el fracaso.",
-   "exKo": "실패를 어떻게 다룰지 이야기할 거예요."
+   "exKo": "We're going to talk about how to handle failure."
   },
   {
    "es": "el bache",
-   "ko": "걸림돌, 난관",
+   "ko": "bump, rough patch",
    "ex": "Superamos cualquier bache en el camino.",
-   "exKo": "길의 어떤 난관도 넘어요."
+   "exKo": "We get over any bump in the road."
   },
   {
    "es": "el desastre",
-   "ko": "재앙, 엉망",
+   "ko": "disaster, mess",
    "ex": "Fue un desastre total.",
-   "exKo": "완전히 엉망이었어요."
+   "exKo": "It was a total disaster."
   },
   {
    "es": "ilusionado/a",
-   "ko": "기대에 부푼",
+   "ko": "excited, hopeful",
    "ex": "Al principio estaba muy ilusionado.",
-   "exKo": "처음엔 기대가 컸어요."
+   "exKo": "At first I was really excited."
   },
   {
    "es": "los gastos",
-   "ko": "비용, 지출",
+   "ko": "costs, expenses",
    "ex": "No calculé bien los gastos.",
-   "exKo": "비용을 제대로 계산하지 못했어요."
+   "exKo": "I didn't calculate the costs properly."
   },
   {
    "es": "frustrado/a",
-   "ko": "좌절한",
+   "ko": "frustrated",
    "ex": "Me sentí muy frustrada.",
-   "exKo": "아주 좌절했어요."
+   "exKo": "I felt really frustrated."
   },
   {
    "es": "la vergüenza",
-   "ko": "수치심, 창피함",
+   "ko": "shame, embarrassment",
    "ex": "Sentí mucha vergüenza.",
-   "exKo": "창피함이 컸어요."
+   "exKo": "I felt really embarrassed."
   },
   {
    "es": "suspender un examen",
-   "ko": "시험에 떨어지다",
+   "ko": "to fail an exam",
    "ex": "Suspendí el examen de conducir.",
-   "exKo": "운전면허 시험에 떨어졌어요."
+   "exKo": "I failed my driving test."
   },
   {
    "es": "la mentalidad",
-   "ko": "마음가짐",
+   "ko": "mindset",
    "ex": "Decidí cambiar mi mentalidad.",
-   "exKo": "마음가짐을 바꾸기로 했어요."
+   "exKo": "I decided to change my mindset."
   },
   {
    "es": "el desvío",
-   "ko": "우회로",
+   "ko": "detour",
    "ex": "El fracaso es un desvío que te enseña cosas.",
-   "exKo": "실패는 뭔가를 가르쳐 주는 우회로예요."
+   "exKo": "Failure is a detour that teaches you things."
   },
   {
    "es": "la lección",
-   "ko": "교훈, 수업",
+   "ko": "lesson",
    "ex": "Mira el error como una lección.",
-   "exKo": "실수를 교훈으로 보세요."
+   "exKo": "See the mistake as a lesson."
   },
   {
    "es": "mantener la calma",
-   "ko": "침착함을 유지하다",
+   "ko": "to stay calm",
    "ex": "¿Pudiste mantener la calma?",
-   "exKo": "침착함을 유지할 수 있었어?"
+   "exKo": "Were you able to stay calm?"
   },
   {
    "es": "arruinar",
-   "ko": "망치다",
+   "ko": "to ruin",
    "ex": "Una taza rota no puede arruinar un día entero.",
-   "exKo": "깨진 컵이 하루 전체를 망칠 수는 없어요."
+   "exKo": "A broken cup can't ruin a whole day."
   },
   {
    "es": "no ser para tanto",
-   "ko": "그렇게 큰일이 아니다",
+   "ko": "not to be a big deal",
    "ex": "Me di cuenta de que no era para tanto.",
-   "exKo": "그렇게 큰일이 아니란 걸 깨달았어요."
+   "exKo": "I realized it wasn't a big deal."
   },
   {
    "es": "aliviado/a",
-   "ko": "안도한, 홀가분한",
+   "ko": "relieved",
    "ex": "Ahora me siento aliviada y contenta.",
-   "exKo": "이제 홀가분하고 기뻐요."
+   "exKo": "Now I feel relieved and happy."
   },
   {
    "es": "la entrevista de trabajo",
-   "ko": "취업 면접",
+   "ko": "job interview",
    "ex": "Tenía una entrevista de trabajo a las nueve.",
-   "exKo": "9시에 취업 면접이 있었어요."
+   "exKo": "I had a job interview at nine."
   },
   {
    "es": "las prisas",
-   "ko": "서두름",
+   "ko": "rush, hurry",
    "ex": "Me imagino los nervios y las prisas.",
-   "exKo": "초조함과 서두름이 상상돼요."
+   "exKo": "I can imagine the nerves and the rush."
   },
   {
    "es": "disimular",
-   "ko": "(감정을) 감추다",
+   "ko": "to hide (feelings)",
    "ex": "¿Pudiste disimular el estrés?",
-   "exKo": "스트레스를 감출 수 있었어?"
+   "exKo": "Were you able to hide the stress?"
   },
   {
    "es": "bloquearse",
-   "ko": "(긴장해서) 얼어붙다",
+   "ko": "to freeze up (from nerves)",
    "ex": "Cualquiera se habría bloqueado.",
-   "exKo": "누구든 얼어붙었을 거예요."
+   "exKo": "Anyone would have frozen."
   },
   {
    "es": "desanimado/a",
-   "ko": "낙담한",
+   "ko": "discouraged",
    "ex": "Me sentí muy desanimado.",
-   "exKo": "아주 낙담했어요."
+   "exKo": "I felt really discouraged."
   },
   {
    "es": "el despertador",
-   "ko": "자명종",
+   "ko": "alarm clock",
    "ex": "Necesito comprar un despertador clásico.",
-   "exKo": "옛날식 자명종을 사야 해요."
+   "exKo": "I need to buy a classic alarm clock."
   },
   {
    "es": "el plan B",
-   "ko": "플랜 B",
+   "ko": "plan B",
    "ex": "Tengo un plan B para las cosas importantes.",
-   "exKo": "중요한 일에는 플랜 B가 있어요."
+   "exKo": "I have a plan B for important things."
   },
   {
    "es": "la montaña rusa",
-   "ko": "롤러코스터",
+   "ko": "roller coaster",
    "ex": "La vida es como una montaña rusa.",
-   "exKo": "인생은 롤러코스터 같아요."
+   "exKo": "Life is like a roller coaster."
   },
   {
    "es": "el sudor frío",
-   "ko": "식은땀",
+   "ko": "cold sweat",
    "ex": "Me subió un sudor frío por la espalda.",
-   "exKo": "등골에 식은땀이 올랐어요."
+   "exKo": "A cold sweat ran down my back."
   },
   {
    "es": "pedir disculpas",
-   "ko": "사과하다",
+   "ko": "to apologize",
    "ex": "Llamé al cliente y le pedí disculpas.",
-   "exKo": "고객에게 전화해 사과했어요."
+   "exKo": "I called the client and apologized."
   },
   {
    "es": "con madurez",
-   "ko": "성숙하게",
+   "ko": "maturely",
    "ex": "Aceptar el error con madurez es el primer paso.",
-   "exKo": "실수를 성숙하게 받아들이는 게 첫걸음이에요."
+   "exKo": "Accepting a mistake maturely is the first step."
   },
   {
    "es": "empático/a",
-   "ko": "공감하는",
+   "ko": "empathetic",
    "ex": "La gente suele ser empática si eres honesto.",
-   "exKo": "솔직하면 사람들은 대개 공감해 줘요."
+   "exKo": "People tend to be empathetic if you're honest."
   },
   {
    "es": "lanzarse a la piscina",
-   "ko": "(준비 없이) 뛰어들다",
+   "ko": "to jump right in (without preparing)",
    "ex": "Antes me lanzaba a la piscina sin mirar si había agua.",
-   "exKo": "예전엔 물이 있는지 보지도 않고 뛰어들었어요."
+   "exKo": "I used to jump into the pool without checking if there was water."
   },
   {
    "es": "no dar la talla",
-   "ko": "기대에 못 미치다",
+   "ko": "not to measure up",
    "ex": "Tengo miedo a no dar la talla.",
-   "exKo": "기대에 못 미칠까 봐 두려워요."
+   "exKo": "I'm afraid of not measuring up."
   },
   {
    "es": "la zona de confort",
-   "ko": "안전지대",
+   "ko": "comfort zone",
    "ex": "Si te quedas en tu zona de confort, no descubrirás de qué eres capaz.",
-   "exKo": "안전지대에 머물면 자신의 능력을 알 수 없어요."
+   "exKo": "If you stay in your comfort zone, you won't discover what you're capable of."
   },
   {
    "es": "romper el hielo",
-   "ko": "어색함을 깨다",
+   "ko": "to break the ice",
    "ex": "Lo importante es romper el hielo.",
-   "exKo": "중요한 건 어색함을 깨는 거예요."
+   "exKo": "The important thing is to break the ice."
   },
   {
    "es": "agotado/a",
-   "ko": "녹초가 된",
+   "ko": "exhausted",
    "ex": "Llego a casa agotada.",
-   "exKo": "녹초가 되어 집에 와요."
+   "exKo": "I get home exhausted."
   },
   {
    "es": "el agotamiento",
-   "ko": "탈진",
+   "ko": "exhaustion",
    "ex": "Eso te lleva al agotamiento físico y mental.",
-   "exKo": "그건 몸과 마음의 탈진으로 이어져요."
+   "exKo": "That leads to physical and mental exhaustion."
   },
   {
    "es": "desconectar",
-   "ko": "머리를 식히다, 연결을 끊다",
+   "ko": "to switch off, to disconnect",
    "ex": "Doy un paseo para desconectar.",
-   "exKo": "머리를 식히려고 산책해요."
+   "exKo": "I go for a walk to switch off."
   },
   {
    "es": "relativizar",
-   "ko": "상대적으로 보다",
+   "ko": "to put into perspective",
    "ex": "Cambiar de aire te ayuda a relativizar.",
-   "exKo": "환기를 하면 상대적으로 보게 돼요."
+   "exKo": "A change of scenery helps you put things in perspective."
   },
   {
    "es": "el reparo",
-   "ko": "꺼림, 거리낌",
+   "ko": "reluctance, hesitation",
    "ex": "Me da un poco de reparo hablar de mis fallos.",
-   "exKo": "내 실수를 말하는 게 좀 꺼려져요."
+   "exKo": "I feel a bit hesitant about talking about my failures."
   },
   {
    "es": "reconfortado/a",
-   "ko": "위로받은",
+   "ko": "comforted",
    "ex": "Te sientes reconfortada.",
-   "exKo": "위로가 돼요."
+   "exKo": "You feel comforted."
   },
   {
    "es": "abrazar",
-   "ko": "끌어안다, 포용하다",
+   "ko": "to embrace",
    "ex": "Hay que abrazar nuestros errores con cariño.",
-   "exKo": "실수를 애정으로 끌어안아야 해요."
+   "exKo": "We have to embrace our mistakes with kindness."
   },
   {
    "es": "la constancia",
-   "ko": "꾸준함",
+   "ko": "consistency, perseverance",
    "ex": "La constancia vence al miedo.",
-   "exKo": "꾸준함이 두려움을 이겨요."
+   "exKo": "Consistency beats fear."
   },
   {
    "es": "burlarse de",
-   "ko": "~을 놀리다",
+   "ko": "to make fun of",
    "ex": "Alguien se burla de tu acento.",
-   "exKo": "누군가 네 억양을 놀려요."
+   "exKo": "Someone makes fun of your accent."
   },
   {
    "es": "el acento",
-   "ko": "억양, 악센트",
+   "ko": "accent",
    "ex": "Llevo mi acento con orgullo.",
-   "exKo": "나는 내 억양을 자랑스럽게 지니고 있어요."
+   "exKo": "I wear my accent with pride."
   },
   {
    "es": "el rechazo",
-   "ko": "거절, 배척",
+   "ko": "rejection",
    "ex": "El rechazo nos asusta porque somos seres sociales.",
-   "exKo": "우리는 사회적 존재라서 거절이 두려워요."
+   "exKo": "Rejection scares us because we're social beings."
   },
   {
    "es": "enriquecedor/a",
-   "ko": "풍요롭게 하는",
+   "ko": "enriching",
    "ex": "Me parece muy interesante y enriquecedor.",
-   "exKo": "아주 흥미롭고 풍요롭다고 생각해요."
+   "exKo": "I find it very interesting and enriching."
   },
   {
    "es": "sentirse culpable",
-   "ko": "죄책감을 느끼다",
+   "ko": "to feel guilty",
    "ex": "No te sientas culpable por descansar.",
-   "exKo": "쉬는 것에 죄책감 느끼지 마."
+   "exKo": "Don't feel guilty about resting."
   },
   {
    "es": "la meta",
-   "ko": "목표",
+   "ko": "goal",
    "ex": "Es mejor ponerse metas pequeñas y realistas.",
-   "exKo": "작고 현실적인 목표를 세우는 게 나아요."
+   "exKo": "It's better to set small, realistic goals."
   },
   {
    "es": "rendirse",
-   "ko": "포기하다",
+   "ko": "to give up",
    "ex": "Si no cuidas la motivación, te rindes.",
-   "exKo": "동기를 돌보지 않으면 포기하게 돼요."
+   "exKo": "If you don't look after your motivation, you give up."
   },
   {
    "es": "la almohada",
-   "ko": "베개",
+   "ko": "pillow",
    "ex": "La almohada es una buena consejera.",
-   "exKo": "베개는 좋은 상담가예요."
+   "exKo": "The pillow is a good adviser (sleep on it)."
   },
   {
    "es": "a la primera",
-   "ko": "한 번에",
+   "ko": "the first time, at the first try",
    "ex": "Queremos hacer todo bien a la primera.",
-   "exKo": "모든 걸 한 번에 잘하고 싶어 해요."
+   "exKo": "We want to do everything right the first time."
   },
   {
    "es": "valer la pena",
-   "ko": "가치가 있다",
+   "ko": "to be worth it",
    "ex": "Habrá valido la pena todo el trabajo duro.",
-   "exKo": "그 힘든 노력이 모두 가치 있었을 거예요."
+   "exKo": "All the hard work will have been worth it."
   },
   {
    "es": "el refrán",
-   "ko": "속담",
+   "ko": "saying, proverb",
    "ex": "Tenemos un refrán que dice así.",
-   "exKo": "이렇게 말하는 속담이 있어요."
+   "exKo": "We have a saying that goes like this."
   },
   {
    "es": "el tropiezo",
-   "ko": "걸려 넘어짐, 차질",
+   "ko": "stumble, setback",
    "ex": "No os rindáis nunca por un tropiezo.",
-   "exKo": "걸려 넘어졌다고 절대 포기하지 마세요."
+   "exKo": "Never give up because of one stumble."
   }
  ],
  "quiz": [
@@ -748,2688 +748,2689 @@
    "explain": "Quien lo intenta ya está ganando."
   }
  ],
+ "translation": "en",
  "sections": [
   {
-   "title": "인사 — 오늘의 주제는 실패",
+   "title": "Greetings — today's topic is failure",
    "lines": [
     {
      "t": 0.3,
      "s": "M",
      "es": "Hola a todos, bienvenidos a un nuevo episodio de Easy Spanish Podcast.",
-     "ko": "여러분 안녕하세요, 이지 스패니시 팟캐스트의 새 에피소드에 오신 걸 환영해요."
+     "ko": "Hi everyone, welcome to a new episode of Easy Spanish Podcast."
     },
     {
      "t": 6.7,
      "s": "M",
      "es": "Yo soy Mateo y estoy muy feliz de estar aquí con vosotros hoy.",
-     "ko": "저는 마테오예요, 오늘 여러분과 함께하게 되어 정말 기뻐요."
+     "ko": "I'm Mateo, and I'm really happy to be here with you today."
     },
     {
      "t": 12.1,
      "s": "S",
      "es": "Hola, Mateo y hola a todos nuestros oyentes.",
-     "ko": "안녕, 마테오, 그리고 청취자 여러분 모두 안녕하세요."
+     "ko": "Hi, Mateo, and hello to all our listeners."
     },
     {
      "t": 15.8,
      "s": "S",
      "es": "Yo soy Sofía.",
-     "ko": "저는 소피아예요."
+     "ko": "I'm Sofía."
     },
     {
      "t": 17.0,
      "s": "S",
      "es": "Hoy me siento con muchísima energía y con muchas ganas de hablar con todos vosotros.",
-     "ko": "오늘은 에너지가 넘치고 여러분 모두와 이야기하고 싶은 마음이 가득해요."
+     "ko": "Today I'm feeling full of energy and really looking forward to talking with all of you."
     },
     {
      "t": 22.8,
      "s": "M",
      "es": "Qué bien, Sofía, me alegra mucho escuchar eso.",
-     "ko": "잘됐다, 소피아, 그 말 들으니 정말 기뻐."
+     "ko": "That's great, Sofía, I'm so glad to hear that."
     },
     {
      "t": 26.2,
      "s": "M",
      "es": "Hoy tenemos un tema que a todos nos toca el corazón en la vida diaria.",
-     "ko": "오늘은 일상에서 우리 모두의 마음을 건드리는 주제가 있어요."
+     "ko": "Today we have a topic that touches all our hearts in daily life."
     },
     {
      "t": 31.1,
      "s": "S",
      "es": "Así que, ¿de qué vamos a hablar hoy?",
-     "ko": "그래서 오늘은 무슨 이야기를 할까요?"
+     "ko": "So, what are we going to talk about today?"
     },
     {
      "t": 34.0,
      "s": "S",
      "es": "Me encantan los temas que nos ayudan a pensar y a mejorar.",
-     "ko": "나는 생각하고 나아지게 도와주는 주제가 정말 좋아."
+     "ko": "I love topics that help us think and improve."
     },
     {
      "t": 38.0,
      "s": "M",
      "es": "Vamos a hablar sobre cómo gestionar el fracaso y qué hacer cuando las cosas no salen como queremos.",
-     "ko": "실패를 어떻게 다루고, 일이 원하는 대로 되지 않을 때 어떻게 해야 하는지 이야기할 거예요."
+     "ko": "We're going to talk about how to handle failure and what to do when things don't go the way we want."
     },
     {
      "t": 46.4,
      "s": "M",
      "es": "Es algo fundamental para el nivel B1.",
-     "ko": "B1 수준에서는 아주 중요한 주제예요."
+     "ko": "It's something essential for the B1 level."
     },
     {
      "t": 49.5,
      "s": "S",
      "es": "Eso es muy necesario, Mateo.",
-     "ko": "그건 정말 필요한 일이에요, 마테오."
+     "ko": "That's really needed, Mateo."
     },
     {
      "t": 51.8,
      "s": "S",
      "es": "Todos cometemos errores y a veces queremos dejarlo todo cuando algo sale mal.",
-     "ko": "우리 모두 실수를 하고, 가끔은 뭔가 잘못되면 다 내려놓고 싶어져요."
+     "ko": "We all make mistakes, and sometimes we want to give up on everything when something goes wrong."
     },
     {
      "t": 57.9,
      "s": "M",
      "es": "Exactamente.",
-     "ko": "맞아요."
+     "ko": "Exactly."
     },
     {
      "t": 58.9,
      "s": "M",
      "es": "Por eso queremos hablar de esto hoy.",
-     "ko": "그래서 오늘 이 이야기를 하고 싶은 거예요."
+     "ko": "That's why we want to talk about this today."
     },
     {
      "t": 61.8,
      "s": "M",
      "es": "Queremos que los oyentes se sientan capaces de superar cualquier bache en su camino.",
-     "ko": "청취자 여러분이 가는 길의 어떤 걸림돌도 넘을 수 있다고 느끼게 해 드리고 싶어요."
+     "ko": "We want our listeners to feel capable of getting over any bump in the road."
     }
    ]
   },
   {
-   "title": "마테오의 온라인 가게 실패",
+   "title": "Mateo's failed online shop",
    "lines": [
     {
      "t": 68.9,
      "s": "S",
      "es": "Bueno, entonces vamos a por ello.",
-     "ko": "좋아요, 그럼 시작해 봐요."
+     "ko": "Well, then, let's go for it."
     },
     {
      "t": 71.5,
      "s": "S",
      "es": "Mateo, ¿tú alguna vez has sentido que has fracasado en algo importante?",
-     "ko": "마테오, 너는 중요한 일에서 실패했다고 느낀 적 있어?"
+     "ko": "Mateo, have you ever felt that you failed at something important?"
     },
     {
      "t": 77.0,
      "s": "M",
      "es": "La verdad es que sí, muchas veces.",
-     "ko": "사실 응, 여러 번 있어."
+     "ko": "The truth is yes, many times."
     },
     {
      "t": 79.7,
      "s": "M",
      "es": "Por ejemplo, el año pasado intenté abrir una pequeña tienda en línea y fue un desastre total.",
-     "ko": "예를 들어 작년에 작은 온라인 가게를 열어 보려 했는데 완전히 엉망이었어."
+     "ko": "For example, last year I tried to open a small online shop and it was a total disaster."
     },
     {
      "t": 87.1,
      "s": "S",
      "es": "¿En serio?",
-     "ko": "정말?"
+     "ko": "Really?"
     },
     {
      "t": 87.9,
      "s": "S",
      "es": "Pero si tú eres muy organizado, ¿qué pasó con ese proyecto?",
-     "ko": "너는 아주 체계적이잖아, 그 프로젝트는 어떻게 된 거야?"
+     "ko": "But you're so organized, what happened with that project?"
     },
     {
      "t": 92.8,
      "s": "M",
      "es": "Al principio estaba muy ilusionado, pero no calculé bien los gastos.",
-     "ko": "처음엔 아주 기대에 부풀어 있었는데 비용을 제대로 계산하지 못했어."
+     "ko": "At first I was really excited, but I didn't calculate the costs properly."
     },
     {
      "t": 98.3,
      "s": "M",
      "es": "Perdí bastante dinero y tuve que cerrar a los tres meses.",
-     "ko": "돈을 꽤 잃었고 석 달 만에 문을 닫아야 했어."
+     "ko": "I lost quite a lot of money and had to close after three months."
     },
     {
      "t": 102.9,
      "s": "S",
      "es": "Oh, lo siento mucho.",
-     "ko": "아, 정말 안됐다."
+     "ko": "Oh, I'm so sorry."
     },
     {
      "t": 104.6,
      "s": "S",
      "es": "Me imagino que te sentiste muy triste y frustrado en ese momento.",
-     "ko": "그때 아주 슬프고 좌절했을 것 같아."
+     "ko": "I imagine you felt very sad and frustrated at that moment."
     },
     {
      "t": 110.0,
      "s": "M",
      "es": "Sí, me sentí muy mal.",
-     "ko": "응, 기분이 아주 안 좋았어."
+     "ko": "Yes, I felt really bad."
     },
     {
      "t": 111.8,
      "s": "M",
      "es": "Pensé que no servía para los negocios y estuve un mes sin querer hacer nada nuevo.",
-     "ko": "나는 사업에 소질이 없다고 생각했고, 한 달 동안 새로운 걸 아무것도 하고 싶지 않았어."
+     "ko": "I thought I wasn't cut out for business, and I spent a month not wanting to do anything new."
     }
    ]
   },
   {
-   "title": "소피아의 운전면허 — 수치심",
+   "title": "Sofía's driving test — shame",
    "lines": [
     {
      "t": 118.4,
      "s": "S",
      "es": "Es una reacción normal.",
-     "ko": "정상적인 반응이야."
+     "ko": "That's a normal reaction."
     },
     {
      "t": 120.2,
      "s": "S",
      "es": "A mí me pasó algo parecido cuando suspendí el examen de conducir por tercera vez.",
-     "ko": "나도 비슷한 일이 있었어, 운전면허 시험에 세 번째로 떨어졌을 때야."
+     "ko": "Something similar happened to me when I failed my driving test for the third time."
     },
     {
      "t": 127.0,
      "s": "M",
      "es": "Tres veces.",
-     "ko": "세 번이나."
+     "ko": "Three times."
     },
     {
      "t": 128.1,
      "s": "M",
      "es": "Vaya, Sofía, no sabía eso.",
-     "ko": "와, 소피아, 그건 몰랐어."
+     "ko": "Wow, Sofía, I didn't know that."
     },
     {
      "t": 130.4,
      "s": "M",
      "es": "¿Cómo te sentiste al ver el resultado negativo de nuevo?",
-     "ko": "또 불합격 결과를 보고 어떤 기분이었어?"
+     "ko": "How did you feel when you saw the negative result again?"
     },
     {
      "t": 134.5,
      "s": "S",
      "es": "Sentí mucha vergüenza.",
-     "ko": "창피함이 컸어."
+     "ko": "I felt really embarrassed."
     },
     {
      "t": 136.1,
      "s": "S",
      "es": "Pensaba que todo el mundo me miraba y que era menos inteligente que los demás.",
-     "ko": "모두가 나를 쳐다보고 내가 남들보다 덜 똑똑하다고 생각했어."
+     "ko": "I thought everyone was looking at me and that I was less intelligent than other people."
     },
     {
      "t": 141.7,
      "s": "M",
      "es": "La vergüenza es un sentimiento horrible cuando fallamos, pero la verdad es que todo el mundo fracasa a veces, aunque nadie lo publique en internet.",
-     "ko": "실패했을 때 수치심은 끔찍한 감정이지만, 사실 누구나 가끔 실패해, 아무도 인터넷에 올리지 않을 뿐이야."
+     "ko": "Shame is a horrible feeling when we fail, but the truth is everyone fails sometimes, even if nobody posts it online."
     },
     {
      "t": 152.4,
      "s": "S",
      "es": "¿Y qué hiciste para salir de ese estado de tristeza por tu tienda?",
-     "ko": "그럼 가게 일로 인한 슬픔에서 벗어나려고 넌 뭘 했어?"
+     "ko": "And what did you do to get out of that sadness about your shop?"
     }
    ]
   },
   {
-   "title": "실수에서 배우기 — 우회로",
+   "title": "Learning from mistakes — a detour",
    "lines": [
     {
      "t": 158.2,
      "s": "M",
      "es": "Bueno, decidí cambiar mi mentalidad.",
-     "ko": "음, 마음가짐을 바꾸기로 했어."
+     "ko": "Well, I decided to change my mindset."
     },
     {
      "t": 161.3,
      "s": "M",
      "es": "En lugar de pensar \"soy un fracasado\", empecé a pensar, \"¿qué puedo aprender de este error?\"",
-     "ko": "'나는 실패자야'라고 생각하는 대신 '이 실수에서 뭘 배울 수 있을까?' 하고 생각하기 시작했어."
+     "ko": "Instead of thinking \"I'm a failure,\" I started thinking, \"What can I learn from this mistake?\""
     },
     {
      "t": 168.6,
      "s": "S",
      "es": "Ah, claro, eso cambia las cosas.",
-     "ko": "아, 그렇구나, 그러면 달라지지."
+     "ko": "Ah, of course, that changes things."
     },
     {
      "t": 171.2,
      "s": "S",
      "es": "Si miras el error como una lección, deja de doler tanto.",
-     "ko": "실수를 교훈으로 보면 그렇게 아프지 않게 되니까."
+     "ko": "If you see the mistake as a lesson, it stops hurting so much."
     },
     {
      "t": 176.0,
      "s": "M",
      "es": "Exacto.",
-     "ko": "맞아."
+     "ko": "Exactly."
     },
     {
      "t": 176.8,
      "s": "M",
      "es": "Aprendí mucho sobre marketing y finanzas.",
-     "ko": "마케팅과 재무에 대해 많이 배웠어."
+     "ko": "I learned a lot about marketing and finance."
     },
     {
      "t": 180.6,
      "s": "M",
      "es": "Gracias a ese fallo, hoy puedo gestionar mejor mis proyectos actuales.",
-     "ko": "그 실패 덕분에 지금은 현재 프로젝트들을 더 잘 관리할 수 있어."
+     "ko": "Thanks to that failure, today I can manage my current projects better."
     },
     {
      "t": 186.4,
      "s": "S",
      "es": "Qué bien, ese es el secreto.",
-     "ko": "잘됐네, 그게 비결이야."
+     "ko": "How great, that's the secret."
     },
     {
      "t": 188.6,
      "s": "S",
      "es": "El fracaso no es el final del camino, sino un desvío que te enseña cosas nuevas.",
-     "ko": "실패는 길의 끝이 아니라 새로운 걸 가르쳐 주는 우회로야."
+     "ko": "Failure isn't the end of the road, but a detour that teaches you new things."
     }
    ]
   },
   {
-   "title": "오늘 아침의 작은 사고",
+   "title": "This morning's little accident",
    "lines": [
     {
      "t": 194.8,
      "s": "M",
      "es": "Hablemos un poco de nuestras mañanas.",
-     "ko": "우리 아침에 대해 잠깐 이야기해 봐요."
+     "ko": "Let's talk a little about our mornings."
     },
     {
      "t": 197.8,
      "s": "M",
      "es": "A veces empezar el día con mal pie nos hace sentir que todo va a salir mal.",
-     "ko": "가끔은 하루를 안 좋게 시작하면 모든 게 잘못될 것 같은 기분이 들어요."
+     "ko": "Sometimes starting the day on the wrong foot makes us feel everything is going to go wrong."
     },
     {
      "t": 203.7,
      "s": "S",
      "es": "Es verdad.",
-     "ko": "맞아요."
+     "ko": "That's true."
     },
     {
      "t": 204.5,
      "s": "S",
      "es": "Esta mañana, por ejemplo, se me cayó la taza de café al suelo nada más levantarme.",
-     "ko": "예를 들어 오늘 아침에는 일어나자마자 커피잔을 바닥에 떨어뜨렸어요."
+     "ko": "This morning, for example, I dropped my cup of coffee on the floor right after getting up."
     },
     {
      "t": 210.8,
      "s": "M",
      "es": "Qué desastre.",
-     "ko": "이런 난장판이네."
+     "ko": "What a disaster."
     },
     {
      "t": 212.1,
      "s": "M",
      "es": "Vaya comienzo.",
-     "ko": "시작이 참 그렇네."
+     "ko": "What a start."
     },
     {
      "t": 213.4,
      "s": "M",
      "es": "¿Y te enfadaste mucho o pudiste mantener la calma?",
-     "ko": "그래서 많이 화났어, 아니면 침착함을 유지할 수 있었어?"
+     "ko": "And did you get really angry, or were you able to stay calm?"
     },
     {
      "t": 218.0,
      "s": "S",
      "es": "La verdad es que al principio me sentí muy frustrada.",
-     "ko": "사실 처음엔 아주 좌절했어요."
+     "ko": "Honestly, at first I felt really frustrated."
     },
     {
      "t": 221.6,
      "s": "S",
      "es": "Sentí ganas de volver a la cama y no salir hoy.",
-     "ko": "다시 침대로 돌아가 오늘은 나가지 않고 싶었어요."
+     "ko": "I felt like going back to bed and not going out today."
     },
     {
      "t": 224.8,
      "s": "M",
      "es": "Te entiendo perfectamente.",
-     "ko": "충분히 이해해."
+     "ko": "I completely understand."
     },
     {
      "t": 227.0,
      "s": "M",
      "es": "Esos pequeños accidentes domésticos te roban la energía desde temprano.",
-     "ko": "그런 사소한 집안 사고는 아침부터 에너지를 빼앗아 가지."
+     "ko": "Those little accidents at home drain your energy from early on."
     },
     {
      "t": 232.8,
      "s": "S",
      "es": "Sí, pero luego pensé en el episodio de hoy.",
-     "ko": "응, 그런데 그러다가 오늘 에피소드가 떠올랐어요."
+     "ko": "Yes, but then I thought about today's episode."
     },
     {
      "t": 236.1,
      "s": "S",
      "es": "Me dije a mí misma, \"Sofía, limpia el suelo, prepara otro café y sonríe.\"",
-     "ko": "스스로에게 말했죠, \"소피아, 바닥을 닦고, 커피를 다시 내리고, 웃자.\""
+     "ko": "I said to myself, \"Sofía, clean the floor, make another coffee and smile.\""
     },
     {
      "t": 241.9,
      "s": "M",
      "es": "Eso es.",
-     "ko": "바로 그거야."
+     "ko": "That's it."
     },
     {
      "t": 242.7,
      "s": "M",
      "es": "Una taza rota no puede arruinar un día entero.",
-     "ko": "깨진 컵 하나가 하루 전체를 망칠 수는 없어."
+     "ko": "A broken cup can't ruin a whole day."
     },
     {
      "t": 247.1,
      "s": "M",
      "es": "Es una pequeña derrota, pero te levantaste rápido.",
-     "ko": "작은 패배지만 넌 빨리 일어났잖아."
+     "ko": "It's a small defeat, but you got back up quickly."
     },
     {
      "t": 251.3,
      "s": "S",
      "es": "Exacto.",
-     "ko": "맞아요."
+     "ko": "Exactly."
     },
     {
      "t": 251.9,
      "s": "S",
      "es": "Después de limpiar todo, me di cuenta de que no era para tanto.",
-     "ko": "다 치우고 나서 그렇게 큰일이 아니라는 걸 깨달았어요."
+     "ko": "After cleaning everything up, I realized it wasn't a big deal."
     },
     {
      "t": 256.6,
      "s": "S",
      "es": "Ahora me siento aliviada y contenta.",
-     "ko": "지금은 홀가분하고 기분 좋아요."
+     "ko": "Now I feel relieved and happy."
     }
    ]
   },
   {
-   "title": "마테오의 면접 날 — 자명종 없는 아침",
+   "title": "Mateo's interview day — a morning without an alarm clock",
    "lines": [
     {
      "t": 259.6,
      "s": "M",
      "es": "A mí me pasó algo peor la semana pasada.",
-     "ko": "나는 지난주에 더 안 좋은 일이 있었어."
+     "ko": "Something worse happened to me last week."
     },
     {
      "t": 263.0,
      "s": "M",
      "es": "Me desperté tarde porque el móvil se quedó sin batería por la noche.",
-     "ko": "밤에 휴대폰 배터리가 다 나가서 늦게 일어났어."
+     "ko": "I woke up late because my phone ran out of battery during the night."
     },
     {
      "t": 268.3,
      "s": "S",
      "es": "No me digas.",
-     "ko": "설마."
+     "ko": "You're kidding."
     },
     {
      "t": 269.2,
      "s": "S",
      "es": "¿Y tenías alguna reunión importante ese día por la mañana?",
-     "ko": "그날 아침에 중요한 약속이라도 있었어?"
+     "ko": "And did you have an important meeting that morning?"
     },
     {
      "t": 273.7,
      "s": "M",
      "es": "Sí, tenía una entrevista de trabajo en línea a las 9 de la mañana.",
-     "ko": "응, 아침 9시에 온라인 취업 면접이 있었어."
+     "ko": "Yes, I had an online job interview at 9 in the morning."
     },
     {
      "t": 278.8,
      "s": "M",
      "es": "Me desperté a las 9:10.",
-     "ko": "9시 10분에 깼어."
+     "ko": "I woke up at 9:10."
     },
     {
      "t": 280.9,
      "s": "S",
      "es": "¡Qué horror, Mateo!",
-     "ko": "끔찍하다, 마테오!"
+     "ko": "How awful, Mateo!"
     },
     {
      "t": 282.5,
      "s": "S",
      "es": "Me imagino los nervios y las prisas en ese momento tan tenso.",
-     "ko": "그 긴장된 순간의 초조함과 서두름이 상상이 돼."
+     "ko": "I can imagine the nerves and the rush in such a tense moment."
     },
     {
      "t": 287.8,
      "s": "M",
      "es": "Corrí al ordenador, me puse una camisa limpia rápido y me conecté.",
-     "ko": "컴퓨터로 달려가서 깨끗한 셔츠를 빨리 입고 접속했어."
+     "ko": "I ran to the computer, quickly put on a clean shirt and logged on."
     },
     {
      "t": 293.4,
      "s": "M",
      "es": "Estaba sudando de la angustia.",
-     "ko": "불안해서 땀이 흘렀어."
+     "ko": "I was sweating with anxiety."
     },
     {
      "t": 295.9,
      "s": "S",
      "es": "¿Y qué tal salió la entrevista?",
-     "ko": "그래서 면접은 어땠어?"
+     "ko": "And how did the interview go?"
     },
     {
      "t": 298.4,
      "s": "S",
      "es": "¿Pudiste disimular el estrés?",
-     "ko": "스트레스를 감출 수 있었어?"
+     "ko": "Were you able to hide the stress?"
     },
     {
      "t": 300.6,
      "s": "M",
      "es": "La verdad es que no.",
-     "ko": "사실 아니었어."
+     "ko": "Honestly, no."
     },
     {
      "t": 302.3,
      "s": "M",
      "es": "Estaba tan nervioso que olvidé algunas palabras y no respondí bien a las preguntas.",
-     "ko": "너무 긴장해서 몇몇 단어를 잊어버렸고 질문에 제대로 대답하지 못했어."
+     "ko": "I was so nervous that I forgot some words and didn't answer the questions well."
     },
     {
      "t": 308.6,
      "s": "M",
      "es": "Sentí que fracasé completamente.",
-     "ko": "완전히 실패했다고 느꼈어."
+     "ko": "I felt that I failed completely."
     },
     {
      "t": 311.2,
      "s": "S",
      "es": "Bueno, no te culpes.",
-     "ko": "음, 자책하지 마."
+     "ko": "Well, don't blame yourself."
     },
     {
      "t": 312.8,
      "s": "S",
      "es": "Las circunstancias eran muy difíciles.",
-     "ko": "상황이 아주 어려웠잖아."
+     "ko": "The circumstances were very difficult."
     },
     {
      "t": 315.8,
      "s": "S",
      "es": "Cualquiera se habría bloqueado en tu lugar.",
-     "ko": "누구든 네 입장이었다면 얼어붙었을 거야."
+     "ko": "Anyone would have frozen in your place."
     },
     {
      "t": 319.3,
      "s": "M",
      "es": "Sí, ahora lo veo así.",
-     "ko": "응, 이제는 그렇게 보여."
+     "ko": "Yes, now I see it that way."
     },
     {
      "t": 321.0,
      "s": "M",
      "es": "Al principio me sentí muy desanimado, pero luego entendí que necesito comprar un despertador clásico.",
-     "ko": "처음엔 아주 낙담했지만, 그다음엔 옛날식 자명종을 사야겠다는 걸 깨달았어."
+     "ko": "At first I felt really discouraged, but then I realized I need to buy a classic alarm clock."
     },
     {
      "t": 329.3,
      "s": "S",
      "es": "Un despertador de los antiguos.",
-     "ko": "옛날 방식의 자명종이구나."
+     "ko": "An old-fashioned alarm clock."
     },
     {
      "t": 331.9,
      "s": "S",
      "es": "Esos nunca se quedan sin batería.",
-     "ko": "그런 건 절대 배터리가 안 나가지."
+     "ko": "Those never run out of battery."
     },
     {
      "t": 334.6,
      "s": "S",
      "es": "Es una buena solución para el futuro.",
-     "ko": "앞으로를 위한 좋은 해결책이야."
+     "ko": "That's a good solution for the future."
     },
     {
      "t": 337.5,
      "s": "M",
      "es": "Sí, ahora ya no confío solo en el teléfono.",
-     "ko": "응, 이제는 전화기만 믿지 않아."
+     "ko": "Yes, now I don't rely only on my phone anymore."
     },
     {
      "t": 340.9,
      "s": "M",
      "es": "He aprendido a tener un plan B para las cosas importantes de la rutina.",
-     "ko": "일상의 중요한 일에는 플랜 B를 둬야 한다는 걸 배웠어."
+     "ko": "I've learned to have a plan B for the important things in my routine."
     }
    ]
   },
   {
-   "title": "예전과 지금 — 롤러코스터",
+   "title": "Then and now — a roller coaster",
    "lines": [
     {
      "t": 346.2,
      "s": "S",
      "es": "Hablemos del pasado, Mateo.",
-     "ko": "과거 이야기를 해 보자, 마테오."
+     "ko": "Let's talk about the past, Mateo."
     },
     {
      "t": 348.3,
      "s": "S",
      "es": "¿Cómo reaccionabas antes ante los problemas en comparación con ahora?",
-     "ko": "예전에는 문제에 어떻게 반응했고, 지금과 비교하면 어때?"
+     "ko": "How did you use to react to problems before, compared with now?"
     },
     {
      "t": 353.4,
      "s": "M",
      "es": "Antes era mucho más dramático.",
-     "ko": "예전에는 훨씬 더 극적이었어."
+     "ko": "I used to be much more dramatic."
     },
     {
      "t": 355.8,
      "s": "M",
      "es": "Si un trabajo me salía mal, me enfadaba con todo el mundo y me ponía de mal humor.",
-     "ko": "일이 잘못되면 모두에게 화를 내고 기분이 나빠졌어."
+     "ko": "If a piece of work went wrong, I'd get angry with everyone and get into a bad mood."
     },
     {
      "t": 362.2,
      "s": "S",
      "es": "Creo que a todos nos ha pasado eso de jóvenes.",
-     "ko": "젊을 때는 우리 모두 그랬던 것 같아."
+     "ko": "I think that has happened to all of us when we were young."
     },
     {
      "t": 365.8,
      "s": "S",
      "es": "Somos muy duros con nosotros mismos cuando no tenemos experiencia.",
-     "ko": "경험이 없으면 스스로에게 아주 가혹해지니까."
+     "ko": "We're very hard on ourselves when we don't have experience."
     },
     {
      "t": 371.1,
      "s": "M",
      "es": "Sí.",
-     "ko": "응."
+     "ko": "Yes."
     },
     {
      "t": 371.4,
      "s": "M",
      "es": "Antes pensaba que el éxito era una línea recta.",
-     "ko": "예전에는 성공이 일직선이라고 생각했어."
+     "ko": "I used to think success was a straight line."
     },
     {
      "t": 375.2,
      "s": "M",
      "es": "Ahora sé que la vida es más bien como una montaña rusa con subidas y bajadas.",
-     "ko": "이제는 인생이 오르막과 내리막이 있는 롤러코스터에 더 가깝다는 걸 알아."
+     "ko": "Now I know life is more like a roller coaster, with ups and downs."
     },
     {
      "t": 381.4,
      "s": "S",
      "es": "Montaña rusa.",
-     "ko": "롤러코스터라."
+     "ko": "A roller coaster."
     },
     {
      "t": 382.5,
      "s": "S",
      "es": "Esa es una imagen perfecta.",
-     "ko": "완벽한 비유야."
+     "ko": "That's a perfect image."
     },
     {
      "t": 384.7,
      "s": "M",
      "es": "Ayer mismo cometí un error en el trabajo y me acordé de eso.",
-     "ko": "바로 어제 직장에서 실수를 했는데 그게 떠올랐어."
+     "ko": "Just yesterday I made a mistake at work and remembered that."
     },
     {
      "t": 389.4,
      "s": "M",
      "es": "¿Qué pasó ayer?",
-     "ko": "어제 무슨 일이 있었는데?"
+     "ko": "What happened yesterday?"
     },
     {
      "t": 390.7,
      "s": "M",
      "es": "Cuéntame, Mateo.",
-     "ko": "말해 줘, 마테오."
+     "ko": "Tell me, Mateo."
     },
     {
      "t": 391.9,
      "s": "M",
      "es": "No me dejes con la duda.",
-     "ko": "궁금하게 만들지 마."
+     "ko": "Don't leave me hanging."
     }
    ]
   },
   {
-   "title": "잘못 보낸 이메일",
+   "title": "The email sent to the wrong person",
    "lines": [
     {
      "t": 393.6,
      "s": "M",
      "es": "Envié un correo electrónico muy importante a un cliente equivocado.",
-     "ko": "아주 중요한 이메일을 엉뚱한 고객에게 보냈어."
+     "ko": "I sent a very important email to the wrong client."
     },
     {
      "t": 398.5,
      "s": "M",
      "es": "Cuando me di cuenta, me subió un sudor frío por la espalda.",
-     "ko": "알아챘을 때 등골에 식은땀이 흘렀어."
+     "ko": "When I realized, a cold sweat ran down my back."
     },
     {
      "t": 403.4,
      "s": "S",
      "es": "¡Uf!",
-     "ko": "으!"
+     "ko": "Phew!"
     },
     {
      "t": 403.9,
      "s": "S",
      "es": "¡Qué momento de estrés!",
-     "ko": "얼마나 스트레스였겠어!"
+     "ko": "What a stressful moment!"
     },
     {
      "t": 405.8,
      "s": "S",
      "es": "Eso nos puede pasar a cualquiera por trabajar rápido.",
-     "ko": "빨리 일하다 보면 누구에게나 일어날 수 있는 일이야."
+     "ko": "That can happen to any of us when we work fast."
     },
     {
      "t": 409.2,
      "s": "S",
      "es": "¿Qué hiciste entonces?",
-     "ko": "그래서 어떻게 했어?"
+     "ko": "What did you do then?"
     },
     {
      "t": 410.6,
      "s": "M",
      "es": "Antes me habría puesto a llorar o a quejarme.",
-     "ko": "예전 같으면 울거나 불평하기 시작했을 거야."
+     "ko": "Before, I would have started crying or complaining."
     },
     {
      "t": 413.8,
      "s": "M",
      "es": "Ayer simplemente respiré profundo, llamé al cliente correcto y le pedí disculpas.",
-     "ko": "어제는 그냥 깊게 숨을 쉬고, 맞는 고객에게 전화해서 사과했어."
+     "ko": "Yesterday I simply took a deep breath, called the right client and apologized."
     },
     {
      "t": 420.0,
      "s": "S",
      "es": "Muy bien hecho.",
-     "ko": "아주 잘했어."
+     "ko": "Well done."
     },
     {
      "t": 421.1,
      "s": "S",
      "es": "Aceptar el error con madurez es el primer paso para solucionarlo.",
-     "ko": "실수를 성숙하게 받아들이는 게 해결의 첫걸음이야."
+     "ko": "Accepting a mistake maturely is the first step to fixing it."
     },
     {
      "t": 425.9,
      "s": "S",
      "es": "¿Cómo reaccionó el cliente?",
-     "ko": "고객은 어떻게 반응했어?"
+     "ko": "How did the client react?"
     },
     {
      "t": 427.9,
      "s": "M",
      "es": "Fue muy amable.",
-     "ko": "아주 친절했어."
+     "ko": "He was very kind."
     },
     {
      "t": 429.0,
      "s": "M",
      "es": "Me dijo que no pasaba nada y que él también comete errores.",
-     "ko": "괜찮다고, 자기도 실수를 한다고 말해 줬어."
+     "ko": "He told me it was no problem and that he makes mistakes too."
     },
     {
      "t": 433.3,
      "s": "M",
      "es": "Al final me sentí muy aliviado.",
-     "ko": "결국 아주 마음이 놓였어."
+     "ko": "In the end I felt really relieved."
     },
     {
      "t": 435.7,
      "s": "S",
      "es": "Qué alivio.",
-     "ko": "정말 다행이다."
+     "ko": "What a relief."
     },
     {
      "t": 436.6,
      "s": "S",
      "es": "A veces creamos una montaña de un grano de arena en nuestra cabeza y luego el mundo real es más comprensivo.",
-     "ko": "가끔 우리는 머릿속에서 모래알 하나로 산을 만들지만, 현실 세계는 훨씬 더 이해심이 많아."
+     "ko": "Sometimes we make a mountain out of a molehill in our heads, and then the real world is more understanding."
     },
     {
      "t": 444.7,
      "s": "M",
      "es": "Eso es verdad.",
-     "ko": "맞는 말이야."
+     "ko": "That's true."
     },
     {
      "t": 445.8,
      "s": "M",
      "es": "Nos asusta mucho el juicio de los demás, pero la gente suele ser empática si eres honesto.",
-     "ko": "남들의 평가가 아주 두렵지만, 솔직하게 대하면 사람들은 대개 공감해 줘."
+     "ko": "We're very afraid of other people's judgment, but people tend to be empathetic if you're honest."
     }
    ]
   },
   {
-   "title": "두려움 다루기 — 물 없는 수영장",
+   "title": "Handling fear — a pool with no water",
    "lines": [
     {
      "t": 452.2,
      "s": "S",
      "es": "Pensemos en los planes futuros.",
-     "ko": "앞으로의 계획을 생각해 봐요."
+     "ko": "Let's think about future plans."
     },
     {
      "t": 454.4,
      "s": "S",
      "es": "¿Cómo manejas el miedo a fracasar cuando quieres empezar algo nuevo ahora?",
-     "ko": "지금 새로운 걸 시작하고 싶을 때 실패에 대한 두려움은 어떻게 다뤄?"
+     "ko": "How do you handle the fear of failing now when you want to start something new?"
     },
     {
      "t": 459.5,
      "s": "M",
      "es": "Ahora intento planificar las cosas con más calma.",
-     "ko": "이제는 더 차분하게 계획을 세우려고 해."
+     "ko": "Now I try to plan things more calmly."
     },
     {
      "t": 463.3,
      "s": "M",
      "es": "Antes me lanzaba a la piscina sin mirar si había agua.",
-     "ko": "예전에는 물이 있는지 보지도 않고 수영장에 뛰어들었어."
+     "ko": "Before, I used to jump into the pool without checking if there was water."
     },
     {
      "t": 467.8,
      "s": "S",
      "es": "Qué buena expresión.",
-     "ko": "멋진 표현이야."
+     "ko": "What a great expression."
     },
     {
      "t": 469.2,
      "s": "S",
      "es": "Lanzarse a la piscina sin agua significa hacer algo arriesgado, sin preparación, ¿verdad?",
-     "ko": "물 없는 수영장에 뛰어든다는 건 준비 없이 위험한 일을 한다는 뜻이지, 맞지?"
+     "ko": "Jumping into a pool without water means doing something risky without preparation, right?"
     },
     {
      "t": 475.5,
      "s": "M",
      "es": "Sí, exactamente.",
-     "ko": "응, 맞아."
+     "ko": "Yes, exactly."
     },
     {
      "t": 476.9,
      "s": "M",
      "es": "Ahora prefiero analizar los riesgos antes de empezar un proyecto nuevo.",
-     "ko": "이제는 새 프로젝트를 시작하기 전에 위험을 분석하는 걸 선호해."
+     "ko": "Now I prefer to analyze the risks before starting a new project."
     },
     {
      "t": 482.8,
      "s": "M",
      "es": "Me da más seguridad.",
-     "ko": "그러면 더 안심이 돼."
+     "ko": "It makes me feel more secure."
     }
    ]
   },
   {
-   "title": "소피아의 이직 걱정 — 청취자에게 주는 도전",
+   "title": "Sofía's job-change worries — a challenge for listeners",
    "lines": [
     {
      "t": 484.1,
      "s": "S",
      "es": "A mí me gustaría cambiar de trabajo el próximo año, pero confieso que tengo un poco de miedo a no dar la talla.",
-     "ko": "나는 내년에 직장을 옮기고 싶은데, 솔직히 기대에 못 미칠까 봐 조금 무서워."
+     "ko": "I'd like to change jobs next year, but I confess I'm a little afraid of not measuring up."
     },
     {
      "t": 491.5,
      "s": "M",
      "es": "No dar la talla.",
-     "ko": "'기대에 못 미치다'라."
+     "ko": "Not measuring up."
     },
     {
      "t": 492.7,
      "s": "M",
      "es": "¿Qué quieres decir exactamente con esa expresión, Sofía?",
-     "ko": "그 표현은 정확히 무슨 뜻이야, 소피아?"
+     "ko": "What exactly do you mean by that expression, Sofía?"
     },
     {
      "t": 496.8,
      "s": "S",
      "es": "Me refiero a no ser lo suficientemente buena para el puesto.",
-     "ko": "그 자리에 충분히 훌륭하지 못하다는 뜻이야."
+     "ko": "I mean not being good enough for the position."
     },
     {
      "t": 501.1,
      "s": "S",
      "es": "Temo empezar un trabajo nuevo y fracasar porque es muy difícil.",
-     "ko": "새 일을 시작했다가 너무 어려워서 실패할까 봐 두려워."
+     "ko": "I'm afraid of starting a new job and failing because it's very difficult."
     },
     {
      "t": 506.0,
      "s": "M",
      "es": "No pienses eso, Sofía.",
-     "ko": "그런 생각 하지 마, 소피아."
+     "ko": "Don't think that, Sofía."
     },
     {
      "t": 507.8,
      "s": "M",
      "es": "Tienes mucha experiencia y eres muy trabajadora.",
-     "ko": "넌 경험도 많고 아주 성실하잖아."
+     "ko": "You have a lot of experience and you're very hardworking."
     },
     {
      "t": 511.6,
      "s": "M",
      "es": "Si te contratan es porque confían en ti.",
-     "ko": "너를 뽑는다면 널 믿기 때문이야."
+     "ko": "If they hire you, it's because they trust you."
     },
     {
      "t": 514.5,
      "s": "S",
      "es": "Gracias por tus palabras, Mateo.",
-     "ko": "말해 줘서 고마워, 마테오."
+     "ko": "Thank you for your words, Mateo."
     },
     {
      "t": 516.8,
      "s": "S",
      "es": "Me hacen sentir más motivada.",
-     "ko": "의욕이 더 생기는 것 같아."
+     "ko": "They make me feel more motivated."
     },
     {
      "t": 519.1,
      "s": "S",
      "es": "Si sale mal, al menos sabré que lo intenté.",
-     "ko": "잘못되더라도 적어도 시도했다는 건 알게 되겠지."
+     "ko": "If it goes wrong, at least I'll know I tried."
     },
     {
      "t": 522.4,
      "s": "M",
      "es": "Ese es el espíritu correcto.",
-     "ko": "바로 그런 자세야."
+     "ko": "That's the right spirit."
     },
     {
      "t": 524.5,
      "s": "M",
      "es": "El único fracaso real es no intentarlo por miedo a fallar.",
-     "ko": "진짜 실패는 실패가 두려워서 시도하지 않는 것뿐이야."
+     "ko": "The only real failure is not trying because you're afraid of failing."
     },
     {
      "t": 529.1,
      "s": "M",
      "es": "Lo demás es solo aprendizaje.",
-     "ko": "나머지는 그저 배움일 뿐이야."
+     "ko": "Everything else is just learning."
     },
     {
      "t": 531.4,
      "s": "S",
      "es": "Tienes toda la razón.",
-     "ko": "네 말이 완전히 맞아."
+     "ko": "You're absolutely right."
     },
     {
      "t": 533.0,
      "s": "S",
      "es": "Si te quedas en tu zona de confort por miedo, nunca vas a descubrir de qué eres capaz.",
-     "ko": "두려움 때문에 안전지대에 머물면 네가 무엇을 할 수 있는지 영영 알 수 없어."
+     "ko": "If you stay in your comfort zone out of fear, you'll never discover what you're capable of."
     },
     {
      "t": 539.0,
      "s": "S",
      "es": "Me gustaría proponer un reto a nuestros oyentes.",
-     "ko": "청취자 여러분께 도전 과제를 하나 제안하고 싶어요."
+     "ko": "I'd like to propose a challenge to our listeners."
     },
     {
      "t": 542.4,
      "s": "S",
      "es": "Pensad en algo que os dé miedo hacer en español y hacedlo esta semana.",
-     "ko": "스페인어로 하기가 두려운 일을 하나 생각해서 이번 주에 해 보세요."
+     "ko": "Think of something you're afraid to do in Spanish and do it this week."
     },
     {
      "t": 547.3,
      "s": "M",
      "es": "Qué buena idea.",
-     "ko": "좋은 생각이에요."
+     "ko": "What a great idea."
     },
     {
      "t": 548.4,
      "s": "M",
      "es": "Por ejemplo, escribir un comentario en nuestro vídeo o hablar con un nativo durante 5 minutos.",
-     "ko": "예를 들어 우리 영상에 댓글을 쓰거나 원어민과 5분 동안 이야기하는 거예요."
+     "ko": "For example, writing a comment on our video or talking with a native speaker for 5 minutes."
     },
     {
      "t": 555.1,
      "s": "S",
      "es": "Sí, da igual si cometéis errores.",
-     "ko": "네, 실수해도 상관없어요."
+     "ko": "Yes, it doesn't matter if you make mistakes."
     },
     {
      "t": 557.9,
      "s": "S",
      "es": "Lo importante es romper el hielo y perder ese miedo inicial al fallo.",
-     "ko": "중요한 건 어색함을 깨고 실패에 대한 처음의 두려움을 없애는 거예요."
+     "ko": "The important thing is to break the ice and lose that initial fear of failing."
     },
     {
      "t": 563.0,
      "s": "S",
      "es": "Al principio os sentiréis nerviosos, pero después os vais a sentir muy orgullosos de vosotros mismos.",
-     "ko": "처음엔 긴장하겠지만 나중엔 스스로가 아주 자랑스러워질 거예요."
+     "ko": "At first you'll feel nervous, but afterwards you'll feel really proud of yourselves."
     },
     {
      "t": 570.1,
      "s": "S",
      "es": "Os lo aseguro.",
-     "ko": "장담해요."
+     "ko": "I promise you."
     }
    ]
   },
   {
-   "title": "피로와 균형 — 지친 날엔 결정하지 않기",
+   "title": "Tiredness and balance — no decisions on exhausting days",
    "lines": [
     {
      "t": 571.1,
      "s": "M",
      "es": "Hablemos del equilibrio diario.",
-     "ko": "하루의 균형에 대해 이야기해 봐요."
+     "ko": "Let's talk about daily balance."
     },
     {
      "t": 573.4,
      "s": "M",
      "es": "A veces el cansancio nos hace ver los fallos más grandes de lo que son.",
-     "ko": "가끔 피로 때문에 실수가 실제보다 더 크게 보여요."
+     "ko": "Sometimes tiredness makes us see failures as bigger than they are."
     },
     {
      "t": 578.5,
      "s": "S",
      "es": "Totalmente.",
-     "ko": "완전히 그래요."
+     "ko": "Totally."
     },
     {
      "t": 579.3,
      "s": "S",
      "es": "Cuando llego a casa agotada por la tarde, cualquier pequeño problema me parece el fin del mundo.",
-     "ko": "저녁에 녹초가 되어 집에 오면 사소한 문제도 세상의 끝처럼 느껴져요."
+     "ko": "When I get home exhausted in the evening, any little problem seems like the end of the world."
     },
     {
      "t": 586.4,
      "s": "M",
      "es": "Sí.",
-     "ko": "맞아요."
+     "ko": "Yes."
     },
     {
      "t": 586.6,
      "s": "M",
      "es": "El cansancio nubla la mente.",
-     "ko": "피로는 정신을 흐리게 하죠."
+     "ko": "Tiredness clouds the mind."
     },
     {
      "t": 588.8,
      "s": "M",
      "es": "Si cocinas algo y se te quema la comida cuando estás cansado, te dan ganas de llorar.",
-     "ko": "피곤할 때 요리하다가 음식을 태우면 울고 싶어져요."
+     "ko": "If you cook something and burn the food when you're tired, you feel like crying."
     },
     {
      "t": 595.5,
      "s": "S",
      "es": "Es verdad.",
-     "ko": "맞아요."
+     "ko": "That's true."
     },
     {
      "t": 596.3,
      "s": "S",
      "es": "El otro día se me cayó un vaso de agua al suelo por la noche y me sentí la persona más torpe del planeta.",
-     "ko": "며칠 전 밤에 물컵을 바닥에 떨어뜨렸는데 지구에서 제일 서툰 사람이 된 기분이었어요."
+     "ko": "The other day I dropped a glass of water on the floor at night and felt like the clumsiest person on the planet."
     },
     {
      "t": 603.6,
      "s": "M",
      "es": "Por eso es mejor no tomar decisiones importantes ni juzgar nuestros resultados cuando tenemos poca energía.",
-     "ko": "그래서 에너지가 부족할 때는 중요한 결정을 내리거나 우리 결과를 평가하지 않는 게 좋아요."
+     "ko": "That's why it's better not to make important decisions or judge our results when we have little energy."
     },
     {
      "t": 611.5,
      "s": "S",
      "es": "Es un gran consejo.",
-     "ko": "좋은 조언이에요."
+     "ko": "That's great advice."
     },
     {
      "t": 613.1,
      "s": "S",
      "es": "Yo ahora, cuando noto que estoy estresada o bloqueada, decido parar y dejar el problema para el día siguiente.",
-     "ko": "저는 요즘 스트레스를 받거나 막혔다고 느끼면 멈추고 문제를 다음 날로 미뤄요."
+     "ko": "Now, when I notice I'm stressed or stuck, I decide to stop and leave the problem for the next day."
     },
     {
      "t": 621.1,
      "s": "M",
      "es": "Eso es muy inteligente.",
-     "ko": "아주 현명해요."
+     "ko": "That's very smart."
     },
     {
      "t": 622.8,
      "s": "M",
      "es": "Por la mañana, después de dormir bien y con un buen café, los problemas parecen mucho más pequeños.",
-     "ko": "아침에 푹 자고 좋은 커피를 마시면 문제가 훨씬 작아 보이죠."
+     "ko": "In the morning, after a good night's sleep and a good coffee, problems seem much smaller."
     },
     {
      "t": 630.3,
      "s": "S",
      "es": "Sí, la almohada es una buena consejera.",
-     "ko": "맞아요, 베개는 좋은 상담가예요. (자고 나면 답이 보인다는 뜻)"
+     "ko": "Yes, sleep on it — the pillow is a good adviser."
     },
     {
      "t": 632.9,
      "s": "S",
      "es": "Muchas veces la solución aparece sola cuando dejamos de pensar en el problema de forma obsesiva.",
-     "ko": "문제를 집착적으로 생각하지 않으면 해결책이 저절로 나타날 때가 많아요."
+     "ko": "Often the solution appears by itself when we stop thinking about the problem obsessively."
     },
     {
      "t": 639.2,
      "s": "M",
      "es": "Exacto.",
-     "ko": "맞아요."
+     "ko": "Exactly."
     },
     {
      "t": 639.8,
      "s": "M",
      "es": "Nuestro cerebro sigue trabajando en segundo plano mientras descansamos.",
-     "ko": "우리가 쉬는 동안에도 뇌는 백그라운드에서 계속 일해요."
+     "ko": "Our brain keeps working in the background while we rest."
     },
     {
      "t": 644.6,
      "s": "M",
      "es": "Hay que darle tiempo.",
-     "ko": "시간을 줘야 해요."
+     "ko": "You have to give it time."
     },
     {
      "t": 646.2,
      "s": "M",
      "es": "A veces nos exigimos demasiado en el trabajo.",
-     "ko": "가끔 우리는 일에서 스스로에게 너무 많은 걸 요구해요."
+     "ko": "Sometimes we demand too much of ourselves at work."
     },
     {
      "t": 649.5,
      "s": "M",
      "es": "Queremos ser perfectos y hacer todo bien a la primera.",
-     "ko": "완벽해지고 모든 걸 단번에 잘하고 싶어 하죠."
+     "ko": "We want to be perfect and do everything right the first time."
     },
     {
      "t": 654.5,
      "s": "S",
      "es": "Sí.",
-     "ko": "네."
+     "ko": "Yes."
     },
     {
      "t": 654.8,
      "s": "S",
      "es": "Y eso genera un estrés crónico muy peligroso.",
-     "ko": "그리고 그건 아주 위험한 만성 스트레스를 만들어요."
+     "ko": "And that creates very dangerous chronic stress."
     },
     {
      "t": 658.5,
      "s": "M",
      "es": "Yo antes trabajaba 12 horas al día y me sentía vacío por dentro.",
-     "ko": "저는 예전에 하루 12시간씩 일했고 속이 텅 빈 느낌이었어요."
+     "ko": "I used to work 12 hours a day and felt empty inside."
     },
     {
      "t": 663.7,
      "s": "S",
      "es": "Qué duro, Mateo.",
-     "ko": "힘들었겠다, 마테오."
+     "ko": "How hard, Mateo."
     },
     {
      "t": 665.1,
      "s": "S",
      "es": "Eso te lleva al agotamiento físico y mental.",
-     "ko": "그러면 몸도 마음도 탈진하게 돼."
+     "ko": "That leads to physical and mental exhaustion."
     },
     {
      "t": 668.3,
      "s": "S",
      "es": "No se puede vivir solo para trabajar.",
-     "ko": "일하기 위해서만 살 수는 없어."
+     "ko": "You can't live just to work."
     },
     {
      "t": 670.8,
      "s": "M",
      "es": "Por eso ahora tengo un horario estricto.",
-     "ko": "그래서 지금은 엄격한 시간표가 있어요."
+     "ko": "That's why I now have a strict schedule."
     },
     {
      "t": 673.8,
      "s": "M",
      "es": "A las 6 de la tarde apago el ordenador y salgo a pasear.",
-     "ko": "저녁 6시에 컴퓨터를 끄고 산책을 나가요."
+     "ko": "At 6 in the evening I turn off the computer and go out for a walk."
     },
     {
      "t": 678.3,
      "s": "M",
      "es": "Pase lo que pase.",
-     "ko": "무슨 일이 있어도요."
+     "ko": "No matter what."
     },
     {
      "t": 679.7,
      "s": "S",
      "es": "Te felicito por esa decisión.",
-     "ko": "그 결정을 축하해."
+     "ko": "Congratulations on that decision."
     },
     {
      "t": 681.5,
      "s": "S",
      "es": "Tu salud vale mucho más que cualquier éxito profesional o cualquier cantidad de dinero.",
-     "ko": "네 건강은 어떤 직업적 성공이나 돈보다 훨씬 더 가치 있어."
+     "ko": "Your health is worth much more than any professional success or any amount of money."
     }
    ]
   },
   {
-   "title": "나쁜 하루 뒤에 푸는 법",
+   "title": "Unwinding after a bad day",
    "lines": [
     {
      "t": 687.0,
      "s": "S",
      "es": "Pasemos ahora a hablar de cómo relajarse después de un día donde las cosas no han salido bien.",
-     "ko": "이제 일이 잘 풀리지 않은 날 이후에 어떻게 긴장을 푸는지 이야기해 봐요."
+     "ko": "Now let's move on to talking about how to relax after a day when things didn't go well."
     },
     {
      "t": 693.0,
      "s": "S",
      "es": "¿Qué haces tú, Mateo?",
-     "ko": "너는 뭘 해, 마테오?"
+     "ko": "What do you do, Mateo?"
     },
     {
      "t": 694.5,
      "s": "M",
      "es": "A mí me ayuda mucho hacer deporte.",
-     "ko": "나는 운동이 큰 도움이 돼."
+     "ko": "Doing sport helps me a lot."
     },
     {
      "t": 697.0,
      "s": "M",
      "es": "Salgo a correr por el parque para quemar toda esa energía negativa de la frustración.",
-     "ko": "좌절감에서 나온 부정적인 에너지를 태우려고 공원으로 달리러 나가."
+     "ko": "I go running in the park to burn off all that negative energy from the frustration."
     },
     {
      "t": 702.8,
      "s": "S",
      "es": "El deporte es fantástico para limpiar la mente.",
-     "ko": "운동은 마음을 비우는 데 아주 좋아."
+     "ko": "Sport is fantastic for clearing the mind."
     },
     {
      "t": 706.0,
      "s": "S",
      "es": "Yo prefiero dar un paseo largo escuchando mi música favorita para desconectar.",
-     "ko": "나는 좋아하는 음악을 들으며 오래 산책하면서 머리를 식히는 걸 선호해."
+     "ko": "I prefer to take a long walk listening to my favorite music to switch off."
     },
     {
      "t": 711.3,
      "s": "M",
      "es": "Lo importante es salir del entorno donde ocurrió el problema.",
-     "ko": "중요한 건 문제가 일어난 환경에서 벗어나는 거야."
+     "ko": "The important thing is to get out of the place where the problem happened."
     },
     {
      "t": 715.5,
      "s": "M",
      "es": "Si fallas en la oficina, no te quedes ahí mirando la pantalla.",
-     "ko": "사무실에서 실패했다면 거기서 화면만 쳐다보고 있지 마."
+     "ko": "If you fail at the office, don't stay there staring at the screen."
     },
     {
      "t": 719.6,
      "s": "S",
      "es": "Sí, cambiar de aire te ayuda a relativizar.",
-     "ko": "맞아, 환기를 하면 상황을 상대적으로 보는 데 도움이 돼."
+     "ko": "Yes, a change of scenery helps you put things in perspective."
     },
     {
      "t": 722.5,
      "s": "S",
      "es": "También me gusta hablar con una amiga y contarle lo que me pasa.",
-     "ko": "친구에게 내게 일어난 일을 털어놓는 것도 좋아해."
+     "ko": "I also like to talk with a friend and tell her what's happening to me."
     },
     {
      "t": 726.1,
      "s": "M",
      "es": "¿Te alivia compartir tus problemas con otras personas?",
-     "ko": "다른 사람들과 문제를 나누면 마음이 편해져?"
+     "ko": "Does it help you to share your problems with other people?"
     },
     {
      "t": 729.0,
      "s": "M",
      "es": "A mí a veces me da un poco de reparo hablar de mis fallos.",
-     "ko": "나는 가끔 내 실수를 말하는 게 조금 꺼려져."
+     "ko": "I sometimes feel a bit hesitant about talking about my failures."
     },
     {
      "t": 732.5,
      "s": "S",
      "es": "Al principio cuesta, pero cuando tu amiga te dice, \"A mí también me pasó eso la semana pasada\", te sientes reconfortada.",
-     "ko": "처음엔 힘들지만 친구가 \"나도 지난주에 그랬어\"라고 말해 주면 위로가 돼."
+     "ko": "It's hard at first, but when your friend tells you, \"The same thing happened to me last week,\" you feel comforted."
     },
     {
      "t": 739.7,
      "s": "M",
      "es": "Ah, claro.",
-     "ko": "아, 그렇구나."
+     "ko": "Ah, of course."
     },
     {
      "t": 740.4,
      "s": "M",
      "es": "Te das cuenta de que no eres el único que comete errores en este mundo.",
-     "ko": "이 세상에서 실수하는 사람이 나 혼자만이 아니라는 걸 알게 되니까."
+     "ko": "You realize you're not the only one in this world who makes mistakes."
     },
     {
      "t": 744.8,
      "s": "M",
      "es": "Eso rebaja mucho la presión.",
-     "ko": "그러면 부담이 많이 줄어."
+     "ko": "That takes a lot of the pressure off."
     },
     {
      "t": 746.8,
      "s": "S",
      "es": "Exacto.",
-     "ko": "맞아."
+     "ko": "Exactly."
     },
     {
      "t": 747.3,
      "s": "S",
      "es": "Compartir el peso hace que sea más ligero.",
-     "ko": "짐을 나누면 더 가벼워져."
+     "ko": "Sharing the weight makes it lighter."
     },
     {
      "t": 750.2,
      "s": "S",
      "es": "No tenemos que ser perfectos ni superhéroes todo el tiempo.",
-     "ko": "우리가 늘 완벽하거나 슈퍼히어로일 필요는 없어."
+     "ko": "We don't have to be perfect or superheroes all the time."
     },
     {
      "t": 754.0,
      "s": "M",
      "es": "Qué gran verdad, Sofía.",
-     "ko": "정말 맞는 말이야, 소피아."
+     "ko": "How true, Sofía."
     },
     {
      "t": 755.5,
      "s": "M",
      "es": "La imperfección es lo que nos hace humanos.",
-     "ko": "불완전함이 우리를 인간답게 만들어."
+     "ko": "Imperfection is what makes us human."
     },
     {
      "t": 758.1,
      "s": "M",
      "es": "Hay que aprender a abrazar nuestros errores con cariño.",
-     "ko": "우리의 실수를 애정으로 끌어안는 법을 배워야 해."
+     "ko": "We have to learn to embrace our mistakes with kindness."
     },
     {
      "t": 760.9,
      "s": "M",
      "es": "Ayer leí un libro que decía que las personas con éxito son las que más veces han fracasado en su vida.",
-     "ko": "어제 읽은 책에서 성공한 사람들은 살면서 가장 많이 실패한 사람들이라고 하더라."
+     "ko": "Yesterday I read a book that said successful people are the ones who have failed the most times in their lives."
     },
     {
      "t": 766.9,
      "s": "S",
      "es": "Qué interesante.",
-     "ko": "흥미롭네."
+     "ko": "How interesting."
     },
     {
      "t": 768.0,
      "s": "S",
      "es": "Supongo que es porque son las que más veces lo han intentado, ¿no crees?",
-     "ko": "가장 많이 시도해 봤기 때문일 거야, 그렇지 않아?"
+     "ko": "I guess it's because they're the ones who have tried the most times, don't you think?"
     },
     {
      "t": 772.1,
      "s": "M",
      "es": "Exactamente.",
-     "ko": "바로 그거야."
+     "ko": "Exactly."
     },
     {
      "t": 772.9,
      "s": "M",
      "es": "Si lo intentas 100 veces, es normal fallar 90, pero vas a acertar 10 veces.",
-     "ko": "100번 시도하면 90번 실패하는 건 당연하지만 10번은 성공할 거야."
+     "ko": "If you try 100 times, it's normal to fail 90, but you'll get it right 10 times."
     },
     {
      "t": 777.8,
      "s": "M",
      "es": "Eso es lo que cuenta.",
-     "ko": "중요한 건 그거야."
+     "ko": "That's what counts."
     },
     {
      "t": 779.2,
      "s": "S",
      "es": "Me gusta mucho esa estadística.",
-     "ko": "그 통계가 정말 마음에 들어."
+     "ko": "I really like that statistic."
     },
     {
      "t": 781.3,
      "s": "S",
      "es": "Nos da una perspectiva muy realista sobre el esfuerzo y el aprendizaje constante.",
-     "ko": "노력과 꾸준한 배움에 대해 아주 현실적인 시각을 주니까."
+     "ko": "It gives us a very realistic perspective on effort and constant learning."
     },
     {
      "t": 786.0,
      "s": "M",
      "es": "Por eso, si hoy habéis tenido un mal día, no os preocupéis, mañana sale el sol otra vez y tenéis una nueva oportunidad.",
-     "ko": "그러니 오늘 힘든 하루였더라도 걱정 마세요, 내일 해가 다시 뜨고 새로운 기회가 있어요."
+     "ko": "So if you've had a bad day today, don't worry — tomorrow the sun comes up again and you have a new chance."
     }
    ]
   },
   {
-   "title": "중간 정리",
+   "title": "Halfway summary",
    "lines": [
     {
      "t": 793.0,
      "s": "S",
      "es": "Madre mía, qué conversación tan profunda estamos teniendo hoy sobre el éxito y el fracaso.",
-     "ko": "세상에, 오늘 성공과 실패에 대해 정말 깊은 대화를 하고 있네요."
+     "ko": "Wow, what a deep conversation we're having today about success and failure."
     },
     {
      "t": 798.2,
      "s": "M",
      "es": "Es verdad, hemos repasado nuestras propias experiencias del pasado y cómo vemos las cosas ahora con más madurez.",
-     "ko": "맞아요, 우리의 과거 경험과 지금 더 성숙하게 바라보는 방식을 되짚어 봤어요."
+     "ko": "That's true, we've gone over our own past experiences and how we see things now with more maturity."
     },
     {
      "t": 805.1,
      "s": "S",
      "es": "Sí, recordamos que es normal sentir frustración o vergüenza al principio, pero que no podemos quedarnos atrapados en esos sentimientos.",
-     "ko": "네, 처음에 좌절감이나 수치심을 느끼는 건 정상이지만 그 감정에 갇혀 있으면 안 된다는 걸 되새겼어요."
+     "ko": "Yes, we remembered that it's normal to feel frustration or shame at first, but that we can't stay trapped in those feelings."
     },
     {
      "t": 813.0,
      "s": "M",
      "es": "También comentamos que el cansancio diario exagera los problemas y que es vital descansar antes de buscar soluciones.",
-     "ko": "또 일상의 피로가 문제를 부풀리니 해결책을 찾기 전에 쉬는 게 필수라고도 이야기했어요."
+     "ko": "We also mentioned that daily tiredness exaggerates problems and that it's vital to rest before looking for solutions."
     },
     {
      "t": 820.4,
      "s": "S",
      "es": "Y vimos que hablar con amigos o hacer deporte son herramientas maravillosas para limpiar la mente después de un mal día.",
-     "ko": "그리고 친구와 이야기하거나 운동하는 게 안 좋은 날 이후 마음을 비우는 훌륭한 도구라는 것도 봤어요."
+     "ko": "And we saw that talking with friends or doing sport are wonderful tools for clearing the mind after a bad day."
     },
     {
      "t": 827.5,
      "s": "M",
      "es": "Son pautas muy sencillas que todos podemos aplicar.",
-     "ko": "우리 모두 적용할 수 있는 아주 간단한 지침이에요."
+     "ko": "They're very simple guidelines we can all apply."
     },
     {
      "t": 830.5,
      "s": "M",
      "es": "Esperamos que ayuden a los oyentes en sus momentos difíciles.",
-     "ko": "청취자분들이 힘든 순간에 도움이 되길 바라요."
+     "ko": "We hope they help our listeners in their difficult moments."
     },
     {
      "t": 834.4,
      "s": "S",
      "es": "Así es.",
-     "ko": "그래요."
+     "ko": "That's right."
     },
     {
      "t": 835.0,
      "s": "S",
      "es": "No pasa nada por caerse.",
-     "ko": "넘어지는 건 아무 문제 없어요."
+     "ko": "There's nothing wrong with falling down."
     },
     {
      "t": 836.6,
      "s": "S",
      "es": "Lo importante es tener la fuerza y la paciencia para levantarse otra vez poco a poco.",
-     "ko": "중요한 건 천천히 다시 일어날 힘과 인내를 갖는 거예요."
+     "ko": "The important thing is to have the strength and patience to get back up again, little by little."
     },
     {
      "t": 842.0,
      "s": "M",
      "es": "Muy bien dicho, Sofía.",
-     "ko": "아주 좋은 말이에요, 소피아."
+     "ko": "Very well said, Sofía."
     },
     {
      "t": 843.5,
      "s": "M",
      "es": "La constancia y la actitud positiva son las mejores armas contra cualquier contratiempo de la vida.",
-     "ko": "꾸준함과 긍정적인 태도는 인생의 어떤 차질에도 맞서는 최고의 무기예요."
+     "ko": "Consistency and a positive attitude are the best weapons against any setback in life."
     }
    ]
   },
   {
-   "title": "언어 학습과 실수",
+   "title": "Language learning and mistakes",
    "lines": [
     {
      "t": 849.4,
      "s": "S",
      "es": "Mateo, enfocando esto hacia nuestros oyentes que están aprendiendo español, ¿cómo crees que se aplica esto al idioma?",
-     "ko": "마테오, 스페인어를 배우는 청취자들에게 초점을 맞추면, 이게 언어에는 어떻게 적용된다고 생각해?"
+     "ko": "Mateo, turning this toward our listeners who are learning Spanish, how do you think this applies to the language?"
     },
     {
      "t": 856.0,
      "s": "M",
      "es": "Es el ejemplo perfecto, Sofía.",
-     "ko": "완벽한 예시야, 소피아."
+     "ko": "It's the perfect example, Sofía."
     },
     {
      "t": 858.1,
      "s": "M",
      "es": "Muchos estudiantes sienten que fracasan cuando no entienden una palabra o cuando cometen un error de gramática.",
-     "ko": "많은 학생들이 단어를 이해하지 못하거나 문법 실수를 하면 자신이 실패하고 있다고 느껴."
+     "ko": "Many students feel they're failing when they don't understand a word or when they make a grammar mistake."
     },
     {
      "t": 865.2,
      "s": "S",
      "es": "Es verdad.",
-     "ko": "맞아."
+     "ko": "That's true."
     },
     {
      "t": 865.8,
      "s": "S",
      "es": "Se ponen muy nerviosos al hablar con nativos porque tienen miedo de parecer tontos o de equivocarse con los verbos.",
-     "ko": "원어민과 이야기할 때 바보처럼 보이거나 동사를 틀릴까 봐 아주 긴장해."
+     "ko": "They get very nervous talking with native speakers because they're afraid of looking silly or getting the verbs wrong."
     },
     {
      "t": 872.5,
      "s": "M",
      "es": "Yo les digo siempre, cometer errores en español no es un fracaso.",
-     "ko": "나는 늘 말해, 스페인어로 실수하는 건 실패가 아니라고."
+     "ko": "I always tell them: making mistakes in Spanish isn't failure."
     },
     {
      "t": 876.9,
      "s": "M",
      "es": "Es la única manera de aprender de verdad.",
-     "ko": "진짜로 배우는 유일한 방법이야."
+     "ko": "It's the only way to really learn."
     },
     {
      "t": 879.6,
      "s": "S",
      "es": "Claro que sí.",
-     "ko": "물론이지."
+     "ko": "Of course."
     },
     {
      "t": 880.6,
      "s": "S",
      "es": "Si no te equivocas, no sabes qué parte necesitas repasar.",
-     "ko": "틀리지 않으면 어느 부분을 복습해야 하는지 모르잖아."
+     "ko": "If you don't make mistakes, you don't know which part you need to review."
     },
     {
      "t": 884.4,
      "s": "S",
      "es": "Cada error es una señal luminosa que te ayuda a mejorar.",
-     "ko": "모든 실수는 나아지도록 도와주는 환한 신호야."
+     "ko": "Every mistake is a bright signal that helps you improve."
     },
     {
      "t": 888.7,
      "s": "M",
      "es": "Exacto.",
-     "ko": "맞아."
+     "ko": "Exactly."
     },
     {
      "t": 889.4,
      "s": "M",
      "es": "Si dices \"la mapa\" en lugar de \"el mapa\", no pasa nada.",
-     "ko": "\"el mapa\" 대신 \"la mapa\"라고 해도 아무 문제 없어."
+     "ko": "If you say \"la mapa\" instead of \"el mapa,\" it's no big deal."
     },
     {
      "t": 893.7,
      "s": "M",
      "es": "El nativo te va a entender igual y tú vas a recordar la regla para la próxima vez.",
-     "ko": "원어민은 똑같이 알아들을 거고 너는 다음번을 위해 규칙을 기억하게 될 거야."
+     "ko": "The native speaker will understand you anyway, and you'll remember the rule for next time."
     },
     {
      "t": 898.2,
      "s": "S",
      "es": "Yo, cuando aprendía inglés, me sentía muy frustrada si no entendía una película sin subtítulos.",
-     "ko": "나는 영어를 배울 때 자막 없이 영화를 이해하지 못하면 아주 좌절했어."
+     "ko": "When I was learning English, I felt really frustrated if I couldn't understand a movie without subtitles."
     },
     {
      "t": 903.7,
      "s": "S",
      "es": "Sentía que perdía el tiempo.",
-     "ko": "시간을 낭비하는 것 같았어."
+     "ko": "I felt like I was wasting my time."
     },
     {
      "t": 905.4,
      "s": "M",
      "es": "Pero eso es un error de perspectiva.",
-     "ko": "하지만 그건 시각의 오류야."
+     "ko": "But that's a mistake of perspective."
     },
     {
      "t": 907.5,
      "s": "M",
      "es": "Tu cerebro necesita tiempo para adaptarse a los sonidos nuevos.",
-     "ko": "뇌가 새로운 소리에 적응하는 데는 시간이 필요해."
+     "ko": "Your brain needs time to adapt to new sounds."
     },
     {
      "t": 911.2,
      "s": "M",
      "es": "Hay que ser pacientes con el proceso.",
-     "ko": "과정에 인내심을 가져야 해."
+     "ko": "You have to be patient with the process."
     },
     {
      "t": 913.8,
      "s": "S",
      "es": "Sí, ahora lo sé.",
-     "ko": "응, 이제는 알아."
+     "ko": "Yes, now I know."
     },
     {
      "t": 914.9,
      "s": "S",
      "es": "Cambié mi forma de estudiar y empecé a celebrar cada pequeña frase que entendía de forma natural.",
-     "ko": "공부 방식을 바꿔서 자연스럽게 이해한 작은 문장 하나하나를 기뻐하기 시작했어."
+     "ko": "I changed the way I studied and started celebrating every little sentence I understood naturally."
     },
     {
      "t": 921.1,
      "s": "M",
      "es": "Esa es la clave del éxito en los idiomas.",
-     "ko": "그게 언어에서 성공하는 열쇠야."
+     "ko": "That's the key to success with languages."
     },
     {
      "t": 923.7,
      "s": "M",
      "es": "No mires la montaña que te falta por subir.",
-     "ko": "아직 올라야 할 산을 보지 마."
+     "ko": "Don't look at the mountain you still have to climb."
     },
     {
      "t": 926.4,
      "s": "M",
      "es": "Mira todo el camino que ya has recorrido.",
-     "ko": "이미 걸어온 길 전체를 봐."
+     "ko": "Look at all the road you've already traveled."
     },
     {
      "t": 929.0,
      "s": "S",
      "es": "Qué bonito eso, Mateo.",
-     "ko": "참 멋진 말이야, 마테오."
+     "ko": "That's lovely, Mateo."
     },
     {
      "t": 930.5,
      "s": "S",
      "es": "Todos los que están escuchando este podcast hoy ya tienen un nivel B1.",
-     "ko": "오늘 이 팟캐스트를 듣는 모든 분은 이미 B1 수준이에요."
+     "ko": "Everyone who is listening to this podcast today already has a B1 level."
     },
     {
      "t": 935.1,
      "s": "S",
      "es": "Eso es un éxito tremendo.",
-     "ko": "그건 엄청난 성공이에요."
+     "ko": "That's a tremendous success."
     },
     {
      "t": 936.8,
      "s": "M",
      "es": "Por supuesto que sí.",
-     "ko": "물론이죠."
+     "ko": "Of course it is."
     },
     {
      "t": 938.2,
      "s": "M",
      "es": "Deben sentirse muy orgullosos de su progreso.",
-     "ko": "자신의 발전을 아주 자랑스러워해야 해요."
+     "ko": "They should feel very proud of their progress."
     },
     {
      "t": 941.2,
      "s": "M",
      "es": "Entender esta conversación ya es un gran logro personal.",
-     "ko": "이 대화를 이해하는 것만으로도 큰 개인적 성취예요."
+     "ko": "Understanding this conversation is already a great personal achievement."
     }
    ]
   },
   {
-   "title": "말하기 두려움 — 혼잣말과 고양이",
+   "title": "Fear of speaking — talking to yourself and to the cat",
    "lines": [
     {
      "t": 944.8,
      "s": "S",
      "es": "Para terminar esta parte, ¿qué consejo práctico les darías para perder el miedo a hablar en público?",
-     "ko": "이 부분을 마무리하며, 사람들 앞에서 말하는 두려움을 없애려면 어떤 실용적인 조언을 주겠어?"
+     "ko": "To finish this part, what practical advice would you give them to lose the fear of speaking in public?"
     },
     {
      "t": 950.5,
      "s": "M",
      "es": "El mejor truco es hablar contigo mismo en voz alta en casa.",
-     "ko": "최고의 요령은 집에서 혼잣말을 소리 내어 하는 거야."
+     "ko": "The best trick is to talk to yourself out loud at home."
     },
     {
      "t": 954.1,
      "s": "M",
      "es": "Nadie te escucha, así que no hay riesgo de fracasar ni de sentir vergüenza.",
-     "ko": "아무도 듣지 않으니 실패하거나 창피할 위험이 없어."
+     "ko": "Nobody is listening, so there's no risk of failing or feeling embarrassed."
     },
     {
      "t": 958.7,
      "s": "S",
      "es": "Yo hacía eso.",
-     "ko": "나도 그랬어."
+     "ko": "I used to do that."
     },
     {
      "t": 959.5,
      "s": "S",
      "es": "Hablaba con mi gato en inglés mientras limpiaba la cocina.",
-     "ko": "부엌을 청소하면서 고양이에게 영어로 말을 걸었어."
+     "ko": "I talked to my cat in English while I cleaned the kitchen."
     },
     {
      "t": 963.2,
      "s": "S",
      "es": "Mi gato nunca me juzgaba por los errores dramáticos.",
-     "ko": "우리 고양이는 엄청난 실수를 해도 절대 나를 평가하지 않았지."
+     "ko": "My cat never judged me for my dramatic mistakes."
     },
     {
      "t": 966.9,
      "s": "M",
      "es": "Qué buena idea.",
-     "ko": "좋은 생각이야."
+     "ko": "What a great idea."
     },
     {
      "t": 967.9,
      "s": "M",
      "es": "Los amigos animales son un público excelente y muy agradecido.",
-     "ko": "동물 친구들은 훌륭하고 고마워하는 관객이야."
+     "ko": "Animal friends are an excellent and very grateful audience."
     },
     {
      "t": 972.0,
      "s": "M",
      "es": "Te escuchan con atención y no te corrigen.",
-     "ko": "주의 깊게 들어 주고 고쳐 주지도 않아."
+     "ko": "They listen carefully and don't correct you."
     },
     {
      "t": 974.8,
      "s": "S",
      "es": "Bromas aparte, hacer eso te ayuda a ganar confianza con los músculos de la boca y a soltar la lengua antes de hablar con humanos.",
-     "ko": "농담은 그만하고, 그렇게 하면 입 근육에 자신감이 붙고 사람과 말하기 전에 혀가 풀려."
+     "ko": "Jokes aside, doing that helps you gain confidence with your mouth muscles and loosen your tongue before talking with humans."
     },
     {
      "t": 982.5,
      "s": "M",
      "es": "Totalmente.",
-     "ko": "완전히 그래."
+     "ko": "Totally."
     },
     {
      "t": 983.3,
      "s": "M",
      "es": "La confianza se construye paso a paso con pequeñas acciones diarias en un entorno seguro.",
-     "ko": "자신감은 안전한 환경에서 작은 행동을 매일 하며 한 걸음씩 쌓여."
+     "ko": "Confidence is built step by step with small daily actions in a safe environment."
     },
     {
      "t": 988.8,
      "s": "S",
      "es": "Así que, queridos oyentes, la próxima vez que cometan un error hablando español, sonrían y digan, \"Estoy aprendiendo.\"",
-     "ko": "그러니 사랑하는 청취자 여러분, 다음에 스페인어로 말하다 실수하면 웃으면서 \"배우는 중이에요\"라고 말하세요."
+     "ko": "So, dear listeners, the next time you make a mistake speaking Spanish, smile and say, \"I'm learning.\""
     },
     {
      "t": 996.1,
      "s": "M",
      "es": "Me encanta ese consejo, Sofía.",
-     "ko": "그 조언 정말 좋아, 소피아."
+     "ko": "I love that advice, Sofía."
     },
     {
      "t": 998.1,
      "s": "M",
      "es": "Una sonrisa cambia tu estado de ánimo y reduce el estrés del momento de forma inmediata.",
-     "ko": "미소는 기분을 바꾸고 그 순간의 스트레스를 즉시 줄여 줘."
+     "ko": "A smile changes your mood and reduces the stress of the moment immediately."
     }
    ]
   },
   {
-   "title": "장기 목표 — 작고 현실적인 목표",
+   "title": "Long-term goals — small, realistic goals",
    "lines": [
     {
      "t": 1003.9,
      "s": "M",
      "es": "Hablemos de los objetivos a largo plazo.",
-     "ko": "장기 목표에 대해 이야기해 봐요."
+     "ko": "Let's talk about long-term goals."
     },
     {
      "t": 1007.1,
      "s": "M",
      "es": "A veces nos ponemos metas demasiado altas y por eso fracasamos.",
-     "ko": "가끔 너무 높은 목표를 세워서 실패하게 돼요."
+     "ko": "Sometimes we set goals that are too high, and that's why we fail."
     },
     {
      "t": 1012.1,
      "s": "S",
      "es": "Tienes razón.",
-     "ko": "맞아요."
+     "ko": "You're right."
     },
     {
      "t": 1013.3,
      "s": "S",
      "es": "Si tu meta es hablar como un nativo en tres meses, te vas a frustrar seguro porque es imposible.",
-     "ko": "목표가 석 달 안에 원어민처럼 말하는 거라면 불가능하니까 분명 좌절하게 될 거예요."
+     "ko": "If your goal is to speak like a native in three months, you're sure to get frustrated because it's impossible."
     },
     {
      "t": 1020.9,
      "s": "M",
      "es": "Exacto.",
-     "ko": "그래요."
+     "ko": "Exactly."
     },
     {
      "t": 1021.6,
      "s": "M",
      "es": "Es mucho mejor ponerse metas pequeñas y realistas.",
-     "ko": "작고 현실적인 목표를 세우는 게 훨씬 나아요."
+     "ko": "It's much better to set small, realistic goals."
     },
     {
      "t": 1025.9,
      "s": "M",
      "es": "Por ejemplo, aprender 10 verbos nuevos cada semana.",
-     "ko": "예를 들어 매주 새 동사 10개를 배우는 거예요."
+     "ko": "For example, learning 10 new verbs every week."
     },
     {
      "t": 1030.0,
      "s": "S",
      "es": "Eso es mucho más fácil de cumplir.",
-     "ko": "그게 훨씬 달성하기 쉬워요."
+     "ko": "That's much easier to achieve."
     },
     {
      "t": 1032.7,
      "s": "S",
      "es": "Te hace sentir exitoso cada semana y mantiene tu motivación muy alta.",
-     "ko": "매주 성공했다고 느끼게 해 주고 동기를 아주 높게 유지해 줘요."
+     "ko": "It makes you feel successful every week and keeps your motivation really high."
     },
     {
      "t": 1038.1,
      "s": "M",
      "es": "La motivación es como el motor de un coche.",
-     "ko": "동기는 자동차 엔진 같아요."
+     "ko": "Motivation is like a car's engine."
     },
     {
      "t": 1041.5,
      "s": "M",
      "es": "Si no la cuidas con pequeños éxitos, el motor se para y te rindes.",
-     "ko": "작은 성공으로 돌보지 않으면 엔진이 멈추고 포기하게 되죠."
+     "ko": "If you don't look after it with small successes, the engine stops and you give up."
     },
     {
      "t": 1046.6,
      "s": "S",
      "es": "Qué buena metáfora, Mateo.",
-     "ko": "멋진 비유야, 마테오."
+     "ko": "What a great metaphor, Mateo."
     },
     {
      "t": 1048.6,
      "s": "S",
      "es": "Yo antes quería leer un libro entero en inglés en un fin de semana.",
-     "ko": "나는 예전에 주말 동안 영어책 한 권을 다 읽고 싶었어."
+     "ko": "I once wanted to read a whole book in English in one weekend."
     },
     {
      "t": 1054.5,
      "s": "S",
      "es": "Un error total.",
-     "ko": "완전한 실수였지."
+     "ko": "A total mistake."
     },
     {
      "t": 1055.8,
      "s": "M",
      "es": "Eso es una locura.",
-     "ko": "그건 말도 안 돼."
+     "ko": "That's crazy."
     },
     {
      "t": 1057.5,
      "s": "M",
      "es": "¿Te dolería la cabeza después de la página 10 debido al esfuerzo?",
-     "ko": "10페이지 후엔 애쓰느라 머리가 아팠겠지?"
+     "ko": "Did your head hurt after page 10 from the effort?"
     },
     {
      "t": 1062.8,
      "s": "S",
      "es": "Sí, terminé cansadísima y dejé el libro en la estantería durante un año.",
-     "ko": "응, 너무 지쳐서 책을 책장에 1년 동안 놔뒀어."
+     "ko": "Yes, I ended up exhausted and left the book on the shelf for a year."
     },
     {
      "t": 1068.6,
      "s": "S",
      "es": "Me sentí incapaz y muy frustrada.",
-     "ko": "내가 무능하다고 느꼈고 아주 좌절했어."
+     "ko": "I felt incapable and really frustrated."
     },
     {
      "t": 1071.3,
      "s": "M",
      "es": "Luego cambiaste de estrategia, ¿verdad?",
-     "ko": "그러고 나서 전략을 바꿨지, 맞지?"
+     "ko": "Then you changed your strategy, right?"
     },
     {
      "t": 1074.3,
      "s": "M",
      "es": "Cuéntanos, ¿qué hiciste diferente la segunda vez?",
-     "ko": "말해 줘, 두 번째엔 뭘 다르게 했어?"
+     "ko": "Tell us, what did you do differently the second time?"
     },
     {
      "t": 1077.9,
      "s": "S",
      "es": "Decidí leer solo dos páginas al día antes de dormir.",
-     "ko": "자기 전에 하루 두 페이지만 읽기로 했어."
+     "ko": "I decided to read just two pages a day before going to sleep."
     },
     {
      "t": 1081.9,
      "s": "S",
      "es": "Tardé meses en terminar el libro, pero lo disfruté muchísimo.",
-     "ko": "책을 끝내는 데 몇 달이 걸렸지만 정말 즐겁게 읽었어."
+     "ko": "It took me months to finish the book, but I enjoyed it a lot."
     },
     {
      "t": 1086.7,
      "s": "M",
      "es": "Eso es un éxito real.",
-     "ko": "그게 진짜 성공이야."
+     "ko": "That's a real success."
     },
     {
      "t": 1088.2,
      "s": "M",
      "es": "No importa la velocidad, lo que importa es la constancia en el camino del aprendizaje.",
-     "ko": "속도는 중요하지 않아, 배움의 길에서는 꾸준함이 중요해."
+     "ko": "Speed doesn't matter; what matters is consistency on the learning journey."
     },
     {
      "t": 1094.5,
      "s": "S",
      "es": "Sí, la paciencia es nuestra mejor amiga en este viaje.",
-     "ko": "맞아, 인내심은 이 여정에서 우리의 가장 좋은 친구야."
+     "ko": "Yes, patience is our best friend on this journey."
     },
     {
      "t": 1098.8,
      "s": "S",
      "es": "Roma no se construyó en un día, ¿no?",
-     "ko": "로마는 하루아침에 이루어지지 않았잖아, 그렇지?"
+     "ko": "Rome wasn't built in a day, right?"
     },
     {
      "t": 1101.7,
      "s": "M",
      "es": "Así es.",
-     "ko": "그래."
+     "ko": "That's right."
     },
     {
      "t": 1102.3,
      "s": "M",
      "es": "Y vuestro español tampoco se va a perfeccionar en un día.",
-     "ko": "여러분의 스페인어도 하루 만에 완벽해지지는 않을 거예요."
+     "ko": "And your Spanish won't be perfected in a day either."
     },
     {
      "t": 1106.9,
      "s": "M",
      "es": "Pero cada paso cuenta y es valioso.",
-     "ko": "하지만 한 걸음 한 걸음이 중요하고 가치 있어요."
+     "ko": "But every step counts and is valuable."
     }
    ]
   },
   {
-   "title": "억양 — 놀림에 대처하기",
+   "title": "Accents — dealing with mockery",
    "lines": [
     {
      "t": 1109.8,
      "s": "S",
      "es": "Mateo, ¿qué pasa cuando el fracaso viene de fuera?",
-     "ko": "마테오, 실패가 밖에서 올 땐 어떻게 해?"
+     "ko": "Mateo, what happens when failure comes from outside?"
     },
     {
      "t": 1113.7,
      "s": "S",
      "es": "Por ejemplo, si alguien se burla de tu acento al hablar.",
-     "ko": "예를 들어 누군가 네가 말할 때 억양을 놀린다면."
+     "ko": "For example, if someone makes fun of your accent when you speak."
     },
     {
      "t": 1118.1,
      "s": "M",
      "es": "Eso es una situación muy dolorosa y difícil de gestionar.",
-     "ko": "그건 아주 아프고 다루기 어려운 상황이야."
+     "ko": "That's a very painful situation and hard to deal with."
     },
     {
      "t": 1122.4,
      "s": "M",
      "es": "A mí me pasó una vez en un viaje al extranjero.",
-     "ko": "나는 해외여행 중에 한 번 겪었어."
+     "ko": "It happened to me once on a trip abroad."
     },
     {
      "t": 1125.8,
      "s": "S",
      "es": "Qué mala educación por parte de esa persona.",
-     "ko": "그 사람 정말 예의가 없네."
+     "ko": "How rude of that person."
     },
     {
      "t": 1128.9,
      "s": "S",
      "es": "¿Cómo reaccionaste en ese momento tan incómodo?",
-     "ko": "그 불편한 순간에 어떻게 반응했어?"
+     "ko": "How did you react in such an uncomfortable moment?"
     },
     {
      "t": 1132.3,
      "s": "M",
      "es": "Me sentí muy pequeño y pasé el resto del viaje sin querer hablar con nadie.",
-     "ko": "아주 작아진 느낌이었고 여행 내내 아무와도 말하고 싶지 않았어."
+     "ko": "I felt very small and spent the rest of the trip not wanting to talk to anyone."
     },
     {
      "t": 1137.7,
      "s": "M",
      "es": "Me cerré por completo debido a la vergüenza.",
-     "ko": "창피함 때문에 완전히 닫혀 버렸지."
+     "ko": "I shut down completely because of the embarrassment."
     },
     {
      "t": 1141.0,
      "s": "S",
      "es": "Es una reacción muy natural.",
-     "ko": "아주 자연스러운 반응이야."
+     "ko": "That's a very natural reaction."
     },
     {
      "t": 1143.2,
      "s": "S",
      "es": "El rechazo nos asusta mucho porque somos seres sociales.",
-     "ko": "우리는 사회적 존재라서 거절은 우리를 아주 두렵게 해."
+     "ko": "Rejection scares us a lot because we're social beings."
     },
     {
      "t": 1147.0,
      "s": "S",
      "es": "Queremos conectar con los demás.",
-     "ko": "우리는 다른 사람들과 연결되고 싶어 하니까."
+     "ko": "We want to connect with others."
     },
     {
      "t": 1149.9,
      "s": "M",
      "es": "Ahora, con los años, entiendo que el problema no era mi acento, sino la falta de empatía de esa persona.",
-     "ko": "이제 세월이 지나 문제는 내 억양이 아니라 그 사람의 공감 부족이었다는 걸 알아."
+     "ko": "Now, over the years, I understand that the problem wasn't my accent, but that person's lack of empathy."
     },
     {
      "t": 1157.6,
      "s": "S",
      "es": "Exactamente.",
-     "ko": "맞아."
+     "ko": "Exactly."
     },
     {
      "t": 1158.6,
      "s": "S",
      "es": "Tener acento es algo hermoso.",
-     "ko": "억양이 있다는 건 아름다운 일이야."
+     "ko": "Having an accent is something beautiful."
     },
     {
      "t": 1161.1,
      "s": "S",
      "es": "Significa que hablas más de un idioma y que has hecho un esfuerzo por aprender.",
-     "ko": "한 가지 이상의 언어를 말하고 배우려고 노력했다는 뜻이니까."
+     "ko": "It means you speak more than one language and that you've made an effort to learn."
     },
     {
      "t": 1167.4,
      "s": "M",
      "es": "Sí.",
-     "ko": "응."
+     "ko": "Yes."
     },
     {
      "t": 1167.7,
      "s": "M",
      "es": "Ahora llevo mi acento con orgullo.",
-     "ko": "이제 나는 내 억양을 자랑스럽게 지니고 다녀."
+     "ko": "Now I wear my accent with pride."
     },
     {
      "t": 1170.4,
      "s": "M",
      "es": "Es mi identidad y muestra mi historia personal al mundo.",
-     "ko": "그건 내 정체성이고 내 개인의 이야기를 세상에 보여 줘."
+     "ko": "It's my identity and it shows my personal story to the world."
     },
     {
      "t": 1174.7,
      "s": "S",
      "es": "Bravo, Mateo.",
-     "ko": "브라보, 마테오."
+     "ko": "Bravo, Mateo."
     },
     {
      "t": 1175.7,
      "s": "S",
      "es": "Así debe ser.",
-     "ko": "그래야지."
+     "ko": "That's how it should be."
     },
     {
      "t": 1176.8,
      "s": "S",
      "es": "Si alguien se burla de tu acento, el problema es suyo, no vuestro.",
-     "ko": "누가 여러분의 억양을 놀린다면 문제는 그 사람에게 있지, 여러분에게 있지 않아요."
+     "ko": "If someone makes fun of your accent, it's their problem, not yours."
     },
     {
      "t": 1181.8,
      "s": "S",
      "es": "No tengáis vergüenza.",
-     "ko": "부끄러워하지 마세요."
+     "ko": "Don't be embarrassed."
     },
     {
      "t": 1183.5,
      "s": "S",
      "es": "Seguid hablando con fuerza.",
-     "ko": "힘 있게 계속 말하세요."
+     "ko": "Keep speaking with strength."
     },
     {
      "t": 1185.7,
      "s": "S",
      "es": "La mayoría de los nativos agradecemos mucho vuestro esfuerzo por hablar nuestra lengua.",
-     "ko": "우리 원어민 대부분은 우리 말을 하려는 여러분의 노력에 정말 감사해요."
+     "ko": "Most of us native speakers really appreciate your effort to speak our language."
     },
     {
      "t": 1191.6,
      "s": "M",
      "es": "Sí, a mí me encanta escuchar a la gente hablar español con acentos diferentes.",
-     "ko": "맞아요, 저는 사람들이 다양한 억양으로 스페인어를 말하는 걸 듣는 게 정말 좋아요."
+     "ko": "Yes, I love hearing people speak Spanish with different accents."
     },
     {
      "t": 1196.7,
      "s": "M",
      "es": "Me parece muy interesante y enriquecedor.",
-     "ko": "아주 흥미롭고 풍요롭게 느껴져요."
+     "ko": "I find it very interesting and enriching."
     }
    ]
   },
   {
-   "title": "공부하기 싫은 날, 쉬는 것도 과정",
+   "title": "Days you don't want to study — rest is part of the process",
    "lines": [
     {
      "t": 1199.5,
      "s": "M",
      "es": "Hablemos de los días en los que simplemente no tenemos ganas de estudiar.",
-     "ko": "그냥 공부하기 싫은 날들에 대해 이야기해 봐요."
+     "ko": "Let's talk about the days when we simply don't feel like studying."
     },
     {
      "t": 1205.2,
      "s": "M",
      "es": "¿Eso se considera un fracaso en la rutina?",
-     "ko": "그것도 일상 루틴에서의 실패로 볼 수 있을까요?"
+     "ko": "Is that considered a failure in your routine?"
     },
     {
      "t": 1207.9,
      "s": "S",
      "es": "Yo creo que no.",
-     "ko": "저는 아니라고 생각해요."
+     "ko": "I don't think so."
     },
     {
      "t": 1209.0,
      "s": "S",
      "es": "El descanso también es parte del proceso de aprendizaje.",
-     "ko": "휴식도 배움의 과정의 일부예요."
+     "ko": "Rest is also part of the learning process."
     },
     {
      "t": 1212.9,
      "s": "S",
      "es": "No podemos ser máquinas perfectas siempre.",
-     "ko": "우리가 늘 완벽한 기계일 수는 없어요."
+     "ko": "We can't always be perfect machines."
     },
     {
      "t": 1216.2,
      "s": "M",
      "es": "Menos mal que dices eso, Sofía.",
-     "ko": "그렇게 말해 줘서 다행이에요, 소피아."
+     "ko": "I'm glad you say that, Sofía."
     },
     {
      "t": 1218.6,
      "s": "M",
      "es": "A veces me siento culpable si paso un domingo entero viendo películas sin hacer nada productivo.",
-     "ko": "가끔 일요일을 통째로 영화만 보며 생산적인 일을 하나도 안 하면 죄책감이 들어요."
+     "ko": "Sometimes I feel guilty if I spend a whole Sunday watching movies without doing anything productive."
     },
     {
      "t": 1225.7,
      "s": "S",
      "es": "No te sientas culpable.",
-     "ko": "죄책감 느끼지 마."
+     "ko": "Don't feel guilty."
     },
     {
      "t": 1227.3,
      "s": "S",
      "es": "Tu cerebro necesita desconectar para poder procesar la información que ha recibido durante la semana.",
-     "ko": "뇌는 한 주 동안 받아들인 정보를 처리하려면 쉬어야 해."
+     "ko": "Your brain needs to switch off so it can process the information it has received during the week."
     },
     {
      "t": 1233.9,
      "s": "M",
      "es": "Es verdad, he notado que los lunes tengo más claridad mental si he descansado bien el fin de semana.",
-     "ko": "맞아, 주말에 잘 쉬면 월요일에 정신이 더 맑다는 걸 느꼈어."
+     "ko": "That's true, I've noticed that on Mondays I have more mental clarity if I've rested well over the weekend."
     },
     {
      "t": 1241.5,
      "s": "S",
      "es": "Claro, la mente se refresca.",
-     "ko": "그럼, 마음이 상쾌해지니까."
+     "ko": "Of course, the mind gets refreshed."
     },
     {
      "t": 1243.7,
      "s": "S",
      "es": "Estudiar cansado es perder el tiempo porque no vas a recordar nada al día siguiente.",
-     "ko": "피곤할 때 공부하는 건 시간 낭비야, 다음 날 아무것도 기억하지 못할 테니까."
+     "ko": "Studying when you're tired is a waste of time, because you won't remember anything the next day."
     },
     {
      "t": 1250.3,
      "s": "M",
      "es": "Así es.",
-     "ko": "그래."
+     "ko": "That's right."
     },
     {
      "t": 1251.0,
      "s": "M",
      "es": "Es mejor calidad que cantidad.",
-     "ko": "양보다 질이 나아."
+     "ko": "Quality is better than quantity."
     },
     {
      "t": 1253.4,
      "s": "M",
      "es": "20 minutos con la mente fresca valen más que 2 horas con la mente agotada.",
-     "ko": "맑은 정신으로 20분이 지친 정신으로 2시간보다 가치 있어."
+     "ko": "20 minutes with a fresh mind are worth more than 2 hours with an exhausted mind."
     },
     {
      "t": 1258.6,
      "s": "S",
      "es": "Por eso les decimos a nuestros oyentes, si hoy estáis muy cansados, escuchad solo 5 minutos de este podcast y descansad.",
-     "ko": "그래서 청취자분들께 말해요, 오늘 너무 피곤하면 이 팟캐스트를 5분만 듣고 쉬세요."
+     "ko": "That's why we tell our listeners: if you're very tired today, listen to just 5 minutes of this podcast and rest."
     },
     {
      "t": 1268.3,
      "s": "M",
      "es": "Sí, no os obliguéis a hacer cosas imposibles.",
-     "ko": "네, 불가능한 일을 억지로 하지 마세요."
+     "ko": "Yes, don't force yourselves to do impossible things."
     },
     {
      "t": 1271.4,
      "s": "M",
      "es": "Escuchad a vuestro cuerpo y respetad vuestros propios ritmos diarios.",
-     "ko": "몸의 소리를 듣고 자신만의 하루 리듬을 존중하세요."
+     "ko": "Listen to your body and respect your own daily rhythms."
     },
     {
      "t": 1276.2,
      "s": "M",
      "es": "El camino del aprendizaje debe ser divertido, no una obligación pesada que os cause estrés o ansiedad.",
-     "ko": "배움의 길은 재미있어야지, 스트레스나 불안을 주는 무거운 의무여서는 안 돼요."
+     "ko": "The learning journey should be fun, not a heavy obligation that causes you stress or anxiety."
     }
    ]
   },
   {
-   "title": "사회의 기대와 SNS",
+   "title": "Society's expectations and social media",
    "lines": [
     {
      "t": 1283.8,
      "s": "S",
      "es": "Hablemos de las expectativas de la sociedad.",
-     "ko": "사회의 기대에 대해 이야기해 봐요."
+     "ko": "Let's talk about society's expectations."
     },
     {
      "t": 1287.1,
      "s": "S",
      "es": "A veces la sociedad nos exige tener éxito en todo siempre.",
-     "ko": "가끔 사회는 우리에게 언제나 모든 면에서 성공하길 요구해요."
+     "ko": "Sometimes society demands that we always succeed at everything."
     },
     {
      "t": 1291.8,
      "s": "M",
      "es": "Sí, en las redes sociales todo el mundo parece feliz, rico y exitoso.",
-     "ko": "네, SNS에서는 모두가 행복하고 부유하고 성공한 것처럼 보여요."
+     "ko": "Yes, on social media everyone seems happy, rich and successful."
     },
     {
      "t": 1298.0,
      "s": "M",
      "es": "Es una realidad falsa que hace mucho daño.",
-     "ko": "큰 해를 끼치는 가짜 현실이에요."
+     "ko": "It's a fake reality that does a lot of harm."
     },
     {
      "t": 1301.5,
      "s": "M",
      "es": "Yo a veces miro internet y me siento un poco inferior.",
-     "ko": "저는 가끔 인터넷을 보면 조금 열등하게 느껴져요."
+     "ko": "Sometimes I look at the internet and feel a bit inferior."
     },
     {
      "t": 1305.9,
      "s": "M",
      "es": "Veo a gente de mi edad con casas enormes y viajes de lujo.",
-     "ko": "제 또래 사람들이 큰 집에서 살고 호화 여행을 다니는 걸 봐요."
+     "ko": "I see people my age with huge houses and luxury trips."
     },
     {
      "t": 1310.3,
      "s": "S",
      "es": "Es un peligro compararse con las pantallas.",
-     "ko": "화면 속 모습과 비교하는 건 위험해요."
+     "ko": "Comparing yourself with screens is dangerous."
     },
     {
      "t": 1313.6,
      "s": "S",
      "es": "La gente solo muestra lo mejor de su vida.",
-     "ko": "사람들은 자기 삶의 가장 좋은 부분만 보여 줘요."
+     "ko": "People only show the best of their lives."
     },
     {
      "t": 1316.8,
      "s": "S",
      "es": "Nunca muestran sus fracasos ni sus días tristes.",
-     "ko": "실패나 슬픈 날은 절대 보여 주지 않죠."
+     "ko": "They never show their failures or their sad days."
     },
     {
      "t": 1320.5,
      "s": "M",
      "es": "Exacto.",
-     "ko": "맞아요."
+     "ko": "Exactly."
     },
     {
      "t": 1321.1,
      "s": "M",
      "es": "Nadie sube una foto llorando porque ha suspendido un examen o porque tiene problemas con su pareja.",
-     "ko": "시험에 떨어졌거나 연인과 문제가 있어서 우는 사진을 올리는 사람은 없어요."
+     "ko": "Nobody posts a photo of themselves crying because they failed an exam or because they're having problems with their partner."
     },
     {
      "t": 1327.5,
      "s": "M",
      "es": "Por eso es tan importante desconectar de las redes sociales de vez en cuando para valorar nuestra vida real.",
-     "ko": "그래서 가끔 SNS에서 벗어나 우리의 현실 삶을 소중히 여기는 게 아주 중요해요."
+     "ko": "That's why it's so important to disconnect from social media from time to time to value our real lives."
     },
     {
      "t": 1334.3,
      "s": "S",
      "es": "Sí, yo los fines de semana intento apagar las notificaciones.",
-     "ko": "네, 저는 주말에 알림을 끄려고 해요."
+     "ko": "Yes, on weekends I try to turn off notifications."
     },
     {
      "t": 1339.1,
      "s": "S",
      "es": "Me ayuda a centrarme en lo que tengo delante de mí.",
-     "ko": "눈앞에 있는 것에 집중하는 데 도움이 돼요."
+     "ko": "It helps me focus on what's right in front of me."
     },
     {
      "t": 1342.8,
      "s": "M",
      "es": "Es una costumbre excelente.",
-     "ko": "훌륭한 습관이에요."
+     "ko": "That's an excellent habit."
     },
     {
      "t": 1344.7,
      "s": "M",
      "es": "Te permite disfrutar del presente sin la presión de tener que demostrar nada a nadie.",
-     "ko": "누구에게도 아무것도 증명해야 한다는 압박 없이 현재를 즐길 수 있게 해 주죠."
+     "ko": "It lets you enjoy the present without the pressure of having to prove anything to anyone."
     },
     {
      "t": 1350.8,
      "s": "M",
      "es": "Al final, el único éxito real es estar en paz contigo mismo y con las decisiones que tomas cada día en tu rutina.",
-     "ko": "결국 유일한 진짜 성공은 자신과, 그리고 일상에서 매일 내리는 결정들과 평화롭게 지내는 거예요."
+     "ko": "In the end, the only real success is being at peace with yourself and with the decisions you make every day in your routine."
     },
     {
      "t": 1359.1,
      "s": "S",
      "es": "Qué profundo y qué verdad es eso, Mateo.",
-     "ko": "참 깊고 맞는 말이야, 마테오."
+     "ko": "How deep and how true that is, Mateo."
     },
     {
      "t": 1362.0,
      "s": "S",
      "es": "La paz interior no se puede comprar con dinero ni con seguidores en internet.",
-     "ko": "마음의 평화는 돈이나 인터넷 팔로워로 살 수 없어."
+     "ko": "Inner peace can't be bought with money or with followers on the internet."
     }
    ]
   },
   {
-   "title": "올해의 목표 — 팟캐스트와 책",
+   "title": "This year's goals — the podcast and a book",
    "lines": [
     {
      "t": 1367.8,
      "s": "S",
      "es": "Mateo, ¿cuál es tu mayor meta para este año respecto al podcast?",
-     "ko": "마테오, 팟캐스트와 관련해 올해 가장 큰 목표는 뭐야?"
+     "ko": "Mateo, what's your biggest goal for the podcast this year?"
     },
     {
      "t": 1372.2,
      "s": "S",
      "es": "¿Tienes miedo a no conseguirla?",
-     "ko": "이루지 못할까 봐 두려워?"
+     "ko": "Are you afraid of not achieving it?"
     },
     {
      "t": 1374.3,
      "s": "M",
      "es": "Mi meta es llegar a más países de todo el mundo.",
-     "ko": "내 목표는 전 세계 더 많은 나라에 닿는 거야."
+     "ko": "My goal is to reach more countries all over the world."
     },
     {
      "t": 1377.5,
      "s": "M",
      "es": "Me da un poco de miedo no saber conectar con culturas diferentes a la mía.",
-     "ko": "나와 다른 문화와 연결되는 법을 모를까 봐 조금 두려워."
+     "ko": "I'm a little afraid of not knowing how to connect with cultures different from mine."
     },
     {
      "t": 1382.7,
      "s": "S",
      "es": "No tengas miedo.",
-     "ko": "두려워하지 마."
+     "ko": "Don't be afraid."
     },
     {
      "t": 1384.0,
      "s": "S",
      "es": "El deseo de aprender es universal.",
-     "ko": "배우고 싶은 마음은 보편적이야."
+     "ko": "The desire to learn is universal."
     },
     {
      "t": 1386.7,
      "s": "S",
      "es": "Da igual si un oyente está en Japón, en Alemania o en Brasil.",
-     "ko": "청취자가 일본에 있든 독일에 있든 브라질에 있든 상관없어."
+     "ko": "It doesn't matter if a listener is in Japan, Germany or Brazil."
     },
     {
      "t": 1391.6,
      "s": "M",
      "es": "Tienes razón, Sofía.",
-     "ko": "네 말이 맞아, 소피아."
+     "ko": "You're right, Sofía."
     },
     {
      "t": 1393.3,
      "s": "M",
      "es": "Al final, a todos nos unen las mismas ganas de mejorar y de comunicarnos en este idioma tan bonito.",
-     "ko": "결국 우리 모두를 이어 주는 건 나아지고 이 아름다운 언어로 소통하고 싶은 같은 마음이야."
+     "ko": "In the end, we're all united by the same desire to improve and to communicate in this beautiful language."
     },
     {
      "t": 1400.9,
      "s": "S",
      "es": "Claro que sí.",
-     "ko": "물론이야."
+     "ko": "Of course."
     },
     {
      "t": 1402.0,
      "s": "M",
      "es": "Y tu meta para este año, Sofía.",
-     "ko": "그럼 네 올해 목표는, 소피아?"
+     "ko": "And your goal for this year, Sofía."
     },
     {
      "t": 1404.3,
      "s": "M",
      "es": "¿Cuál es tu gran reto personal?",
-     "ko": "개인적으로 가장 큰 도전은 뭐야?"
+     "ko": "What's your big personal challenge?"
     },
     {
      "t": 1406.5,
      "s": "S",
      "es": "Me gustaría escribir un libro de historias cortas en español para estudiantes de nivel B1.",
-     "ko": "B1 수준 학생들을 위한 스페인어 단편 소설집을 쓰고 싶어."
+     "ko": "I'd like to write a book of short stories in Spanish for B1-level students."
     },
     {
      "t": 1413.0,
      "s": "S",
      "es": "Es un proyecto largo y difícil.",
-     "ko": "길고 어려운 프로젝트야."
+     "ko": "It's a long and difficult project."
     },
     {
      "t": 1415.6,
      "s": "M",
      "es": "Qué gran proyecto.",
-     "ko": "대단한 프로젝트네."
+     "ko": "What a great project."
     },
     {
      "t": 1417.1,
      "s": "M",
      "es": "A mí me parece una idea maravillosa.",
-     "ko": "나는 멋진 아이디어 같아."
+     "ko": "I think it's a wonderful idea."
     },
     {
      "t": 1419.6,
      "s": "M",
      "es": "Los estudiantes necesitan lecturas adaptadas a su nivel.",
-     "ko": "학생들에게는 자기 수준에 맞는 읽을거리가 필요하니까."
+     "ko": "Students need reading material adapted to their level."
     },
     {
      "t": 1423.9,
      "s": "S",
      "es": "Sí, pero tengo miedo de que a nadie le guste o de que no sea lo suficientemente interesante.",
-     "ko": "응, 하지만 아무도 좋아하지 않거나 충분히 재미있지 않을까 봐 두려워."
+     "ko": "Yes, but I'm afraid nobody will like it or that it won't be interesting enough."
     },
     {
      "t": 1430.2,
      "s": "M",
      "es": "El miedo al rechazo está ahí.",
-     "ko": "거절에 대한 두려움이 있는 거지."
+     "ko": "The fear of rejection is there."
     },
     {
      "t": 1432.4,
      "s": "M",
      "es": "No dejes que ese miedo te pare, Sofía.",
-     "ko": "그 두려움이 널 멈추게 하지 마, 소피아."
+     "ko": "Don't let that fear stop you, Sofía."
     },
     {
      "t": 1435.3,
      "s": "M",
      "es": "Empieza a escribir una página hoy.",
-     "ko": "오늘 한 페이지부터 쓰기 시작해."
+     "ko": "Start writing one page today."
     },
     {
      "t": 1437.9,
      "s": "M",
      "es": "Poco a poco tendrás el libro terminado.",
-     "ko": "조금씩 하다 보면 책이 완성될 거야."
+     "ko": "Little by little, you'll have the book finished."
     },
     {
      "t": 1440.5,
      "s": "S",
      "es": "Gracias por el ánimo, Mateo.",
-     "ko": "응원 고마워, 마테오."
+     "ko": "Thanks for the encouragement, Mateo."
     },
     {
      "t": 1442.4,
      "s": "S",
      "es": "Voy a intentar escribir un poco cada tarde después de cenar con tranquilidad.",
-     "ko": "매일 저녁 식사 후에 여유롭게 조금씩 써 보려고 해."
+     "ko": "I'm going to try to write a little every evening after dinner, calmly."
     },
     {
      "t": 1447.9,
      "s": "M",
      "es": "Así se hace.",
-     "ko": "그렇게 하는 거야."
+     "ko": "That's the way to do it."
     },
     {
      "t": 1448.8,
      "s": "M",
      "es": "El éxito de un libro no se mide por las ventas, sino por el esfuerzo y el cariño que pones al escribirlo.",
-     "ko": "책의 성공은 판매량이 아니라 쓸 때 쏟는 노력과 애정으로 재는 거야."
+     "ko": "A book's success isn't measured by its sales, but by the effort and love you put into writing it."
     },
     {
      "t": 1456.8,
      "s": "S",
      "es": "Eso es verdad.",
-     "ko": "맞는 말이야."
+     "ko": "That's true."
     },
     {
      "t": 1457.9,
      "s": "S",
      "es": "Si una sola persona disfruta de mi libro, ya habrá valido la pena todo el trabajo duro de los meses anteriores.",
-     "ko": "단 한 사람이라도 내 책을 즐긴다면 지난 몇 달의 힘든 작업이 이미 가치가 있었던 거야."
+     "ko": "If just one person enjoys my book, all the hard work of the previous months will already have been worth it."
     }
    ]
   },
   {
-   "title": "마무리 — 오늘 이야기 정리",
+   "title": "Wrap-up — summing up today's talk",
    "lines": [
     {
      "t": 1465.2,
      "s": "M",
      "es": "Estamos llegando al tramo final de nuestro episodio de hoy, Sofía.",
-     "ko": "오늘 에피소드의 마지막 구간에 다가오고 있어요, 소피아."
+     "ko": "We're reaching the final stretch of today's episode, Sofía."
     },
     {
      "t": 1469.7,
      "s": "M",
      "es": "Qué rápido pasa el tiempo cuando la charla es agradable.",
-     "ko": "대화가 즐거우면 시간이 참 빨리 가요."
+     "ko": "How fast time flies when the chat is pleasant."
     },
     {
      "t": 1473.7,
      "s": "S",
      "es": "Es verdad.",
-     "ko": "맞아요."
+     "ko": "That's true."
     },
     {
      "t": 1474.5,
      "s": "S",
      "es": "Hemos hablado del fracaso comercial, de los exámenes suspendidos y de los errores cotidianos en el trabajo.",
-     "ko": "사업의 실패, 시험 불합격, 직장에서의 일상적인 실수에 대해 이야기했어요."
+     "ko": "We've talked about business failure, failed exams and everyday mistakes at work."
     },
     {
      "t": 1482.1,
      "s": "M",
      "es": "Sí, recordamos que el fracaso es una fuente de información valiosa y que nos ayuda a mejorar nuestros planes de cara al futuro.",
-     "ko": "네, 실패가 귀중한 정보의 원천이고 앞으로의 계획을 개선하도록 돕는다는 걸 되새겼어요."
+     "ko": "Yes, we remembered that failure is a valuable source of information and that it helps us improve our plans for the future."
     },
     {
      "t": 1490.2,
      "s": "S",
      "es": "También comentamos el peligro de las redes sociales y la importancia de no compararse con las vidas perfectas de las pantallas.",
-     "ko": "또 SNS의 위험과 화면 속 완벽한 삶과 비교하지 않는 것의 중요성도 이야기했어요."
+     "ko": "We also discussed the danger of social media and the importance of not comparing ourselves with the perfect lives on screens."
     },
     {
      "t": 1498.6,
      "s": "M",
      "es": "Y vimos que tener acento al hablar un idioma es motivo de orgullo y muestra el esfuerzo personal del estudiante, sin olvidar la necesidad de ponerse metas pequeñas y realistas para mantener la motivación alta en el día a día de la rutina.",
-     "ko": "그리고 언어를 말할 때 억양이 있는 건 자랑거리이고 학습자의 노력을 보여 준다는 것, 일상에서 동기를 높게 유지하려면 작고 현실적인 목표를 세워야 한다는 점도 봤어요."
+     "ko": "And we saw that having an accent when you speak a language is something to be proud of and shows the student's personal effort, without forgetting the need to set small, realistic goals to keep motivation high in your day-to-day routine."
     },
     {
      "t": 1514.8,
      "s": "S",
      "es": "Esperamos que este episodio os haya servido para reflexionar sobre vuestra propia relación con el error y el aprendizaje.",
-     "ko": "이번 에피소드가 여러분 자신과 실수, 그리고 배움의 관계를 돌아보는 데 도움이 되었길 바라요."
+     "ko": "We hope this episode has helped you reflect on your own relationship with mistakes and learning."
     },
     {
      "t": 1522.6,
      "s": "M",
      "es": "Sí, recordad que cometer fallos en español es señal de que lo estáis intentando con fuerza.",
-     "ko": "네, 스페인어로 실수하는 건 열심히 시도하고 있다는 신호라는 걸 기억하세요."
+     "ko": "Yes, remember that making mistakes in Spanish is a sign that you're really trying."
     },
     {
      "t": 1529.5,
      "s": "M",
      "es": "No os rindáis nunca por un tropiezo.",
-     "ko": "걸려 넘어졌다고 절대 포기하지 마세요."
+     "ko": "Never give up because of one stumble."
     },
     {
      "t": 1532.2,
      "s": "M",
      "es": "La constancia vence al miedo siempre.",
-     "ko": "꾸준함은 언제나 두려움을 이겨요."
+     "ko": "Consistency always beats fear."
     },
     {
      "t": 1535.0,
      "s": "M",
      "es": "Poco a poco vais a notar que cada vez tenéis más fluidez y confianza al hablar.",
-     "ko": "조금씩 말할 때 점점 더 유창해지고 자신감이 붙는 걸 느낄 거예요."
+     "ko": "Little by little, you'll notice that you have more and more fluency and confidence when you speak."
     },
     {
      "t": 1541.4,
      "s": "S",
      "es": "Vamos cerrando este espacio de hoy con una sensación de paz y de optimismo para toda la semana.",
-     "ko": "이제 오늘의 이 시간을 평온함과 한 주 내내 이어질 낙관으로 마무리해 봐요."
+     "ko": "We're wrapping up today's show with a feeling of peace and optimism for the whole week."
     },
     {
      "t": 1547.5,
      "s": "M",
      "es": "Sí, ha sido un verdadero placer compartir este tiempo con todos vosotros, queridos oyentes, desde vuestros hogares o trabajos.",
-     "ko": "네, 집이나 일터에서 함께해 주신 사랑하는 청취자 여러분과 이 시간을 나눌 수 있어 정말 즐거웠어요."
+     "ko": "Yes, it's been a real pleasure to share this time with all of you, dear listeners, in your homes or at work."
     },
     {
      "t": 1556.6,
      "s": "S",
      "es": "Recuerden que su esfuerzo tiene un gran valor.",
-     "ko": "여러분의 노력은 큰 가치가 있다는 걸 기억하세요."
+     "ko": "Remember that your effort is very valuable."
     },
     {
      "t": 1560.0,
      "s": "S",
      "es": "Cada minuto que pasan escuchando este podcast está ayudando a su cerebro a crecer.",
-     "ko": "이 팟캐스트를 듣는 매 분이 여러분의 뇌가 성장하도록 돕고 있어요."
+     "ko": "Every minute you spend listening to this podcast is helping your brain grow."
     },
     {
      "t": 1565.9,
      "s": "S",
      "es": "En español tenemos un refrán que dice, \"Quien lo intenta ya está ganando.\"",
-     "ko": "스페인어에는 \"시도하는 사람은 이미 이기고 있다\"라는 속담이 있어요."
+     "ko": "In Spanish we have a saying: \"Whoever tries is already winning.\""
     },
     {
      "t": 1571.2,
      "s": "S",
      "es": "Piensen en ello cuando tengan dudas sobre su nivel de español.",
-     "ko": "스페인어 실력에 의문이 들 때 이 말을 떠올려 보세요."
+     "ko": "Think about it when you have doubts about your level of Spanish."
     },
     {
      "t": 1575.6,
      "s": "M",
      "es": "Es una frase muy sabia que nos recuerda que la acción de intentar algo ya es una victoria en sí misma sobre el miedo.",
-     "ko": "뭔가를 시도하는 행동 자체가 이미 두려움에 대한 승리라는 걸 일깨워 주는 아주 지혜로운 말이에요."
+     "ko": "It's a very wise phrase that reminds us that the act of trying something is already a victory over fear in itself."
     }
    ]
   },
   {
-   "title": "파워 문장 따라 말하기",
+   "title": "Repeating the power phrases",
    "lines": [
     {
      "t": 1583.9,
      "s": "S",
      "es": "Ahora, como es tradición en Easy Spanish Podcast, os pedimos que repitan algunas frases de poder con nosotros en voz alta.",
-     "ko": "이제 이지 스패니시 팟캐스트의 전통대로, 몇 가지 힘이 되는 문장을 저희와 함께 소리 내어 따라 해 달라고 부탁드려요."
+     "ko": "Now, as is tradition on Easy Spanish Podcast, we ask you to repeat some power phrases out loud with us."
     },
     {
      "t": 1592.7,
      "s": "S",
      "es": "Buscad un momento de calma en vuestra rutina.",
-     "ko": "일상 속에서 고요한 순간을 찾으세요."
+     "ko": "Find a calm moment in your routine."
     },
     {
      "t": 1595.8,
      "s": "S",
      "es": "Respirad hondo y repetid después de mí con una sonrisa en los labios.",
-     "ko": "깊게 숨을 쉬고 입가에 미소를 띤 채 저를 따라 반복하세요."
+     "ko": "Take a deep breath and repeat after me with a smile on your lips."
     },
     {
      "t": 1601.2,
      "s": "S",
      "es": "Acepto mis errores como parte natural de mi camino de aprendizaje.",
-     "ko": "나는 내 실수를 배움의 길의 자연스러운 일부로 받아들여요."
+     "ko": "I accept my mistakes as a natural part of my learning journey."
     },
     {
      "t": 1606.0,
      "s": "S",
      "es": "Llevo mi acento español con total orgullo y confianza en mí mismo.",
-     "ko": "나는 내 스페인어 억양을 완전한 자부심과 자신감으로 지니고 다녀요."
+     "ko": "I wear my Spanish accent with complete pride and confidence in myself."
     },
     {
      "t": 1610.7,
      "s": "S",
      "es": "Poco a poco, con paciencia y constancia, voy a lograr mis objetivos personales.",
-     "ko": "조금씩, 인내와 꾸준함으로 내 개인적인 목표를 이룰 거예요."
+     "ko": "Little by little, with patience and consistency, I'm going to achieve my personal goals."
     },
     {
      "t": 1616.8,
      "s": "S",
      "es": "El fracaso de hoy es solo la lección que necesito para el éxito de mañana.",
-     "ko": "오늘의 실패는 내일의 성공을 위해 필요한 교훈일 뿐이에요."
+     "ko": "Today's failure is just the lesson I need for tomorrow's success."
     },
     {
      "t": 1622.1,
      "s": "M",
      "es": "Excelente pronunciación a todos los que habéis participado desde vuestras casas.",
-     "ko": "집에서 참여해 주신 모든 분들, 발음이 훌륭했어요."
+     "ko": "Excellent pronunciation, everyone who joined in from home."
     },
     {
      "t": 1628.0,
      "s": "M",
      "es": "Nos hacéis sentir muy felices y valorados.",
-     "ko": "여러분 덕분에 저희는 아주 행복하고 존중받는다고 느껴요."
+     "ko": "You make us feel very happy and valued."
     },
     {
      "t": 1631.3,
      "s": "S",
      "es": "Sí, muchas gracias por su tiempo, por su cariño semanal y por formar parte de esta gran familia de estudiantes de todo el mundo.",
-     "ko": "네, 시간 내 주시고 매주 보내 주시는 애정과 전 세계 학습자들의 이 큰 가족이 되어 주셔서 정말 감사해요."
+     "ko": "Yes, thank you so much for your time, for your weekly support and for being part of this big family of students from all over the world."
     },
     {
      "t": 1640.1,
      "s": "S",
      "es": "Cuiden mucho su salud mental, sean amables con ustedes mismos en su rutina diaria y sigan adelante con ilusión siempre.",
-     "ko": "정신 건강을 잘 돌보시고, 일상에서 스스로에게 친절하시며, 늘 설렘을 갖고 계속 나아가세요."
+     "ko": "Take good care of your mental health, be kind to yourselves in your daily routine and always keep going with enthusiasm."
     },
     {
      "t": 1648.8,
      "s": "M",
      "es": "Hasta el próximo episodio de Easy Spanish Podcast.",
-     "ko": "다음 이지 스패니시 팟캐스트 에피소드에서 만나요."
+     "ko": "Until the next episode of Easy Spanish Podcast."
     },
     {
      "t": 1653.0,
      "s": "M",
      "es": "Un abrazo inmenso para todos y que tengan una semana genial.",
-     "ko": "모두에게 크나큰 포옹을 보내요, 멋진 한 주 보내세요."
+     "ko": "A huge hug to everyone, and have a great week."
     },
     {
      "t": 1658.3,
      "s": "M",
      "es": "Adiós.",
-     "ko": "안녕히 가세요."
+     "ko": "Bye."
     }
    ]
   }
