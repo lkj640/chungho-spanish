@@ -10,7 +10,7 @@
   1) 문장과 시작 시각 얻기
      - 유튜브: 해당 언어 자막(json3)만 받아요. 영상·오디오는 받지 않아요(플레이어는 유튜브 임베드).
      - 오디오: faster-whisper로 받아 적고, --transcript가 있으면 그 대본 문장에 시각을 맞춰요.
-  2) Claude API로 받아쓰기 오류 교정 · 한국어 번역 · 화자 · 섹션
+  2) Claude API로 받아쓰기 오류 교정 · 영어 번역(--tr ko면 한국어) · 화자 · 섹션
   3) Claude API로 제목 · 요약 · 단어 · 문법 · 표현 · 퀴즈 (meta.json)
   4) lessons/<언어>-<날짜>/ 에 script.txt · meta.json (· audio.m4a) 저장 → tools/build.py 실행
   5) --push 를 주면 git commit + push
@@ -35,6 +35,8 @@ LANGS = {
     "en": {"name": "영어", "sub": ["en", "en-US", "en-GB"], "whisper": "small.en", "level": "CEFR"},
 }
 CJK = ("zh", "ja")
+TR = "en"  # 번역 언어: "en"(기본, 2026-12-02부터) 또는 "ko" — --tr로 바꿔요
+TR_NAME = {"en": "영어", "ko": "한국어"}
 END_PUNCT = "。！？!?…"
 
 
@@ -308,10 +310,11 @@ def translate(client, model, lang, rows, info, chunk, work, fresh):
         f"너는 한국인 학습자를 위한 {name} 청취 강의를 만드는 편집자야. 원문 문장 목록을 받아서 다음을 해.\n"
         "1) text: 받아쓰기 오류(동음이의어, 고유명사, 빠진 문장 부호)를 문맥으로 바로잡은 원문. 내용·말투는 바꾸지 말고, 문장을 합치거나 나누지 마.\n"
         "   자막에 문장 부호가 없으면 자연스럽게 넣어. 중국어는 간체자와 전각 부호(，。？！)를 써.\n"
-        "2) ko: 자연스러운 한국어 번역. 구어체 '-요' 말투, 학습자가 원문과 대응을 찾기 쉽게 너무 의역하지 마.\n"
+        + ("2) ko: 자연스러운 영어 번역(필드 이름은 ko지만 영어로 써). 학습자가 원문과 대응을 찾기 쉽게 너무 의역하지 마.\n" if TR == "en" else
+           "2) ko: 자연스러운 한국어 번역. 구어체 '-요' 말투, 학습자가 원문과 대응을 찾기 쉽게 너무 의역하지 마.\n") +
         "3) speaker: 짧은 화자 코드(A, B, 또는 이름 머리글자). 대화 흐름(질문-대답, 맞장구)과 f0(목소리 높낮이 Hz, 0은 모름)를 참고해 정해. "
         "   주어진 화자 정보가 있으면 그대로 따라. 한 사람만 말하면 모두 같은 코드.\n"
-        "4) sections: 주제가 바뀌는 문장 번호 i와 한국어 섹션 제목(예: '① 문자의 역사 — 읽기 전용 영역은 없다'). 첫 문장은 반드시 포함. 15분에 5~8개 정도.\n"
+        f"4) sections: 주제가 바뀌는 문장 번호 i와 {TR_NAME[TR]} 섹션 제목(예: {"'① The history of writing — no read-only zones'" if TR == "en" else "'① 문자의 역사 — 읽기 전용 영역은 없다'"} 형식). 첫 문장은 반드시 포함. 15분에 5~8개 정도.\n"
         "5) speakers: 이번에 쓴 화자 코드와 표시 이름(원어 이름을 알면 원어로, 모르면 '진행자 A'처럼).\n"
         "모든 입력 문장에 대해 같은 i로 정확히 한 줄씩 돌려줘."
     )
@@ -363,10 +366,10 @@ def make_meta(client, model, lang, lines, info, n_vocab):
         f"- title: 한국어 강의 제목 '핵심 주제 — 부제' 형식. original_title: 원어로 된 짧은 제목. emoji: 이모지 1개.\n"
         f"- level: '{lv} 4–5'처럼 범위. summary: 한국어 4~6문장, 내용 흐름과 배울 점.\n"
         "- topics: 원어로 된 주제 4~6개(짧은 구).\n"
-        "- grammar: 6개. title은 '① 구문 — 한국어 뜻' 형식, lead는 언제 쓰는지 한 문장, examples 2~3개는 반드시 대본에 나온 문장 그대로, "
+        f"- grammar: 6개. title은 '① 구문 — 한국어 뜻' 형식(설명 lead·tip도 한국어), examples의 ko는 {TR_NAME[TR]} 번역, lead는 언제 쓰는지 한 문장, examples 2~3개는 반드시 대본에 나온 문장 그대로, "
         f"reading은 {reading}(문장 전체), tip은 짧은 팁.\n"
-        "- phrases: 대본에서 그대로 따라 말하기 좋은 짧은 표현 10개.\n"
-        f"- vocab: {n_vocab}개 내외. word는 사전형, reading은 {reading}, ko는 뜻, ex는 대본에 나온 예문 그대로, exKo는 번역.\n"
+        f"- phrases: 대본에서 그대로 따라 말하기 좋은 짧은 표현 10개, ko는 {TR_NAME[TR]} 번역.\n"
+        f"- vocab: {n_vocab}개 내외. word는 사전형, reading은 {reading}, ko는 {TR_NAME[TR]} 뜻, ex는 대본에 나온 예문 그대로, exKo는 {TR_NAME[TR]} 번역.\n"
         "- quiz: 12문항. 원어로 묻고, 4지선다, answer는 0부터 시작하는 정답 번호, explain은 근거가 되는 대본 문장. 정답 위치를 골고루 섞어.\n"
         "대본에 없는 내용을 지어내지 마."
     )
@@ -390,7 +393,7 @@ def lesson_id(lang, date):
 def write_script(path, rows, lines, sections, speakers, duration, src_note):
     sec_at = {s["i"]: s["title"] for s in sections}
     sec_at.setdefault(0, "대본")
-    out = ["# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 한국어",
+    out = ["# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | " + TR_NAME[TR],
            "# 화자: " + ", ".join(f"{c} = {n}" for c, n in speakers.items()) + ". END = 끝 시각",
            f"# 원본: {src_note}. tools/make_lesson.py로 자동 생성(Claude가 교정·번역).",
            f"END {mmss_short(duration)}", "", ""]
@@ -424,6 +427,7 @@ def write_meta(path, lang, date, m, src, speakers, duration):
     meta.update({
         "duration": mmss_short(duration), "speakers": speakers,
         **({"hideCast": True} if src.get("hideCast") else {}),
+        **({"translation": "en"} if TR == "en" else {}),
         "summary": m["summary"], "topics": m["topics"],
         "grammar": [{"title": g["title"], "lead": g["lead"], "examples": [ex(e) for e in g["examples"]], "tip": g["tip"]}
                     for g in m["grammar"]],
@@ -477,8 +481,11 @@ def main():
     ap.add_argument("--hide-cast", action="store_true", help="화자 이름 숨기기(딥 다이브 형식)")
     ap.add_argument("--no-llm", action="store_true", help="Claude 없이 문장·시각만 만들기(번역 칸은 비움)")
     ap.add_argument("--fresh", action="store_true", help="저장된 중간 결과를 무시하고 처음부터")
+    ap.add_argument("--tr", choices=["en", "ko"], default="en", help="번역 언어 (기본 en = 영어, ko = 한국어)")
     ap.add_argument("--push", action="store_true", help="빌드 후 git commit + push")
     a = ap.parse_args()
+    global TR
+    TR = a.tr
 
     lang, vid = a.lang, youtube_id(a.source[0])
     key = vid or Path(a.source[0]).stem
