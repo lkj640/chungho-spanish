@@ -37,6 +37,7 @@ LANGS = {
 CJK = ("zh", "ja")
 TR = "en"  # 번역 언어: "en"(기본, 2026-12-02부터) 또는 "ko" — --tr로 바꿔요
 TR_NAME = {"en": "영어", "ko": "한국어"}
+SEC_EX = {"en": "'① The history of writing — no read-only zones'", "ko": "'① 문자의 역사 — 읽기 전용 영역은 없다'"}
 END_PUNCT = "。！？!?…"
 
 
@@ -314,7 +315,7 @@ def translate(client, model, lang, rows, info, chunk, work, fresh):
            "2) ko: 자연스러운 한국어 번역. 구어체 '-요' 말투, 학습자가 원문과 대응을 찾기 쉽게 너무 의역하지 마.\n") +
         "3) speaker: 짧은 화자 코드(A, B, 또는 이름 머리글자). 대화 흐름(질문-대답, 맞장구)과 f0(목소리 높낮이 Hz, 0은 모름)를 참고해 정해. "
         "   주어진 화자 정보가 있으면 그대로 따라. 한 사람만 말하면 모두 같은 코드.\n"
-        f"4) sections: 주제가 바뀌는 문장 번호 i와 {TR_NAME[TR]} 섹션 제목(예: {"'① The history of writing — no read-only zones'" if TR == "en" else "'① 문자의 역사 — 읽기 전용 영역은 없다'"} 형식). 첫 문장은 반드시 포함. 15분에 5~8개 정도.\n"
+        f"4) sections: 주제가 바뀌는 문장 번호 i와 {TR_NAME[TR]} 섹션 제목(예: {SEC_EX[TR]} 형식). 첫 문장은 반드시 포함. 15분에 5~8개 정도.\n"
         "5) speakers: 이번에 쓴 화자 코드와 표시 이름(원어 이름을 알면 원어로, 모르면 '진행자 A'처럼).\n"
         "모든 입력 문장에 대해 같은 i로 정확히 한 줄씩 돌려줘."
     )
