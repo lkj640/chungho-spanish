@@ -201,6 +201,7 @@ FORCE.update({"星期一觉得累": "xīng qī yī jué de lèi", "也觉得出�
 FORCE.update({"又是星期一了": "yòu shì xīng qī yī le", "我还给自己": "wǒ hái gěi zì jǐ", "还有为朋友": "hái yǒu wèi péng yǒu"})  # 2026-11-24 zh
 FORCE.update({"紧张地": "jǐn zhāng de"})  # 2026-11-26 zh
 FORCE.update({"粗暴地": "cū bào de", "无意识地": "wú yì shí de", "不断地": "bú duàn de", "短暂地": "duǎn zàn de", "诚实地": "chéng shí de", "生动地": "shēng dòng de", "反差": "fǎn chā", "是你得到了": "shì nǐ dé dào le"})  # 2026-11-26-2 zh
+FORCE.update({"很多觉还是累": "hěn duō jiào hái shì lèi"})  # 2026-12-04 zh
 FORCE.update({"温柔地": "wēn róu de", "做错了事": "zuò cuò le shì", "这种东西": "zhè zhǒng dōng xī"})  # 2026-11-30 zh
 FORCE.update({"也不长": "yě bù cháng", "两种东西": "liǎng zhǒng dōng xī", "温和地笑": "wēn hé de xiào", "不停地": "bù tíng de"})  # 2026-12-01 zh
 JA_FORCE = {"いつの間にか": [["いつの", ""], ["間", "ま"], ["にか", ""]], "ている間に": [["ている", ""], ["間", "あいだ"], ["に", ""]],
