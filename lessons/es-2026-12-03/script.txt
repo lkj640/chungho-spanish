@@ -1,0 +1,272 @@
+# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 한국어
+# 화자: H = 진행자(Spanish Amigos). 한 사람이 혼자 이야기하는 멕시코 스페인어 동기부여 토크예요. END = 오디오 끝 시각
+# 원본: 사용자 오디오(How to Stay Motivated Learning Spanish — Comprehensible Input)를 Whisper(medium)로 받아쓰기. 인식 오류(seis meses, si ya→seis meses, y ya / como si ya me conoces→como ya me conoces 등)를 바로잡았어요.
+# 시각은 Whisper 단어 시각으로 구한 문장별 시작 시각이에요.
+END 14:25
+
+## 인사 — 의욕이 떨어질 때 다시 꺼내 보는 영상
+[00:00.80]
+H | Hola, hola. Un gusto verte de nuevo por aquí. | 안녕, 안녕하세요. 여기서 다시 만나서 반가워요.
+[00:03.90]
+H | Y si este es tu primer video, bienvenido a Spanish Amigos. | 이 영상이 처음이라면, Spanish Amigos에 온 걸 환영해요.
+[00:10.38]
+H | La conversación de hoy va a ser una plática motivacional. | 오늘 이야기는 동기부여 토크예요.
+[00:14.54]
+H | La idea de este video es que esté disponible a través del tiempo, | 이 영상은 언제든 다시 볼 수 있게 만들려고 해요.
+[00:18.68]
+H | para que, si en algún momento te sientes desmotivado o estás dudando, tal vez no sabes si vale la pena aprender el español, o estás como simplemente desmotivado, este es tu video. | 혹시 언젠가 의욕이 없거나, 스페인어를 배울 가치가 있는지 망설여지거나, 그냥 기운이 빠질 때, 이 영상이 바로 당신을 위한 영상이에요.
+[00:32.66]
+H | Entonces, lo puedes ver en cualquier momento para inspirarte un poquito, para motivarte. | 그러니까 조금 영감을 얻고 싶을 때, 의욕을 내고 싶을 때 언제든 보면 돼요.
+[00:39.02]
+H | Porque, bueno, de entrada, es muy normal en cualquier proceso que requiere tiempo tener altas y bajas. | 왜냐하면, 우선 시간이 걸리는 과정이라면 무엇이든 기복이 있는 게 아주 정상이거든요.
+[00:46.28]
+H | Y va a haber días que estamos súper motivados y sentimos que podemos conquistar el mundo. | 엄청 의욕이 넘쳐서 세상을 정복할 수 있을 것 같은 날도 있을 거고,
+[00:50.36]
+H | Y puede haber temporadas, épocas, un día que tal vez nos sentimos un poquito más apachurrados, por decirlo así. Un poquito más bajoneados. | 어떤 시기나 어떤 날엔 좀 더 풀이 죽은, 말하자면 좀 더 처지는 기분일 수도 있어요.
+[01:00.82]
+H | Entonces, para eso quiero crear este contenido. | 그래서 이 콘텐츠를 만들고 싶었어요.
+## 언어 배우기는 '라이프스타일' — 헬스장처럼
+[01:03.14]
+H | Porque la idea es mantener esa consistencia, como lo hemos platicado en otros videos, más allá de si el español es muy difícil o no. | 다른 영상에서도 이야기했듯이, 스페인어가 어렵든 아니든 핵심은 꾸준함을 유지하는 거니까요.
+[01:14.38]
+H | Uno de los retos más grandes es ser consistente, y que toma tiempo. | 가장 큰 도전 중 하나는 꾸준한 것, 그리고 시간이 걸린다는 거예요.
+[01:19.24]
+H | Y yo, justo el otro día, cuando estaba pensando ideas para este video, pensaba eso. | 그리고 바로 며칠 전, 이 영상 아이디어를 생각하다가 이런 생각을 했어요.
+[01:26.52]
+H | Como que la verdad de aprender un idioma, cualquiera, es un estilo de vida. | 사실 어떤 언어든 언어를 배운다는 건 하나의 라이프스타일이라는 거예요.
+[01:30.50]
+H | Yo lo comparaba como ir al gimnasio. No es como hacer ejercicio, te inscribes un mes al gimnasio, haces ejercicio y dices "ya estoy de por vida". | 저는 헬스장 다니는 것에 비유했어요. 헬스장에 한 달 등록해서 운동하고 '이제 평생 됐다' 하는 게 아니잖아요.
+[01:40.62]
+H | Es más bien como haces el ejercicio parte de tu vida. | 오히려 운동을 삶의 일부로 만드는 거죠.
+[01:46.02]
+H | Y ya tú decidirás cuántas veces lo quieres hacer a la semana, o qué tipo de ejercicio, o cómo te gusta mantenerte activo. | 일주일에 몇 번 할지, 어떤 운동을 할지, 어떻게 활동적으로 지낼지는 각자 정하는 거고요.
+[01:52.52]
+H | Pero para mí es algo que vas a hacer toda tu vida para mantenerte saludable, para mantenerte sano. | 하지만 저에겐 건강을 지키려고 평생 하는 거예요.
+[01:58.72]
+H | Y en paralelo, aquí voy con todo esto: el español es muy parecido. | 그리고 이걸 나란히 놓고 보면, 하고 싶은 말은 이거예요. 스페인어도 아주 비슷해요.
+[02:03.42]
+H | Si tú quieres aprender el español, me imagino que es para el resto de tu vida. | 스페인어를 배우고 싶다면, 아마 남은 평생을 위해서일 거예요.
+[02:07.36]
+H | Y no es que un día llegas y dices "ya aprendí español, ya no tengo que mejorar, ya terminé". | 어느 날 '이제 스페인어 다 배웠어, 더 늘 필요 없어, 끝났어' 하는 게 아니에요.
+[02:12.48]
+H | Es más bien cómo lo vas a integrar para que sea parte de tu vida. | 오히려 스페인어를 삶의 일부가 되도록 어떻게 녹여 낼지의 문제예요.
+[02:17.20]
+H | Y por eso, más allá de que requiera tiempo… porque mucha gente me dice: "¿Cuánto tiempo crees que me va a tomar aprender español?" | 그래서 시간이 걸린다는 것과는 별개로… 많은 분이 제게 '스페인어 배우는 데 얼마나 걸릴 것 같아요?' 하고 물어요.
+[02:26.74]
+H | Pues no es como que yo te digo "seis meses, y ya". | 그런데 제가 '6개월이면 끝' 이렇게 말할 수 있는 게 아니에요.
+[02:29.20]
+H | Yo creo que vas aprendiendo a hablar y a expresarte mejor con el tiempo, pero nunca dejamos de aprender. | 시간이 지나면서 말하고 표현하는 게 점점 나아지지만, 우리는 결코 배움을 멈추지 않아요.
+[02:36.00]
+H | Yo sigo aprendiendo cosas en español, sigo mejorando. | 저도 스페인어로 계속 새로운 걸 배우고 있고, 계속 늘고 있어요.
+[02:38.92]
+H | Cuando leo un libro en español, aprendo palabras, aprendo nuevas herramientas. | 스페인어로 책을 읽으면 단어도 배우고 새로운 도구도 배워요.
+[02:45.26]
+H | Entonces, lo que quería es, primero, poner en perspectiva el proceso del español como un estilo de vida, no simplemente como una fecha de comienzo y de fin. | 그래서 먼저 스페인어 배우기를 시작일과 끝나는 날이 있는 게 아니라 라이프스타일로 보자는 거예요.
+[02:56.94]
+H | En seis meses ya vas a estar del otro lado, ponte tú. | '6개월이면 저 너머에 가 있을 거야' 같은 게 아니라요.
+[03:00.80]
+H | Es más bien cómo integro el aprendizaje del español a lo largo de mi vida, | 오히려 평생에 걸쳐 스페인어 공부를 어떻게 삶에 녹이느냐,
+[03:05.58]
+H | y cómo me motivo en esos días, o te digo, a veces temporadas, en los que siento un poquito más de resistencia. | 그리고 좀 더 저항감이 드는 그런 날들, 때로는 그런 시기에 어떻게 스스로 의욕을 내느냐예요.
+[03:12.98]
+H | Porque tal vez con el ejercicio o la actividad física nos ha pasado lo mismo. | 운동이나 신체 활동에서도 똑같은 일을 겪어 봤을 거예요.
+[03:17.00]
+H | Estamos a veces súper motivados, y luego tal vez hay un cambio de temporada, o cambió nuestra rutina, y nos cuesta un poquito volver a retomar. | 엄청 의욕이 넘치다가도 계절이 바뀌거나 일과가 바뀌면 다시 시작하기가 좀 힘들어지잖아요.
+[03:25.40]
+H | Entonces, eso era un poquito la plática, la introducción de las ideas que quería, bueno, para platicarte, vaya. | 자, 이게 들려주고 싶었던 생각의 도입부, 그러니까 이야기의 시작이었어요.
+## ① 내가 의욕을 내는 4단계 — 멈추기 · 중심 잡기 · 영감 얻기 · 바로 시작하기
+[03:35.90]
+H | Y ahora sí, vamos a ir a lo más concreto. Te quiero platicar tres cosas de manera muy concreta. | 이제 진짜 구체적인 이야기로 가 볼게요. 아주 구체적으로 세 가지를 이야기하고 싶어요.
+[03:40.84]
+H | La primera es cómo me motivo yo. | 첫 번째는 제가 어떻게 의욕을 내느냐예요.
+[03:44.22]
+H | Más allá de aprender español o cualquier otra cosa, es un proceso para poderte motivar independientemente de lo que estés haciendo. | 스페인어든 다른 무엇이든, 무엇을 하든 상관없이 스스로 의욕을 낼 수 있는 과정이에요.
+[03:53.38]
+H | Pero es muy importante para el español, porque yo creo que es clave poder mantener el español, aunque sea, como lo hemos hablado, un poquito todos los días. | 그런데 스페인어에 아주 중요해요. 이야기했듯이 매일 조금이라도 스페인어를 유지하는 게 핵심이라고 생각하거든요.
+[04:02.94]
+H | La clave es no dejar de hacerlo simplemente porque se siente más difícil, porque te aburriste o porque te desmotivaste. | 핵심은 더 어렵게 느껴진다고, 지루해졌다고, 의욕이 떨어졌다고 그만두지 않는 거예요.
+[04:10.94]
+H | Entonces, tomé aquí, como ya me conoces, un par de notitas, porque quiero ser muy puntual. | 그래서 저를 아시겠지만, 정확하게 말하고 싶어서 메모를 좀 해 왔어요.
+[04:18.00]
+H | Mi proceso: lo primero que hago es tomar una pausa. | 제 과정은 이래요. 제일 먼저 잠깐 멈춰요.
+[04:23.84]
+H | Echarme un paso para atrás y reconocer que es parte del proceso. | 한 발 물러서서 이것도 과정의 일부라는 걸 인정해요.
+[04:28.04]
+H | Que es una temporada, no es el resto de mi vida o que siempre va a ser así. | 이건 한때일 뿐이지, 남은 평생도 아니고 늘 이럴 것도 아니라고요.
+[04:34.08]
+H | A veces la mente nos abruma, y por eso mi primer paso es pausa. | 가끔 생각이 우리를 짓누르니까, 그래서 첫 단계는 멈추기예요.
+[04:39.26]
+H | Tomo un paso para atrás, y veo todo con perspectiva, y digo: "Esto es una temporada. Esto es simplemente una etapa de este proceso." | 한 발 물러서서 전체를 바라보고 말해요. '이건 한때야. 이건 그저 이 과정의 한 단계일 뿐이야.'
+[04:49.58]
+H | Después de que hago una pausa, me centro. ¿A qué me refiero con esto? | 멈춘 다음엔 중심을 잡아요. 무슨 뜻이냐면요,
+[04:54.96]
+H | Respiro profundo, me siento presente, y remuevo todos los juicios o prejuicios sobre mis expectativas. | 깊이 숨을 쉬고, 지금 여기에 있음을 느끼고, 내 기대에 대한 온갖 판단과 선입견을 걷어 내요.
+[05:04.28]
+H | Y una vez ya me empiezo a sentir presente, me siento más ligera, me siento menos, por decirlo, racional, como menos dura con mis expectativas. | 그렇게 지금에 머무는 느낌이 들기 시작하면 더 가벼워지고, 말하자면 덜 이성적이 되고, 내 기대에 덜 엄격해져요.
+[05:15.04]
+H | Y de ahí me gusta hacer algo para inspirarme. | 그리고 거기서 영감을 얻으려고 뭔가를 해요.
+[05:19.00]
+H | No necesariamente relacionado con la tarea que tengo pendiente, pero si está relacionada, pues mucho mejor. | 꼭 해야 할 일과 관련 있을 필요는 없지만, 관련이 있으면 훨씬 좋고요.
+[05:26.70]
+H | Entonces, si yo tengo que hacer algo y me falta motivación, pauso. Como te digo, tomo un paso para atrás. | 그러니까 뭔가 해야 하는데 의욕이 없으면 멈춰요. 말했듯이 한 발 물러서요.
+[05:35.76]
+H | Me centro, me siento presente, y después me inspiro. | 중심을 잡고, 지금을 느끼고, 그다음 영감을 얻어요.
+[05:39.30]
+H | Empiezo a hacer algo que tenga ganas de hacer, algo que me vaya a hacer sentir bien o que yo disfrute. | 하고 싶은 일, 기분이 좋아지거나 즐길 수 있는 일을 하기 시작해요.
+[05:48.88]
+H | Idealmente, entre más relacionada con la tarea que tengo que hacer, mejor. | 이상적으로는 해야 할 일과 관련이 많을수록 좋아요.
+[05:54.12]
+H | Entonces, por ejemplo, aquí con el español, si tal vez tú estás trabajando en un tema que te tiene como un poquito frustrado o cansado o desmotivado, | 예를 들어 스페인어라면, 지금 공부하는 주제 때문에 좀 답답하거나 지치거나 의욕이 없다면,
+[06:03.24]
+H | puedes hacer algo en español que sí te guste, que te interese. | 스페인어로 정말 좋아하는 것, 관심 있는 걸 해 보세요.
+[06:06.22]
+H | Tal vez es ver un video, es una conversación, una nueva receta de cocina. En fin, algo en español que te motive. | 영상을 보거나, 대화를 하거나, 새 요리 레시피를 보거나. 아무튼 의욕이 생기는 스페인어 무언가요.
+[06:15.88]
+H | Y ahí es donde yo digo: empiezo a calibrarme. | 그게 제가 말하는 '나를 다시 맞추는' 단계예요.
+[06:19.90]
+H | Entonces, una vez ya entro en mi zona de inspiración, viene la cuarta parte: entro de lleno a la tarea que me estaba causando resistencia. | 그리고 영감의 영역에 들어서면 네 번째 단계가 와요. 저항감을 주던 그 일에 곧장 뛰어드는 거예요.
+[06:30.52]
+H | Entonces, una vez ya me inspiré, ya como que estoy más motivada, me siento más ligera, entro de lleno a la tarea pendiente. | 영감을 얻고 좀 더 의욕이 생기고 가벼워지면, 미뤄 둔 일에 바로 뛰어들어요.
+[06:38.60]
+H | Ahí tú puedes aprovechar y entrar tal vez a practicar un poquito más el subjuntivo, conjugaciones en el pasado, | 그때를 놓치지 말고 접속법이나 과거형 활용을 조금 더 연습해 봐요.
+[06:46.14]
+H | o cualquiera que sea el tema que te está creando resistencia o te está costando un poquito más. | 아니면 저항감을 주거나 좀 더 힘든 주제가 무엇이든요.
+[06:53.80]
+H | Entonces, bueno, ese es mi proceso para motivarme con cualquier cosa. | 자, 이게 무엇이든 의욕을 내는 제 과정이에요.
+[06:58.38]
+H | Porque, pues, te digo, con procesos de la vida a veces nos pasa que encontramos temporaditas en la vida en que decimos: "Ah, hoy no tengo ganas." | 왜냐하면 살다 보면 '아, 오늘은 하기 싫다' 하는 시기를 만나잖아요.
+[07:07.68]
+H | Pero entonces yo digo: ¿qué sí puedo hacer hoy para no perder ese momentum, | 그럴 때 저는 생각해요. 이 흐름을 놓치지 않으려면 오늘 무엇을 할 수 있을까,
+[07:11.88]
+H | para poder hoy tener una palomita y decir "hice algo relacionado con esto que tanto me apasiona"? | 오늘 체크 표시 하나를 하고 '내가 정말 좋아하는 이것과 관련된 걸 했다'고 말할 수 있으려면요?
+## ② 처음으로 돌아가기 — 왜 스페인어를 배우기로 했을까
+[07:19.16]
+H | Y dicho eso, entramos al punto número dos. | 그럼 두 번째 이야기로 넘어갈게요.
+[07:22.92]
+H | Otra cosa importante para mantenerte motivado es regresar al origen. | 의욕을 유지하는 데 또 중요한 건 처음으로 돌아가는 거예요.
+[07:28.48]
+H | ¿Por qué decidiste aprender español? ¿Por qué quieres aprender español? | 왜 스페인어를 배우기로 했나요? 왜 스페인어를 배우고 싶나요?
+[07:33.18]
+H | Y para mí eso es bien importante, ¿no? Porque donde hay una intención o donde hay un deseo, hay un camino. | 저에겐 이게 정말 중요해요. 의지가, 바람이 있는 곳에 길이 있으니까요.
+[07:40.44]
+H | Por ahí hay una frase en inglés, ¿no? Pero, bueno, en español es: si tienes deseos de algo, vas a encontrar la manera de hacerlo. | 영어에 이런 말이 있죠. 스페인어로 하면, 뭔가를 바라면 그걸 할 방법을 찾게 된다는 거예요.
+[07:48.46]
+H | Entonces, para mí es bien importante regresar al origen. | 그래서 처음으로 돌아가는 게 정말 중요해요.
+[07:52.04]
+H | Aquí hay algo que considerar. | 여기서 생각해 볼 게 있어요.
+[07:55.14]
+H | Si tú regresas al origen y ya no te motiva tanto, es hora de profundizar y volver a redescubrir por qué es que quieres aprender español. | 처음으로 돌아갔는데 더 이상 그만큼 의욕이 생기지 않는다면, 더 깊이 들어가서 왜 스페인어를 배우고 싶은지 다시 발견할 때예요.
+[08:04.56]
+H | Porque nos pasa, y se vale, ¿no? | 그런 일은 생기고, 그래도 괜찮아요.
+[08:06.64]
+H | Porque a veces, por dar el ejemplo más concreto, tenemos ganas de ir al gimnasio y nos inscribimos, y a los tres meses tal vez empieza la resistencia o nos sentimos aburridos. | 가장 구체적인 예를 들면, 헬스장에 가고 싶어서 등록했는데 석 달쯤 지나면 저항감이 생기거나 지루해지죠.
+[08:17.22]
+H | Bueno, hay que reinventar el "¿por qué me inscribí al gimnasio? ¿Cuál era mi objetivo? ¿Cuál era mi meta? ¿Qué es lo que quiero lograr en mi vida?" | 그럼 '내가 왜 헬스장에 등록했지? 목표가 뭐였지? 내 삶에서 이루고 싶은 게 뭐지?'를 새로 만들어야 해요.
+[08:26.32]
+H | Y bueno, regresar, te digo, al origen. | 말했듯이 처음으로 돌아가는 거예요.
+[08:28.60]
+H | Si la pregunta te sigue motivando, úsala como tu compás, como tu brújula para seguir motivándote. | 그 질문이 여전히 의욕을 준다면, 그걸 계속 힘을 내게 하는 나침반으로 삼으세요.
+[08:37.28]
+H | Y si ya no te motiva tanto esa razón original, buscar un poquito más de profundidad y volver a reinventar el porqué quieres seguir aprendiendo español. | 그리고 처음 이유가 더는 그만큼 힘이 되지 않는다면, 조금 더 깊이 들어가서 스페인어를 계속 배우고 싶은 이유를 다시 만들어 보세요.
+[08:45.88]
+H | ¿Qué es lo que te da emoción? Es tal vez viajar, hacer amigos, poder leer un buen libro en español. En fin, las razones son muchas. | 무엇이 설레게 하나요? 여행일 수도 있고, 친구를 사귀는 것, 스페인어로 좋은 책을 읽는 것일 수도 있죠. 이유는 아주 많아요.
+[08:55.34]
+H | Y de hecho, me encantaría que me platiques. Aprovechemos un paréntesis, y me puedes platicar por qué estás aprendiendo español, | 그리고 사실 여러분 이야기를 정말 듣고 싶어요. 잠깐 쉬어 가면서, 왜 스페인어를 배우고 있는지,
+[09:03.10]
+H | por qué te dan tantas ganas de aprender español, para que aquí mismo nos motivemos entre todos, | 왜 그렇게 스페인어를 배우고 싶은지 말해 주세요. 그러면 여기서 우리 모두 서로 힘을 낼 수 있잖아요.
+[09:08.32]
+H | porque tal vez la razón por la que tú quieres aprender español motiva a alguien más. | 당신이 스페인어를 배우고 싶은 이유가 다른 누군가에게 힘이 될지도 모르니까요.
+[09:13.50]
+H | Entonces, ¿por qué no compartimos? Me encantaría saber y conocerte un poquito más. | 그러니 함께 나눠 볼까요? 여러분을 조금 더 알고 싶어요.
+## ③ 솔직하게 돌아보기 — 무엇이 통하고, 무엇이 안 통하나
+[09:18.40]
+H | Y bueno, ya tenemos cómo me motivo yo, regresar al origen, | 자, 이제 제가 의욕을 내는 방법, 처음으로 돌아가기를 이야기했고,
+[09:23.00]
+H | y el último punto, que también es muy importante para mí de revisar, es ser muy honestos y tomar un momento de reflexión, | 마지막으로 저에게 아주 중요한 점검은, 아주 솔직해지고 잠깐 돌아보는 시간을 갖는 거예요.
+[09:32.40]
+H | y decir qué sí está funcionando y qué tal vez ya no está funcionando. | 무엇이 잘 되고 있고, 무엇이 더 이상 안 되고 있는지 말해 보는 거죠.
+[09:39.06]
+H | Porque, siguiendo el ejemplo del gimnasio, tal vez tú quieres seguir haciendo actividades físicas y ejercicio, pero el gimnasio ya no es para ti. | 헬스장 예를 이어 가면, 계속 몸을 움직이고 운동하고 싶은데 헬스장은 더 이상 나랑 안 맞을 수 있어요.
+[09:47.74]
+H | Tal vez después de tres meses te gustó hacer ejercicio, pero ya el gimnasio per se ya no te motiva. | 석 달 지나 보니 운동은 좋은데, 헬스장 자체는 더 이상 의욕을 주지 않는 거죠.
+[09:54.48]
+H | Lo mismo con el español. | 스페인어도 마찬가지예요.
+[09:55.76]
+H | Puede ser que al principio encontraste un gran libro, o encontraste algún recurso que te motivaba mucho, | 처음엔 좋은 책이나 아주 의욕을 주는 자료를 찾았는데,
+[10:01.24]
+H | y tal vez o ya te aburriste o ya no te motiva de la misma manera. | 이젠 지루해졌거나 예전만큼 힘이 되지 않을 수 있어요.
+[10:06.50]
+H | Entonces, es bien importante también actualizar cómo estás aprendiendo español, | 그러니까 스페인어를 배우는 방식을 업데이트하는 것도 정말 중요해요.
+[10:11.76]
+H | qué sí, te repito, qué sí te está funcionando, qué sí te gusta, qué sí te da ganas de mejorar tu español, | 다시 말하지만, 무엇이 효과가 있는지, 무엇이 좋은지, 무엇이 스페인어를 늘리고 싶게 하는지,
+[10:17.86]
+H | y tal vez qué cosas ya te están creando un poquito de resistencia. | 그리고 어떤 것들이 이미 조금 저항감을 주고 있는지요.
+[10:22.88]
+H | Entonces, tal vez es más el cómo estás aprendiendo o qué estás haciendo que lo que estás aprendiendo. ¿Me explico? | 그러니까 무엇을 배우느냐보다 어떻게 배우고 있느냐, 무엇을 하고 있느냐의 문제일 수 있어요. 무슨 말인지 아시겠죠?
+[10:31.70]
+H | Entonces, este punto de reflexión también es importante, porque a veces no es el aprender el español, es cómo lo estás haciendo. | 그래서 이 돌아보기도 중요해요. 때로는 스페인어 배우기 자체가 아니라 하는 방식이 문제거든요.
+[10:38.48]
+H | Y ahí otra vez te invito a que reinventes tu práctica, porque si tú quieres aprender español, más allá de que tome mucho tiempo, es un estilo de vida. | 그래서 다시 한번 연습 방식을 새로 만들어 보라고 권해요. 스페인어를 배우고 싶다면, 시간이 오래 걸리는 것과 별개로 그건 라이프스타일이니까요.
+## 요가처럼 — 서두르지 않고 삶의 일부로
+[10:50.84]
+H | O sea, por ejemplo, como a mí me encanta… te he platicado, a mí me gusta mucho el yoga. | 예를 들어, 제가 정말 좋아하는… 말씀드렸듯이 저는 요가를 아주 좋아해요.
+[10:55.30]
+H | Yo no es que te diga: "Es que toma mucho tiempo ser bueno en yoga." Puede que gente piense así, | 저는 '요가를 잘하려면 시간이 오래 걸려' 이렇게 말하지 않아요. 그렇게 생각하는 사람도 있겠지만,
+[11:01.38]
+H | pero para mí el yoga es algo que yo quiero hacer por el resto de mi vida. Entonces no tengo prisas. | 저에게 요가는 남은 평생 하고 싶은 거예요. 그래서 서두르지 않아요.
+[11:05.74]
+H | Y obviamente, entre más lo practico, mejor soy, pero no hay como un tiempo, como "en seis meses tengo que poder hacer esto". | 물론 연습할수록 잘하게 되지만, '6개월 안에 이걸 할 수 있어야 해' 같은 기한은 없어요.
+[11:17.34]
+H | Es más bien como irlo practicando, e irlo disfrutando, e irlo haciendo parte de mi vida. | 오히려 조금씩 연습하고, 즐기고, 삶의 일부로 만들어 가는 거예요.
+[11:22.58]
+H | Y a veces, cuando me aburro de la práctica un poquito, integro otro tipo de movimientos o otro tipo de ejercicios, | 그리고 가끔 연습이 좀 지루해지면 다른 동작이나 다른 운동을 섞어요.
+[11:29.24]
+H | entonces va siendo ya más bien como una fusión, una práctica personal para mantener actividad física. | 그러다 보면 몸을 계속 움직이기 위한, 일종의 퓨전 같은 나만의 연습이 돼요.
+[11:38.12]
+H | Entonces, nada, te digo, te platico estas analogías porque a veces siento que, cuando nos falta motivación o llevamos mucho tiempo practicando algo, | 그러니까, 이런 비유를 드리는 건, 의욕이 없거나 뭔가를 오래 연습해 오다 보면
+[11:47.04]
+H | podemos tener ceguera de taller, y es fácil a veces aburrirte o sentir resistencia. | 익숙해서 오히려 못 보게 되는 '작업장 실명'이 생길 수 있고, 쉽게 지루해지거나 저항감을 느끼기 때문이에요.
+[11:53.76]
+H | Entonces, el reinventar cómo estás aprendiendo te puede ayudar a inspirarte otra vez. | 그래서 배우는 방식을 새로 만들면 다시 영감을 얻는 데 도움이 돼요.
+## 하루 3~5분 도전 — 1년 뒤엔 완전히 다른 스페인어
+[12:02.54]
+H | Y por ahí te dejo, entonces, el tip, y para que reflexiones una pregunta. | 그럼 여기서 팁과 함께 생각해 볼 질문을 하나 드릴게요.
+[12:06.52]
+H | Por ejemplo, ¿qué actividad relacionada con el español puedes practicar todos los días, y en un año estarías en una posición, por decirlo así, completamente diferente? | 예를 들어, 매일 할 수 있는 스페인어 관련 활동은 무엇이고, 그걸 하면 1년 뒤 말하자면 완전히 다른 위치에 있게 될까요?
+[12:23.36]
+H | Entonces, no es un reto inalcanzable, pero es qué puedes hacer todos los días por cinco minutitos, | 이룰 수 없는 도전이 아니라, 매일 5분 정도 할 수 있는 것,
+[12:29.90]
+H | aparte de lo que ya estás haciendo, si estás tomando clases, viendo videos, estudiando, | 수업을 듣거나 영상을 보거나 공부하는 등 이미 하고 있는 것 말고,
+[12:35.30]
+H | que puede ser algo así simple, de tres a cinco minutos, que puedas hacer todos los días por un año. | 3~5분짜리 아주 간단한 거라도 1년 동안 매일 할 수 있는 거예요.
+[12:42.74]
+H | Y yo te lo puedo garantizar que de hoy a un año, tu español va a ser completamente diferente. | 장담하는데, 오늘부터 1년 뒤면 당신의 스페인어는 완전히 달라져 있을 거예요.
+[12:48.48]
+H | Entonces, a mí me gusta hacer ese tipo de retos o reflexiones para mantenerme motivada. | 그래서 저는 의욕을 유지하려고 이런 도전이나 돌아보기를 즐겨 해요.
+[12:54.08]
+H | Entonces, digamos que yo tuve un día súper ocupado, y bueno, no alcancé a hacer mi lección o mi clase o leer mi libro, | 예를 들어 엄청 바쁜 하루라서 레슨이나 수업, 책 읽기를 못 했다고 해 봐요.
+[12:59.92]
+H | pero digo: "Bueno, tengo ese reto de tres a cinco minutos, que no le puedo decir que no." | 그래도 '좋아, 3~5분짜리 그 도전은 거절할 수 없지' 하고 말해요.
+[13:04.54]
+H | Y eso me motiva y me mantiene mínimo en la línea de la práctica, | 그게 힘을 주고, 최소한 연습의 흐름 위에 나를 붙잡아 줘요.
+[13:09.90]
+H | sin que pasen muchos días sin hacer, cómo decirlo, sin hacer algo sobre lo que quiero aprender, sobre lo que tanto quiero aprender. | 내가 배우고 싶은 것, 정말 배우고 싶은 것에 대해 아무것도 하지 않은 채, 뭐랄까, 여러 날이 지나가지 않게요.
+[13:21.84]
+H | Entonces, en tu caso, si tú quieres aprender el español, ¿qué puedes hacer todos los días un poquito para mantenerte motivado o inspirado, | 그러니 당신의 경우, 스페인어를 배우고 싶다면 의욕과 영감을 유지하려고 매일 조금씩 무엇을 할 수 있을까요?
+[13:30.16]
+H | y saber que en un año tu español va a ser completamente diferente? Porque todo suma. | 그리고 1년 뒤면 스페인어가 완전히 달라져 있을 거라는 걸 알고요. 모든 게 쌓이니까요.
+## 마무리 — 당신의 스페인어 버전을 만나고 싶어요
+[13:35.64]
+H | Entonces, bueno, por ahí hay varias ideas, y nada, dejémoslo hasta aquí. | 자, 여러 아이디어를 드렸으니 오늘은 여기까지 할게요.
+[13:43.38]
+H | Quería dejar este video práctico para que, te digo, lo puedas volver a ver en cualquier momento, | 이 실용적인 영상을 남기고 싶었던 건, 언제든 다시 볼 수 있게 하려고요.
+[13:49.30]
+H | y digas como: "Ah, sí, cierto, esa es la manera de superar los obstáculos o de volver a motivarme." | 그리고 '아, 맞다, 이렇게 장애물을 넘고 다시 의욕을 내는 거였지' 하고 말할 수 있게요.
+[13:56.74]
+H | Y que no dejes de practicar y de aprender español, porque está padrísimo que quieras aprender español. | 그리고 스페인어 연습과 공부를 멈추지 않도록요. 스페인어를 배우고 싶어 한다는 건 정말 멋진 일이니까요.
+[14:03.22]
+H | Te digo, en nombre de los hispanohablantes, nos encanta conocerte, nos encanta conocer tu versión en español, por decirlo así. | 스페인어 사용자들을 대신해 말하자면, 우리는 당신을 알게 되는 게 좋아요. 말하자면 스페인어 버전의 당신을 만나는 게 정말 좋아요.
+[14:12.44]
+H | Entonces, pues, qué lindo que estás aprendiendo, y muchas gracias por compartir tu time conmigo en este espacio. | 그러니 배우고 있다니 정말 멋져요. 이 공간에서 시간을 함께 나눠 줘서 정말 고마워요.
+[14:19.66]
+H | Como siempre, gracias por tu atención, y yo te veo en el próximo video. | 늘 그렇듯 들어 줘서 고마워요. 다음 영상에서 만나요.
