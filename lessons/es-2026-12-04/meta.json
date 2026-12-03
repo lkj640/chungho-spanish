@@ -1,0 +1,704 @@
+{
+ "lang": "es",
+ "date": "2026-12-04",
+ "title": "감정 표현하기 — me siento… 로 마음 말하기",
+ "es": "Hoy me siento capaz de aprender español.",
+ "emoji": "💬",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "How to Express Your Feelings in Spanish (B1) | Learn español with Podcast | 62 | Easy Spanish",
+ "youtube": "KhlykLLDg9g",
+ "duration": "14:29",
+ "speakers": {
+  "M": "Mateo",
+  "S": "Sofía"
+ },
+ "hideCast": true,
+ "summary": "마테오와 소피아가 긴장, 좌절, 피곤, 답답함, 부끄러움, 질투, 불안, 희망 등 하루 속 다양한 감정을 me siento + 형용사로 이야기해요. 감정 단어의 뜻을 서로 풀어 주고, 슬픔·울음도 괜찮다는 이야기, 시기심을 감탄으로 바꾸는 법, 마지막 감정 단어 총정리와 따라 말하기까지, 감정 어휘를 한 번에 익히는 B1 회화예요.",
+ "topics": [
+  "기분 말하기: me siento tranquilo · agotada · orgulloso",
+  "좌절·피곤·예민·답답함: frustrado · irritable · agobiada",
+  "슬픔과 부끄러움: desanimada · avergonzado · incómodo",
+  "용기·감사·시기·질투: valiente · agradecido · celosa",
+  "미래의 감정: ansiosa · esperanzada · gratificante",
+  "문법: sentirse · hacer sentir · 과거 · 가능법 · 명령법"
+ ],
+ "grammar": [
+  {
+   "title": "① sentirse + 형용사 — 기분 말하기",
+   "lead": "감정을 말하는 가장 기본 틀은 <b>me siento + 형용사</b>예요. 형용사는 말하는 사람의 성에 맞춰 -o/-a로 바꿔요.",
+   "table": {
+    "head": [
+     "표현",
+     "뜻",
+     "메모"
+    ],
+    "rows": [
+     [
+      "me siento tranquilo/a",
+      "나는 편안해요",
+      "남자 -o · 여자 -a"
+     ],
+     [
+      "me siento agotada",
+      "기진맥진해요",
+      "agotado/a"
+     ],
+     [
+      "me siento orgulloso/a",
+      "자랑스러워요",
+      "de + 명사/동사원형"
+     ],
+     [
+      "me siento agobiado/a",
+      "답답해요, 압도돼요",
+      "일·사람 때문에"
+     ],
+     [
+      "me siento optimista",
+      "낙관적이에요",
+      "-ista는 남녀 같아요"
+     ]
+    ]
+   },
+   "tip": "estoy feliz도 맞아요. 에피소드 마지막에 'me siento feliz'와 'estoy feliz' 둘 다 쓸 수 있다고 알려 줘요."
+  },
+  {
+   "title": "② 감정을 만드는 동사 — hacer sentir · sentir",
+   "lead": "<b>me hace sentir + 형용사</b>는 '나를 ~하게 느끼게 한다'는 뜻이에요. 주어는 사물·사람·활동이 될 수 있어요.",
+   "examples": [
+    [
+     "El café me hace sentir despierta y lista para enfrentar el día.",
+     "커피는 나를 정신 맑고 하루를 맞을 준비가 되게 해요."
+    ],
+    [
+     "Estar con la familia siempre nos hace sentir arropados y queridos.",
+     "가족과 함께 있으면 늘 포근하고 사랑받는 기분이 들어요."
+    ],
+    [
+     "Caminar diez minutos me hace sentir libre.",
+     "10분 걷는 것이 나를 자유롭게 느끼게 해요."
+    ],
+    [
+     "Siento mucha curiosidad por saber cómo le va la vida.",
+     "그의 삶이 어떤지 정말 궁금해요. (sentir + 명사)"
+    ]
+   ],
+   "tip": "sentir는 명사와도 써요: siento miedo(두려워요), siento vergüenza(부끄러워요)."
+  },
+  {
+   "title": "③ 감정을 일으키는 동사 구문 — me cuesta · me pasa · me molesta",
+   "lead": "gustar처럼 간접목적어(me, te, le…)가 먼저 오는 구문이에요.",
+   "examples": [
+    [
+     "Me cuesta mucho salir de la cama.",
+     "침대에서 나오는 게 정말 힘들어요. (costar = 힘들다)"
+    ],
+    [
+     "A mí me pasa igual.",
+     "저도 똑같아요. (pasar = 일어나다)"
+    ],
+    [
+     "Cualquier cosa me molestaba.",
+     "뭐든 거슬렸어요."
+    ],
+    [
+     "Nos cuesta decir cómo nos sentimos por dentro.",
+     "속으로 어떻게 느끼는지 말하기 어려워요."
+    ],
+    [
+     "A nadie le importa si te equivocas.",
+     "네가 틀려도 아무도 신경 쓰지 않아요."
+    ]
+   ]
+  },
+  {
+   "title": "④ 과거의 감정 — 부정과거 vs 불완료과거",
+   "lead": "한 번의 사건·반응은 <b>부정과거</b>(me sentí), 계속된 상태·습관은 <b>불완료과거</b>(me sentía)를 써요.",
+   "examples": [
+    [
+     "Ayer tuve un día muy largo y terminé muy cansada.",
+     "어제 하루가 아주 길었고 몹시 피곤하게 끝났어요. (부정과거)"
+    ],
+    [
+     "Me sentí un poco frustrado porque no pude terminar.",
+     "끝내지 못해서 조금 좌절감을 느꼈어요. (그날의 일)"
+    ],
+    [
+     "Antes me sentía muy insegura cuando hablaba frente al micrófono.",
+     "예전엔 마이크 앞에서 말할 때 늘 자신이 없었어요. (습관적 상태)"
+    ],
+    [
+     "Antes dormía poco y me sentía muy irritable.",
+     "예전엔 잠을 적게 자서 늘 예민했어요."
+    ]
+   ],
+   "tip": "antes(예전엔)가 나오면 대개 불완료과거, ayer·una vez가 나오면 부정과거예요."
+  },
+  {
+   "title": "⑤ 가능성·소망 — 가능법 (me sentiría, me encantaría)",
+   "lead": "'~일 텐데, ~하고 싶다'처럼 상상·공손한 소망은 가능법(-ía)으로 말해요.",
+   "examples": [
+    [
+     "Me encantaría estar ahora en la playa.",
+     "지금 해변에 있으면 정말 좋겠어요."
+    ],
+    [
+     "Me sentiría tan relajado y en paz.",
+     "아주 느긋하고 평화로울 거예요."
+    ],
+    [
+     "Me sentiría totalmente plena.",
+     "완전히 충만할 거예요."
+    ]
+   ],
+   "tip": "어미: -ía, -ías, -ía, -íamos, -íais, -ían. 규칙 동사는 원형에 그대로 붙여요 (sentir → sentiría)."
+  },
+  {
+   "title": "⑥ 명령법으로 조언하기 — siéntete · no te sientas · expresadlos",
+   "lead": "긍정 명령은 재귀대명사가 동사 뒤에 붙고, 부정 명령은 <b>no te + 접속법</b>이에요.",
+   "examples": [
+    [
+     "Siéntete inspirado por esa persona.",
+     "그 사람에게서 영감을 받아 보세요. (tú, 긍정)"
+    ],
+    [
+     "No te sientas tonta.",
+     "바보 같다고 느끼지 마. (tú, 부정)"
+    ],
+    [
+     "No sientan vergüenza por hablar, siéntanse orgullosos.",
+     "말하는 걸 부끄러워하지 말고 자랑스러워하세요. (ustedes)"
+    ],
+    [
+     "Expresadlos sin miedo.",
+     "두려워하지 말고 표현하세요. (vosotros, expresar + los)"
+    ],
+    [
+     "Cuídate mucho y siéntete muy bien.",
+     "몸 잘 챙기고 기분 좋게 지내."
+    ]
+   ]
+  },
+  {
+   "title": "⑦ 감정 형용사 정리 — 긍정 · 부정 · 복합",
+   "lead": "에피소드 마지막 요약에 나온 어휘를 분류해 두면 말하기에 바로 쓸 수 있어요.",
+   "table": {
+    "head": [
+     "분류",
+     "형용사"
+    ],
+    "rows": [
+     [
+      "긍정",
+      "emocionado · relajado · motivado · ilusionada · afortunada · plena"
+     ],
+     [
+      "힘든 감정",
+      "nervioso · estresado · frustrado · cansada · irritable · agobiada · nostálgica"
+     ],
+     [
+      "슬픔·수치",
+      "triste · desanimada · avergonzado · incómodo"
+     ],
+     [
+      "자긍·불안",
+      "orgulloso · insegura · ansiosa"
+     ],
+     [
+      "마음의 선물",
+      "agradecida · inspirada · esperanzada · satisfecha"
+     ]
+    ]
+   }
+  }
+ ],
+ "phrases": [
+  [
+   "Hoy me siento con mucha energía y muchas ganas de charlar.",
+   "오늘은 에너지가 넘치고 수다 떨고 싶은 마음이 가득해요."
+  ],
+  [
+   "La vida no es solo hacer cosas, es sentir cosas.",
+   "삶은 무언가를 하는 것만이 아니라 무언가를 느끼는 거예요."
+  ],
+  [
+   "Antes de empezar a grabar estaba un poco nervioso, pero ahora estoy relajado.",
+   "녹음을 시작하기 전엔 조금 긴장했는데, 지금은 느긋해요."
+  ],
+  [
+   "Hablar de lo que sentimos nos ayuda a liberar esa presión.",
+   "느끼는 걸 이야기하면 그 압박감을 털어내는 데 도움이 돼요."
+  ],
+  [
+   "No pasa nada, es un sentimiento temporal.",
+   "괜찮아요, 일시적인 감정이에요."
+  ],
+  [
+   "Los sentimientos no son buenos ni malos, simplemente están ahí.",
+   "감정은 좋거나 나쁜 게 아니라 그냥 거기 있는 거예요."
+  ],
+  [
+   "La valentía no es no tener miedo, sino hacer las cosas a pesar del miedo.",
+   "용기란 두렵지 않은 게 아니라 두려움에도 불구하고 행동하는 거예요."
+  ],
+  [
+   "Hoy me siento capaz de aprender español.",
+   "오늘 나는 스페인어를 배울 수 있다고 느껴요."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "emocionado/a",
+   "ko": "설레는, 감격한",
+   "ex": "Estoy muy emocionado de estar aquí.",
+   "exKo": "여기 있게 되어 정말 설레요."
+  },
+  {
+   "es": "las ganas de + 동사원형",
+   "ko": "~하고 싶은 마음",
+   "ex": "Tengo muchas ganas de charlar.",
+   "exKo": "수다 떨고 싶은 마음이 가득해요."
+  },
+  {
+   "es": "alegrarse de",
+   "ko": "~해서 기쁘다",
+   "ex": "Me alegra mucho escuchar eso.",
+   "exKo": "그 말을 들으니 정말 기뻐요."
+  },
+  {
+   "es": "tocar el corazón",
+   "ko": "마음을 울리다",
+   "ex": "Es un tema que nos toca el corazón.",
+   "exKo": "우리 마음을 울리는 주제예요."
+  },
+  {
+   "es": "fundamental",
+   "ko": "기본적인, 필수적인",
+   "ex": "Es algo fundamental para el nivel B1.",
+   "exKo": "B1 수준에서 기본적인 내용이에요."
+  },
+  {
+   "es": "costar (a alguien)",
+   "ko": "~하기 힘들다",
+   "ex": "Nos cuesta decir cómo nos sentimos.",
+   "exKo": "어떻게 느끼는지 말하기 어려워요."
+  },
+  {
+   "es": "por dentro",
+   "ko": "속으로, 마음속으로",
+   "ex": "No sabemos decir cómo nos sentimos por dentro.",
+   "exKo": "속으로 어떻게 느끼는지 말할 줄 몰라요."
+  },
+  {
+   "es": "conectar con",
+   "ko": "~와 이어지다",
+   "ex": "Para conectar con la gente necesitamos palabras.",
+   "exKo": "사람들과 이어지려면 단어가 필요해요."
+  },
+  {
+   "es": "relajado/a",
+   "ko": "느긋한",
+   "ex": "Ahora estoy relajado.",
+   "exKo": "지금은 느긋해요."
+  },
+  {
+   "es": "perfeccionista",
+   "ko": "완벽주의자",
+   "ex": "A veces soy un poco perfeccionista.",
+   "exKo": "가끔 좀 완벽주의자예요."
+  },
+  {
+   "es": "generar estrés",
+   "ko": "스트레스를 주다",
+   "ex": "Eso me genera algo de estrés.",
+   "exKo": "그게 스트레스를 줘요."
+  },
+  {
+   "es": "inseguro/a",
+   "ko": "자신 없는, 불안한",
+   "ex": "Me sentía muy insegura frente al micrófono.",
+   "exKo": "마이크 앞에서 아주 자신이 없었어요."
+  },
+  {
+   "es": "acostumbrarse",
+   "ko": "익숙해지다",
+   "ex": "Poco a poco te vas acostumbrando.",
+   "exKo": "조금씩 익숙해져요."
+  },
+  {
+   "es": "liberar la presión",
+   "ko": "압박을 털어내다",
+   "ex": "Hablar nos ayuda a liberar la presión.",
+   "exKo": "말하는 게 압박을 털어내게 도와줘요."
+  },
+  {
+   "es": "agotado/a",
+   "ko": "기진맥진한",
+   "ex": "Hay días en los que me siento agotada.",
+   "exKo": "기진맥진한 날이 있어요."
+  },
+  {
+   "es": "frustrado/a",
+   "ko": "좌절한",
+   "ex": "Me sentí frustrado porque no terminé.",
+   "exKo": "끝내지 못해 좌절감을 느꼈어요."
+  },
+  {
+   "es": "la impotencia",
+   "ko": "무력감",
+   "ex": "La frustración es un sentimiento de impotencia.",
+   "exKo": "좌절감은 무력감 같은 감정이에요."
+  },
+  {
+   "es": "optimista",
+   "ko": "낙관적인",
+   "ex": "Hoy me siento mucho más optimista.",
+   "exKo": "오늘은 훨씬 낙관적이에요."
+  },
+  {
+   "es": "ilusionado/a",
+   "ko": "설레는, 기대에 부푼",
+   "ex": "Estoy ilusionada por ver a mi familia.",
+   "exKo": "가족을 만날 생각에 설레요."
+  },
+  {
+   "es": "arropado/a",
+   "ko": "포근하게 보호받는",
+   "ex": "La familia nos hace sentir arropados.",
+   "exKo": "가족은 포근하게 보호받는 기분을 줘요."
+  },
+  {
+   "es": "afortunado/a",
+   "ko": "운이 좋은",
+   "ex": "Me siento muy afortunada de tenerla cerca.",
+   "exKo": "곁에 있어서 정말 운이 좋아요."
+  },
+  {
+   "es": "nostálgico/a",
+   "ko": "향수에 젖은",
+   "ex": "A veces me siento nostálgica.",
+   "exKo": "가끔 그리워져요."
+  },
+  {
+   "es": "la infancia",
+   "ko": "어린 시절",
+   "ex": "Recuerdo mi infancia con cariño.",
+   "exKo": "어린 시절을 애정으로 떠올려요."
+  },
+  {
+   "es": "perezoso/a",
+   "ko": "게으른",
+   "ex": "Por las mañanas me siento perezosa.",
+   "exKo": "아침엔 게을러져요."
+  },
+  {
+   "es": "de plomo",
+   "ko": "납덩이 같은",
+   "ex": "Siento el cuerpo como de plomo.",
+   "exKo": "몸이 납덩이 같아요."
+  },
+  {
+   "es": "estar de mal humor",
+   "ko": "기분이 안 좋다",
+   "ex": "Antes siempre estaba de mal humor.",
+   "exKo": "예전엔 늘 기분이 안 좋았어요."
+  },
+  {
+   "es": "irritable",
+   "ko": "예민한, 짜증 잘 내는",
+   "ex": "Me sentía muy irritable.",
+   "exKo": "아주 예민했어요."
+  },
+  {
+   "es": "agobiado/a",
+   "ko": "답답한, 압도된",
+   "ex": "Me siento agobiada en el metro.",
+   "exKo": "지하철에서 답답해요."
+  },
+  {
+   "es": "faltar el aire",
+   "ko": "숨이 막히다",
+   "ex": "Siento que me falta el aire.",
+   "exKo": "숨이 막히는 것 같아요."
+  },
+  {
+   "es": "aliviado/a",
+   "ko": "안도한",
+   "ex": "Me siento más aliviada.",
+   "exKo": "마음이 더 놓여요."
+  },
+  {
+   "es": "el truco",
+   "ko": "요령, 비결",
+   "ex": "Respirar profundo es un buen truco.",
+   "exKo": "심호흡은 좋은 요령이에요."
+  },
+  {
+   "es": "plena",
+   "ko": "충만한",
+   "ex": "Me sentiría totalmente plena.",
+   "exKo": "완전히 충만할 거예요."
+  },
+  {
+   "es": "satisfecho/a",
+   "ko": "만족한",
+   "ex": "Te sientes satisfecha con tu vida.",
+   "exKo": "삶에 만족해요."
+  },
+  {
+   "es": "desanimado/a",
+   "ko": "의기소침한",
+   "ex": "Hoy me siento desanimada.",
+   "exKo": "오늘은 의기소침해요."
+  },
+  {
+   "es": "culpable",
+   "ko": "죄책감을 느끼는",
+   "ex": "No hay que sentirse culpable.",
+   "exKo": "죄책감을 느낄 필요 없어요."
+  },
+  {
+   "es": "aliviar",
+   "ko": "마음을 풀어 주다",
+   "ex": "Llorar también alivia.",
+   "exKo": "우는 것도 마음을 풀어 줘요."
+  },
+  {
+   "es": "soltar la tensión",
+   "ko": "긴장을 풀다",
+   "ex": "Llorar es una forma de soltar la tensión.",
+   "exKo": "우는 건 긴장을 푸는 방법이에요."
+  },
+  {
+   "es": "avergonzado/a",
+   "ko": "부끄러운",
+   "ex": "¿Te has sentido avergonzado alguna vez?",
+   "exKo": "부끄러웠던 적 있어요?"
+  },
+  {
+   "es": "la vergüenza",
+   "ko": "부끄러움",
+   "ex": "La vergüenza es un sentimiento muy humano.",
+   "exKo": "부끄러움은 아주 인간적인 감정이에요."
+  },
+  {
+   "es": "orgulloso/a",
+   "ko": "자랑스러운",
+   "ex": "Me siento orgulloso de mi progreso.",
+   "exKo": "내 발전이 자랑스러워요."
+  },
+  {
+   "es": "el miedo al fracaso",
+   "ko": "실패에 대한 두려움",
+   "ex": "Sentimos miedo al fracaso.",
+   "exKo": "실패가 두려워요."
+  },
+  {
+   "es": "valiente",
+   "ko": "용감한",
+   "ex": "Me siento valiente cuando pruebo algo nuevo.",
+   "exKo": "새로운 걸 시도하면 용감해져요."
+  },
+  {
+   "es": "eufórico/a",
+   "ko": "들뜬, 환희에 찬",
+   "ex": "Me siento eufórico al ver a un amigo.",
+   "exKo": "친구를 보면 들떠요."
+  },
+  {
+   "es": "agradecido/a",
+   "ko": "감사하는",
+   "ex": "Me siento agradecido de tener buenos amigos.",
+   "exKo": "좋은 친구들이 있어 감사해요."
+  },
+  {
+   "es": "empezar el día con buen pie",
+   "ko": "하루를 좋게 시작하다",
+   "ex": "Pensar en tres cosas me hace empezar con buen pie.",
+   "exKo": "세 가지를 떠올리면 하루를 좋게 시작해요."
+  },
+  {
+   "es": "la envidia",
+   "ko": "시기, 질투심",
+   "ex": "Transforma la envidia en admiración.",
+   "exKo": "시기심을 감탄으로 바꿔요."
+  },
+  {
+   "es": "celoso/a",
+   "ko": "질투하는",
+   "ex": "Me siento un poco celosa.",
+   "exKo": "조금 질투가 나요."
+  },
+  {
+   "es": "ansioso/a",
+   "ko": "불안한, 초조한",
+   "ex": "Me siento un poco ansiosa.",
+   "exKo": "조금 불안해요."
+  },
+  {
+   "es": "esperanzado/a",
+   "ko": "희망에 찬",
+   "ex": "Me siento esperanzada.",
+   "exKo": "희망이 느껴져요."
+  },
+  {
+   "es": "gratificante",
+   "ko": "보람 있는",
+   "ex": "Es muy gratificante ver cómo progresa la gente.",
+   "exKo": "사람들이 발전하는 걸 보면 보람 있어요."
+  },
+  {
+   "es": "malhumorado/a",
+   "ko": "심술이 난",
+   "ex": "Cuando tengo hambre me siento malhumorada.",
+   "exKo": "배가 고프면 심술이 나요."
+  },
+  {
+   "es": "hambriento/a",
+   "ko": "배고픈",
+   "ex": "Ahora me siento hambriento.",
+   "exKo": "지금은 배가 고파요."
+  },
+  {
+   "es": "la constancia",
+   "ko": "꾸준함",
+   "ex": "Su constancia es admirable.",
+   "exKo": "꾸준함이 존경스러워요."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "En el episodio, ¿por qué se sentía nervioso Mateo antes de grabar?",
+   "options": [
+    "Porque no tenía experiencia",
+    "Porque quería que el episodio fuera perfecto",
+    "Porque estaba enfermo",
+    "Porque llegó tarde"
+   ],
+   "answer": 1,
+   "explain": "Quiero que este episodio sea perfecto para los oyentes. A veces soy un poco perfeccionista."
+  },
+  {
+   "q": "¿Qué significa «la frustración» según Mateo?",
+   "options": [
+    "Un sentimiento de impotencia cuando quieres algo y no puedes",
+    "Una alegría muy intensa",
+    "Un miedo a hablar",
+    "Un cansancio físico"
+   ],
+   "answer": 0,
+   "explain": "La frustración es ese sentimiento de impotencia: quieres conseguir algo, pero no puedes."
+  },
+  {
+   "q": "¿Cómo se siente Sofía normalmente por las mañanas cuando suena el despertador?",
+   "options": [
+    "muy motivada",
+    "eufórica",
+    "un poco perezosa",
+    "muy valiente"
+   ],
+   "answer": 2,
+   "explain": "Normalmente me siento un poco perezosa. Me cuesta mucho salir de la cama."
+  },
+  {
+   "q": "¿Qué le hace sentir despierta y lista a Sofía?",
+   "options": [
+    "el ruido",
+    "el café",
+    "el metro",
+    "una presentación"
+   ],
+   "answer": 1,
+   "explain": "El café es mágico, me hace sentir despierta y lista para enfrentar el día."
+  },
+  {
+   "q": "«Agobiada» significa que sientes…",
+   "options": [
+    "mucha presión o demasiadas cosas alrededor",
+    "mucha hambre",
+    "mucha nostalgia",
+    "mucha curiosidad"
+   ],
+   "answer": 0,
+   "explain": "Agobiada es una palabra fuerte, significa que sientes mucha presión."
+  },
+  {
+   "q": "¿Qué hace Mateo cuando se siente agobiado por el trabajo?",
+   "options": [
+    "Come algo dulce",
+    "Duerme una hora",
+    "Para diez minutos y camina",
+    "Llama a un amigo"
+   ],
+   "answer": 2,
+   "explain": "Prefiero parar diez minutos y caminar. Me hace sentir libre."
+  },
+  {
+   "q": "¿Qué significa sentirse «plena»?",
+   "options": [
+    "Tener mucha hambre",
+    "Sentirse completa y feliz, sin necesitar nada más",
+    "Estar cansada",
+    "Tener envidia"
+   ],
+   "answer": 1,
+   "explain": "Es cuando no necesitas nada más para estar bien."
+  },
+  {
+   "q": "Según Mateo, ¿qué pasa después de llorar?",
+   "options": [
+    "Nos sentimos más tranquilos",
+    "Nos sentimos más culpables",
+    "Nos sentimos más agobiados",
+    "Nos sentimos más celosos"
+   ],
+   "answer": 0,
+   "explain": "Después de llorar, normalmente nos sentimos más tranquilos."
+  },
+  {
+   "q": "¿Qué dicen siempre a los oyentes sobre la vergüenza al hablar?",
+   "options": [
+    "Que deben hablar solo con nativos",
+    "Que no sientan vergüenza y se sientan orgullosos de aprender",
+    "Que es mejor callarse",
+    "Que los errores son graves"
+   ],
+   "answer": 1,
+   "explain": "No sientan vergüenza por hablar, siéntanse orgullosos de estar aprendiendo."
+  },
+  {
+   "q": "¿En qué propone Sofía transformar la envidia?",
+   "options": [
+    "en ansiedad",
+    "en nostalgia",
+    "en admiración",
+    "en frustración"
+   ],
+   "answer": 2,
+   "explain": "Es mejor transformar la envidia en admiración. Siéntete inspirado por esa persona."
+  },
+  {
+   "q": "¿Qué sentimiento tiene Sofía respecto al próximo año?",
+   "options": [
+    "Solo tristeza",
+    "Ansiedad y esperanza al mismo tiempo",
+    "Solo euforia",
+    "Vergüenza"
+   ],
+   "answer": 1,
+   "explain": "Me siento un poco ansiosa… pero al mismo tiempo me siento esperanzada."
+  },
+  {
+   "q": "Al final, ¿qué dos verbos se pueden usar para decir cómo estás?",
+   "options": [
+    "tener y hacer",
+    "sentirse y estar",
+    "ser y haber",
+    "ir y venir"
+   ],
+   "answer": 1,
+   "explain": "En español podéis usar el verbo sentirse o estar. Ambas son correctas."
+  }
+ ]
+}
