@@ -5,6 +5,7 @@
  "es": "Cómo mantenerte motivado aprendiendo español",
  "emoji": "🔥",
  "level": "B1",
+ "translation": "en",
  "channel": "Spanish Amigos",
  "videoTitle": "How to Stay Motivated Learning Spanish (Comprehensible Input)",
  "audio": "audio.mp3",
@@ -28,30 +29,30 @@
    "lead": "첫 번째 포인트를 한 표로 정리해요.",
    "table": {
     "head": [
-     "단계",
-     "핵심 문장",
-     "뜻"
+     "step",
+     "key sentence",
+     "meaning"
     ],
     "rows": [
      [
       "1. pausa",
       "Tomo un paso para atrás… Esto es una temporada.",
-      "한 발 물러서서 '이건 한때야'라고 인정하기"
+      "step back and admit 'this is just a season'"
      ],
      [
       "2. centrarse",
       "Respiro profundo, me siento presente y remuevo los juicios.",
-      "깊게 숨 쉬고 지금에 머물며 판단을 걷어 내기"
+      "breathe deeply, stay in the present, and drop the judgments"
      ],
      [
       "3. inspirarse",
       "Empiezo a hacer algo que tenga ganas de hacer.",
-      "하고 싶은 일(스페인어 영상, 대화, 레시피)로 영감 얻기"
+      "get inspired by something you want to do (a Spanish video, a chat, a recipe)"
      ],
      [
       "4. entrar de lleno",
       "Entro de lleno a la tarea pendiente.",
-      "미뤄 둔 일(접속법, 과거형…)에 곧장 뛰어들기"
+      "jump straight into the task you've put off (subjunctive, past tenses...)"
      ]
     ]
    },
@@ -63,15 +64,15 @@
    "examples": [
     [
      "más allá de si el español es muy difícil o no",
-     "스페인어가 아주 어렵든 아니든 상관없이"
+     "regardless of whether Spanish is very hard or not"
     ],
     [
      "más allá de que requiera tiempo",
-     "시간이 걸린다는 것과는 별개로 (que 뒤 접속법)"
+     "apart from the fact that it takes time (subjunctive after que)"
     ],
     [
      "Más allá de aprender español o cualquier otra cosa…",
-     "스페인어든 다른 무엇이든…"
+     "Whether it's learning Spanish or anything else..."
     ]
    ]
   },
@@ -81,11 +82,11 @@
    "examples": [
     [
      "Entre más relacionada con la tarea, mejor.",
-     "해야 할 일과 관련 있을수록 좋아요."
+     "The more related to the task, the better."
     ],
     [
      "Entre más lo practico, mejor soy.",
-     "연습할수록 더 잘하게 돼요."
+     "The more I practice, the better I am."
     ]
    ]
   },
@@ -95,15 +96,15 @@
    "examples": [
     [
      "Vas aprendiendo a hablar y a expresarte mejor con el tiempo.",
-     "시간이 지나며 말하고 표현하는 게 점점 나아져요."
+     "Over time you gradually learn to speak and express yourself better."
     ],
     [
      "Es más bien como irlo practicando, e irlo disfrutando.",
-     "오히려 조금씩 연습하고 즐겨 가는 거예요."
+     "It's more like practicing it little by little and enjoying it little by little."
     ],
     [
      "Va siendo ya más bien como una fusión.",
-     "점점 일종의 퓨전이 되어 가요."
+     "It's gradually becoming more like a fusion."
     ]
    ]
   },
@@ -113,19 +114,19 @@
    "examples": [
     [
      "La idea de este video es que esté disponible a través del tiempo.",
-     "이 영상은 언제든 볼 수 있게 하려는 거예요."
+     "The idea of this video is that it stays available over time."
     ],
     [
      "…para que aquí mismo nos motivemos entre todos.",
-     "여기서 우리 모두 서로 힘을 낼 수 있도록."
+     "...so that right here we can motivate each other."
     ],
     [
      "Me encantaría que me platiques.",
-     "이야기해 주면 정말 좋겠어요."
+     "I'd love for you to tell me."
     ],
     [
      "Te invito a que reinventes tu práctica.",
-     "연습 방식을 새로 만들어 보길 권해요."
+     "I invite you to reinvent your practice."
     ]
    ]
   },
@@ -135,15 +136,15 @@
    "examples": [
     [
      "No es que un día llegas y dices \"ya aprendí español\".",
-     "어느 날 '스페인어 다 배웠어' 하는 게 아니에요."
+     "It's not that one day you arrive and say \"I've learned Spanish.\""
     ],
     [
      "Es más bien cómo lo vas a integrar para que sea parte de tu vida.",
-     "오히려 삶의 일부가 되도록 어떻게 녹이느냐예요."
+     "It's more how you're going to integrate it so that it becomes part of your life."
     ],
     [
      "No es un reto inalcanzable, pero es qué puedes hacer todos los días por cinco minutitos.",
-     "이룰 수 없는 도전이 아니라 매일 5분 할 수 있는 것이에요."
+     "It's not an unreachable challenge, but what you can do every day for five little minutes."
     ]
    ]
   },
@@ -152,44 +153,44 @@
    "lead": "이 영상에 나온 멕시코식 구어를 모았어요.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "la plática / platicar",
-      "이야기, 수다 / 이야기하다 (= charla / charlar)",
+      "chat, talk / to chat (= charla / charlar)",
       "Te quiero platicar tres cosas."
      ],
      [
       "apachurrado/a",
-      "풀이 죽은, 기운 없는 (원래 '짓눌린')",
+      "downcast, low on energy (literally 'squashed')",
       "nos sentimos más apachurrados"
      ],
      [
       "bajoneado/a",
-      "기분이 처진 (bajón)",
+      "feeling low (bajón)",
       "un poquito más bajoneados"
      ],
      [
       "la palomita",
-      "체크 표시 ✓ (원래 '비둘기', 팝콘)",
+      "check mark ✓ (literally 'little dove', also popcorn)",
       "tener una palomita"
      ],
      [
       "padrísimo",
-      "정말 멋진, 최고 (padre = 멋진)",
+      "awesome, the best (padre = cool)",
       "Está padrísimo que quieras aprender español."
      ],
      [
       "la ceguera de taller",
-      "익숙해서 문제를 못 보는 상태 (작업장 실명)",
+      "not seeing problems because you're used to them (workshop blindness)",
       "podemos tener ceguera de taller"
      ],
      [
       "ponte tú / vaya",
-      "말하자면 / 뭐, 그러니까 (말 끝 채움말)",
+      "let's say / well (sentence-final filler)",
       "para platicarte, vaya"
      ]
     ]
@@ -199,385 +200,385 @@
  "phrases": [
   [
    "Un gusto verte de nuevo por aquí.",
-   "여기서 다시 만나서 반가워요."
+   "Nice to see you here again."
   ],
   [
    "Aprender un idioma es un estilo de vida.",
-   "언어를 배우는 건 하나의 라이프스타일이에요."
+   "Learning a language is a lifestyle."
   ],
   [
    "Es una temporada, no es el resto de mi vida.",
-   "이건 한때일 뿐, 남은 평생이 아니에요."
+   "It's a season, not the rest of my life."
   ],
   [
    "Donde hay un deseo, hay un camino.",
-   "바람이 있는 곳에 길이 있어요."
+   "Where there's a desire, there's a way."
   ],
   [
    "Úsala como tu brújula para seguir motivándote.",
-   "그걸 계속 힘을 내게 하는 나침반으로 삼으세요."
+   "Use it as your compass to keep yourself motivated."
   ],
   [
    "No es el aprender el español, es cómo lo estás haciendo.",
-   "스페인어 배우기 자체가 아니라 하는 방식이 문제예요."
+   "It's not learning Spanish itself, it's how you're doing it."
   ],
   [
    "De hoy a un año, tu español va a ser completamente diferente.",
-   "오늘부터 1년 뒤면 당신의 스페인어는 완전히 달라져 있을 거예요."
+   "A year from today, your Spanish will be completely different."
   ],
   [
    "Todo suma.",
-   "모든 게 쌓여요."
+   "Everything adds up."
   ]
  ],
  "vocab": [
   {
    "es": "desmotivado/a",
-   "ko": "의욕을 잃은",
+   "ko": "disheartened, unmotivated",
    "ex": "Si en algún momento te sientes desmotivado, este es tu video.",
-   "exKo": "언젠가 의욕이 없을 때, 이 영상이 바로 당신을 위한 거예요."
+   "exKo": "If at some point you feel unmotivated, this is your video."
   },
   {
    "es": "valer la pena",
-   "ko": "~할 가치가 있다",
+   "ko": "worth it, worthwhile",
    "ex": "Tal vez no sabes si vale la pena aprender el español.",
-   "exKo": "스페인어를 배울 가치가 있는지 모를 수도 있어요."
+   "exKo": "Maybe you don't know whether it's worth learning Spanish."
   },
   {
    "es": "de entrada",
-   "ko": "우선, 처음부터",
+   "ko": "to begin with, from the start",
    "ex": "De entrada, es muy normal tener altas y bajas.",
-   "exKo": "우선 기복이 있는 건 아주 정상이에요."
+   "exKo": "To begin with, it's completely normal to have ups and downs."
   },
   {
    "es": "las altas y bajas",
-   "ko": "기복, 오르내림",
+   "ko": "ups and downs",
    "ex": "Es normal en cualquier proceso tener altas y bajas.",
-   "exKo": "어떤 과정이든 기복이 있는 건 정상이에요."
+   "exKo": "It's normal to have ups and downs in any process."
   },
   {
    "es": "conquistar",
-   "ko": "정복하다",
+   "ko": "to conquer",
    "ex": "Sentimos que podemos conquistar el mundo.",
-   "exKo": "세상을 정복할 수 있을 것 같아요."
+   "exKo": "We feel like we can conquer the world."
   },
   {
    "es": "la temporada",
-   "ko": "시기, 철",
+   "ko": "season, period",
    "ex": "Es una temporada, no es el resto de mi vida.",
-   "exKo": "이건 한때일 뿐, 남은 평생이 아니에요."
+   "exKo": "It's a season, not the rest of my life."
   },
   {
    "es": "la época",
-   "ko": "시기, 시절",
+   "ko": "period, era",
    "ex": "Puede haber temporadas, épocas…",
-   "exKo": "어떤 시기, 시절이 있을 수 있어요."
+   "exKo": "There can be seasons, periods..."
   },
   {
    "es": "apachurrado/a",
-   "ko": "풀이 죽은 (멕시코)",
+   "ko": "downcast (Mexican)",
    "ex": "Nos sentimos un poquito más apachurrados.",
-   "exKo": "좀 더 풀이 죽은 기분이에요."
+   "exKo": "We feel a little more downcast."
   },
   {
    "es": "bajoneado/a",
-   "ko": "기분이 처진",
+   "ko": "feeling low",
    "ex": "Un poquito más bajoneados.",
-   "exKo": "좀 더 처진 기분이에요."
+   "exKo": "A little more down in the dumps."
   },
   {
    "es": "la consistencia",
-   "ko": "꾸준함, 일관성",
+   "ko": "consistency",
    "ex": "La idea es mantener esa consistencia.",
-   "exKo": "핵심은 꾸준함을 유지하는 거예요."
+   "exKo": "The idea is to keep that consistency."
   },
   {
    "es": "platicar",
-   "ko": "이야기하다 (멕시코)",
+   "ko": "to chat, to talk (Mexican)",
    "ex": "Como lo hemos platicado en otros videos.",
-   "exKo": "다른 영상에서 이야기했듯이요."
+   "exKo": "As we've talked about in other videos."
   },
   {
    "es": "el reto",
-   "ko": "도전, 과제",
+   "ko": "challenge",
    "ex": "Uno de los retos más grandes es ser consistente.",
-   "exKo": "가장 큰 도전 중 하나는 꾸준한 거예요."
+   "exKo": "One of the biggest challenges is being consistent."
   },
   {
    "es": "un estilo de vida",
-   "ko": "라이프스타일, 생활 방식",
+   "ko": "lifestyle, way of life",
    "ex": "Aprender un idioma es un estilo de vida.",
-   "exKo": "언어를 배우는 건 라이프스타일이에요."
+   "exKo": "Learning a language is a lifestyle."
   },
   {
    "es": "inscribirse",
-   "ko": "등록하다",
+   "ko": "to sign up, to enroll",
    "ex": "Te inscribes un mes al gimnasio.",
-   "exKo": "헬스장에 한 달 등록해요."
+   "exKo": "You sign up for the gym for a month."
   },
   {
    "es": "de por vida",
-   "ko": "평생",
+   "ko": "for life",
    "ex": "Ya estoy de por vida.",
-   "exKo": "이제 평생 됐어요."
+   "exKo": "I'm set for life now."
   },
   {
    "es": "mantenerse activo",
-   "ko": "활동적으로 지내다",
+   "ko": "to stay active",
    "ex": "¿Cómo te gusta mantenerte activo?",
-   "exKo": "어떻게 활동적으로 지내는 걸 좋아해요?"
+   "exKo": "How do you like to stay active?"
   },
   {
    "es": "sano/a",
-   "ko": "건강한",
+   "ko": "healthy",
    "ex": "Para mantenerte saludable, para mantenerte sano.",
-   "exKo": "건강을 지키려고요."
+   "exKo": "To stay healthy, to stay in good shape."
   },
   {
    "es": "en paralelo",
-   "ko": "나란히, 비슷하게",
+   "ko": "in parallel, similarly",
    "ex": "Y en paralelo, el español es muy parecido.",
-   "exKo": "나란히 놓고 보면 스페인어도 아주 비슷해요."
+   "exKo": "And in parallel, Spanish is very similar."
   },
   {
    "es": "integrar",
-   "ko": "녹여 넣다, 통합하다",
+   "ko": "to integrate, to work into",
    "ex": "¿Cómo lo vas a integrar para que sea parte de tu vida?",
-   "exKo": "삶의 일부가 되도록 어떻게 녹일 건가요?"
+   "exKo": "How are you going to integrate it so it becomes part of your life?"
   },
   {
    "es": "la herramienta",
-   "ko": "도구",
+   "ko": "tool",
    "ex": "Aprendo nuevas herramientas.",
-   "exKo": "새로운 도구를 배워요."
+   "exKo": "I learn new tools."
   },
   {
    "es": "poner en perspectiva",
-   "ko": "전체적으로 바라보다",
+   "ko": "to put in perspective",
    "ex": "Quería poner en perspectiva el proceso del español.",
-   "exKo": "스페인어 과정을 넓게 바라보고 싶었어요."
+   "exKo": "I wanted to put the Spanish process in perspective."
   },
   {
    "es": "la resistencia",
-   "ko": "저항감",
+   "ko": "resistance",
    "ex": "Siento un poquito más de resistencia.",
-   "exKo": "좀 더 저항감이 들어요."
+   "exKo": "I feel a little more resistance."
   },
   {
    "es": "retomar",
-   "ko": "다시 시작하다",
+   "ko": "to resume, to get back to",
    "ex": "Nos cuesta un poquito volver a retomar.",
-   "exKo": "다시 시작하기가 좀 힘들어요."
+   "exKo": "It's a little hard to get started again."
   },
   {
    "es": "costar (algo a alguien)",
-   "ko": "~에게 힘들다",
+   "ko": "to be hard for (someone)",
    "ex": "El tema te está costando un poquito más.",
-   "exKo": "그 주제가 좀 더 힘들게 느껴져요."
+   "exKo": "The topic is getting a little harder for you."
   },
   {
    "es": "puntual",
-   "ko": "정확한, 핵심을 짚는",
+   "ko": "precise, to the point",
    "ex": "Quiero ser muy puntual.",
-   "exKo": "아주 정확하게 말하고 싶어요."
+   "exKo": "I want to be very precise."
   },
   {
    "es": "la pausa",
-   "ko": "멈춤, 쉼",
+   "ko": "pause, break",
    "ex": "Mi primer paso es pausa.",
-   "exKo": "첫 단계는 멈추기예요."
+   "exKo": "My first step is a pause."
   },
   {
    "es": "abrumar",
-   "ko": "짓누르다, 압도하다",
+   "ko": "to overwhelm",
    "ex": "A veces la mente nos abruma.",
-   "exKo": "가끔 생각이 우리를 짓눌러요."
+   "exKo": "Sometimes the mind overwhelms us."
   },
   {
    "es": "la etapa",
-   "ko": "단계",
+   "ko": "stage, phase",
    "ex": "Es simplemente una etapa de este proceso.",
-   "exKo": "이 과정의 한 단계일 뿐이에요."
+   "exKo": "It's simply one stage of this process."
   },
   {
    "es": "centrarse",
-   "ko": "중심을 잡다, 집중하다",
+   "ko": "to center oneself, to focus",
    "ex": "Después de que hago una pausa, me centro.",
-   "exKo": "멈춘 다음엔 중심을 잡아요."
+   "exKo": "After I pause, I center myself."
   },
   {
    "es": "respirar profundo",
-   "ko": "깊게 숨 쉬다",
+   "ko": "to breathe deeply",
    "ex": "Respiro profundo y me siento presente.",
-   "exKo": "깊게 숨 쉬고 지금에 머물러요."
+   "exKo": "I breathe deeply and feel present."
   },
   {
    "es": "el juicio / el prejuicio",
-   "ko": "판단 / 선입견",
+   "ko": "judgment / prejudice",
    "ex": "Remuevo todos los juicios o prejuicios.",
-   "exKo": "온갖 판단과 선입견을 걷어 내요."
+   "exKo": "I remove all judgments or prejudices."
   },
   {
    "es": "ligero/a",
-   "ko": "가벼운",
+   "ko": "light, lightweight",
    "ex": "Me siento más ligera.",
-   "exKo": "더 가벼워져요."
+   "exKo": "I feel lighter."
   },
   {
    "es": "pendiente",
-   "ko": "미뤄 둔, 해야 할",
+   "ko": "pending, outstanding",
    "ex": "La tarea que tengo pendiente.",
-   "exKo": "해야 할 일이요."
+   "exKo": "The task I have pending."
   },
   {
    "es": "la receta de cocina",
-   "ko": "요리 레시피",
+   "ko": "cooking recipe",
    "ex": "Una nueva receta de cocina.",
-   "exKo": "새 요리 레시피요."
+   "exKo": "A new cooking recipe."
   },
   {
    "es": "calibrarse",
-   "ko": "(자신을) 다시 맞추다",
+   "ko": "to calibrate oneself, to readjust",
    "ex": "Empiezo a calibrarme.",
-   "exKo": "나를 다시 맞추기 시작해요."
+   "exKo": "I start to calibrate myself."
   },
   {
    "es": "entrar de lleno",
-   "ko": "곧장 뛰어들다, 전념하다",
+   "ko": "to dive right in, to commit fully",
    "ex": "Entro de lleno a la tarea pendiente.",
-   "exKo": "미뤄 둔 일에 곧장 뛰어들어요."
+   "exKo": "I dive right into the pending task."
   },
   {
    "es": "aprovechar",
-   "ko": "(기회를) 활용하다",
+   "ko": "to take advantage of",
    "ex": "Ahí tú puedes aprovechar.",
-   "exKo": "그때를 활용할 수 있어요."
+   "exKo": "There you can take advantage."
   },
   {
    "es": "tener ganas (de)",
-   "ko": "~하고 싶다",
+   "ko": "to feel like (doing)",
    "ex": "Hoy no tengo ganas.",
-   "exKo": "오늘은 하기 싫어요."
+   "exKo": "Today I don't feel like it."
   },
   {
    "es": "la palomita",
-   "ko": "체크 표시 ✓ (멕시코)",
+   "ko": "check mark ✓ (Mexican)",
    "ex": "Para poder hoy tener una palomita.",
-   "exKo": "오늘 체크 표시 하나를 하려고요."
+   "exKo": "So that today I can get a check mark."
   },
   {
    "es": "apasionar",
-   "ko": "열정을 불러일으키다",
+   "ko": "to excite, to fill with passion",
    "ex": "Esto que tanto me apasiona.",
-   "exKo": "내가 정말 좋아하는 이것."
+   "exKo": "This thing I'm so passionate about."
   },
   {
    "es": "regresar al origen",
-   "ko": "처음으로 돌아가다",
+   "ko": "to go back to the origin",
    "ex": "Otra cosa importante es regresar al origen.",
-   "exKo": "또 중요한 건 처음으로 돌아가는 거예요."
+   "exKo": "Another important thing is to go back to the origin."
   },
   {
    "es": "profundizar",
-   "ko": "깊이 파고들다",
+   "ko": "to dig deeper",
    "ex": "Es hora de profundizar.",
-   "exKo": "더 깊이 들어갈 때예요."
+   "exKo": "It's time to dig deeper."
   },
   {
    "es": "redescubrir",
-   "ko": "다시 발견하다",
+   "ko": "to rediscover",
    "ex": "Volver a redescubrir por qué quieres aprender español.",
-   "exKo": "왜 배우고 싶은지 다시 발견하기."
+   "exKo": "To rediscover why you want to learn Spanish."
   },
   {
    "es": "valerse",
-   "ko": "(구어) 괜찮다, 허용되다",
+   "ko": "to be acceptable, to be okay (colloquial)",
    "ex": "Nos pasa, y se vale.",
-   "exKo": "그런 일은 생기고, 그래도 괜찮아요."
+   "exKo": "It happens to us, and it's okay."
   },
   {
    "es": "la meta / el objetivo",
-   "ko": "목표",
+   "ko": "goal, aim",
    "ex": "¿Cuál era mi objetivo? ¿Cuál era mi meta?",
-   "exKo": "목표가 뭐였지?"
+   "exKo": "What was my aim? What was my goal?"
   },
   {
    "es": "lograr",
-   "ko": "이루다",
+   "ko": "to achieve",
    "ex": "¿Qué es lo que quiero lograr en mi vida?",
-   "exKo": "내 삶에서 이루고 싶은 게 뭐지?"
+   "exKo": "What do I want to achieve in my life?"
   },
   {
    "es": "la brújula",
-   "ko": "나침반",
+   "ko": "compass",
    "ex": "Úsala como tu brújula.",
-   "exKo": "그걸 나침반으로 삼으세요."
+   "exKo": "Use it as your compass."
   },
   {
    "es": "reinventar",
-   "ko": "새로 만들다, 재창조하다",
+   "ko": "to reinvent",
    "ex": "Te invito a que reinventes tu práctica.",
-   "exKo": "연습 방식을 새로 만들어 보세요."
+   "exKo": "I invite you to reinvent your practice."
   },
   {
    "es": "per se",
-   "ko": "그 자체로",
+   "ko": "in itself",
    "ex": "El gimnasio per se ya no te motiva.",
-   "exKo": "헬스장 자체는 더 이상 의욕을 주지 않아요."
+   "exKo": "The gym itself no longer motivates you."
   },
   {
    "es": "el recurso",
-   "ko": "자료, 수단",
+   "ko": "resource",
    "ex": "Encontraste algún recurso que te motivaba mucho.",
-   "exKo": "아주 의욕을 주는 자료를 찾았어요."
+   "exKo": "You found a resource that motivated you a lot."
   },
   {
    "es": "actualizar",
-   "ko": "업데이트하다",
+   "ko": "to update",
    "ex": "Es importante actualizar cómo estás aprendiendo.",
-   "exKo": "배우는 방식을 업데이트하는 게 중요해요."
+   "exKo": "It's important to update how you're learning."
   },
   {
    "es": "tener prisa",
-   "ko": "서두르다",
+   "ko": "to be in a hurry",
    "ex": "No tengo prisas.",
-   "exKo": "서두르지 않아요."
+   "exKo": "I'm in no rush."
   },
   {
    "es": "la ceguera de taller",
-   "ko": "익숙해서 못 보는 상태",
+   "ko": "workshop blindness (not seeing flaws from familiarity)",
    "ex": "Podemos tener ceguera de taller.",
-   "exKo": "작업장 실명이 생길 수 있어요."
+   "exKo": "We can get workshop blindness."
   },
   {
    "es": "inalcanzable",
-   "ko": "이룰 수 없는",
+   "ko": "unreachable, unattainable",
    "ex": "No es un reto inalcanzable.",
-   "exKo": "이룰 수 없는 도전이 아니에요."
+   "exKo": "It's not an unreachable challenge."
   },
   {
    "es": "alcanzar a + inf.",
-   "ko": "(시간 내에) ~해내다",
+   "ko": "to manage to (do something in time)",
    "ex": "No alcancé a hacer mi lección.",
-   "exKo": "레슨을 못 했어요."
+   "exKo": "I didn't manage to do my lesson."
   },
   {
    "es": "sumar",
-   "ko": "더해지다, 쌓이다",
+   "ko": "to add up",
    "ex": "Todo suma.",
-   "exKo": "모든 게 쌓여요."
+   "exKo": "Everything adds up."
   },
   {
    "es": "padrísimo",
-   "ko": "정말 멋진 (멕시코)",
+   "ko": "awesome, really cool (Mexican)",
    "ex": "Está padrísimo que quieras aprender español.",
-   "exKo": "스페인어를 배우고 싶어 한다니 정말 멋져요."
+   "exKo": "It's awesome that you want to learn Spanish."
   },
   {
    "es": "el hispanohablante",
-   "ko": "스페인어 사용자",
+   "ko": "Spanish speaker",
    "ex": "En nombre de los hispanohablantes, nos encanta conocerte.",
-   "exKo": "스페인어 사용자들을 대신해, 당신을 알게 되어 좋아요."
+   "exKo": "On behalf of Spanish speakers, we love getting to know you."
   }
  ],
  "quiz": [

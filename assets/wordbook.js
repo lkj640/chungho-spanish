@@ -42,7 +42,7 @@
       for (const v of m.vocab || []) {
         const w = (v.es || "").trim(); if (!w) continue;
         if (seen.has(w)) { const x = seen.get(w); if (!x.l.includes(l.id)) x.l.push(l.id); continue; }
-        const x = { w, ko: v.ko || "", ex: v.ex || "", exKo: v.exKo || "", l: [l.id], d: l.date };
+        const x = { w, ko: v.ko || "", ex: v.ex || "", exKo: v.exKo || "", l: [l.id], d: l.date, tr: m.translation || "" };
         seen.set(w, x); lessonWords.push(x);
       }
     }
@@ -71,8 +71,10 @@
       continue;
     }
     const lvl = lessonLvl[v.l[0]] || "";
-    const x = { i: W.length, g: "", w: v.w, en: "", pos: [guessPos(v.w)], lvl, est: lvl ? "강의 수준" : "", cj: null,
-      ko: v.ko || "", ex: v.ex || "", exKo: v.exKo || "", l: [...v.l], lw: [v.w], d: v.d || lessonDate[v.l[0]] || "", book: false };
+    // 영어 번역 강의(meta "translation": "en")의 단어 뜻은 영어 칸에 넣어요
+    const enMean = v.tr === "en";
+    const x = { i: W.length, g: "", w: v.w, en: enMean ? v.ko || "" : "", pos: [guessPos(v.w)], lvl, est: lvl ? "강의 수준" : "", cj: null,
+      ko: enMean ? "" : v.ko || "", ex: v.ex || "", exKo: v.exKo || "", l: [...v.l], lw: [v.w], d: v.d || lessonDate[v.l[0]] || "", book: false };
     W.push(x); added++;
     for (const n of parts) if (!byN.has(n)) byN.set(n, x);
   }

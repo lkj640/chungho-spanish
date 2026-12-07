@@ -5,6 +5,7 @@
  "es": "No pagas con dinero, pagas con tu tiempo de vida.",
  "emoji": "💰",
  "level": "B1",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "The Mindset OF THE Millionaire (B1) | Learn español with Podcast | episode 59 | Easy Spanish",
  "youtube": "bxIS96oXos4",
@@ -30,8 +31,8 @@
    "lead": "실제로 일어날 수 있는 조건은 <b>si + 직설법 현재</b>로 말하고, 결과는 현재·미래·명령으로 써요. si 뒤에는 미래형이나 접속법 현재를 쓰지 않아요.",
    "table": {
     "head": [
-     "조건 (si + 현재)",
-     "결과"
+     "condition (si + present)",
+     "result"
     ],
     "rows": [
      [
@@ -59,15 +60,15 @@
    "examples": [
     [
      "Si eres consciente de cuánto dinero gastas cada semana, tomas mejores decisiones.",
-     "매주 돈을 얼마나 쓰는지 의식하면 더 나은 결정을 내려요."
+     "If you're aware of how much money you spend each week, you make better decisions."
     ],
     [
      "Si no tienes dinero guardado, perder el trabajo es una catástrofe.",
-     "모아 둔 돈이 없으면 실직은 재앙이에요."
+     "If you have no money saved, losing your job is a disaster."
     ],
     [
      "Si dejas tu dinero allí durante mucho tiempo, la inflación no lo destruye.",
-     "돈을 거기에 오래 두면 인플레이션이 그 돈을 망가뜨리지 못해요."
+     "If you leave your money there for a long time, inflation doesn't destroy it."
     ]
    ],
    "tip": "'~하면'이 si일 때는 현재형! Si <s>tendré</s> tiempo (X) → Si <b>tengo</b> tiempo (O)."
@@ -78,15 +79,15 @@
    "examples": [
     [
      "Si ganas 2000 €, vives como si ganaras 1500.",
-     "2000유로를 벌어도 1500을 버는 것처럼 살아요."
+     "If you earn 2000 €, you live as if you earned 1500."
     ],
     [
      "Gasta como si fuera millonario.",
-     "백만장자인 것처럼 돈을 써요."
+     "Spend as if you were a millionaire."
     ],
     [
      "Habla como si lo supiera todo.",
-     "모든 걸 아는 것처럼 말해요."
+     "He talks as if he knew everything."
     ]
    ],
    "tip": "vivir por debajo de tus posibilidades(버는 것보다 적게 쓰며 살기)를 설명할 때 나온 문장이에요. ganar → ganaron → gana<b>ras</b>."
@@ -96,8 +97,8 @@
    "lead": "아직 일어나지 않은 미래의 때(<b>cuando</b>), 양보(<b>aunque</b>), 목적(<b>para que</b>), 불확실(<b>quizás</b>), 감정·평가(<b>tener miedo de que</b>, <b>esperar que</b>) 뒤에는 접속법을 써요.",
    "table": {
     "head": [
-     "표현",
-     "예문"
+     "expression",
+     "example"
     ],
     "rows": [
      [
@@ -129,15 +130,15 @@
    "examples": [
     [
      "Muchas personas piensan que el gobierno pagará todo cuando sean mayores.",
-     "많은 사람이 나이 들면 정부가 다 내줄 거라고 생각해요."
+     "Many people think the government will pay for everything when they are old."
     ],
     [
      "No esperes a que llegue el último día del mes para mirar tu saldo.",
-     "잔액을 보려고 월말이 올 때까지 기다리지 마세요."
+     "Don't wait for the last day of the month to arrive to check your balance."
     ],
     [
      "Esperamos que estas soluciones les ayuden mucho.",
-     "이 해결책들이 큰 도움이 되길 바라요."
+     "We hope these solutions help you a lot."
     ]
    ],
    "tip": "습관·과거의 cuando는 직설법이에요: Cuando <b>compras</b> los zapatos, te sientes genial. (살 때마다 기분이 좋아요)"
@@ -148,27 +149,27 @@
    "examples": [
     [
      "La palabra invertir me da mucho miedo.",
-     "투자라는 말은 너무 무서워요."
+     "The word invest scares me a lot."
     ],
     [
      "Me da mucha vergüenza.",
-     "너무 창피해요."
+     "I'm really embarrassed."
     ],
     [
      "A mí me da terror.",
-     "난 끔찍하게 무서워요."
+     "It terrifies me."
     ],
     [
      "Nos da mucha vergüenza ser honestos.",
-     "솔직해지는 게 너무 창피해요."
+     "We're really embarrassed to be honest."
     ],
     [
      "No debería darte vergüenza.",
-     "창피해할 일이 아니에요."
+     "You shouldn't be embarrassed."
     ],
     [
      "Gastar dinero nos da una alegría muy rápida.",
-     "돈을 쓰면 아주 빠른 기쁨을 얻어요."
+     "Spending money gives us a very quick joy."
     ]
    ],
    "tip": "비슷한 틀: me pongo nerviosa(초조해져요), me siento culpable(죄책감이 들어요), me suena a…(~처럼 들려요)."
@@ -178,8 +179,8 @@
    "lead": "친구에게 조언할 때는 <b>tú 명령형</b>(3인칭 단수 현재와 같은 꼴), 청취자에게는 <b>ustedes 명령형</b>(접속법)을 써요.",
    "table": {
     "head": [
-     "tú (너)",
-     "ustedes (여러분)"
+     "tú (you, informal)",
+     "ustedes (you all)"
     ],
     "rows": [
      [
@@ -207,15 +208,15 @@
    "examples": [
     [
      "Imagina una bola de nieve en la cima de una montaña.",
-     "산꼭대기의 눈덩이를 상상해 봐."
+     "Imagine a snowball at the top of a mountain."
     ],
     [
      "Cuídense mucho.",
-     "건강 잘 챙기세요."
+     "Take good care of yourselves."
     ],
     [
      "No se sientan mal si cometen errores.",
-     "실수하더라도 자책하지 마세요."
+     "Don't feel bad if you make mistakes."
     ]
    ],
    "tip": "부정 명령은 tú도 접속법이에요: No <b>esperes</b> a que llegue el último día del mes."
@@ -226,27 +227,27 @@
    "examples": [
     [
      "Con 10 € hoy compro menos cosas que hace 10 años.",
-     "지금 10유로로는 10년 전보다 살 수 있는 게 적어요."
+     "With 10 € today I buy fewer things than 10 years ago."
     ],
     [
      "Comprar experiencias nos hace más felices que comprar cosas.",
-     "물건보다 경험을 사는 게 우리를 더 행복하게 해요."
+     "Buying experiences makes us happier than buying things."
     ],
     [
      "Ver la sonrisa de tu amigo vale mucho más que 2 €.",
-     "친구의 미소는 2유로보다 훨씬 값져요."
+     "Seeing your friend's smile is worth much more than 2 €."
     ],
     [
      "Es la fuerza más poderosa del universo.",
-     "우주에서 가장 강력한 힘이에요."
+     "It's the most powerful force in the universe."
     ],
     [
      "Lo peor es que el dinero también desapareció.",
-     "최악은 돈도 사라졌다는 거예요."
+     "The worst part is that the money disappeared too."
     ],
     [
      "Sigo igual de pobre al final del mes.",
-     "월말이면 똑같이 가난해요."
+     "I'm just as poor at the end of the month."
     ]
    ],
    "tip": "lo + 형용사는 '~한 것': lo importante(중요한 것), lo ideal(이상적인 것), lo peor(최악인 것)."
@@ -257,27 +258,27 @@
    "examples": [
     [
      "La hipoteca de una casa suele ser una deuda buena.",
-     "주택 담보 대출은 대개 좋은 빚이에요."
+     "A home mortgage is usually good debt."
     ],
     [
      "¿Qué sueles hacer cuando ganas más dinero?",
-     "돈을 더 벌면 보통 뭘 해요?"
+     "What do you usually do when you earn more money?"
     ],
     [
      "Sigues pagando el préstamo durante 2 años.",
-     "2년 동안 대출을 계속 갚아요."
+     "You keep paying the loan for 2 years."
     ],
     [
      "Gano más dinero, pero sigo sin poder ahorrar nada.",
-     "돈을 더 벌어도 여전히 아무것도 저축을 못 해요."
+     "I earn more money, but I still can't save anything."
     ],
     [
      "Tienes que poner tu dinero a trabajar para ti.",
-     "돈이 당신을 위해 일하게 해야 해요."
+     "You have to put your money to work for you."
     ],
     [
      "Tardaré mucho tiempo en ahorrar todo eso.",
-     "그걸 다 모으려면 시간이 오래 걸릴 거예요."
+     "It will take me a long time to save all that."
     ]
    ],
    "tip": "soler는 현재(suelo, sueles, suele)와 불완료과거(solía)로만 써요."
@@ -286,497 +287,497 @@
  "phrases": [
   [
    "El dinero entra despacio, pero se va volando.",
-   "돈은 천천히 들어오는데 나갈 땐 날아가 버려요."
+   "Money comes in slowly, but it flies away."
   ],
   [
    "El dinero no crece en los árboles.",
-   "돈은 나무에서 열리지 않아요."
+   "Money doesn't grow on trees."
   ],
   [
    "Gasté todo el dinero en dos días.",
-   "이틀 만에 돈을 다 써 버렸어요."
+   "I spent all the money in two days."
   ],
   [
    "Esta semana no quiero gastar mucho dinero. ¿Por qué no hacemos una cena en mi casa?",
-   "이번 주엔 돈을 많이 쓰고 싶지 않아. 우리 집에서 저녁 먹는 게 어때?"
+   "This week I don't want to spend much money. Why don't we have dinner at my place?"
   ],
   [
    "Un presupuesto no es más que un mapa para tu dinero.",
-   "예산은 돈을 위한 지도일 뿐이에요."
+   "A budget is nothing more than a map for your money."
   ],
   [
    "No pagas con dinero, pagas con tu tiempo de vida.",
-   "돈으로 내는 게 아니라 인생의 시간으로 내는 거예요."
+   "You don't pay with money, you pay with your life's time."
   ],
   [
    "Tienes que poner tu dinero a trabajar para ti.",
-   "돈이 당신을 위해 일하게 해야 해요."
+   "You have to put your money to work for you."
   ],
   [
    "El tiempo es tu mejor amigo cuando hablamos de dinero.",
-   "돈에 관해서는 시간이 가장 좋은 친구예요."
+   "Time is your best friend when it comes to money."
   ],
   [
    "¿Qué objetivos necesito cumplir para ganar más el próximo año?",
-   "내년에 더 받으려면 어떤 목표를 달성해야 하나요?"
+   "What goals do I need to meet to earn more next year?"
   ],
   [
    "Una pareja debe ser un equipo, no dos competidores.",
-   "커플은 두 명의 경쟁자가 아니라 한 팀이어야 해요."
+   "A couple should be a team, not two competitors."
   ],
   [
    "Si ganamos más, debemos ahorrar más, no gastar más.",
-   "더 벌면 더 쓰는 게 아니라 더 저축해야 해요."
+   "If we earn more, we should save more, not spend more."
   ],
   [
    "El dinero es una herramienta para vivir. No es el objetivo final.",
-   "돈은 살아가기 위한 도구예요. 최종 목표가 아니에요."
+   "Money is a tool for living. It's not the final goal."
   ]
  ],
  "vocab": [
   {
    "es": "la cuenta del banco",
-   "ko": "은행 계좌, 통장",
+   "ko": "bank account",
    "ex": "Mira tu cuenta del banco más seguido.",
-   "exKo": "통장을 더 자주 들여다보세요."
+   "exKo": "Look at your bank account more often."
   },
   {
    "es": "el alquiler",
-   "ko": "월세, 임대료",
+   "ko": "rent",
    "ex": "Hoy tuve que pagar el alquiler.",
-   "exKo": "오늘 월세를 내야 했어요."
+   "exKo": "Today I had to pay the rent."
   },
   {
    "es": "la mentalidad",
-   "ko": "사고방식, 마인드셋",
+   "ko": "mindset",
    "ex": "Nos da una mentalidad de miedo.",
-   "exKo": "두려움의 사고방식을 심어 줘요."
+   "exKo": "It gives us a mindset of fear."
   },
   {
    "es": "gastar",
-   "ko": "(돈을) 쓰다",
+   "ko": "to spend (money)",
    "ex": "¿Por qué gastamos nuestro dinero?",
-   "exKo": "우리는 왜 돈을 쓸까요?"
+   "exKo": "Why do we spend our money?"
   },
   {
    "es": "la alcancía",
-   "ko": "저금통",
+   "ko": "piggy bank",
    "ex": "Tenía una pequeña alcancía de plástico con forma de cerdo.",
-   "exKo": "돼지 모양의 작은 플라스틱 저금통이 있었어요."
+   "exKo": "I had a little plastic piggy bank shaped like a pig."
   },
   {
    "es": "la moneda",
-   "ko": "동전",
+   "ko": "coin",
    "ex": "Ponía mis monedas allí todos los domingos.",
-   "exKo": "일요일마다 거기에 동전을 넣었어요."
+   "exKo": "I put my coins in there every Sunday."
   },
   {
    "es": "el salario / el sueldo",
-   "ko": "월급, 급여",
+   "ko": "salary, pay",
    "ex": "¿Recuerdas tu primer salario?",
-   "exKo": "첫 월급 기억나요?"
+   "exKo": "Do you remember your first salary?"
   },
   {
    "es": "la cartera",
-   "ko": "지갑",
+   "ko": "wallet",
    "ex": "La cartera está vacía otra vez.",
-   "exKo": "지갑이 또 텅 비었어요."
+   "exKo": "The wallet is empty again."
   },
   {
    "es": "las compras emocionales",
-   "ko": "감정적 소비",
+   "ko": "emotional spending",
    "ex": "Hay un concepto en psicología llamado compras emocionales.",
-   "exKo": "심리학에 감정적 소비라는 개념이 있어요."
+   "exKo": "There's a concept in psychology called emotional spending."
   },
   {
    "es": "el consuelo",
-   "ko": "위안, 위로",
+   "ko": "comfort, consolation",
    "ex": "Buscas consuelo.",
-   "exKo": "위안을 찾는 거예요."
+   "exKo": "You're looking for comfort."
   },
   {
    "es": "el centro comercial",
-   "ko": "쇼핑몰",
+   "ko": "shopping mall",
    "ex": "Caminas por el centro comercial y compras una camisa nueva.",
-   "exKo": "쇼핑몰을 돌아다니다 새 셔츠를 사요."
+   "exKo": "You walk around the mall and buy a new shirt."
   },
   {
    "es": "el saldo",
-   "ko": "잔액",
+   "ko": "balance",
    "ex": "No esperes al último día del mes para mirar tu saldo.",
-   "exKo": "잔액을 보려고 월말까지 기다리지 마세요."
+   "exKo": "Don't wait until the last day of the month to check your balance."
   },
   {
    "es": "la suscripción",
-   "ko": "구독",
+   "ko": "subscription",
    "ex": "Cada suscripción cuesta solo 8 o 10 € al mes.",
-   "exKo": "구독 하나는 한 달에 8~10유로밖에 안 해요."
+   "exKo": "Each subscription costs only 8 or 10 euros a month."
   },
   {
    "es": "cancelar",
-   "ko": "해지하다, 취소하다",
+   "ko": "to cancel",
    "ex": "Tomé la decisión de cancelar tres suscripciones que no uso.",
-   "exKo": "안 쓰는 구독 세 개를 해지하기로 했어요."
+   "exKo": "I decided to cancel three subscriptions I don't use."
   },
   {
    "es": "las redes sociales",
-   "ko": "SNS, 소셜 미디어",
+   "ko": "social media",
    "ex": "Las redes sociales cambian completamente nuestra mente.",
-   "exKo": "SNS는 우리 생각을 완전히 바꿔 놓아요."
+   "exKo": "Social media completely changes our minds."
   },
   {
    "es": "la trampa",
-   "ko": "함정",
+   "ko": "trap",
    "ex": "Esa es una trampa muy peligrosa.",
-   "exKo": "그건 아주 위험한 함정이에요."
+   "exKo": "That's a very dangerous trap."
   },
   {
    "es": "la deuda",
-   "ko": "빚",
+   "ko": "debt",
    "ex": "No muestran cuando tienen deudas.",
-   "exKo": "빚이 있을 때는 보여 주지 않아요."
+   "exKo": "They don't show it when they have debts."
   },
   {
    "es": "la tarjeta de crédito",
-   "ko": "신용카드",
+   "ko": "credit card",
    "ex": "Están pagando sus coches con tarjetas de crédito.",
-   "exKo": "신용카드로 차 값을 갚고 있어요."
+   "exKo": "They're paying for their cars with credit cards."
   },
   {
    "es": "la presión social",
-   "ko": "사회적 압력",
+   "ko": "social pressure",
    "ex": "Esto me recuerda la presión social en nuestro grupo de amigos.",
-   "exKo": "친구들 사이의 사회적 압력이 떠올라요."
+   "exKo": "This reminds me of the social pressure in our group of friends."
   },
   {
    "es": "la madurez",
-   "ko": "성숙함",
+   "ko": "maturity",
    "ex": "Ser honesto con tus amigos es un acto de gran madurez.",
-   "exKo": "친구에게 솔직한 건 아주 성숙한 행동이에요."
+   "exKo": "Being honest with your friends is an act of great maturity."
   },
   {
    "es": "las rebajas",
-   "ko": "세일, 할인 행사",
+   "ko": "sales, discounts",
    "ex": "Las rebajas nos hacen pensar que ahorramos dinero.",
-   "exKo": "세일은 돈을 아끼고 있다고 생각하게 만들어요."
+   "exKo": "Sales make us think we're saving money."
   },
   {
    "es": "el presupuesto",
-   "ko": "예산",
+   "ko": "budget",
    "ex": "El presupuesto es nuestro mapa.",
-   "exKo": "예산은 우리의 지도예요."
+   "exKo": "The budget is our map."
   },
   {
    "es": "anotar",
-   "ko": "적다, 기록하다",
+   "ko": "to write down, to note",
    "ex": "Tienes que anotar tus gastos fijos.",
-   "exKo": "고정 지출을 적어야 해요."
+   "exKo": "You have to write down your fixed expenses."
   },
   {
    "es": "los gastos fijos",
-   "ko": "고정 지출",
+   "ko": "fixed expenses",
    "ex": "Las cosas que tienes que pagar obligatoriamente.",
-   "exKo": "의무적으로 내야 하는 것들이에요."
+   "exKo": "The things you are obliged to pay."
   },
   {
    "es": "la factura",
-   "ko": "고지서, 청구서, 영수증",
+   "ko": "bill, invoice, receipt",
    "ex": "No podemos vivir solo para pagar facturas.",
-   "exKo": "고지서만 내려고 살 수는 없어요."
+   "exKo": "We can't live just to pay bills."
   },
   {
    "es": "ahorrar / el ahorro",
-   "ko": "저축하다 / 저축",
+   "ko": "to save / savings",
    "ex": "El 20% es para el futuro, para ahorrar.",
-   "exKo": "20%는 미래를 위한, 저축을 위한 돈이에요."
+   "exKo": "20% is for the future, for saving."
   },
   {
    "es": "el fondo de emergencia",
-   "ko": "비상금",
+   "ko": "emergency fund",
    "ex": "El fondo de emergencia te da paz mental.",
-   "exKo": "비상금은 마음의 평화를 줘요."
+   "exKo": "An emergency fund gives you peace of mind."
   },
   {
    "es": "la paz mental",
-   "ko": "마음의 평화",
+   "ko": "peace of mind",
    "ex": "Es un seguro para tu tranquilidad.",
-   "exKo": "평온을 위한 보험이에요."
+   "exKo": "It's insurance for your tranquility."
   },
   {
    "es": "los gastos hormiga",
-   "ko": "개미 지출(자잘하게 새는 돈)",
+   "ko": "small everyday expenses (\"ant expenses\")",
    "ex": "Son gastos muy pequeños, como una hormiga, pero hay muchos.",
-   "exKo": "개미처럼 아주 작은 지출인데 수가 많아요."
+   "exKo": "They're very small expenses, like an ant, but there are many of them."
   },
   {
    "es": "a largo plazo / a corto plazo",
-   "ko": "장기적으로 / 단기적으로",
+   "ko": "in the long term / in the short term",
    "ex": "Esas pequeñas acciones cambian tu cuenta bancaria a largo plazo.",
-   "exKo": "그런 작은 행동들이 장기적으로 통장을 바꿔요."
+   "exKo": "Those small actions change your bank account in the long term."
   },
   {
    "es": "de segunda mano",
-   "ko": "중고의",
+   "ko": "second-hand",
    "ex": "Me encanta comprar cosas de segunda mano.",
-   "exKo": "중고 물건 사는 걸 정말 좋아해요."
+   "exKo": "I love buying second-hand things."
   },
   {
    "es": "el bolsillo",
-   "ko": "주머니 (사정)",
+   "ko": "pocket (budget)",
    "ex": "Es mejor para el planeta y para el bolsillo.",
-   "exKo": "지구에도 좋고 주머니 사정에도 좋아요."
+   "exKo": "It's better for the planet and for your wallet."
   },
   {
    "es": "estrenar",
-   "ko": "새것을 처음 쓰다",
+   "ko": "to use or wear something for the first time",
    "ex": "No necesitas estrenar todo para ser feliz.",
-   "exKo": "행복해지려고 모든 걸 새것으로 살 필요는 없어요."
+   "exKo": "You don't need everything brand new to be happy."
   },
   {
    "es": "la abundancia / la escasez",
-   "ko": "풍요 / 결핍",
+   "ko": "abundance / scarcity",
    "ex": "La mentalidad de abundancia versus escasez.",
-   "exKo": "풍요의 사고방식 대 결핍의 사고방식."
+   "exKo": "The abundance mindset versus the scarcity mindset."
   },
   {
    "es": "llegar a fin de mes",
-   "ko": "월말까지 (돈으로) 버티다",
+   "ko": "to make ends meet",
    "ex": "Sientes que te falta dinero para llegar a fin de mes.",
-   "exKo": "월말까지 버틸 돈이 모자란다고 느껴요."
+   "exKo": "You feel you don't have enough money to make it to the end of the month."
   },
   {
    "es": "la inflación",
-   "ko": "인플레이션, 물가 상승",
+   "ko": "inflation",
    "ex": "La inflación significa que las cosas son más caras cada año.",
-   "exKo": "인플레이션은 물건이 해마다 비싸진다는 뜻이에요."
+   "exKo": "Inflation means things get more expensive every year."
   },
   {
    "es": "el colchón",
-   "ko": "매트리스",
+   "ko": "mattress",
    "ex": "Guardar todo tu dinero bajo el colchón es una mala idea.",
-   "exKo": "돈을 전부 매트리스 밑에 두는 건 나쁜 생각이에요."
+   "exKo": "Keeping all your money under the mattress is a bad idea."
   },
   {
    "es": "invertir / la inversión",
-   "ko": "투자하다 / 투자",
+   "ko": "to invest / investment",
    "ex": "Invertir es como plantar una semilla en el jardín.",
-   "exKo": "투자는 정원에 씨앗을 심는 것과 같아요."
+   "exKo": "Investing is like planting a seed in the garden."
   },
   {
    "es": "la semilla",
-   "ko": "씨앗",
+   "ko": "seed",
    "ex": "Tu dinero inicial es la semilla.",
-   "exKo": "처음 돈이 씨앗이에요."
+   "exKo": "Your starting money is the seed."
   },
   {
    "es": "las ganancias",
-   "ko": "수익, 이익",
+   "ko": "profits, earnings",
    "ex": "Las manzanas son tus ganancias.",
-   "exKo": "사과가 수익이에요."
+   "exKo": "The apples are your profits."
   },
   {
    "es": "la bolsa de valores",
-   "ko": "주식 시장, 증권 거래소",
+   "ko": "stock market",
    "ex": "La bolsa de valores sube y baja muy rápido.",
-   "exKo": "주식 시장은 아주 빠르게 오르내려요."
+   "exKo": "The stock market goes up and down very fast."
   },
   {
    "es": "la montaña rusa",
-   "ko": "롤러코스터",
+   "ko": "roller coaster",
    "ex": "A corto plazo es una montaña rusa.",
-   "exKo": "단기적으로는 롤러코스터예요."
+   "exKo": "In the short term it's a roller coaster."
   },
   {
    "es": "el interés compuesto",
-   "ko": "복리",
+   "ko": "compound interest",
    "ex": "El interés compuesto es la magia que hace crecer el árbol.",
-   "exKo": "복리는 나무를 자라게 하는 마법이에요."
+   "exKo": "Compound interest is the magic that makes the tree grow."
   },
   {
    "es": "la bola de nieve",
-   "ko": "눈덩이",
+   "ko": "snowball",
    "ex": "Imagina una bola de nieve en la cima de una montaña.",
-   "exKo": "산꼭대기의 눈덩이를 상상해 보세요."
+   "exKo": "Imagine a snowball at the top of a mountain."
   },
   {
    "es": "los ingresos",
-   "ko": "수입, 소득",
+   "ko": "income",
    "ex": "¿Cómo podemos aumentar nuestros ingresos?",
-   "exKo": "어떻게 수입을 늘릴 수 있을까요?"
+   "exKo": "How can we increase our income?"
   },
   {
    "es": "el pasatiempo",
-   "ko": "취미",
+   "ko": "hobby",
    "ex": "Usar tus habilidades o tus pasatiempos para generar dinero adicional.",
-   "exKo": "재능이나 취미로 추가 수입을 만드는 거예요."
+   "exKo": "Using your skills or your hobbies to earn extra money."
   },
   {
    "es": "la paga semanal",
-   "ko": "주간 용돈",
+   "ko": "weekly allowance",
    "ex": "¿Qué piensas de dar una pequeña paga semanal a los niños?",
-   "exKo": "아이들에게 매주 용돈을 조금 주는 건 어때요?"
+   "exKo": "What do you think about giving children a small weekly allowance?"
   },
   {
    "es": "el frasco de cristal",
-   "ko": "유리병",
+   "ko": "glass jar",
    "ex": "Es mejor usar un frasco de cristal transparente.",
-   "exKo": "투명한 유리병을 쓰는 게 더 좋아요."
+   "exKo": "It's better to use a clear glass jar."
   },
   {
    "es": "la jubilación",
-   "ko": "은퇴, 퇴직",
+   "ko": "retirement",
    "ex": "La paciencia también es vital cuando pensamos en la jubilación.",
-   "exKo": "은퇴를 생각할 때도 인내가 꼭 필요해요."
+   "exKo": "Patience is also vital when we think about retirement."
   },
   {
    "es": "la pensión",
-   "ko": "연금",
+   "ko": "pension",
    "ex": "Quizás la pensión del gobierno no sea suficiente.",
-   "exKo": "정부 연금만으로는 충분하지 않을 수 있어요."
+   "exKo": "Maybe the government pension won't be enough."
   },
   {
    "es": "la mochila",
-   "ko": "배낭",
+   "ko": "backpack",
    "ex": "Vivir con deudas es como caminar con una mochila muy pesada.",
-   "exKo": "빚을 지고 사는 건 무거운 배낭을 메고 걷는 것 같아요."
+   "exKo": "Living with debt is like walking with a very heavy backpack."
   },
   {
    "es": "el préstamo",
-   "ko": "대출",
+   "ko": "loan",
    "ex": "Yo tengo un préstamo del banco para mi casa.",
-   "exKo": "집 때문에 은행 대출이 있어요."
+   "exKo": "I have a bank loan for my house."
   },
   {
    "es": "pedir prestado",
-   "ko": "빌리다",
+   "ko": "to borrow",
    "ex": "Es dinero que pides prestado para comprar algo que aumenta su valor.",
-   "exKo": "가치가 오르는 걸 사려고 빌리는 돈이에요."
+   "exKo": "It's money you borrow to buy something that increases in value."
   },
   {
    "es": "la hipoteca",
-   "ko": "주택 담보 대출",
+   "ko": "mortgage",
    "ex": "La hipoteca de una casa suele ser una deuda buena.",
-   "exKo": "주택 담보 대출은 대개 좋은 빚이에요."
+   "exKo": "A home mortgage is usually good debt."
   },
   {
    "es": "los intereses",
-   "ko": "이자",
+   "ko": "interest (on a loan)",
    "ex": "Lo peor de la deuda mala son los intereses.",
-   "exKo": "나쁜 빚에서 최악은 이자예요."
+   "exKo": "The worst thing about bad debt is the interest."
   },
   {
    "es": "el aumento de sueldo",
-   "ko": "월급 인상",
+   "ko": "pay raise",
    "ex": "¿Te refieres a pedir un aumento de sueldo?",
-   "exKo": "월급 인상을 요구하는 것 말이에요?"
+   "exKo": "Do you mean asking for a raise?"
   },
   {
    "es": "despedir",
-   "ko": "해고하다",
+   "ko": "to fire",
    "ex": "El jefe se va a enfadar y me va a despedir.",
-   "exKo": "상사가 화내고 날 해고할 거예요."
+   "exKo": "The boss is going to get angry and fire me."
   },
   {
    "es": "el logro",
-   "ko": "성과, 업적",
+   "ko": "achievement",
    "ex": "Llevando una lista de nuestros logros.",
-   "exKo": "우리 성과 목록을 들고 가요."
+   "exKo": "Bringing a list of our achievements."
   },
   {
    "es": "la pesadilla",
-   "ko": "악몽",
+   "ko": "nightmare",
    "ex": "Esa es mi peor pesadilla.",
-   "exKo": "그게 내 최악의 악몽이에요."
+   "exKo": "That's my worst nightmare."
   },
   {
    "es": "la cita",
-   "ko": "데이트, 약속",
+   "ko": "date, appointment",
    "ex": "Yo prefiero dividir la cuenta en la primera cita.",
-   "exKo": "첫 데이트에서는 나눠 내는 게 더 좋아요."
+   "exKo": "I prefer to split the bill on the first date."
   },
   {
    "es": "dividir la cuenta",
-   "ko": "계산서를 나누다, 더치페이하다",
+   "ko": "to split the bill",
    "ex": "Muchas personas prefieren dividir la cuenta, pagar mitad y mitad.",
-   "exKo": "많은 사람이 반반씩 나눠 내는 걸 좋아해요."
+   "exKo": "Many people prefer to split the bill, paying half and half."
   },
   {
    "es": "la pareja",
-   "ko": "연인, 배우자, 커플",
+   "ko": "partner, couple",
    "ex": "Hablar de dinero con nuestra pareja sin pelear.",
-   "exKo": "싸우지 않고 연인과 돈 이야기를 하는 것."
+   "exKo": "Talking about money with our partner without arguing."
   },
   {
    "es": "la infidelidad financiera",
-   "ko": "재정적 외도(돈을 숨기는 것)",
+   "ko": "financial infidelity (hiding money)",
    "ex": "Esconder gastos destruye la confianza.",
-   "exKo": "지출을 숨기면 신뢰가 무너져요."
+   "exKo": "Hiding expenses destroys trust."
   },
   {
    "es": "esconder / ocultar",
-   "ko": "숨기다",
+   "ko": "to hide / to conceal",
    "ex": "Compra cosas y esconde la factura.",
-   "exKo": "물건을 사고 영수증을 숨겨요."
+   "exKo": "He buys things and hides the receipt."
   },
   {
    "es": "la cuenta compartida",
-   "ko": "공동 계좌",
+   "ko": "joint account",
    "ex": "Tienen una cuenta bancaria juntos, una cuenta compartida.",
-   "exKo": "함께 쓰는 은행 계좌, 공동 계좌를 가져요."
+   "exKo": "They have a bank account together, a joint account."
   },
   {
    "es": "la independencia financiera",
-   "ko": "경제적 독립",
+   "ko": "financial independence",
    "ex": "No es tener objetos de lujo, es tener libertad de tiempo.",
-   "exKo": "사치품이 아니라 시간의 자유를 갖는 거예요."
+   "exKo": "It's not about owning luxury items, it's about having freedom of time."
   },
   {
    "es": "vivir por debajo de tus posibilidades",
-   "ko": "버는 것보다 적게 쓰며 살다",
+   "ko": "to live below your means",
    "ex": "Requiere mucha paciencia y vivir por debajo de tus posibilidades.",
-   "exKo": "많은 인내와, 버는 것보다 적게 쓰는 생활이 필요해요."
+   "exKo": "It takes a lot of patience and living below your means."
   },
   {
    "es": "la riqueza",
-   "ko": "부, 재산",
+   "ko": "wealth",
    "ex": "La verdadera riqueza es invisible.",
-   "exKo": "진짜 부는 눈에 보이지 않아요."
+   "exKo": "True wealth is invisible."
   },
   {
    "es": "el estilo de vida",
-   "ko": "생활 방식, 생활 수준",
+   "ko": "lifestyle",
    "ex": "Tu estilo de vida sube al mismo nivel que tu nuevo salario.",
-   "exKo": "생활 수준이 새 월급과 같은 수준으로 올라가요."
+   "exKo": "Your lifestyle rises to the same level as your new salary."
   },
   {
    "es": "el recuerdo",
-   "ko": "추억, 기억",
+   "ko": "memory, keepsake",
    "ex": "Los recuerdos no envejecen.",
-   "exKo": "추억은 늙지 않아요."
+   "exKo": "Memories don't age."
   },
   {
    "es": "la generosidad",
-   "ko": "베풂, 너그러움",
+   "ko": "generosity",
    "ex": "Me refiero a gastar dinero en otras personas. La generosidad.",
-   "exKo": "다른 사람을 위해 돈을 쓰는 것, 베풂을 말하는 거예요."
+   "exKo": "I mean spending money on other people. Generosity."
   },
   {
    "es": "donar",
-   "ko": "기부하다",
+   "ko": "to donate",
    "ex": "Donar dinero a una organización benéfica.",
-   "exKo": "자선 단체에 돈을 기부하는 것."
+   "exKo": "Donating money to a charity."
   },
   {
    "es": "tacaño/a",
-   "ko": "인색한, 구두쇠인",
+   "ko": "stingy, tight-fisted",
    "ex": "Se vuelven personas muy tacañas.",
-   "exKo": "아주 인색한 사람이 돼요."
+   "exKo": "They become very stingy people."
   },
   {
    "es": "rendirse",
-   "ko": "포기하다",
+   "ko": "to give up",
    "ex": "Lo importante es no rendirse.",
-   "exKo": "중요한 건 포기하지 않는 거예요."
+   "exKo": "The important thing is not to give up."
   }
  ],
  "quiz": [

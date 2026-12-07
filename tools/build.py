@@ -405,6 +405,8 @@ def build_vocab(index):
                 continue
             words[w] = {"w": w, "py": v.get("py", ""), "ko": v.get("ko", ""), "ex": v.get("ex", ""),
                         "exKo": v.get("exKo", ""), "l": [item["id"]], "d": item["date"]}
+            if meta.get("translation") == "en":  # 영어 번역 강의: 뜻(ko 칸)이 영어예요
+                words[w]["tr"] = "en"
     vdir = ROOT / "vocab"
     vdir.mkdir(exist_ok=True)
     titles = {i["id"]: i["title"] for i in index}

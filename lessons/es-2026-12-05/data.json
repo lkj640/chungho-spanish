@@ -6,6 +6,7 @@
  "es": "El cuerpo no sabe mentir.",
  "emoji": "🙆",
  "level": "B1",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "Body language basics (B1) | Learn español with Podcast | episode 61 | Easy Spanish",
  "youtube": "DcwRVwojED8",
@@ -31,19 +32,19 @@
    "examples": [
     [
      "Si respiras lento, hablas mejor.",
-     "천천히 숨 쉬면 말을 더 잘해요."
+     "If you breathe slowly, you speak better."
     ],
     [
      "Si te sientes mal, intenta pararte derecho.",
-     "기분이 안 좋으면 똑바로 서 보세요."
+     "If you feel bad, try standing up straight."
     ],
     [
      "Si sonríes, la gente te va a ayudar.",
-     "웃으면 사람들이 도와줄 거예요."
+     "If you smile, people will help you."
     ],
     [
      "Si ves que se siente incómoda, dale espacio.",
-     "불편해 보이면 공간을 주세요."
+     "If you see she feels uncomfortable, give her space."
     ]
    ],
    "tip": "si 뒤에는 접속법이 아니라 현재형! 악센트 있는 sí(네)와 구별해요."
@@ -54,19 +55,19 @@
    "examples": [
     [
      "Es verdad.",
-     "맞아요. (사실)"
+     "That's true. (a fact)"
     ],
     [
      "Estoy muy bien, aunque un poco cansado.",
-     "아주 좋아요, 조금 피곤하지만. (상태)"
+     "I'm very well, although a bit tired. (state)"
     ],
     [
      "Los hispanohablantes somos muy expresivos.",
-     "우리는 표현이 풍부해요. (특성)"
+     "We Spanish speakers are very expressive. (characteristic)"
     ],
     [
      "Parece que está triste.",
-     "슬퍼 보여요. (현재 상태)"
+     "He seems sad. (current state)"
     ]
    ]
   },
@@ -75,30 +76,30 @@
    "lead": "몸과 감정 표현에는 재귀동사가 많아요. <b>me · te · se</b>를 동사 앞에 둬요.",
    "table": {
     "head": [
-     "동사",
-     "예문",
-     "뜻"
+     "verb",
+     "example",
+     "meaning"
     ],
     "rows": [
      [
       "sentirse",
       "Me siento seguro.",
-      "(기분이) ~하다"
+      "to feel (a certain way)"
      ],
      [
       "pararse",
       "Intenta pararte derecho.",
-      "멈춰 서다·일어서다"
+      "to stop, to stand up"
      ],
      [
       "fijarse en",
       "¿Te fijas en eso?",
-      "~을 눈여겨보다"
+      "to notice, to pay attention to"
      ],
      [
       "quedarse",
       "Me quedo mudo.",
-      "~한 상태가 되다"
+      "to end up in a state"
      ]
     ]
    },
@@ -110,23 +111,23 @@
    "examples": [
     [
      "Intenta poner los pies en el suelo.",
-     "발을 바닥에 놓아 봐."
+     "Try putting your feet on the floor."
     ],
     [
      "No cruces los brazos.",
-     "팔짱 끼지 마."
+     "Don't cross your arms."
     ],
     [
      "Dale espacio.",
-     "공간을 줘."
+     "Give them space."
     ],
     [
      "Repitan con nosotros.",
-     "우리와 함께 따라 하세요."
+     "Repeat with us."
     ],
     [
      "Digan una frase con gestos.",
-     "몸짓과 함께 한 문장을 말해 보세요."
+     "Say a sentence with gestures."
     ]
    ]
   },
@@ -136,15 +137,15 @@
    "examples": [
     [
      "Antes los hombres se quitaban el sombrero.",
-     "예전에는 남자들이 모자를 벗었어요."
+     "In the past, men used to take off their hats."
     ],
     [
      "Ahora solo levantamos un poco la mano.",
-     "지금은 손을 살짝 들 뿐이에요."
+     "Now we just raise a hand a little."
     ],
     [
      "Antes la gente caminaba mirando al horizonte.",
-     "예전엔 지평선을 보며 걸었어요."
+     "In the past, people walked looking at the horizon."
     ]
    ],
    "tip": "불완료과거 -ar: -aba, -ía는 -er/-ir 동사에 써요."
@@ -155,15 +156,15 @@
    "examples": [
     [
      "Me gustaría caminar con la cabeza alta.",
-     "고개를 들고 걷고 싶어요."
+     "I'd like to walk with my head held high."
     ],
     [
      "Nos gusta estar cerca de las personas.",
-     "우리는 사람들과 가까이 있는 걸 좋아해요."
+     "We like being close to people."
     ],
     [
      "Me gusta hacer estiramientos.",
-     "스트레칭하는 걸 좋아해요."
+     "I like doing stretches."
     ]
    ]
   },
@@ -172,25 +173,25 @@
    "lead": "<b>hay que + 동사원형</b>은 일반적 필요, <b>debemos</b>는 의무, <b>necesitas</b>는 필요예요.",
    "table": {
     "head": [
-     "표현",
-     "예문",
-     "뜻"
+     "expression",
+     "example",
+     "meaning"
     ],
     "rows": [
      [
       "hay que",
       "Hay que tener cuidado.",
-      "~해야 한다(일반)"
+      "one has to (general)"
      ],
      [
       "deber",
       "Debemos escuchar a nuestro cuerpo.",
-      "~해야 한다"
+      "must, should"
      ],
      [
       "necesitar",
       "Necesitas moverte.",
-      "~할 필요가 있다"
+      "to need to"
      ]
     ]
    }
@@ -199,371 +200,371 @@
  "phrases": [
   [
    "Hablamos con la voz, pero nuestro cuerpo también cuenta una historia.",
-   "우리는 목소리로 말하지만 몸도 이야기를 들려줘요."
+   "We speak with our voice, but our body also tells a story."
   ],
   [
    "Las palabras pueden engañar, pero los gestos suelen ser honestos.",
-   "말은 속일 수 있지만 몸짓은 대체로 솔직해요."
+   "Words can deceive, but gestures tend to be honest."
   ],
   [
    "Si me amarras las manos, me quedo mudo.",
-   "손을 묶으면 나는 말을 못 해요."
+   "If you tie my hands, I can't speak."
   ],
   [
    "Si te sientes mal, intenta pararte derecho y sonreír.",
-   "기분이 안 좋으면 똑바로 서서 웃어 봐."
+   "If you feel bad, try standing up straight and smiling."
   ],
   [
    "Una sonrisa amable puede romper el hielo.",
-   "다정한 미소는 어색함을 깰 수 있어요."
+   "A friendly smile can break the ice."
   ],
   [
    "Me gustaría caminar con la cabeza alta otra vez.",
-   "다시 고개를 들고 걷고 싶어요."
+   "I'd like to walk with my head held high again."
   ],
   [
    "No tengo ni idea.",
-   "전혀 모르겠어요."
+   "I have no idea."
   ],
   [
    "Si respiras lento, hablas mejor.",
-   "천천히 숨 쉬면 말도 더 잘하게 돼요."
+   "If you breathe slowly, you speak better too."
   ],
   [
    "Si ves que la otra persona se siente incómoda, dale espacio.",
-   "상대가 불편해 보이면 공간을 주세요."
+   "If you see the other person feels uncomfortable, give them space."
   ]
  ],
  "vocab": [
   {
    "es": "el lenguaje corporal",
-   "ko": "바디 랭귀지, 몸짓 언어",
+   "ko": "body language, gestural language",
    "ex": "Hoy vamos a hablar sobre el lenguaje corporal.",
-   "exKo": "오늘은 바디 랭귀지에 대해 이야기할 거예요."
+   "exKo": "Today we're going to talk about body language."
   },
   {
    "es": "el gesto",
-   "ko": "몸짓, 제스처",
+   "ko": "gesture",
    "ex": "Los gestos suelen ser honestos.",
-   "exKo": "몸짓은 대체로 솔직해요."
+   "exKo": "Gestures tend to be honest."
   },
   {
    "es": "engañar",
-   "ko": "속이다",
+   "ko": "to deceive",
    "ex": "Las palabras pueden engañar.",
-   "exKo": "말은 속일 수 있어요."
+   "exKo": "Words can deceive."
   },
   {
    "es": "mentir",
-   "ko": "거짓말하다",
+   "ko": "to lie",
    "ex": "Dicen que el cuerpo no sabe mentir.",
-   "exKo": "몸은 거짓말을 못 한다고들 해요."
+   "exKo": "They say the body doesn't know how to lie."
   },
   {
    "es": "la herramienta",
-   "ko": "도구",
+   "ko": "tool",
    "ex": "Los gestos son una herramienta increíble.",
-   "exKo": "몸짓은 대단한 도구예요."
+   "exKo": "Gestures are an incredible tool."
   },
   {
    "es": "amarrar",
-   "ko": "묶다",
+   "ko": "to tie up",
    "ex": "Si me amarras las manos, me quedo muda.",
-   "exKo": "손을 묶으면 말을 못 하게 돼요."
+   "exKo": "If you tie my hands, I go mute."
   },
   {
    "es": "quedarse mudo",
-   "ko": "말문이 막히다",
+   "ko": "to be left speechless",
    "ex": "Si no muevo las manos, me quedo mudo.",
-   "exKo": "손을 안 움직이면 말을 못 해요."
+   "exKo": "If I don't move my hands, I can't speak."
   },
   {
    "es": "expresivo",
-   "ko": "표현이 풍부한",
+   "ko": "expressive",
    "ex": "Los hispanohablantes somos muy expresivos.",
-   "exKo": "스페인어권 사람들은 표현이 풍부해요."
+   "exKo": "We Spanish speakers are very expressive."
   },
   {
    "es": "el hombro",
-   "ko": "어깨",
+   "ko": "shoulder",
    "ex": "Movemos los brazos y los hombros.",
-   "exKo": "팔과 어깨를 움직여요."
+   "exKo": "We move our arms and our shoulders."
   },
   {
    "es": "la postura",
-   "ko": "자세",
+   "ko": "posture",
    "ex": "Creo que es la postura.",
-   "exKo": "자세인 것 같아요."
+   "exKo": "I think it's the posture."
   },
   {
    "es": "derecho",
-   "ko": "곧은, 똑바른",
+   "ko": "straight, upright",
    "ex": "Si alguien está muy derecho, transmite confianza.",
-   "exKo": "누가 아주 곧게 서 있으면 신뢰를 줘요."
+   "exKo": "If someone is standing very straight, they convey confidence."
   },
   {
    "es": "la seguridad",
-   "ko": "안정감, 자신감, 안전",
+   "ko": "sense of security, confidence, safety",
    "ex": "Me transmite mucha seguridad.",
-   "exKo": "나한테 큰 안정감을 줘요."
+   "exKo": "It gives me a great sense of security."
   },
   {
    "es": "caído",
-   "ko": "처진",
+   "ko": "drooping",
    "ex": "Tiene los hombros caídos.",
-   "exKo": "어깨가 처져 있어요."
+   "exKo": "He has drooping shoulders."
   },
   {
    "es": "fijarse en",
-   "ko": "~을 눈여겨보다",
+   "ko": "to notice, to pay attention to",
    "ex": "¿Te fijas mucho en eso?",
-   "exKo": "그걸 많이 눈여겨봐?"
+   "exKo": "Do you notice that a lot?"
   },
   {
    "es": "el humor",
-   "ko": "기분",
+   "ko": "mood",
    "ex": "Se nota el humor de la gente.",
-   "exKo": "사람들의 기분이 드러나요."
+   "exKo": "You can tell people's mood."
   },
   {
    "es": "el estrés",
-   "ko": "스트레스",
+   "ko": "stress",
    "ex": "Tienen mucho estrés.",
-   "exKo": "스트레스가 많아요."
+   "exKo": "They're under a lot of stress."
   },
   {
    "es": "el truco",
-   "ko": "요령, 속임수",
+   "ko": "trick, knack",
    "ex": "Es un truco psicológico.",
-   "exKo": "심리적인 요령이에요."
+   "exKo": "It's a psychological trick."
   },
   {
    "es": "pararse derecho",
-   "ko": "똑바로 서다",
+   "ko": "to stand up straight",
    "ex": "Intenta pararte derecho y sonreír.",
-   "exKo": "똑바로 서서 웃어 봐."
+   "exKo": "Try standing up straight and smiling."
   },
   {
    "es": "el contacto visual",
-   "ko": "눈맞춤",
+   "ko": "eye contact",
    "ex": "El contacto visual es una señal de respeto.",
-   "exKo": "눈맞춤은 존중의 표시예요."
+   "exKo": "Eye contact is a sign of respect."
   },
   {
    "es": "ignorado",
-   "ko": "무시당한",
+   "ko": "ignored",
    "ex": "Te sientes ignorado y mal.",
-   "exKo": "무시당한 기분이 들고 나빠요."
+   "exKo": "You feel ignored and bad."
   },
   {
    "es": "parpadear",
-   "ko": "눈을 깜박이다",
+   "ko": "to blink",
    "ex": "Mirar sin parpadear puede ser agresivo.",
-   "exKo": "깜박이지 않고 쳐다보면 공격적일 수 있어요."
+   "exKo": "Staring without blinking can be aggressive."
   },
   {
    "es": "analizar",
-   "ko": "분석하다",
+   "ko": "to analyze",
    "ex": "Parece un robot que analiza a la gente.",
-   "exKo": "사람들을 분석하는 로봇 같아요."
+   "exKo": "He looks like a robot analyzing people."
   },
   {
    "es": "la sonrisa",
-   "ko": "미소",
+   "ko": "smile",
    "ex": "La sonrisa es el lenguaje universal.",
-   "exKo": "미소는 만국 공통어예요."
+   "exKo": "A smile is the universal language."
   },
   {
    "es": "romper el hielo",
-   "ko": "어색함을 깨다",
+   "ko": "to break the ice",
    "ex": "Una sonrisa puede romper el hielo.",
-   "exKo": "미소는 어색함을 깰 수 있어요."
+   "exKo": "A smile can break the ice."
   },
   {
    "es": "con paciencia",
-   "ko": "인내심 있게",
+   "ko": "patiently",
    "ex": "La gente te ayuda con más paciencia.",
-   "exKo": "사람들이 더 인내심 있게 도와줘요."
+   "exKo": "People help you with more patience."
   },
   {
    "es": "quitarse el sombrero",
-   "ko": "모자를 벗다",
+   "ko": "to take off one's hat",
    "ex": "Los hombres se quitaban el sombrero.",
-   "exKo": "남자들이 모자를 벗곤 했어요."
+   "exKo": "Men used to take off their hats."
   },
   {
    "es": "informal",
-   "ko": "격식 없는",
+   "ko": "informal, casual",
    "ex": "Ahora somos más informales.",
-   "exKo": "지금은 더 격식 없이 지내요."
+   "exKo": "Now we're more casual."
   },
   {
    "es": "recto",
-   "ko": "곧은",
+   "ko": "straight",
    "ex": "Antes la gente tenía una postura más recta.",
-   "exKo": "예전엔 자세가 더 곧았어요."
+   "exKo": "In the past, people had straighter posture."
   },
   {
    "es": "el cuello de texto",
-   "ko": "거북목(문자 목)",
+   "ko": "text neck",
    "ex": "Ah, claro, el cuello de texto.",
-   "exKo": "아, 맞다, 거북목."
+   "exKo": "Ah, of course, text neck."
   },
   {
    "es": "doblado",
-   "ko": "굽은",
+   "ko": "hunched, bent over",
    "ex": "Estamos siempre doblados mirando el móvil.",
-   "exKo": "늘 몸을 굽히고 휴대폰을 봐요."
+   "exKo": "We're always hunched over looking at our phones."
   },
   {
    "es": "el horizonte",
-   "ko": "지평선",
+   "ko": "horizon",
    "ex": "Antes caminaban mirando al horizonte.",
-   "exKo": "예전엔 지평선을 보며 걸었어요."
+   "exKo": "In the past they walked looking at the horizon."
   },
   {
    "es": "recuperar",
-   "ko": "되찾다",
+   "ko": "to regain, to get back",
    "ex": "Es un hábito que me gustaría recuperar.",
-   "exKo": "되찾고 싶은 습관이에요."
+   "exKo": "It's a habit I'd like to get back."
   },
   {
    "es": "con la cabeza alta",
-   "ko": "고개를 들고",
+   "ko": "with one's head held high",
    "ex": "Me gustaría caminar con la cabeza alta.",
-   "exKo": "고개를 들고 걷고 싶어요."
+   "exKo": "I'd like to walk with my head held high."
   },
   {
    "es": "enfatizar",
-   "ko": "강조하다",
+   "ko": "to emphasize",
    "ex": "Uso las manos para enfatizar una emoción.",
-   "exKo": "손으로 감정을 강조해요."
+   "exKo": "I use my hands to emphasize an emotion."
   },
   {
    "es": "la palma",
-   "ko": "손바닥",
+   "ko": "palm",
    "ex": "Pongo las palmas hacia arriba.",
-   "exKo": "손바닥을 위로 향해요."
+   "exKo": "I put my palms facing up."
   },
   {
    "es": "no tener ni idea",
-   "ko": "전혀 모르다",
+   "ko": "to have no idea",
    "ex": "El gesto de «no tengo ni idea» es muy claro.",
-   "exKo": "\"전혀 모르겠어\" 몸짓은 아주 분명해요."
+   "exKo": "The \"I have no idea\" gesture is very clear."
   },
   {
    "es": "confundido",
-   "ko": "혼란스러운, 당황한",
+   "ko": "confused",
    "ex": "Ayuda a comunicar que estás confundido.",
-   "exKo": "당황했음을 전하는 데 도움이 돼요."
+   "exKo": "It helps communicate that you're confused."
   },
   {
    "es": "el despertador",
-   "ko": "알람 시계",
+   "ko": "alarm clock",
    "ex": "Suena el despertador.",
-   "exKo": "알람이 울려요."
+   "exKo": "The alarm clock goes off."
   },
   {
    "es": "pesado",
-   "ko": "무거운",
+   "ko": "heavy",
    "ex": "Mi cuerpo se siente muy pesado.",
-   "exKo": "몸이 아주 무겁게 느껴져요."
+   "exKo": "My body feels very heavy."
   },
   {
    "es": "desesperadamente",
-   "ko": "필사적으로",
+   "ko": "desperately",
    "ex": "Busco desesperadamente mi café.",
-   "exKo": "필사적으로 커피를 찾아요."
+   "exKo": "I desperately look for my coffee."
   },
   {
    "es": "la cafeína",
-   "ko": "카페인",
+   "ko": "caffeine",
    "ex": "La cafeína influye en cómo nos movemos.",
-   "exKo": "카페인은 우리가 움직이는 방식에 영향을 줘요."
+   "exKo": "Caffeine affects how we move."
   },
   {
    "es": "el estiramiento",
-   "ko": "스트레칭",
+   "ko": "stretch, stretching",
    "ex": "Me gusta hacer estiramientos a media tarde.",
-   "exKo": "오후 중간에 스트레칭하는 걸 좋아해요."
+   "exKo": "I like to do stretches in the mid-afternoon."
   },
   {
    "es": "bloqueado",
-   "ko": "꽉 막힌",
+   "ko": "stiff, blocked",
    "ex": "Me siento bloqueada si estoy sentada todo el día.",
-   "exKo": "하루 종일 앉아 있으면 꽉 막힌 느낌이에요."
+   "exKo": "I feel stiff if I'm sitting all day."
   },
   {
    "es": "el apretón de manos",
-   "ko": "악수",
+   "ko": "handshake",
    "ex": "Un apretón de manos debe ser firme.",
-   "exKo": "악수는 단단해야 해요."
+   "exKo": "A handshake should be firm."
   },
   {
    "es": "firme",
-   "ko": "단단한, 확고한",
+   "ko": "firm",
    "ex": "Debe ser firme, pero no demasiado fuerte.",
-   "exKo": "단단하되 너무 세면 안 돼요."
+   "exKo": "It should be firm, but not too strong."
   },
   {
    "es": "a la defensiva",
-   "ko": "방어적인",
+   "ko": "defensive, on the defensive",
    "ex": "Pareces estar a la defensiva.",
-   "exKo": "방어적으로 보여요."
+   "exKo": "You look defensive."
   },
   {
    "es": "la transparencia",
-   "ko": "투명함",
+   "ko": "transparency",
    "ex": "Transmite honestidad y transparencia.",
-   "exKo": "정직함과 투명함을 전해요."
+   "exKo": "It conveys honesty and transparency."
   },
   {
    "es": "la estabilidad",
-   "ko": "안정감",
+   "ko": "stability",
    "ex": "Da sensación de estabilidad.",
-   "exKo": "안정감을 줘요."
+   "exKo": "It gives a feeling of stability."
   },
   {
    "es": "con los pies en la tierra",
-   "ko": "두 발이 땅에 닿은, 현실적인",
+   "ko": "grounded, down-to-earth",
    "ex": "Es como sentirse seguro y con los pies en la tierra.",
-   "exKo": "안전하고 두 발이 땅에 닿은 느낌이에요."
+   "exKo": "It's like feeling secure and grounded."
   },
   {
    "es": "la burbuja personal",
-   "ko": "개인 공간",
+   "ko": "personal bubble, personal space",
    "ex": "Nuestra burbuja personal es pequeña.",
-   "exKo": "우리의 개인 공간은 작아요."
+   "exKo": "Our personal bubble is small."
   },
   {
    "es": "invadido",
-   "ko": "침범당한",
+   "ko": "invaded",
    "ex": "Los extranjeros se sienten un poco invadidos.",
-   "exKo": "외국인들은 약간 침범당한 느낌을 받아요."
+   "exKo": "Foreigners feel a little invaded."
   },
   {
    "es": "retroceder",
-   "ko": "뒤로 물러서다",
+   "ko": "to step back",
    "ex": "Uno avanza y el otro retrocede.",
-   "exKo": "한 사람이 다가가면 다른 사람은 물러서요."
+   "exKo": "One steps forward and the other steps back."
   },
   {
    "es": "la señal de amabilidad",
-   "ko": "친절의 표시",
+   "ko": "sign of friendliness",
    "ex": "Tocar el hombro es una señal de amabilidad.",
-   "exKo": "어깨를 만지는 건 친절의 표시예요."
+   "exKo": "Touching the shoulder is a sign of friendliness."
   },
   {
    "es": "dar espacio",
-   "ko": "공간을 주다",
+   "ko": "to give space",
    "ex": "Si se siente incómoda, dale espacio.",
-   "exKo": "불편해하면 공간을 주세요."
+   "exKo": "If she feels uncomfortable, give her space."
   },
   {
    "es": "el aliado",
-   "ko": "동맹, 아군",
+   "ko": "ally",
    "ex": "Las manos son sus mejores aliadas.",
-   "exKo": "손은 가장 좋은 아군이에요."
+   "exKo": "Hands are your best allies."
   }
  ],
  "quiz": [
@@ -702,1151 +703,1151 @@
  ],
  "sections": [
   {
-   "title": "인사 — 오늘의 주제는 몸이 하는 말",
+   "title": "Greetings — today's topic is what the body says",
    "lines": [
     {
      "t": 0.2,
      "s": "M",
      "es": "Hola, hola a todos. Bienvenidos a un nuevo episodio de Easy Spanish Podcast.",
-     "ko": "안녕하세요, 여러분. 이지 스패니시 팟캐스트 새 에피소드에 오신 걸 환영해요."
+     "ko": "Hello, hello everyone. Welcome to a new episode of Easy Spanish Podcast."
     },
     {
      "t": 7.6,
      "s": "M",
      "es": "Yo soy Mateo.",
-     "ko": "저는 마테오예요."
+     "ko": "I'm Mateo."
     },
     {
      "t": 8.8,
      "s": "S",
      "es": "Y yo soy Sofía.",
-     "ko": "그리고 저는 소피아예요."
+     "ko": "And I'm Sofía."
     },
     {
      "t": 9.9,
      "s": "S",
      "es": "Estamos muy felices de estar aquí con ustedes hoy.",
-     "ko": "오늘 여러분과 함께하게 되어 정말 기뻐요."
+     "ko": "We're really happy to be here with you today."
     },
     {
      "t": 13.8,
      "s": "S",
      "es": "¿Cómo estás, Mateo?",
-     "ko": "어때, 마테오?"
+     "ko": "How are you, Mateo?"
     },
     {
      "t": 15.3,
      "s": "M",
      "es": "La verdad, estoy muy bien, Sofía, aunque un poco cansado porque no dormí mucho anoche.",
-     "ko": "솔직히 아주 좋아, 소피아. 그래도 어젯밤에 잠을 많이 못 자서 조금 피곤하긴 해."
+     "ko": "Honestly, I'm doing really well, Sofía, although I'm a bit tired because I didn't sleep much last night."
     },
     {
      "t": 22.5,
      "s": "S",
      "es": "¿Por qué? ¿Mucho trabajo o estuviste viendo series de televisión?",
-     "ko": "왜? 일이 많았어, 아니면 드라마를 보고 있었어?"
+     "ko": "Why? Too much work, or were you watching TV shows?"
     },
     {
      "t": 27.6,
      "s": "M",
      "es": "Un poco de las dos cosas, pero hoy tenemos un tema que me da mucha energía y me encanta.",
-     "ko": "둘 다 조금씩. 그런데 오늘은 나한테 힘을 주는, 내가 아주 좋아하는 주제가 있어."
+     "ko": "A little of both, but today we have a topic that gives me lots of energy and that I love."
     },
     {
      "t": 34.0,
      "s": "S",
      "es": "Es verdad, hoy vamos a hablar sobre el lenguaje corporal.",
-     "ko": "맞아, 오늘은 바디 랭귀지에 대해 이야기할 거예요."
+     "ko": "That's true, today we're going to talk about body language."
     },
     {
      "t": 38.8,
      "s": "M",
      "es": "Es algo que hacemos todos todo el tiempo.",
-     "ko": "우리 모두가 항상 하는 거죠."
+     "ko": "It's something we all do all the time."
     },
     {
      "t": 41.8,
      "s": "S",
      "es": "Exacto.",
-     "ko": "맞아요."
+     "ko": "Exactly."
     },
     {
      "t": 42.4,
      "s": "S",
      "es": "Hablamos con la voz, pero nuestro cuerpo también cuenta una historia constante.",
-     "ko": "우리는 목소리로 말하지만, 몸도 끊임없이 이야기를 들려줘요."
+     "ko": "We speak with our voice, but our body is also constantly telling a story."
     },
     {
      "t": 48.5,
      "s": "M",
      "es": "Dicen que el cuerpo no sabe mentir.",
-     "ko": "몸은 거짓말을 못 한다고들 해요."
+     "ko": "They say the body doesn't know how to lie."
     },
     {
      "t": 50.9,
      "s": "M",
      "es": "Las palabras pueden engañar, pero los gestos suelen ser honestos.",
-     "ko": "말은 속일 수 있지만, 몸짓은 대체로 솔직하죠."
+     "ko": "Words can deceive, but gestures tend to be honest."
     },
     {
      "t": 56.0,
      "s": "S",
      "es": "Eso es muy cierto, especialmente para los que aprenden español: los gestos son una herramienta increíble.",
-     "ko": "정말 맞는 말이에요. 특히 스페인어를 배우는 사람들에게 몸짓은 대단한 도구예요."
+     "ko": "That's very true, especially for people learning Spanish: gestures are an incredible tool."
     },
     {
      "t": 64.5,
      "s": "M",
      "es": "Totalmente.",
-     "ko": "완전히요."
+     "ko": "Totally."
     },
     {
      "t": 65.6,
      "s": "M",
      "es": "A veces, si no recuerdas una palabra exacta, tus manos pueden hablar por ti y salvarte.",
-     "ko": "가끔 정확한 단어가 기억나지 않을 때, 손이 대신 말해 주고 구해 줄 수 있어요."
+     "ko": "Sometimes, if you can't remember an exact word, your hands can speak for you and save you."
     },
     {
      "t": 72.8,
      "s": "S",
      "es": "Yo siempre digo que si me amarras las manos, me quedo muda.",
-     "ko": "저는 늘 말해요. 누가 제 손을 묶으면 말을 못 하게 된다고요."
+     "ko": "I always say that if you tie my hands, I go mute."
     },
     {
      "t": 77.6,
      "s": "S",
      "es": "No puedo hablar sin moverme.",
-     "ko": "움직이지 않고는 말을 못 해요."
+     "ko": "I can't talk without moving."
     },
     {
      "t": 79.8,
      "s": "M",
      "es": "Es verdad, los hispanohablantes somos muy expresivos.",
-     "ko": "맞아요, 스페인어권 사람들은 정말 표현이 풍부해요."
+     "ko": "It's true, we Spanish speakers are very expressive."
     },
     {
      "t": 84.0,
      "s": "M",
      "es": "Movemos los brazos, los hombros, todo el cuerpo.",
-     "ko": "팔도, 어깨도, 온몸을 움직이죠."
+     "ko": "We move our arms, our shoulders, our whole body."
     }
    ]
   },
   {
-   "title": "자세 — 몸을 곧게 펴면 마음도 바뀐다",
+   "title": "Posture — straighten your body and your mind changes too",
    "lines": [
     {
      "t": 87.9,
      "s": "M",
      "es": "Empecemos por lo más básico, Sofía.",
-     "ko": "가장 기본적인 것부터 시작해 보자, 소피아."
+     "ko": "Let's start with the most basic thing, Sofía."
     },
     {
      "t": 90.8,
      "s": "M",
      "es": "¿Qué es lo primero que notas cuando conoces a alguien?",
-     "ko": "누군가를 만나면 제일 먼저 뭐가 눈에 들어와?"
+     "ko": "What's the first thing you notice when you meet someone?"
     },
     {
      "t": 94.8,
      "s": "S",
      "es": "Creo que es la postura.",
-     "ko": "자세인 것 같아."
+     "ko": "I think it's their posture."
     },
     {
      "t": 96.5,
      "s": "S",
      "es": "Si alguien está muy derecho, me transmite mucha seguridad y confianza.",
-     "ko": "누가 아주 곧게 서 있으면 나한테 큰 안정감과 신뢰를 줘."
+     "ko": "If someone is standing very straight, they give me a lot of confidence and a sense of security."
     },
     {
      "t": 101.6,
      "s": "M",
      "es": "Tienes razón.",
-     "ko": "맞는 말이야."
+     "ko": "You're right."
     },
     {
      "t": 102.6,
      "s": "M",
      "es": "En cambio, si alguien tiene los hombros caídos, parece que está triste.",
-     "ko": "반대로 어깨가 처져 있으면 슬퍼 보이지."
+     "ko": "On the other hand, if someone has drooping shoulders, they seem sad."
     },
     {
      "t": 107.7,
      "s": "S",
      "es": "¿Tú te fijas mucho en eso en tu día a día, Mateo?",
-     "ko": "너는 평소에 그런 걸 많이 눈여겨봐, 마테오?"
+     "ko": "Do you notice that a lot in your day-to-day life, Mateo?"
     },
     {
      "t": 110.9,
      "s": "M",
      "es": "Sí, sobre todo cuando estoy en el metro.",
-     "ko": "응, 특히 지하철에 있을 때."
+     "ko": "Yes, especially when I'm on the subway."
     },
     {
      "t": 114.3,
      "s": "M",
      "es": "Se nota mucho el humor de la gente por cómo se sientan.",
-     "ko": "사람들이 앉는 모습만 봐도 기분이 많이 드러나."
+     "ko": "You can really tell people's mood by how they sit."
     },
     {
      "t": 118.1,
      "s": "S",
      "es": "Es verdad.",
-     "ko": "맞아."
+     "ko": "That's true."
     },
     {
      "t": 118.8,
      "s": "S",
      "es": "A veces veo a personas que caminan muy rápido y con la cabeza baja.",
-     "ko": "가끔 아주 빨리, 고개를 숙이고 걷는 사람들이 보여."
+     "ko": "Sometimes I see people walking very fast with their heads down."
     },
     {
      "t": 123.9,
      "s": "S",
      "es": "Tienen mucho estrés.",
-     "ko": "스트레스가 많은 거지."
+     "ko": "They're under a lot of stress."
     },
     {
      "t": 125.6,
      "s": "M",
      "es": "Por eso es importante respirar.",
-     "ko": "그래서 숨 쉬는 게 중요해."
+     "ko": "That's why it's important to breathe."
     },
     {
      "t": 128.3,
      "s": "M",
      "es": "Si cambias tu postura corporal, a veces cambia tu mente también.",
-     "ko": "몸의 자세를 바꾸면 가끔 마음도 바뀌거든."
+     "ko": "If you change your body posture, sometimes your mind changes too."
     },
     {
      "t": 133.2,
      "s": "S",
      "es": "Qué buena idea.",
-     "ko": "좋은 생각이다."
+     "ko": "What a great idea."
     },
     {
      "t": 134.3,
      "s": "S",
      "es": "Es como un truco psicológico para sentirse un poco mejor cada mañana.",
-     "ko": "매일 아침 기분을 조금 낫게 하는 심리 요령 같네."
+     "ko": "It's like a psychological trick to feel a little better each morning."
     },
     {
      "t": 140.1,
      "s": "M",
      "es": "Exacto.",
-     "ko": "맞아."
+     "ko": "Exactly."
     },
     {
      "t": 140.8,
      "s": "M",
      "es": "Si te sientes mal, intenta pararte derecho y sonreír.",
-     "ko": "기분이 안 좋으면 똑바로 서서 웃어 봐."
+     "ko": "If you feel bad, try standing up straight and smiling."
     },
     {
      "t": 145.1,
      "s": "M",
      "es": "Ayuda mucho, te lo aseguro.",
-     "ko": "도움이 많이 돼, 장담해."
+     "ko": "It helps a lot, I promise you."
     }
    ]
   },
   {
-   "title": "눈맞춤과 미소 — 만국 공통어",
+   "title": "Eye contact and smiles — the universal language",
    "lines": [
     {
      "t": 147.2,
      "s": "S",
      "es": "Cambiemos de tema.",
-     "ko": "주제를 바꿔 보자."
+     "ko": "Let's change the subject."
     },
     {
      "t": 148.7,
      "s": "S",
      "es": "Mateo, tú eres de los que miran mucho a los ojos al hablar.",
-     "ko": "마테오, 너는 말할 때 눈을 많이 마주치는 사람이잖아."
+     "ko": "Mateo, you're one of those people who look people in the eye a lot when talking."
     },
     {
      "t": 153.0,
      "s": "M",
      "es": "Sí, me parece fundamental.",
-     "ko": "응, 아주 중요하다고 생각해."
+     "ko": "Yes, I think it's essential."
     },
     {
      "t": 155.1,
      "s": "M",
      "es": "En nuestra cultura, el contacto visual es una señal de respeto.",
-     "ko": "우리 문화에서 눈맞춤은 존중의 표시야."
+     "ko": "In our culture, eye contact is a sign of respect."
     },
     {
      "t": 159.9,
      "s": "S",
      "es": "Es verdad.",
-     "ko": "맞아."
+     "ko": "That's true."
     },
     {
      "t": 160.7,
      "s": "S",
      "es": "Si hablas con alguien y esa persona mira su teléfono, te sientes ignorado y mal.",
-     "ko": "누구와 얘기하는데 그 사람이 휴대폰을 보면 무시당한 것 같고 기분이 나쁘지."
+     "ko": "If you're talking to someone and they look at their phone, you feel ignored and bad."
     },
     {
      "t": 166.7,
      "s": "M",
      "es": "Es horrible.",
-     "ko": "끔찍해."
+     "ko": "It's awful."
     },
     {
      "t": 167.6,
      "s": "M",
      "es": "Me hace sentir que mi conversación no es nada importante para el otro.",
-     "ko": "내 얘기가 상대에게 전혀 중요하지 않은 것처럼 느끼게 해."
+     "ko": "It makes me feel that my conversation isn't important at all to the other person."
     },
     {
      "t": 172.8,
      "s": "S",
      "es": "Pero hay que tener cuidado.",
-     "ko": "하지만 조심해야 해."
+     "ko": "But you have to be careful."
     },
     {
      "t": 174.9,
      "s": "S",
      "es": "Mirar demasiado fijo sin parpadear puede ser un poco agresivo.",
-     "ko": "깜박이지도 않고 너무 뚫어지게 쳐다보면 좀 공격적일 수 있어."
+     "ko": "Staring too intensely without blinking can be a bit aggressive."
     },
     {
      "t": 179.7,
      "s": "M",
      "es": "Claro, no queremos parecer un robot que está analizando a la otra persona.",
-     "ko": "물론이지, 상대를 분석하는 로봇처럼 보이고 싶진 않잖아."
+     "ko": "Of course, we don't want to look like a robot analyzing the other person."
     },
     {
      "t": 185.3,
      "s": "M",
      "es": "Otra cosa, ¿qué piensas de la sonrisa?",
-     "ko": "또 하나, 미소는 어떻게 생각해?"
+     "ko": "Another thing: what do you think about smiling?"
     },
     {
      "t": 188.0,
      "s": "M",
      "es": "¿Crees que es un lenguaje realmente universal?",
-     "ko": "정말 만국 공통어라고 생각해?"
+     "ko": "Do you think it's really a universal language?"
     },
     {
      "t": 191.9,
      "s": "S",
      "es": "Absolutamente.",
-     "ko": "물론이지."
+     "ko": "Absolutely."
     },
     {
      "t": 193.1,
      "s": "S",
      "es": "Una sonrisa amable puede romper el hielo en cualquier situación difícil.",
-     "ko": "다정한 미소는 어떤 어려운 상황에서도 어색함을 깰 수 있어."
+     "ko": "A friendly smile can break the ice in any difficult situation."
     },
     {
      "t": 198.6,
      "s": "S",
      "es": "Incluso si tu español no es perfecto, si sonríes, la gente te va a ayudar con más paciencia.",
-     "ko": "스페인어가 완벽하지 않아도 웃으면 사람들이 더 인내심 있게 도와줄 거야."
+     "ko": "Even if your Spanish isn't perfect, if you smile, people will help you with more patience."
     },
     {
      "t": 206.3,
      "s": "S",
      "es": "Eso me pasó en Brasil.",
-     "ko": "나도 브라질에서 그랬어."
+     "ko": "That happened to me in Brazil."
     },
     {
      "t": 208.2,
      "s": "S",
      "es": "No hablaba portugués, pero sonreía mucho y todos eran muy amables.",
-     "ko": "포르투갈어를 못 했지만 많이 웃었더니 모두가 아주 친절했어."
+     "ko": "I didn't speak Portuguese, but I smiled a lot and everyone was very kind."
     },
     {
      "t": 214.1,
      "s": "M",
      "es": "¿Ves?",
-     "ko": "봤지?"
+     "ko": "See?"
     },
     {
      "t": 214.6,
      "s": "M",
      "es": "La sonrisa es el lenguaje universal.",
-     "ko": "미소는 만국 공통어야."
+     "ko": "A smile is the universal language."
     },
     {
      "t": 217.6,
      "s": "M",
      "es": "No necesita gramática ni verbos irregulares.",
-     "ko": "문법도 불규칙 동사도 필요 없어."
+     "ko": "It needs no grammar or irregular verbs."
     }
    ]
   },
   {
-   "title": "옛날과 지금 — 모자 벗기와 거북목",
+   "title": "Then and now — hat-tipping and text neck",
    "lines": [
     {
      "t": 221.1,
      "s": "M",
      "es": "Sofía, ¿crees que antes nos movíamos de forma diferente a como lo hacemos ahora?",
-     "ko": "소피아, 예전에는 지금과 다르게 움직였다고 생각해?"
+     "ko": "Sofía, do you think we used to move differently in the past than we do now?"
     },
     {
      "t": 227.4,
      "s": "S",
      "es": "Es una pregunta interesante.",
-     "ko": "흥미로운 질문이네."
+     "ko": "That's an interesting question."
     },
     {
      "t": 229.8,
      "s": "S",
      "es": "Antes la gente era más formal en sus gestos y saludos.",
-     "ko": "예전에는 사람들이 몸짓과 인사에서 더 격식을 차렸어."
+     "ko": "In the past, people were more formal in their gestures and greetings."
     },
     {
      "t": 233.9,
      "s": "S",
      "es": "Mi abuelo siempre me cuenta que antes los hombres se quitaban el sombrero para saludar a una dama.",
-     "ko": "우리 할아버지가 늘 말씀하시길, 예전에는 남자들이 숙녀에게 인사하려고 모자를 벗었대."
+     "ko": "My grandfather always tells me that men used to take off their hats to greet a lady."
     },
     {
      "t": 241.9,
      "s": "M",
      "es": "Qué elegante.",
-     "ko": "우아하다."
+     "ko": "How elegant."
     },
     {
      "t": 243.2,
      "s": "S",
      "es": "Ahora ese gesto ha desaparecido.",
-     "ko": "지금은 그런 몸짓이 사라졌어."
+     "ko": "Now that gesture has disappeared."
     },
     {
      "t": 246.2,
      "s": "S",
      "es": "Ahora solo levantamos un poco la mano.",
-     "ko": "이제는 손을 살짝 들 뿐이야."
+     "ko": "Now we just raise a hand a little."
     },
     {
      "t": 249.2,
      "s": "S",
      "es": "Somos más informales.",
-     "ko": "우리는 더 편하게 지내지."
+     "ko": "We're more casual."
     },
     {
      "t": 251.0,
      "s": "S",
      "es": "Pero también creo que antes la gente tenía una postura más recta.",
-     "ko": "하지만 예전엔 사람들 자세가 더 곧았던 것 같기도 해."
+     "ko": "But I also think people used to have straighter posture."
     },
     {
      "t": 256.3,
      "s": "M",
      "es": "¿Por qué piensas eso?",
-     "ko": "왜 그렇게 생각해?"
+     "ko": "Why do you think that?"
     },
     {
      "t": 258.1,
      "s": "M",
      "es": "¿Crees que caminaban mejor que nosotros?",
-     "ko": "우리보다 더 잘 걸었다고 생각해?"
+     "ko": "Do you think they walked better than we do?"
     },
     {
      "t": 261.7,
      "s": "S",
      "es": "Creo que no tenían teléfonos móviles.",
-     "ko": "휴대폰이 없었으니까."
+     "ko": "I think it's because they didn't have mobile phones."
     },
     {
      "t": 264.2,
      "s": "S",
      "es": "Ahora todos caminamos mirando hacia abajo, hacia la pantalla.",
-     "ko": "지금은 다들 아래, 화면을 보면서 걷잖아."
+     "ko": "Now we all walk looking down, at the screen."
     },
     {
      "t": 269.0,
      "s": "M",
      "es": "Ah, claro, el cuello de texto.",
-     "ko": "아, 맞다, 거북목."
+     "ko": "Ah, of course, text neck."
     },
     {
      "t": 271.9,
      "s": "M",
      "es": "Estamos siempre doblados mirando los mensajes de WhatsApp.",
-     "ko": "우린 늘 몸을 굽히고 왓츠앱 메시지를 보고 있어."
+     "ko": "We're always hunched over looking at WhatsApp messages."
     },
     {
      "t": 277.6,
      "s": "S",
      "es": "Exacto.",
-     "ko": "맞아."
+     "ko": "Exactly."
     },
     {
      "t": 278.4,
      "s": "S",
      "es": "Antes la gente caminaba mirando al horizonte, mirando a las otras personas a la cara.",
-     "ko": "예전에는 사람들이 지평선을, 다른 사람들의 얼굴을 보며 걸었어."
+     "ko": "In the past, people walked looking at the horizon, looking at other people in the face."
     },
     {
      "t": 284.6,
      "s": "M",
      "es": "Es un hábito que me gustaría recuperar.",
-     "ko": "되찾고 싶은 습관이야."
+     "ko": "It's a habit I'd like to get back."
     },
     {
      "t": 287.6,
      "s": "M",
      "es": "Me gustaría caminar con la cabeza alta otra vez.",
-     "ko": "다시 고개를 들고 걷고 싶어."
+     "ko": "I'd like to walk with my head held high again."
     },
     {
      "t": 291.3,
      "s": "S",
      "es": "Es un buen plan.",
-     "ko": "좋은 계획이야."
+     "ko": "That's a good plan."
     },
     {
      "t": 292.5,
      "s": "S",
      "es": "Mañana cuando vayas al trabajo, intenta dejar el móvil en el bolso y mira el cielo.",
-     "ko": "내일 출근할 때 휴대폰을 가방에 넣어 두고 하늘을 봐 봐."
+     "ko": "Tomorrow when you go to work, try leaving your phone in your bag and look at the sky."
     }
    ]
   },
   {
-   "title": "손짓 — \"몰라요\" 제스처",
+   "title": "Hand gestures — the \"I don't know\" gesture",
    "lines": [
     {
      "t": 298.9,
      "s": "S",
      "es": "Ahora hablemos de las manos.",
-     "ko": "이제 손에 대해 이야기해 보자."
+     "ko": "Now let's talk about hands."
     },
     {
      "t": 301.1,
      "s": "S",
      "es": "Mateo, tú mueves mucho las manos cuando explicas algo.",
-     "ko": "마테오, 너는 뭔가 설명할 때 손을 많이 움직이잖아."
+     "ko": "Mateo, you move your hands a lot when you explain something."
     },
     {
      "t": 305.6,
      "s": "M",
      "es": "Culpable.",
-     "ko": "유죄야."
+     "ko": "Guilty."
     },
     {
      "t": 306.4,
      "s": "M",
      "es": "Las uso para describir tamaños, para dar direcciones o para enfatizar una emoción.",
-     "ko": "크기를 묘사하거나, 길을 알려 주거나, 감정을 강조할 때 써."
+     "ko": "I use them to describe sizes, to give directions, or to emphasize an emotion."
     },
     {
      "t": 312.8,
      "s": "M",
      "es": "Por ejemplo, cuando decimos que algo es así de grande, abrimos mucho los brazos.",
-     "ko": "예를 들어 뭔가가 이만큼 크다고 말할 땐 팔을 크게 벌려."
+     "ko": "For example, when we say something is this big, we open our arms wide."
     },
     {
      "t": 319.3,
      "s": "M",
      "es": "¿Sabes qué gesto me gusta mucho?",
-     "ko": "내가 아주 좋아하는 몸짓이 뭔지 알아?"
+     "ko": "Do you know which gesture I really like?"
     },
     {
      "t": 322.4,
      "s": "M",
      "es": "El de \"no tengo ni idea\" es muy claro.",
-     "ko": "\"전혀 모르겠어\"라는 몸짓은 아주 분명해."
+     "ko": "The \"I have no idea\" one is very clear."
     },
     {
      "t": 326.0,
      "s": "S",
      "es": "¿Cómo lo haces tú?",
-     "ko": "너는 어떻게 해?"
+     "ko": "How do you do it?"
     },
     {
      "t": 327.9,
      "s": "S",
      "es": "Levantas mucho los hombros.",
-     "ko": "어깨를 크게 으쓱하지."
+     "ko": "You raise your shoulders a lot."
     },
     {
      "t": 330.9,
      "s": "M",
      "es": "Sí, levanto los hombros y pongo las palmas de las manos hacia arriba.",
-     "ko": "응, 어깨를 으쓱하고 손바닥을 위로 향해."
+     "ko": "Yes, I raise my shoulders and put my palms facing up."
     },
     {
      "t": 336.3,
      "s": "M",
      "es": "Significa: \"No sé nada\".",
-     "ko": "\"나는 아무것도 몰라\"라는 뜻이야."
+     "ko": "It means: \"I don't know anything.\""
     },
     {
      "t": 338.3,
      "s": "S",
      "es": "Ah, claro.",
-     "ko": "아, 그렇구나."
+     "ko": "Ah, of course."
     },
     {
      "t": 339.1,
      "s": "S",
      "es": "Ese gesto se entiende en todo el mundo.",
-     "ko": "그 몸짓은 전 세계에서 통해."
+     "ko": "That gesture is understood all over the world."
     },
     {
      "t": 342.1,
      "s": "S",
      "es": "Es perfecto para cuando no sabes una respuesta.",
-     "ko": "답을 모를 때 딱이야."
+     "ko": "It's perfect for when you don't know an answer."
     },
     {
      "t": 346.4,
      "s": "M",
      "es": "Sí, es el favorito de los estudiantes cuando el profesor hace una pregunta sorpresa.",
-     "ko": "응, 선생님이 갑자기 질문할 때 학생들이 제일 좋아하는 몸짓이지."
+     "ko": "Yes, it's students' favorite when the teacher asks a surprise question."
     },
     {
      "t": 352.8,
      "s": "S",
      "es": "Pobre profesor, pero sí, ayuda a comunicar que estás confundido sin necesidad de usar palabras.",
-     "ko": "불쌍한 선생님. 하지만 맞아, 말 없이도 당황했다는 걸 전할 수 있어."
+     "ko": "Poor teacher, but yes, it helps communicate that you're confused without needing to use words."
     },
     {
      "t": 360.7,
      "s": "S",
      "es": "También usamos las manos para decir: \"Ven aquí\" o \"Vete allá\".",
-     "ko": "손으로 \"이리 와\"나 \"저리 가\"라고 말하기도 해."
+     "ko": "We also use our hands to say \"Come here\" or \"Go over there.\""
     },
     {
      "t": 366.0,
      "s": "S",
      "es": "Es muy visual y directo.",
-     "ko": "아주 시각적이고 직접적이야."
+     "ko": "It's very visual and direct."
     },
     {
      "t": 368.2,
      "s": "M",
      "es": "Sin las manos, el español sería un idioma mucho más aburrido y difícil de aprender.",
-     "ko": "손이 없다면 스페인어는 훨씬 지루하고 배우기 어려운 언어일 거야."
+     "ko": "Without hands, Spanish would be a much more boring and harder language to learn."
     }
    ]
   },
   {
-   "title": "하루 동안의 몸 — 좀비처럼 걷는 아침",
+   "title": "The body through the day — zombie-walking in the morning",
    "lines": [
     {
      "t": 376.7,
      "s": "M",
      "es": "Sofía, hablemos de cómo cambia nuestro cuerpo durante un día normal de trabajo o estudio.",
-     "ko": "소피아, 평범한 일과나 공부 하루 동안 우리 몸이 어떻게 변하는지 얘기해 보자."
+     "ko": "Sofía, let's talk about how our body changes during a normal day of work or study."
     },
     {
      "t": 384.0,
      "s": "S",
      "es": "¡Uf! Por la mañana, cuando suena el despertador, mi cuerpo se siente muy pesado.",
-     "ko": "휴! 아침에 알람이 울리면 내 몸은 너무 무거워."
+     "ko": "Ugh! In the morning, when the alarm clock goes off, my body feels really heavy."
     },
     {
      "t": 391.4,
      "s": "M",
      "es": "Te entiendo.",
-     "ko": "이해해."
+     "ko": "I get you."
     },
     {
      "t": 392.7,
      "s": "M",
      "es": "Yo camino como un zombie hasta la cocina para buscar desesperadamente mi café.",
-     "ko": "나는 좀비처럼 부엌까지 걸어가서 필사적으로 커피를 찾아."
+     "ko": "I walk like a zombie to the kitchen to desperately look for my coffee."
     },
     {
      "t": 398.7,
      "s": "M",
      "es": "En ese momento, mi lenguaje corporal dice claramente: \"Por favor, no me hables todavía\".",
-     "ko": "그때 내 바디 랭귀지는 분명히 말해: \"제발 아직 말 걸지 마.\""
+     "ko": "At that moment, my body language clearly says: \"Please, don't talk to me yet.\""
     },
     {
      "t": 405.9,
      "s": "S",
      "es": "Pero después del café y una ducha, la postura cambia, los ojos se abren y los movimientos son rápidos.",
-     "ko": "하지만 커피와 샤워 뒤엔 자세가 바뀌고, 눈이 떠지고, 움직임이 빨라져."
+     "ko": "But after coffee and a shower, my posture changes, my eyes open up, and my movements get quick."
     },
     {
      "t": 413.9,
      "s": "S",
      "es": "Es interesante ver cómo la energía y la cafeína influyen en cómo nos movemos y saludamos.",
-     "ko": "에너지와 카페인이 우리가 움직이고 인사하는 방식에 어떤 영향을 주는지 보는 게 흥미로워."
+     "ko": "It's interesting to see how energy and caffeine affect how we move and greet people."
     },
     {
      "t": 421.7,
      "s": "M",
      "es": "Sí.",
-     "ko": "응."
+     "ko": "Yes."
     },
     {
      "t": 422.1,
      "s": "M",
      "es": "Y al final del día, después de ocho horas frente al ordenador, el cuerpo se dobla otra vez.",
-     "ko": "그리고 하루 끝에는 컴퓨터 앞에서 여덟 시간을 보내고 나면 몸이 다시 굽어."
+     "ko": "And at the end of the day, after eight hours in front of the computer, the body hunches over again."
     },
     {
      "t": 429.1,
      "s": "M",
      "es": "Por eso me gusta hacer estiramientos a media tarde.",
-     "ko": "그래서 나는 오후 중간에 스트레칭하는 걸 좋아해."
+     "ko": "That's why I like to do stretches in the mid-afternoon."
     },
     {
      "t": 433.4,
      "s": "M",
      "es": "Ayuda a resetear los músculos.",
-     "ko": "근육을 리셋하는 데 도움이 돼."
+     "ko": "It helps reset the muscles."
     },
     {
      "t": 436.0,
      "s": "S",
      "es": "Es un gran consejo.",
-     "ko": "좋은 조언이야."
+     "ko": "That's great advice."
     },
     {
      "t": 437.6,
      "s": "M",
      "es": "Yo intento caminar diez minutos por el parque después de comer.",
-     "ko": "나는 점심 먹고 공원에서 10분 걷도록 해."
+     "ko": "I try to walk ten minutes in the park after eating."
     },
     {
      "t": 442.6,
      "s": "S",
      "es": "Yo también.",
-     "ko": "나도."
+     "ko": "Me too."
     },
     {
      "t": 443.6,
      "s": "S",
      "es": "Si estoy sentada todo el día, me siento bloqueada, como si mi cuerpo estuviera dormido.",
-     "ko": "하루 종일 앉아 있으면 몸이 잠든 것처럼 꽉 막힌 느낌이 들어."
+     "ko": "If I'm sitting all day, I feel stiff, as if my body were asleep."
     },
     {
      "t": 450.4,
      "s": "M",
      "es": "Debemos escuchar más a nuestro cuerpo.",
-     "ko": "우리 몸의 소리를 더 들어야 해."
+     "ko": "We should listen to our body more."
     },
     {
      "t": 453.4,
      "s": "M",
      "es": "Si te duele la espalda, es que necesitas moverte.",
-     "ko": "등이 아프다면 움직여야 한다는 뜻이야."
+     "ko": "If your back hurts, it means you need to move."
     }
    ]
   },
   {
-   "title": "면접 팁 — 악수, 열린 자세, 안정감",
+   "title": "Interview tips — handshake, open posture, stability",
    "lines": [
     {
      "t": 457.1,
      "s": "S",
      "es": "Mateo, imagina que un oyente tiene una entrevista de trabajo en español mañana.",
-     "ko": "마테오, 어떤 청취자가 내일 스페인어로 면접을 본다고 상상해 봐."
+     "ko": "Mateo, imagine a listener has a job interview in Spanish tomorrow."
     },
     {
      "t": 463.6,
      "s": "S",
      "es": "¿Qué le dirías?",
-     "ko": "뭐라고 해 주겠어?"
+     "ko": "What would you tell them?"
     },
     {
      "t": 465.0,
      "s": "M",
      "es": "Primero, que cuide su saludo.",
-     "ko": "우선 인사에 신경 쓰라고 하겠어."
+     "ko": "First, to take care with their greeting."
     },
     {
      "t": 467.7,
      "s": "M",
      "es": "Un apretón de manos debe ser firme, pero no demasiado fuerte.",
-     "ko": "악수는 단단해야 하지만 너무 세면 안 돼."
+     "ko": "A handshake should be firm, but not too strong."
     },
     {
      "t": 472.9,
      "s": "S",
      "es": "Sí.",
-     "ko": "응."
+     "ko": "Yes."
     },
     {
      "t": 473.2,
      "s": "S",
      "es": "Y mantener una postura abierta.",
-     "ko": "그리고 열린 자세를 유지해야 해."
+     "ko": "And keep an open posture."
     },
     {
      "t": 476.0,
      "s": "S",
      "es": "No cruces los brazos porque pareces estar a la defensiva.",
-     "ko": "팔짱을 끼지 마, 방어적으로 보이니까."
+     "ko": "Don't cross your arms, because you look defensive."
     },
     {
      "t": 480.9,
      "s": "M",
      "es": "Exacto.",
-     "ko": "맞아."
+     "ko": "Exactly."
     },
     {
      "t": 481.6,
      "s": "M",
      "es": "Mostrar las manos sobre la mesa transmite mucha honestidad y transparencia.",
-     "ko": "손을 책상 위에 보여 주면 정직함과 투명함이 잘 전달돼."
+     "ko": "Showing your hands on the table conveys a lot of honesty and transparency."
     },
     {
      "t": 487.6,
      "s": "S",
      "es": "¿Y qué hacemos con los nervios?",
-     "ko": "그럼 긴장은 어떻게 하지?"
+     "ko": "And what do we do about nerves?"
     },
     {
      "t": 490.1,
      "s": "S",
      "es": "A veces las piernas se mueven solas bajo la mesa.",
-     "ko": "가끔 책상 아래에서 다리가 저절로 움직이잖아."
+     "ko": "Sometimes your legs move on their own under the table."
     },
     {
      "t": 493.9,
      "s": "M",
      "es": "Es normal estar nervioso.",
-     "ko": "긴장하는 건 당연해."
+     "ko": "It's normal to be nervous."
     },
     {
      "t": 496.1,
      "s": "M",
      "es": "Intenta poner los dos pies planos en el suelo.",
-     "ko": "두 발을 바닥에 평평하게 놓아 봐."
+     "ko": "Try putting both feet flat on the floor."
     },
     {
      "t": 499.9,
      "s": "M",
      "es": "Da sensación de estabilidad.",
-     "ko": "안정감을 줘."
+     "ko": "It gives a feeling of stability."
     },
     {
      "t": 501.2,
      "s": "S",
      "es": "Estabilidad.",
-     "ko": "안정감."
+     "ko": "Stability."
     },
     {
      "t": 503.5,
      "s": "S",
      "es": "Qué buena palabra.",
-     "ko": "좋은 단어네."
+     "ko": "What a good word."
     },
     {
      "t": 505.0,
      "s": "M",
      "es": "Es como sentirse seguro y con los pies en la tierra.",
-     "ko": "안전하고 두 발이 땅에 닿아 있다고 느끼는 것과 같아."
+     "ko": "It's like feeling secure and grounded."
     },
     {
      "t": 509.1,
      "s": "M",
      "es": "Si respiras lento, hablas mejor.",
-     "ko": "천천히 숨 쉬면 말도 더 잘하게 돼."
+     "ko": "If you breathe slowly, you speak better."
     },
     {
      "t": 511.9,
      "s": "M",
      "es": "Si hablas mejor, te sientes más seguro de tu español.",
-     "ko": "말을 더 잘하면 스페인어에 더 자신이 생겨."
+     "ko": "If you speak better, you feel more confident about your Spanish."
     },
     {
      "t": 516.2,
      "s": "S",
      "es": "Todo está conectado.",
-     "ko": "모든 게 연결되어 있어."
+     "ko": "Everything is connected."
     }
    ]
   },
   {
-   "title": "문화 차이 — 개인 공간이라는 거품",
+   "title": "Cultural differences — the personal-space bubble",
    "lines": [
     {
      "t": 518.0,
      "s": "S",
      "es": "Hay algo que a veces confunde a la gente cuando visita España o México: la distancia física.",
-     "ko": "스페인이나 멕시코를 방문하는 사람들을 가끔 헷갈리게 하는 게 있어요. 바로 신체적 거리예요."
+     "ko": "There's something that sometimes confuses people when they visit Spain or Mexico: physical distance."
     },
     {
      "t": 525.3,
      "s": "M",
      "es": "Es verdad, nos gusta mucho estar cerca de las personas cuando tenemos una conversación.",
-     "ko": "맞아요, 우리는 대화할 때 사람들과 가까이 있는 걸 좋아해요."
+     "ko": "It's true, we really like being close to people when we have a conversation."
     },
     {
      "t": 532.6,
      "s": "M",
      "es": "Nuestra burbuja personal es pequeña.",
-     "ko": "우리의 개인 거품은 작아요."
+     "ko": "Our personal bubble is small."
     },
     {
      "t": 535.9,
      "s": "M",
      "es": "A veces los extranjeros se sienten un poco invadidos.",
-     "ko": "가끔 외국인들은 약간 침범당한 느낌을 받죠."
+     "ko": "Sometimes foreigners feel a little invaded."
     },
     {
      "t": 540.6,
      "s": "S",
      "es": "Sí.",
-     "ko": "네."
+     "ko": "Yes."
     },
     {
      "t": 540.9,
      "s": "S",
      "es": "Una vez, en un viaje por Alemania, yo me acercaba para hablar y la otra persona se alejaba.",
-     "ko": "한번은 독일 여행에서 내가 말하려고 다가가면 상대방이 물러서더라고요."
+     "ko": "Once, on a trip through Germany, I would step closer to talk and the other person would move away."
     },
     {
      "t": 548.5,
      "s": "M",
      "es": "Es el famoso baile de la distancia.",
-     "ko": "그 유명한 거리 두기 춤이죠."
+     "ko": "It's the famous distance dance."
     },
     {
      "t": 551.4,
      "s": "M",
      "es": "Uno avanza y el otro retrocede constantemente.",
-     "ko": "한 사람이 다가가면 다른 사람은 계속 물러서요."
+     "ko": "One person steps forward and the other keeps stepping back."
     },
     {
      "t": 555.3,
      "s": "S",
      "es": "Al final entendí que no era que yo les cayera mal, era solo una diferencia cultural de espacio.",
-     "ko": "결국 그들이 날 싫어하는 게 아니라 공간에 대한 문화 차이일 뿐이라는 걸 이해했어요."
+     "ko": "In the end I understood it wasn't that they disliked me, it was just a cultural difference in space."
     },
     {
      "t": 562.8,
      "s": "M",
      "es": "Exacto.",
-     "ko": "맞아요."
+     "ko": "Exactly."
     },
     {
      "t": 563.4,
      "s": "M",
      "es": "Es bueno saber que si un hispano te toca el hombro, es solo una señal de amabilidad.",
-     "ko": "스페인어권 사람이 어깨를 만지면 그저 친절의 표시라는 걸 아는 게 좋아요."
+     "ko": "It's good to know that if a Spanish speaker touches your shoulder, it's just a sign of friendliness."
     },
     {
      "t": 569.9,
      "s": "S",
      "es": "Claro, no es nada malo.",
-     "ko": "물론이죠, 나쁜 게 아니에요."
+     "ko": "Of course, it's nothing bad."
     },
     {
      "t": 571.8,
      "s": "S",
      "es": "Es nuestra forma de mostrar que estamos cómodos hablando contigo.",
-     "ko": "당신과 얘기하는 게 편하다는 걸 보여 주는 우리 방식이에요."
+     "ko": "It's our way of showing that we're comfortable talking with you."
     },
     {
      "t": 576.5,
      "s": "M",
      "es": "Pero siempre hay que observar.",
-     "ko": "하지만 늘 관찰해야 해요."
+     "ko": "But you always have to observe."
     },
     {
      "t": 578.7,
      "s": "M",
      "es": "Si ves que la otra persona se siente incómoda, dale espacio.",
-     "ko": "상대가 불편해 보이면 공간을 주세요."
+     "ko": "If you see that the other person feels uncomfortable, give them space."
     }
    ]
   },
   {
-   "title": "마무리 — 오늘 배운 것과 연습 문장",
+   "title": "Wrap-up — what we learned and practice sentences",
    "lines": [
     {
      "t": 583.5,
      "s": "M",
      "es": "Bueno, Sofía, hemos cubierto mucho terreno hoy sobre cómo habla nuestro cuerpo.",
-     "ko": "자, 소피아, 오늘 우리 몸이 어떻게 말하는지에 대해 많은 걸 다뤘어요."
+     "ko": "Well, Sofía, we've covered a lot of ground today about how our body speaks."
     },
     {
      "t": 590.2,
      "s": "S",
      "es": "Sí, hemos hablado de la postura, la mirada, las manos y hasta de las diferencias culturales.",
-     "ko": "네, 자세, 시선, 손, 심지어 문화 차이까지 이야기했죠."
+     "ko": "Yes, we talked about posture, eye contact, hands, and even cultural differences."
     },
     {
      "t": 597.8,
      "s": "S",
      "es": "Recuerden, estar rectos nos da confianza y mirar a los ojos muestra que somos honestos.",
-     "ko": "기억하세요, 곧게 서면 자신감이 생기고 눈을 마주치면 우리가 정직하다는 걸 보여 줘요."
+     "ko": "Remember, standing tall gives us confidence and looking people in the eye shows that we're honest."
     },
     {
      "t": 604.9,
      "s": "M",
      "es": "Y no olviden usar las manos para ayudar a su vocabulario.",
-     "ko": "그리고 어휘를 돕기 위해 손을 쓰는 걸 잊지 마세요."
+     "ko": "And don't forget to use your hands to help your vocabulary."
     },
     {
      "t": 609.3,
      "s": "M",
      "es": "Son sus mejores aliadas.",
-     "ko": "가장 좋은 동맹이에요."
+     "ko": "They're your best allies."
     },
     {
      "t": 611.4,
      "s": "S",
      "es": "Estudiantes, observen hoy a las personas en la calle.",
-     "ko": "학습자 여러분, 오늘 길에서 사람들을 관찰해 보세요."
+     "ko": "Students, watch the people on the street today."
     },
     {
      "t": 615.9,
      "s": "S",
      "es": "Miren sus gestos y aprendan de ellos, pero no miren de forma extraña, solo un poquito para aprender.",
-     "ko": "그들의 몸짓을 보고 배우되, 이상하게 쳐다보지는 말고 배우려고 조금만 보세요."
+     "ko": "Look at their gestures and learn from them, but don't stare strangely, just a little bit to learn."
     },
     {
      "t": 624.1,
      "s": "M",
      "es": "Eso es.",
-     "ko": "그거예요."
+     "ko": "That's it."
     },
     {
      "t": 624.7,
      "s": "M",
      "es": "Y si quieren practicar, háganlo frente al espejo.",
-     "ko": "연습하고 싶다면 거울 앞에서 해 보세요."
+     "ko": "And if you want to practice, do it in front of the mirror."
     },
     {
      "t": 628.6,
      "s": "M",
      "es": "Digan una frase con diferentes gestos.",
-     "ko": "다양한 몸짓과 함께 한 문장을 말해 보세요."
+     "ko": "Say a sentence with different gestures."
     },
     {
      "t": 632.3,
      "s": "M",
      "es": "Es una forma divertida de soltar los nervios y sentirse más naturales con el idioma.",
-     "ko": "긴장을 풀고 언어에 더 자연스러워지는 재미있는 방법이에요."
+     "ko": "It's a fun way to release nerves and feel more natural with the language."
     },
     {
      "t": 638.8,
      "s": "M",
      "es": "Sofía, después de esta charla me siento mucho más consciente de cómo me siento ahora mismo.",
-     "ko": "소피아, 이 대화 뒤에 지금 내 몸 상태를 훨씬 더 의식하게 됐어."
+     "ko": "Sofía, after this chat I feel much more aware of how I'm feeling right now."
     },
     {
      "t": 645.5,
      "s": "S",
      "es": "Yo también, ya me puse derecha otra vez.",
-     "ko": "나도, 벌써 다시 허리를 폈어."
+     "ko": "Me too, I've already sat up straight again."
     },
     {
      "t": 648.5,
      "s": "S",
      "es": "Gracias por el recordatorio, Mateo.",
-     "ko": "알려 줘서 고마워, 마테오."
+     "ko": "Thanks for the reminder, Mateo."
     },
     {
      "t": 651.5,
      "s": "M",
      "es": "Gracias a ti y gracias a todos los que nos escuchan desde sus casas, coches o gimnasios.",
-     "ko": "너에게도, 집이나 차, 헬스장에서 들어 주시는 모든 분께도 감사해요."
+     "ko": "Thank you, and thanks to everyone listening from their homes, cars, or gyms."
     },
     {
      "t": 657.9,
      "s": "M",
      "es": "No se preocupen si al principio se sienten un poco rígidos al hablar español.",
-     "ko": "처음에 스페인어로 말할 때 조금 뻣뻣하게 느껴져도 걱정하지 마세요."
+     "ko": "Don't worry if at first you feel a bit stiff speaking Spanish."
     },
     {
      "t": 663.5,
      "s": "M",
      "es": "Es un proceso largo.",
-     "ko": "긴 과정이에요."
+     "ko": "It's a long process."
     },
     {
      "t": 665.1,
      "s": "S",
      "es": "Poco a poco su cuerpo y su voz se van a unir de forma natural.",
-     "ko": "조금씩 몸과 목소리가 자연스럽게 하나가 될 거예요."
+     "ko": "Little by little, your body and your voice will come together naturally."
     },
     {
      "t": 669.3,
      "s": "S",
      "es": "Lo más importante es la intención de conectar con el otro.",
-     "ko": "가장 중요한 건 상대와 연결되려는 마음이에요."
+     "ko": "The most important thing is the intention to connect with the other person."
     },
     {
      "t": 673.6,
      "s": "S",
      "es": "El resto vendrá con el tiempo.",
-     "ko": "나머지는 시간이 지나면 따라와요."
+     "ko": "The rest will come with time."
     },
     {
      "t": 676.2,
      "s": "M",
      "es": "Vamos a practicar una última vez.",
-     "ko": "마지막으로 한 번 더 연습해 봐요."
+     "ko": "Let's practice one last time."
     },
     {
      "t": 679.0,
      "s": "M",
      "es": "Repitan con nosotros estas frases con una buena postura.",
-     "ko": "좋은 자세로 우리와 함께 이 문장들을 따라 해 보세요."
+     "ko": "Repeat these sentences with us with good posture."
     },
     {
      "t": 683.9,
      "s": "M",
      "es": "Me siento muy seguro hablando español.",
-     "ko": "나는 스페인어로 말하는 게 아주 자신 있어요."
+     "ko": "I feel very confident speaking Spanish."
     },
     {
      "t": 687.3,
      "s": "S",
      "es": "Hoy es un día fantástico para aprender.",
-     "ko": "오늘은 배우기에 환상적인 날이에요."
+     "ko": "Today is a fantastic day to learn."
     },
     {
      "t": 690.5,
      "s": "M",
      "es": "Muy bien hecho.",
-     "ko": "아주 잘했어요."
+     "ko": "Very well done."
     },
     {
      "t": 691.6,
      "s": "M",
      "es": "Sintieron cómo cambia la energía cuando dicen algo positivo y sonríen.",
-     "ko": "긍정적인 말을 하고 웃으면 에너지가 어떻게 바뀌는지 느꼈죠."
+     "ko": "You felt how the energy changes when you say something positive and smile."
     },
     {
      "t": 697.2,
      "s": "S",
      "es": "Se nota muchísimo.",
-     "ko": "정말 많이 티가 나요."
+     "ko": "You can really tell."
     },
     {
      "t": 699.2,
      "s": "S",
      "es": "Bueno, nos vemos en el próximo episodio de Easy Spanish Podcast.",
-     "ko": "자, 이지 스패니시 팟캐스트 다음 에피소드에서 만나요."
+     "ko": "Well, see you in the next episode of Easy Spanish Podcast."
     },
     {
      "t": 705.6,
      "s": "S",
      "es": "Un abrazo muy fuerte para todos.",
-     "ko": "모두에게 아주 큰 포옹을 보내요."
+     "ko": "A big hug to everyone."
     },
     {
      "t": 709.8,
      "s": "S",
      "es": "Sigan practicando y disfrutando.",
-     "ko": "계속 연습하고 즐기세요."
+     "ko": "Keep practicing and enjoying yourselves."
     },
     {
      "t": 714.3,
      "s": "M",
      "es": "Hasta la próxima, amigos.",
-     "ko": "다음에 또 만나요, 친구들."
+     "ko": "See you next time, friends."
     }
    ]
   }

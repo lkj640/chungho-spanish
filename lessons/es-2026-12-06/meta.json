@@ -1,217 +1,822 @@
 {
-  "lang": "es",
-  "date": "2026-12-06",
-  "title": "작은 승리 축하하기 — 알람 한 번에 일어난 것도 성공이에요",
-  "es": "Mi pequeña victoria de hoy fue levantarme a la primera.",
-  "emoji": "🏅",
-  "level": "B1",
-  "channel": "Easy Spanish Podcast",
-  "videoTitle": "Celebrating small wins (B1) | Learn español with Podcast | episode 60 | Easy Spanish",
-  "youtube": "ou10ES6Oh94",
-  "duration": "10:06",
-  "speakers": {"S": "Sofía", "M": "Mateo"},
-  "hideCast": true,
-  "summary": "소피아와 마테오가 우리가 해내고도 축하하는 걸 잊어버리는 '작은 승리(pequeñas victorias)'를 이야기해요. 알람을 미루지 않고 한 번에 일어나기, 첫 한 시간 휴대폰 안 보기, 바쁜 날의 샐러드, 농담은 놓쳐도 영화의 요지를 이해한 것, 셔츠에 커피를 쏟고도 화내지 않기, 할 일 중 세 가지만 끝내기, 달리기 대신 산책, 컴퓨터를 침대에서 멀리 두기까지. 부정과거(fue · decidí · me reí)와 불완료과거(posponía · era · estaba)의 대비, 'mi victoria fue + 동사원형', se me cayó 같은 표현을 듣기 좋은 B1 회화예요.",
-  "topics": [
-    "아침: levantarme a la primera · posponer la alarma · no mirar el móvil",
-    "예전의 나: era muy exigente conmigo mismo · un fracaso total",
-    "스페인어 공부: no entendí todos los chistes · tres palabras nuevas ya es un éxito",
-    "사고와 스트레스: se me cayó el café · no enfadarme · las tres tareas más importantes",
-    "몸과 휴식: escuchar a mi cuerpo · di un paseo · dejar el ordenador lejos de la cama",
-    "문법: 부정과거 vs 불완료과거 · fue + 동사원형 · se me cayó · si tuvieras… sería · para que + 접속법"
+ "lang": "es",
+ "date": "2026-12-06",
+ "title": "작은 승리 축하하기 — 알람 한 번에 일어난 것도 성공이에요",
+ "es": "Mi pequeña victoria de hoy fue levantarme a la primera.",
+ "emoji": "🏅",
+ "level": "B1",
+ "translation": "en",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "Celebrating small wins (B1) | Learn español with Podcast | episode 60 | Easy Spanish",
+ "youtube": "ou10ES6Oh94",
+ "duration": "10:06",
+ "speakers": {
+  "S": "Sofía",
+  "M": "Mateo"
+ },
+ "hideCast": true,
+ "summary": "소피아와 마테오가 우리가 해내고도 축하하는 걸 잊어버리는 '작은 승리(pequeñas victorias)'를 이야기해요. 알람을 미루지 않고 한 번에 일어나기, 첫 한 시간 휴대폰 안 보기, 바쁜 날의 샐러드, 농담은 놓쳐도 영화의 요지를 이해한 것, 셔츠에 커피를 쏟고도 화내지 않기, 할 일 중 세 가지만 끝내기, 달리기 대신 산책, 컴퓨터를 침대에서 멀리 두기까지. 부정과거(fue · decidí · me reí)와 불완료과거(posponía · era · estaba)의 대비, 'mi victoria fue + 동사원형', se me cayó 같은 표현을 듣기 좋은 B1 회화예요.",
+ "topics": [
+  "아침: levantarme a la primera · posponer la alarma · no mirar el móvil",
+  "예전의 나: era muy exigente conmigo mismo · un fracaso total",
+  "스페인어 공부: no entendí todos los chistes · tres palabras nuevas ya es un éxito",
+  "사고와 스트레스: se me cayó el café · no enfadarme · las tres tareas más importantes",
+  "몸과 휴식: escuchar a mi cuerpo · di un paseo · dejar el ordenador lejos de la cama",
+  "문법: 부정과거 vs 불완료과거 · fue + 동사원형 · se me cayó · si tuvieras… sería · para que + 접속법"
+ ],
+ "grammar": [
+  {
+   "title": "① 부정과거 vs 불완료과거 — 오늘 한 일 / 예전의 습관",
+   "lead": "한 번 끝난 일은 <b>부정과거</b>(fue, decidí), 예전에 반복되던 습관·상태는 <b>불완료과거</b>(posponía, era)로 말해요. antes(전에는)가 나오면 대개 불완료과거예요.",
+   "table": {
+    "head": [
+     "불완료과거 (예전엔 늘)",
+     "부정과거 (오늘·어제 한 번)"
+    ],
+    "rows": [
+     [
+      "Antes siempre posponía la alarma.",
+      "Hoy me levanté a la primera."
+     ],
+     [
+      "Antes era muy exigente conmigo mismo.",
+      "Decidí desayunar tranquilo."
+     ],
+     [
+      "Estaba siempre muy cansada.",
+      "No dormí muy bien."
+     ],
+     [
+      "Pensaba que el día era un fracaso.",
+      "Me sentí muy bien por cuidar mi cuerpo."
+     ],
+     [
+      "Sentía que el tiempo se me escapaba.",
+      "Terminé esas tres cosas."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Antes siempre posponía la alarma cinco o seis veces.",
+     "Before, I always snoozed the alarm five or six times."
+    ],
+    [
+     "Solo estaba feliz si terminaba un proyecto enorme.",
+     "I was only happy if I finished a huge project."
+    ],
+    [
+     "Ayer no tuve tiempo de cocinar.",
+     "Yesterday I didn't have time to cook."
+    ]
+   ],
+   "tip": "'~하곤 했다, ~였다'로 옮겨지면 불완료과거, '~했다(끝)'이면 부정과거라고 생각하면 쉬워요."
+  },
+  {
+   "title": "② Mi victoria fue + 동사원형 — '~한 것'이 주어·보어가 될 때",
+   "lead": "스페인어는 '~하는 것'을 <b>동사원형</b>으로 말해요. 부정은 그 앞에 <b>no</b>만 붙이면 돼요.",
+   "examples": [
+    [
+     "Mi primera pequeña victoria de hoy fue levantarme a la primera.",
+     "My first small victory today was getting up on the first try."
+    ],
+    [
+     "Mi pequeña victoria fue no mirar el móvil durante la primera hora.",
+     "My small victory was not looking at my phone during the first hour."
+    ],
+    [
+     "Mi victoria fue no enfadarme.",
+     "My victory was not getting angry."
+    ],
+    [
+     "Elegir comida sana cuando tienes prisa es un éxito.",
+     "Choosing healthy food when you're in a hurry is a success."
+    ],
+    [
+     "Cuidar la salud también es ganar.",
+     "Taking care of your health is also winning."
+    ]
+   ],
+   "tip": "재귀동사는 주어에 맞춰 대명사를 바꿔 붙여요: levantar<b>me</b>, enfadar<b>me</b>, relajar<b>te</b>."
+  },
+  {
+   "title": "③ se me cayó — 어쩌다 일어난 일 (비의도 se)",
+   "lead": "<b>se + me/te/le… + 동사</b>는 '내가 일부러 한 게 아니라 나에게 그런 일이 생겼다'는 느낌이에요. 동사는 사물(café, tiempo)에 맞춰요.",
+   "examples": [
+    [
+     "Se me cayó el café en la camisa justo antes de salir.",
+     "I spilled coffee on my shirt right before leaving."
+    ],
+    [
+     "Sentía que el tiempo se me escapaba de las manos.",
+     "I felt like time was slipping through my fingers."
+    ],
+    [
+     "Se me olvidó la cartera.",
+     "I forgot my wallet."
+    ],
+    [
+     "Se me rompió el móvil.",
+     "My phone broke (on me)."
+    ]
+   ],
+   "tip": "Tiré el café라고 하면 '내가 커피를 던졌다/쏟아 버렸다'처럼 들려요. 실수는 se me cayó!"
+  },
+  {
+   "title": "④ Si tuvieras… ¿cómo sería? — 가정법 (접속법 과거 + 조건법)",
+   "lead": "현실과 다른 상상은 <b>si + 접속법 과거, 조건법</b>. 바람을 말할 땐 <b>me gustaría + 동사원형</b>.",
+   "examples": [
+    [
+     "Si tuvieras el día perfecto, ¿cómo sería tu rutina ideal?",
+     "If you had the perfect day, what would your ideal routine be like?"
+    ],
+    [
+     "Me gustaría levantarme a las seis, hacer yoga y leer veinte páginas.",
+     "I'd like to get up at six, do yoga, and read twenty pages."
+    ],
+    [
+     "Decidí que mi victoria sería terminar solo las tres tareas más importantes.",
+     "I decided that my victory would be finishing only the three most important tasks."
+    ],
+    [
+     "Si tuviera más tiempo, estudiaría más español.",
+     "If I had more time, I would study more Spanish."
+    ]
+   ],
+   "tip": "tener → tuviera/tuvieras, ser → sería. 실제 가능한 조건은 si + 현재(Si hoy has aprendido tres palabras, eso ya es un éxito)."
+  },
+  {
+   "title": "⑤ 접속법이 나오는 자리 — para que · estar feliz de que · algo que",
+   "lead": "목적(<b>para que</b>), 감정(<b>estoy feliz de que</b>), 아직 정해지지 않은 대상(<b>algo que</b>, <b>cada paso que</b>) 뒤에는 접속법을 써요.",
+   "examples": [
+    [
+     "Vamos a resumir las victorias para que los oyentes se inspiren.",
+     "Let's sum up the victories so that listeners feel inspired."
+    ],
+    [
+     "Yo estoy feliz de que estés aquí.",
+     "I'm happy that you're here."
+    ],
+    [
+     "Voy a cocinar algo que me guste.",
+     "I'm going to cook something I like."
+    ],
+    [
+     "Celebren cada pequeño paso que den.",
+     "Celebrate every small step you take."
+    ]
+   ],
+   "tip": "celebren, recuerden, practiquen, no olviden은 ustedes 명령형 — 모양이 접속법과 같아요."
+  },
+  {
+   "title": "⑥ en lugar de · antes de · después de · sin + 동사원형",
+   "lead": "전치사 뒤에는 항상 <b>동사원형</b>이 와요.",
+   "examples": [
+    [
+     "Me enfoqué en lo que no entendía en lugar de celebrar lo que sí entendí.",
+     "I focused on what I didn't understand instead of celebrating what I did understand."
+    ],
+    [
+     "En lugar de correr, di un paseo muy tranquilo por el parque.",
+     "Instead of running, I took a very relaxed walk in the park."
+    ],
+    [
+     "Se me cayó el café justo antes de salir.",
+     "I spilled the coffee right before leaving."
+    ],
+    [
+     "Me sentí más fuerte después de decidir no estar triste.",
+     "I felt stronger after deciding not to be sad."
+    ],
+    [
+     "Voy a leer un capítulo sin mirar el reloj.",
+     "I'm going to read a chapter without looking at the clock."
+    ]
+   ],
+   "tip": "lo que = '~하는 것': lo que no entendía(이해 못 한 것), lo que ha pasado(일어난 일), lo que no hacemos(하지 않는 것)."
+  },
+  {
+   "title": "⑦ vosotros와 ustedes — 한 에피소드에 둘 다",
+   "lead": "스페인에서는 친한 여러 명에게 <b>vosotros</b>(habéis, podéis, os, vuestro), 중남미에서는 항상 <b>ustedes</b>(olviden, llegarán, su)를 써요. 진행자들이 둘을 섞어 써요.",
+   "table": {
+    "head": [
+     "vosotros (스페인)",
+     "ustedes (중남미·격식)"
+    ],
+    "rows": [
+     [
+      "¿Qué victoria habéis tenido hoy?",
+      "¿Qué victoria han tenido hoy?"
+     ],
+     [
+      "Podéis intentar decir…",
+      "Pueden intentar decir…"
+     ],
+     [
+      "vuestro nivel B1",
+      "su nivel B1"
+     ],
+     [
+      "con vosotros",
+      "con ustedes"
+     ],
+     [
+      "os toca",
+      "les toca"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Qué alegría estar aquí con vosotros un día más.",
+     "What a joy to be here with you for another day."
+    ],
+    [
+     "No olviden ser amables con ustedes mismos.",
+     "Don't forget to be kind to yourselves."
+    ],
+    [
+     "Ahora os toca a ustedes.",
+     "Now it's your turn. (a mix of os and ustedes)"
+    ]
+   ],
+   "tip": "'tocarle a alguien' = ~의 차례이다: Me toca a mí(내 차례야), Te toca(네 차례야)."
+  }
+ ],
+ "phrases": [
+  [
+   "Mi primera pequeña victoria de hoy fue levantarme a la primera.",
+   "My first small victory today was getting up on the first try."
   ],
-  "grammar": [
-    {
-      "title": "① 부정과거 vs 불완료과거 — 오늘 한 일 / 예전의 습관",
-      "lead": "한 번 끝난 일은 <b>부정과거</b>(fue, decidí), 예전에 반복되던 습관·상태는 <b>불완료과거</b>(posponía, era)로 말해요. antes(전에는)가 나오면 대개 불완료과거예요.",
-      "table": {
-        "head": ["불완료과거 (예전엔 늘)", "부정과거 (오늘·어제 한 번)"],
-        "rows": [
-          ["Antes siempre posponía la alarma.", "Hoy me levanté a la primera."],
-          ["Antes era muy exigente conmigo mismo.", "Decidí desayunar tranquilo."],
-          ["Estaba siempre muy cansada.", "No dormí muy bien."],
-          ["Pensaba que el día era un fracaso.", "Me sentí muy bien por cuidar mi cuerpo."],
-          ["Sentía que el tiempo se me escapaba.", "Terminé esas tres cosas."]
-        ]
-      },
-      "examples": [
-        ["Antes siempre posponía la alarma cinco o seis veces.", "전에는 항상 알람을 대여섯 번씩 미뤘어요."],
-        ["Solo estaba feliz si terminaba un proyecto enorme.", "엄청 큰 프로젝트를 끝내야만 행복했어요."],
-        ["Ayer no tuve tiempo de cocinar.", "어제는 요리할 시간이 없었어요."]
-      ],
-      "tip": "'~하곤 했다, ~였다'로 옮겨지면 불완료과거, '~했다(끝)'이면 부정과거라고 생각하면 쉬워요."
-    },
-    {
-      "title": "② Mi victoria fue + 동사원형 — '~한 것'이 주어·보어가 될 때",
-      "lead": "스페인어는 '~하는 것'을 <b>동사원형</b>으로 말해요. 부정은 그 앞에 <b>no</b>만 붙이면 돼요.",
-      "examples": [
-        ["Mi primera pequeña victoria de hoy fue levantarme a la primera.", "오늘 내 첫 작은 승리는 한 번에 일어난 거예요."],
-        ["Mi pequeña victoria fue no mirar el móvil durante la primera hora.", "내 작은 승리는 첫 한 시간 동안 휴대폰을 안 본 거예요."],
-        ["Mi victoria fue no enfadarme.", "내 승리는 화내지 않은 거예요."],
-        ["Elegir comida sana cuando tienes prisa es un éxito.", "바쁠 때 건강한 음식을 고르는 건 성공이에요."],
-        ["Cuidar la salud también es ganar.", "건강을 돌보는 것도 이기는 거예요."]
-      ],
-      "tip": "재귀동사는 주어에 맞춰 대명사를 바꿔 붙여요: levantar<b>me</b>, enfadar<b>me</b>, relajar<b>te</b>."
-    },
-    {
-      "title": "③ se me cayó — 어쩌다 일어난 일 (비의도 se)",
-      "lead": "<b>se + me/te/le… + 동사</b>는 '내가 일부러 한 게 아니라 나에게 그런 일이 생겼다'는 느낌이에요. 동사는 사물(café, tiempo)에 맞춰요.",
-      "examples": [
-        ["Se me cayó el café en la camisa justo antes de salir.", "나가기 직전에 셔츠에 커피를 쏟았어요."],
-        ["Sentía que el tiempo se me escapaba de las manos.", "시간이 내 손에서 빠져나가는 느낌이었어요."],
-        ["Se me olvidó la cartera.", "지갑을 깜빡했어요."],
-        ["Se me rompió el móvil.", "휴대폰이 (어쩌다) 고장 났어요."]
-      ],
-      "tip": "Tiré el café라고 하면 '내가 커피를 던졌다/쏟아 버렸다'처럼 들려요. 실수는 se me cayó!"
-    },
-    {
-      "title": "④ Si tuvieras… ¿cómo sería? — 가정법 (접속법 과거 + 조건법)",
-      "lead": "현실과 다른 상상은 <b>si + 접속법 과거, 조건법</b>. 바람을 말할 땐 <b>me gustaría + 동사원형</b>.",
-      "examples": [
-        ["Si tuvieras el día perfecto, ¿cómo sería tu rutina ideal?", "완벽한 하루가 주어진다면 네 이상적인 루틴은 어떨까?"],
-        ["Me gustaría levantarme a las seis, hacer yoga y leer veinte páginas.", "6시에 일어나 요가하고 20쪽을 읽고 싶어요."],
-        ["Decidí que mi victoria sería terminar solo las tres tareas más importantes.", "내 승리는 가장 중요한 세 가지만 끝내는 것으로 하기로 했어요."],
-        ["Si tuviera más tiempo, estudiaría más español.", "시간이 더 있다면 스페인어를 더 공부할 텐데."]
-      ],
-      "tip": "tener → tuviera/tuvieras, ser → sería. 실제 가능한 조건은 si + 현재(Si hoy has aprendido tres palabras, eso ya es un éxito)."
-    },
-    {
-      "title": "⑤ 접속법이 나오는 자리 — para que · estar feliz de que · algo que",
-      "lead": "목적(<b>para que</b>), 감정(<b>estoy feliz de que</b>), 아직 정해지지 않은 대상(<b>algo que</b>, <b>cada paso que</b>) 뒤에는 접속법을 써요.",
-      "examples": [
-        ["Vamos a resumir las victorias para que los oyentes se inspiren.", "청취자들이 영감을 얻도록 승리들을 정리해 볼게요."],
-        ["Yo estoy feliz de que estés aquí.", "네가 여기 있어서 기뻐."],
-        ["Voy a cocinar algo que me guste.", "내가 좋아할 만한 걸 요리할 거야."],
-        ["Celebren cada pequeño paso que den.", "내딛는 작은 걸음 하나하나를 축하하세요."]
-      ],
-      "tip": "celebren, recuerden, practiquen, no olviden은 ustedes 명령형 — 모양이 접속법과 같아요."
-    },
-    {
-      "title": "⑥ en lugar de · antes de · después de · sin + 동사원형",
-      "lead": "전치사 뒤에는 항상 <b>동사원형</b>이 와요.",
-      "examples": [
-        ["Me enfoqué en lo que no entendía en lugar de celebrar lo que sí entendí.", "이해한 걸 축하하는 대신 이해 못 한 것에 집중했어요."],
-        ["En lugar de correr, di un paseo muy tranquilo por el parque.", "달리는 대신 공원에서 여유롭게 산책했어요."],
-        ["Se me cayó el café justo antes de salir.", "나가기 직전에 커피를 쏟았어요."],
-        ["Me sentí más fuerte después de decidir no estar triste.", "우울해하지 않기로 마음먹고 나니 더 강해진 기분이었어요."],
-        ["Voy a leer un capítulo sin mirar el reloj.", "시계를 보지 않고 한 챕터 읽을 거예요."]
-      ],
-      "tip": "lo que = '~하는 것': lo que no entendía(이해 못 한 것), lo que ha pasado(일어난 일), lo que no hacemos(하지 않는 것)."
-    },
-    {
-      "title": "⑦ vosotros와 ustedes — 한 에피소드에 둘 다",
-      "lead": "스페인에서는 친한 여러 명에게 <b>vosotros</b>(habéis, podéis, os, vuestro), 중남미에서는 항상 <b>ustedes</b>(olviden, llegarán, su)를 써요. 진행자들이 둘을 섞어 써요.",
-      "table": {
-        "head": ["vosotros (스페인)", "ustedes (중남미·격식)"],
-        "rows": [
-          ["¿Qué victoria habéis tenido hoy?", "¿Qué victoria han tenido hoy?"],
-          ["Podéis intentar decir…", "Pueden intentar decir…"],
-          ["vuestro nivel B1", "su nivel B1"],
-          ["con vosotros", "con ustedes"],
-          ["os toca", "les toca"]
-        ]
-      },
-      "examples": [
-        ["Qué alegría estar aquí con vosotros un día más.", "오늘도 여러분과 함께해서 기뻐요."],
-        ["No olviden ser amables con ustedes mismos.", "자기 자신에게 다정하게 대하는 걸 잊지 마세요."],
-        ["Ahora os toca a ustedes.", "이제 여러분 차례예요. (os와 ustedes가 섞인 말)"]
-      ],
-      "tip": "'tocarle a alguien' = ~의 차례이다: Me toca a mí(내 차례야), Te toca(네 차례야)."
-    }
+  [
+   "Antes era muy exigente conmigo mismo.",
+   "I used to be very demanding of myself."
   ],
-  "phrases": [
-    ["Mi primera pequeña victoria de hoy fue levantarme a la primera.", "오늘 내 첫 작은 승리는 알람 한 번에 일어난 거예요."],
-    ["Antes era muy exigente conmigo mismo.", "전에는 나 자신에게 아주 엄격했어요."],
-    ["Ir quince minutos es mucho mejor que no ir nada.", "15분이라도 가는 게 아예 안 가는 것보다 훨씬 나아요."],
-    ["No pasa nada.", "괜찮아요, 별일 아니에요."],
-    ["Muchos pasos pequeños hacen un kilómetro.", "작은 걸음이 모여 1킬로미터가 돼요."],
-    ["Se me cayó el café en la camisa justo antes de salir.", "나가기 직전에 셔츠에 커피를 쏟았어요."],
-    ["Las otras pueden esperar a mañana.", "나머지는 내일까지 기다려도 돼요."],
-    ["Hoy lo he hecho lo mejor posible.", "오늘 나는 할 수 있는 최선을 다했어요."],
-    ["Mi victoria fue escuchar a mi cuerpo.", "내 승리는 내 몸의 소리에 귀 기울인 거예요."],
-    ["El progreso es un camino constante, no una carrera de velocidad.", "발전은 꾸준히 걷는 길이지 단거리 경주가 아니에요."],
-    ["Hoy estoy orgulloso de mí porque…", "오늘 나는 ~해서 내가 자랑스러워요."],
-    ["Celebren cada pequeño paso que den.", "내딛는 작은 걸음 하나하나를 축하하세요."]
+  [
+   "Ir quince minutos es mucho mejor que no ir nada.",
+   "Going for fifteen minutes is much better than not going at all."
   ],
-  "vocab": [
-    {"es": "la victoria", "ko": "승리", "ex": "Vamos a hablar de las pequeñas victorias.", "exKo": "작은 승리들에 대해 이야기할 거예요."},
-    {"es": "lograr", "ko": "해내다, 이루다", "ex": "Esas cosas pequeñas que logramos.", "exKo": "우리가 해내는 그 작은 일들."},
-    {"es": "celebrar", "ko": "축하하다, 기념하다", "ex": "A veces olvidamos celebrar.", "exKo": "가끔 축하하는 걸 잊어요."},
-    {"es": "la meta", "ko": "목표, 결승점", "ex": "Solo pensamos en las metas gigantes.", "exKo": "거대한 목표만 생각해요."},
-    {"es": "gigante", "ko": "거대한", "ex": "Eso es una victoria mental gigante.", "exKo": "그건 엄청난 정신적 승리예요."},
-    {"es": "ganar la lotería", "ko": "복권에 당첨되다", "ex": "Como ganar la lotería o comprar una casa.", "exKo": "복권 당첨이나 집 사기처럼요."},
-    {"es": "el detalle", "ko": "디테일, 사소한 부분", "ex": "La vida real ocurre en los pequeños detalles.", "exKo": "진짜 삶은 작은 디테일 속에서 일어나요."},
-    {"es": "ocurrir", "ko": "일어나다, 발생하다", "ex": "La vida real ocurre cada día.", "exKo": "진짜 삶은 매일 일어나요."},
-    {"es": "la positividad", "ko": "긍정", "ex": "Para empezar el día con positividad.", "exKo": "하루를 긍정적으로 시작하려고요."},
-    {"es": "a la primera", "ko": "한 번에, 첫 시도에", "ex": "Mi victoria fue levantarme a la primera.", "exKo": "내 승리는 한 번에 일어난 거예요."},
-    {"es": "posponer", "ko": "미루다, (알람을) 다시 울리게 하다", "ex": "Antes siempre posponía la alarma.", "exKo": "전에는 항상 알람을 미뤘어요."},
-    {"es": "el despertador", "ko": "자명종", "ex": "¿No usaste el botón de posponer en el despertador?", "exKo": "자명종의 다시 알림 버튼을 안 눌렀어?"},
-    {"es": "el logro", "ko": "성과, 업적", "ex": "Eso es un logro increíble.", "exKo": "그거 대단한 성과네요."},
-    {"es": "el mal humor", "ko": "언짢은 기분", "ex": "Para no empezar el día con mal humor.", "exKo": "하루를 언짢게 시작하지 않으려고요."},
-    {"es": "el móvil", "ko": "휴대폰 (스페인)", "ex": "No mirar el móvil durante la primera hora.", "exKo": "첫 한 시간 동안 휴대폰 안 보기."},
-    {"es": "hoy en día", "ko": "요즘에는", "ex": "Eso es muy difícil hoy en día.", "exKo": "요즘엔 그게 정말 어려워요."},
-    {"es": "el correo", "ko": "메일, 우편", "ex": "Lo primero que hacemos es mirar el correo.", "exKo": "제일 먼저 하는 게 메일 확인이에요."},
-    {"es": "la paz", "ko": "평화", "ex": "He empezado el día con paz.", "exKo": "평화롭게 하루를 시작했어요."},
-    {"es": "el ruido", "ko": "소음", "ex": "No con el ruido del mundo digital.", "exKo": "디지털 세상의 소음 말고요."},
-    {"es": "exigente", "ko": "엄격한, 요구가 많은", "ex": "Antes era muy exigente conmigo mismo.", "exKo": "전에는 나 자신에게 아주 엄격했어요."},
-    {"es": "conmigo mismo/a", "ko": "나 자신에게", "ex": "Soy más amable conmigo misma.", "exKo": "나 자신에게 더 다정해졌어요."},
-    {"es": "el fracaso", "ko": "실패", "ex": "Pensaba que el día era un fracaso total.", "exKo": "그날은 완전한 실패라고 생각했어요."},
-    {"es": "el gimnasio", "ko": "헬스장", "ex": "Si no iba al gimnasio dos horas…", "exKo": "헬스장에 두 시간 가지 않으면…"},
-    {"es": "saludable / sano", "ko": "건강에 좋은", "ex": "¿Comiste cualquier cosa rápida y poco saludable?", "exKo": "빠르고 건강에 안 좋은 걸 아무거나 먹었어?"},
-    {"es": "rico/a", "ko": "맛있는", "ex": "Una ensalada rápida pero rica.", "exKo": "간단하지만 맛있는 샐러드."},
-    {"es": "cuidar", "ko": "돌보다", "ex": "Me sentí muy bien por cuidar mi cuerpo.", "exKo": "내 몸을 돌봐서 기분이 아주 좋았어요."},
-    {"es": "tener prisa", "ko": "바쁘다, 서두르다", "ex": "Elegir comida sana cuando tienes prisa.", "exKo": "바쁠 때 건강한 음식을 고르기."},
-    {"es": "el éxito", "ko": "성공", "ex": "Eso ya es un éxito.", "exKo": "그것만으로 이미 성공이에요."},
-    {"es": "merecer", "ko": "~할 만하다, 자격이 있다", "ex": "Es un éxito que merece ser celebrado.", "exKo": "축하받을 만한 성공이에요."},
-    {"es": "frustrado/a", "ko": "좌절한", "ex": "Muchos oyentes se sienten frustrados a veces.", "exKo": "많은 청취자가 가끔 좌절감을 느껴요."},
-    {"es": "avanzar", "ko": "나아가다, 진전하다", "ex": "A veces parece que no avanzamos nada.", "exKo": "가끔은 전혀 나아가지 못하는 것 같아요."},
-    {"es": "el chiste", "ko": "농담", "ex": "No entendí todos los chistes.", "exKo": "농담을 다 알아듣지는 못했어요."},
-    {"es": "enfocarse en", "ko": "~에 집중하다", "ex": "Me enfoqué en lo que no entendía.", "exKo": "이해 못 한 것에 집중했어요."},
-    {"es": "en lugar de", "ko": "~ 대신에", "ex": "En lugar de correr, di un paseo.", "exKo": "달리는 대신 산책했어요."},
-    {"es": "el progreso", "ko": "발전, 진보", "ex": "El progreso pequeño cuenta tanto como el grande.", "exKo": "작은 발전도 큰 발전만큼 중요해요."},
-    {"es": "contar", "ko": "중요하다, 셈에 들어가다", "ex": "Cada paso cuenta.", "exKo": "한 걸음 한 걸음이 다 중요해요."},
-    {"es": "el paso", "ko": "걸음, 단계", "ex": "Sin el primer paso no hay meta.", "exKo": "첫걸음 없이는 결승점도 없어요."},
-    {"es": "caerse", "ko": "떨어지다, 쏟아지다", "ex": "Se me cayó el café en la camisa.", "exKo": "셔츠에 커피를 쏟았어요."},
-    {"es": "el desastre", "ko": "엉망, 재난", "ex": "Vaya, eso es un desastre.", "exKo": "저런, 큰일이네."},
-    {"es": "arruinar", "ko": "망치다", "ex": "Eso suele arruinar el humor.", "exKo": "그런 일은 보통 기분을 망쳐요."},
-    {"es": "soler + 동사원형", "ko": "보통 ~하다", "ex": "Suelo desayunar tranquilo.", "exKo": "나는 보통 차분하게 아침을 먹어요."},
-    {"es": "enfadarse", "ko": "화내다 (스페인)", "ex": "Mi victoria fue no enfadarme.", "exKo": "내 승리는 화내지 않은 거예요."},
-    {"es": "reírse", "ko": "웃다", "ex": "Me reí y me cambié de camisa.", "exKo": "웃고 나서 셔츠를 갈아입었어요."},
-    {"es": "silbar", "ko": "휘파람 불다", "ex": "Salí de casa silbando.", "exKo": "휘파람을 불며 집을 나섰어요."},
-    {"es": "la lista de tareas", "ko": "할 일 목록", "ex": "Tenía una lista de tareas que nunca terminaba.", "exKo": "끝이 없는 할 일 목록이 있었어요."},
-    {"es": "agobiado/a", "ko": "(일·부담에) 짓눌린, 숨 막히는", "ex": "Me sentía muy agobiado.", "exKo": "정말 숨이 막힐 것 같았어요."},
-    {"es": "manejar el estrés", "ko": "스트레스를 다스리다", "ex": "¿Qué hiciste para manejar el estrés?", "exKo": "스트레스를 다스리려고 뭘 했어?"},
-    {"es": "grabar", "ko": "녹음하다, 녹화하다", "ex": "Me siento relajado para grabar este podcast.", "exKo": "이 팟캐스트를 녹음할 만큼 편안해요."},
-    {"es": "escaparse de las manos", "ko": "손에서 빠져나가다", "ex": "El tiempo se me escapaba de las manos.", "exKo": "시간이 내 손에서 빠져나갔어요."},
-    {"es": "el enemigo", "ko": "적", "ex": "A veces somos nuestros peores enemigos.", "exKo": "가끔 우리는 우리 자신의 가장 큰 적이에요."},
-    {"es": "criticarse", "ko": "스스로를 비난하다", "ex": "Nos criticamos mucho por lo que no hacemos.", "exKo": "하지 않은 일로 스스로를 너무 비난해요."},
-    {"es": "la rodilla", "ko": "무릎", "ex": "Me duelen un poco las rodillas.", "exKo": "무릎이 조금 아파요."},
-    {"es": "dar un paseo", "ko": "산책하다", "ex": "Di un paseo muy tranquilo por el parque.", "exKo": "공원에서 여유롭게 산책했어요."},
-    {"es": "esforzarse", "ko": "애쓰다, 노력하다", "ex": "No siempre hay que esforzarse al máximo.", "exKo": "항상 최대한 애써야 하는 건 아니에요."},
-    {"es": "reflexionar sobre", "ko": "~을 되돌아보다, 성찰하다", "ex": "Me gusta reflexionar sobre lo que ha pasado en el día.", "exKo": "하루 동안 있었던 일을 되돌아보는 걸 좋아해요."},
-    {"es": "el ordenador", "ko": "컴퓨터 (스페인)", "ex": "Dejar el ordenador lejos de la cama.", "exKo": "컴퓨터를 침대에서 멀리 두기."},
-    {"es": "el descanso", "ko": "휴식", "ex": "El descanso de calidad es fundamental.", "exKo": "질 좋은 휴식은 꼭 필요해요."},
-    {"es": "el autocuidado", "ko": "자기 돌봄", "ex": "Eso suena como una victoria de autocuidado.", "exKo": "자기 돌봄의 승리처럼 들리네요."},
-    {"es": "resumir", "ko": "요약하다", "ex": "Vamos a resumir las victorias de hoy.", "exKo": "오늘의 승리들을 정리해 볼게요."},
-    {"es": "mantener la calma", "ko": "침착함을 유지하다", "ex": "Mantener la calma cuando las cosas no salen como esperábamos.", "exKo": "일이 기대대로 안 풀릴 때 침착함을 유지하기."},
-    {"es": "equilibrado/a", "ko": "균형 잡힌", "ex": "Una vida mucho más feliz y equilibrada.", "exKo": "훨씬 더 행복하고 균형 잡힌 삶."},
-    {"es": "amable", "ko": "다정한, 친절한", "ex": "No olviden ser amables con ustedes mismos.", "exKo": "자신에게 다정하게 대하는 걸 잊지 마세요."},
-    {"es": "la carrera de velocidad", "ko": "단거리 경주", "ex": "No es una carrera de velocidad.", "exKo": "단거리 경주가 아니에요."},
-    {"es": "estar orgulloso/a de", "ko": "~이 자랑스럽다", "ex": "Hoy estoy orgulloso de mí.", "exKo": "오늘 나는 내가 자랑스러워요."},
-    {"es": "en voz alta", "ko": "소리 내어", "ex": "Podéis intentar decir en voz alta ahora mismo…", "exKo": "지금 바로 소리 내어 말해 보세요…"}
+  [
+   "No pasa nada.",
+   "It's okay, no big deal."
   ],
-  "quiz": [
-    {"q": "¿Cuál fue la primera pequeña victoria de Sofía hoy?", "options": ["Hacer yoga a las seis", "Levantarse a la primera, sin posponer la alarma", "Ir al gimnasio dos horas", "Ganar la lotería"], "answer": 1, "explain": "Mi primera pequeña victoria de hoy fue levantarme a la primera. — 전에는 알람을 대여섯 번씩 미뤘대요."},
-    {"q": "¿Qué decidió Mateo para no empezar el día con mal humor?", "options": ["Mirar Instagram en la cama", "Dormir una hora más", "No mirar el móvil durante la primera hora y desayunar tranquilo", "Salir a correr"], "answer": 2, "explain": "Mi pequeña victoria fue no mirar el móvil durante la primera hora. Decidí desayunar tranquilo."},
-    {"q": "¿Cómo era Mateo hace un año?", "options": ["Muy exigente consigo mismo", "Muy relajado", "Muy deportista", "Muy perezoso"], "answer": 0, "explain": "Antes era muy exigente conmigo mismo. — 큰 프로젝트를 끝내야만 행복했다고 해요. (불완료과거 era)"},
-    {"q": "Ayer Sofía no tuvo tiempo de cocinar una cena elegante. ¿Qué hizo?", "options": ["Pidió una pizza", "No cenó", "Comió cualquier cosa poco saludable", "Preparó una ensalada rápida pero rica"], "answer": 3, "explain": "Mi pequeña victoria fue preparar una ensalada rápida pero rica."},
-    {"q": "¿Qué le pasó a Sofía con la película en español?", "options": ["No entendió nada", "No entendió todos los chistes", "Se durmió", "La vio con subtítulos en coreano"], "answer": 1, "explain": "No entendí todos los chistes. — 마테오는 영화의 요지를 이해한 것만으로 이미 B1 수준의 승리라고 말해요."},
-    {"q": "Completa: «Muchos pasos pequeños hacen ___.»", "options": ["una meta", "un fracaso", "un kilómetro", "una carrera"], "answer": 2, "explain": "Muchos pasos pequeños hacen un kilómetro. Sin el primer paso no hay meta. — 작은 걸음이 모여 1km가 돼요."},
-    {"q": "¿Qué le pasó a Mateo esta mañana justo antes de salir?", "options": ["Se le cayó el café en la camisa", "Perdió las llaves", "Se le rompió el móvil", "Llegó tarde al trabajo"], "answer": 0, "explain": "Se me cayó el café en la camisa justo antes de salir. — 비의도의 se: 어쩌다 쏟아진 거예요."},
-    {"q": "¿Cómo reaccionó Mateo después del accidente con el café?", "options": ["Se enfadó mucho", "Se quedó en casa", "Se rió, se cambió de camisa y salió silbando", "Llamó a Sofía"], "answer": 2, "explain": "Mi victoria fue no enfadarme. Me reí, me cambié de camisa y salí de casa silbando."},
-    {"q": "Cuando Mateo se sentía agobiado en el trabajo, ¿qué decidió?", "options": ["Terminar toda la lista de tareas", "Terminar solo las tres tareas más importantes", "No trabajar hoy", "Trabajar toda la noche"], "answer": 1, "explain": "Decidí que mi victoria sería terminar solo las tres tareas más importantes. Las otras pueden esperar a mañana."},
-    {"q": "A Mateo le duelen las rodillas. ¿Qué hizo en lugar de correr?", "options": ["Fue al gimnasio", "Se quedó en el sofá", "Hizo yoga", "Dio un paseo tranquilo por el parque"], "answer": 3, "explain": "En lugar de correr, di un paseo muy tranquilo por el parque. — '몸의 소리를 듣는 것'이 승리였어요."},
-    {"q": "¿Cuál es la pequeña victoria nocturna de Sofía?", "options": ["Dejar el ordenador lejos de la cama", "Leer veinte páginas", "Cocinar algo especial", "Organizar su calendario"], "answer": 0, "explain": "Mi pequeña victoria nocturna es dejar el ordenador lejos de la cama. — 일정표 정리는 '업무상의 승리'였어요."},
-    {"q": "Elige la forma correcta: «Vamos a resumir las victorias para que los oyentes se ___.»", "options": ["inspiran", "inspiraron", "inspiren", "inspirar"], "answer": 2, "explain": "para que 뒤에는 접속법: para que los oyentes se inspiren (청취자들이 영감을 얻도록)."}
+  [
+   "Muchos pasos pequeños hacen un kilómetro.",
+   "Lots of small steps make a kilometer."
+  ],
+  [
+   "Se me cayó el café en la camisa justo antes de salir.",
+   "I spilled coffee on my shirt right before leaving."
+  ],
+  [
+   "Las otras pueden esperar a mañana.",
+   "The others can wait until tomorrow."
+  ],
+  [
+   "Hoy lo he hecho lo mejor posible.",
+   "Today I did the best I could."
+  ],
+  [
+   "Mi victoria fue escuchar a mi cuerpo.",
+   "My victory was listening to my body."
+  ],
+  [
+   "El progreso es un camino constante, no una carrera de velocidad.",
+   "Progress is a steady road, not a sprint."
+  ],
+  [
+   "Hoy estoy orgulloso de mí porque…",
+   "Today I'm proud of myself because…"
+  ],
+  [
+   "Celebren cada pequeño paso que den.",
+   "Celebrate every small step you take."
   ]
+ ],
+ "vocab": [
+  {
+   "es": "la victoria",
+   "ko": "victory",
+   "ex": "Vamos a hablar de las pequeñas victorias.",
+   "exKo": "We're going to talk about small victories."
+  },
+  {
+   "es": "lograr",
+   "ko": "to achieve, to accomplish",
+   "ex": "Esas cosas pequeñas que logramos.",
+   "exKo": "Those little things we achieve."
+  },
+  {
+   "es": "celebrar",
+   "ko": "to celebrate",
+   "ex": "A veces olvidamos celebrar.",
+   "exKo": "Sometimes we forget to celebrate."
+  },
+  {
+   "es": "la meta",
+   "ko": "goal, finish line",
+   "ex": "Solo pensamos en las metas gigantes.",
+   "exKo": "We only think about giant goals."
+  },
+  {
+   "es": "gigante",
+   "ko": "giant",
+   "ex": "Eso es una victoria mental gigante.",
+   "exKo": "That's a giant mental victory."
+  },
+  {
+   "es": "ganar la lotería",
+   "ko": "to win the lottery",
+   "ex": "Como ganar la lotería o comprar una casa.",
+   "exKo": "Like winning the lottery or buying a house."
+  },
+  {
+   "es": "el detalle",
+   "ko": "detail",
+   "ex": "La vida real ocurre en los pequeños detalles.",
+   "exKo": "Real life happens in the small details."
+  },
+  {
+   "es": "ocurrir",
+   "ko": "to happen, to occur",
+   "ex": "La vida real ocurre cada día.",
+   "exKo": "Real life happens every day."
+  },
+  {
+   "es": "la positividad",
+   "ko": "positivity",
+   "ex": "Para empezar el día con positividad.",
+   "exKo": "To start the day with positivity."
+  },
+  {
+   "es": "a la primera",
+   "ko": "on the first try",
+   "ex": "Mi victoria fue levantarme a la primera.",
+   "exKo": "My victory was getting up on the first try."
+  },
+  {
+   "es": "posponer",
+   "ko": "to postpone, to snooze (an alarm)",
+   "ex": "Antes siempre posponía la alarma.",
+   "exKo": "I used to always snooze the alarm."
+  },
+  {
+   "es": "el despertador",
+   "ko": "alarm clock",
+   "ex": "¿No usaste el botón de posponer en el despertador?",
+   "exKo": "Didn't you use the snooze button on the alarm clock?"
+  },
+  {
+   "es": "el logro",
+   "ko": "achievement, accomplishment",
+   "ex": "Eso es un logro increíble.",
+   "exKo": "That's an incredible achievement."
+  },
+  {
+   "es": "el mal humor",
+   "ko": "bad mood",
+   "ex": "Para no empezar el día con mal humor.",
+   "exKo": "So as not to start the day in a bad mood."
+  },
+  {
+   "es": "el móvil",
+   "ko": "mobile phone (Spain)",
+   "ex": "No mirar el móvil durante la primera hora.",
+   "exKo": "Not looking at my phone during the first hour."
+  },
+  {
+   "es": "hoy en día",
+   "ko": "these days, nowadays",
+   "ex": "Eso es muy difícil hoy en día.",
+   "exKo": "That's very hard these days."
+  },
+  {
+   "es": "el correo",
+   "ko": "email, mail",
+   "ex": "Lo primero que hacemos es mirar el correo.",
+   "exKo": "The first thing we do is check email."
+  },
+  {
+   "es": "la paz",
+   "ko": "peace",
+   "ex": "He empezado el día con paz.",
+   "exKo": "I started the day with peace."
+  },
+  {
+   "es": "el ruido",
+   "ko": "noise",
+   "ex": "No con el ruido del mundo digital.",
+   "exKo": "Not with the noise of the digital world."
+  },
+  {
+   "es": "exigente",
+   "ko": "demanding, strict",
+   "ex": "Antes era muy exigente conmigo mismo.",
+   "exKo": "I used to be very demanding of myself."
+  },
+  {
+   "es": "conmigo mismo/a",
+   "ko": "with myself",
+   "ex": "Soy más amable conmigo misma.",
+   "exKo": "I'm kinder to myself."
+  },
+  {
+   "es": "el fracaso",
+   "ko": "failure",
+   "ex": "Pensaba que el día era un fracaso total.",
+   "exKo": "I thought the day was a total failure."
+  },
+  {
+   "es": "el gimnasio",
+   "ko": "gym",
+   "ex": "Si no iba al gimnasio dos horas…",
+   "exKo": "If I didn't go to the gym for two hours…"
+  },
+  {
+   "es": "saludable / sano",
+   "ko": "healthy",
+   "ex": "¿Comiste cualquier cosa rápida y poco saludable?",
+   "exKo": "Did you eat just anything quick and unhealthy?"
+  },
+  {
+   "es": "rico/a",
+   "ko": "tasty, delicious",
+   "ex": "Una ensalada rápida pero rica.",
+   "exKo": "A quick but tasty salad."
+  },
+  {
+   "es": "cuidar",
+   "ko": "to take care of",
+   "ex": "Me sentí muy bien por cuidar mi cuerpo.",
+   "exKo": "I felt really good about taking care of my body."
+  },
+  {
+   "es": "tener prisa",
+   "ko": "to be in a hurry",
+   "ex": "Elegir comida sana cuando tienes prisa.",
+   "exKo": "Choosing healthy food when you're in a hurry."
+  },
+  {
+   "es": "el éxito",
+   "ko": "success",
+   "ex": "Eso ya es un éxito.",
+   "exKo": "That's already a success."
+  },
+  {
+   "es": "merecer",
+   "ko": "to deserve, to be worth",
+   "ex": "Es un éxito que merece ser celebrado.",
+   "exKo": "It's a success worth celebrating."
+  },
+  {
+   "es": "frustrado/a",
+   "ko": "frustrated",
+   "ex": "Muchos oyentes se sienten frustrados a veces.",
+   "exKo": "Many listeners feel frustrated sometimes."
+  },
+  {
+   "es": "avanzar",
+   "ko": "to move forward, to make progress",
+   "ex": "A veces parece que no avanzamos nada.",
+   "exKo": "Sometimes it seems like we're not making any progress."
+  },
+  {
+   "es": "el chiste",
+   "ko": "joke",
+   "ex": "No entendí todos los chistes.",
+   "exKo": "I didn't understand all the jokes."
+  },
+  {
+   "es": "enfocarse en",
+   "ko": "to focus on",
+   "ex": "Me enfoqué en lo que no entendía.",
+   "exKo": "I focused on what I didn't understand."
+  },
+  {
+   "es": "en lugar de",
+   "ko": "instead of",
+   "ex": "En lugar de correr, di un paseo.",
+   "exKo": "Instead of running, I took a walk."
+  },
+  {
+   "es": "el progreso",
+   "ko": "progress",
+   "ex": "El progreso pequeño cuenta tanto como el grande.",
+   "exKo": "Small progress counts as much as big progress."
+  },
+  {
+   "es": "contar",
+   "ko": "to count, to matter",
+   "ex": "Cada paso cuenta.",
+   "exKo": "Every single step counts."
+  },
+  {
+   "es": "el paso",
+   "ko": "step",
+   "ex": "Sin el primer paso no hay meta.",
+   "exKo": "Without the first step, there's no finish line."
+  },
+  {
+   "es": "caerse",
+   "ko": "to fall, to spill",
+   "ex": "Se me cayó el café en la camisa.",
+   "exKo": "I spilled coffee on my shirt."
+  },
+  {
+   "es": "el desastre",
+   "ko": "mess, disaster",
+   "ex": "Vaya, eso es un desastre.",
+   "exKo": "Wow, that's a disaster."
+  },
+  {
+   "es": "arruinar",
+   "ko": "to ruin",
+   "ex": "Eso suele arruinar el humor.",
+   "exKo": "That usually ruins your mood."
+  },
+  {
+   "es": "soler + 동사원형",
+   "ko": "to usually (+ infinitive)",
+   "ex": "Suelo desayunar tranquilo.",
+   "exKo": "I usually have breakfast calmly."
+  },
+  {
+   "es": "enfadarse",
+   "ko": "to get angry (Spain)",
+   "ex": "Mi victoria fue no enfadarme.",
+   "exKo": "My victory was not getting angry."
+  },
+  {
+   "es": "reírse",
+   "ko": "to laugh",
+   "ex": "Me reí y me cambié de camisa.",
+   "exKo": "I laughed and changed my shirt."
+  },
+  {
+   "es": "silbar",
+   "ko": "to whistle",
+   "ex": "Salí de casa silbando.",
+   "exKo": "I left the house whistling."
+  },
+  {
+   "es": "la lista de tareas",
+   "ko": "to-do list",
+   "ex": "Tenía una lista de tareas que nunca terminaba.",
+   "exKo": "I had a to-do list that never ended."
+  },
+  {
+   "es": "agobiado/a",
+   "ko": "overwhelmed",
+   "ex": "Me sentía muy agobiado.",
+   "exKo": "I felt really overwhelmed."
+  },
+  {
+   "es": "manejar el estrés",
+   "ko": "to manage stress",
+   "ex": "¿Qué hiciste para manejar el estrés?",
+   "exKo": "What did you do to manage the stress?"
+  },
+  {
+   "es": "grabar",
+   "ko": "to record",
+   "ex": "Me siento relajado para grabar este podcast.",
+   "exKo": "I feel relaxed enough to record this podcast."
+  },
+  {
+   "es": "escaparse de las manos",
+   "ko": "to slip through one's fingers",
+   "ex": "El tiempo se me escapaba de las manos.",
+   "exKo": "Time was slipping through my fingers."
+  },
+  {
+   "es": "el enemigo",
+   "ko": "enemy",
+   "ex": "A veces somos nuestros peores enemigos.",
+   "exKo": "Sometimes we are our own worst enemies."
+  },
+  {
+   "es": "criticarse",
+   "ko": "to criticize oneself",
+   "ex": "Nos criticamos mucho por lo que no hacemos.",
+   "exKo": "We criticize ourselves a lot for what we don't do."
+  },
+  {
+   "es": "la rodilla",
+   "ko": "knee",
+   "ex": "Me duelen un poco las rodillas.",
+   "exKo": "My knees hurt a little."
+  },
+  {
+   "es": "dar un paseo",
+   "ko": "to take a walk",
+   "ex": "Di un paseo muy tranquilo por el parque.",
+   "exKo": "I took a very relaxed walk in the park."
+  },
+  {
+   "es": "esforzarse",
+   "ko": "to make an effort, to push oneself",
+   "ex": "No siempre hay que esforzarse al máximo.",
+   "exKo": "You don't always have to push yourself to the maximum."
+  },
+  {
+   "es": "reflexionar sobre",
+   "ko": "to reflect on",
+   "ex": "Me gusta reflexionar sobre lo que ha pasado en el día.",
+   "exKo": "I like to reflect on what has happened during the day."
+  },
+  {
+   "es": "el ordenador",
+   "ko": "computer (Spain)",
+   "ex": "Dejar el ordenador lejos de la cama.",
+   "exKo": "Keeping the computer far from the bed."
+  },
+  {
+   "es": "el descanso",
+   "ko": "rest",
+   "ex": "El descanso de calidad es fundamental.",
+   "exKo": "Quality rest is essential."
+  },
+  {
+   "es": "el autocuidado",
+   "ko": "self-care",
+   "ex": "Eso suena como una victoria de autocuidado.",
+   "exKo": "That sounds like a self-care victory."
+  },
+  {
+   "es": "resumir",
+   "ko": "to sum up",
+   "ex": "Vamos a resumir las victorias de hoy.",
+   "exKo": "Let's sum up today's victories."
+  },
+  {
+   "es": "mantener la calma",
+   "ko": "to stay calm",
+   "ex": "Mantener la calma cuando las cosas no salen como esperábamos.",
+   "exKo": "Staying calm when things don't go as we expected."
+  },
+  {
+   "es": "equilibrado/a",
+   "ko": "balanced",
+   "ex": "Una vida mucho más feliz y equilibrada.",
+   "exKo": "A much happier and more balanced life."
+  },
+  {
+   "es": "amable",
+   "ko": "kind, nice",
+   "ex": "No olviden ser amables con ustedes mismos.",
+   "exKo": "Don't forget to be kind to yourselves."
+  },
+  {
+   "es": "la carrera de velocidad",
+   "ko": "sprint (short-distance race)",
+   "ex": "No es una carrera de velocidad.",
+   "exKo": "It's not a sprint."
+  },
+  {
+   "es": "estar orgulloso/a de",
+   "ko": "to be proud of",
+   "ex": "Hoy estoy orgulloso de mí.",
+   "exKo": "Today I'm proud of myself."
+  },
+  {
+   "es": "en voz alta",
+   "ko": "out loud",
+   "ex": "Podéis intentar decir en voz alta ahora mismo…",
+   "exKo": "You can try saying out loud right now…"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Cuál fue la primera pequeña victoria de Sofía hoy?",
+   "options": [
+    "Hacer yoga a las seis",
+    "Levantarse a la primera, sin posponer la alarma",
+    "Ir al gimnasio dos horas",
+    "Ganar la lotería"
+   ],
+   "answer": 1,
+   "explain": "Mi primera pequeña victoria de hoy fue levantarme a la primera. — 전에는 알람을 대여섯 번씩 미뤘대요."
+  },
+  {
+   "q": "¿Qué decidió Mateo para no empezar el día con mal humor?",
+   "options": [
+    "Mirar Instagram en la cama",
+    "Dormir una hora más",
+    "No mirar el móvil durante la primera hora y desayunar tranquilo",
+    "Salir a correr"
+   ],
+   "answer": 2,
+   "explain": "Mi pequeña victoria fue no mirar el móvil durante la primera hora. Decidí desayunar tranquilo."
+  },
+  {
+   "q": "¿Cómo era Mateo hace un año?",
+   "options": [
+    "Muy exigente consigo mismo",
+    "Muy relajado",
+    "Muy deportista",
+    "Muy perezoso"
+   ],
+   "answer": 0,
+   "explain": "Antes era muy exigente conmigo mismo. — 큰 프로젝트를 끝내야만 행복했다고 해요. (불완료과거 era)"
+  },
+  {
+   "q": "Ayer Sofía no tuvo tiempo de cocinar una cena elegante. ¿Qué hizo?",
+   "options": [
+    "Pidió una pizza",
+    "No cenó",
+    "Comió cualquier cosa poco saludable",
+    "Preparó una ensalada rápida pero rica"
+   ],
+   "answer": 3,
+   "explain": "Mi pequeña victoria fue preparar una ensalada rápida pero rica."
+  },
+  {
+   "q": "¿Qué le pasó a Sofía con la película en español?",
+   "options": [
+    "No entendió nada",
+    "No entendió todos los chistes",
+    "Se durmió",
+    "La vio con subtítulos en coreano"
+   ],
+   "answer": 1,
+   "explain": "No entendí todos los chistes. — 마테오는 영화의 요지를 이해한 것만으로 이미 B1 수준의 승리라고 말해요."
+  },
+  {
+   "q": "Completa: «Muchos pasos pequeños hacen ___.»",
+   "options": [
+    "una meta",
+    "un fracaso",
+    "un kilómetro",
+    "una carrera"
+   ],
+   "answer": 2,
+   "explain": "Muchos pasos pequeños hacen un kilómetro. Sin el primer paso no hay meta. — 작은 걸음이 모여 1km가 돼요."
+  },
+  {
+   "q": "¿Qué le pasó a Mateo esta mañana justo antes de salir?",
+   "options": [
+    "Se le cayó el café en la camisa",
+    "Perdió las llaves",
+    "Se le rompió el móvil",
+    "Llegó tarde al trabajo"
+   ],
+   "answer": 0,
+   "explain": "Se me cayó el café en la camisa justo antes de salir. — 비의도의 se: 어쩌다 쏟아진 거예요."
+  },
+  {
+   "q": "¿Cómo reaccionó Mateo después del accidente con el café?",
+   "options": [
+    "Se enfadó mucho",
+    "Se quedó en casa",
+    "Se rió, se cambió de camisa y salió silbando",
+    "Llamó a Sofía"
+   ],
+   "answer": 2,
+   "explain": "Mi victoria fue no enfadarme. Me reí, me cambié de camisa y salí de casa silbando."
+  },
+  {
+   "q": "Cuando Mateo se sentía agobiado en el trabajo, ¿qué decidió?",
+   "options": [
+    "Terminar toda la lista de tareas",
+    "Terminar solo las tres tareas más importantes",
+    "No trabajar hoy",
+    "Trabajar toda la noche"
+   ],
+   "answer": 1,
+   "explain": "Decidí que mi victoria sería terminar solo las tres tareas más importantes. Las otras pueden esperar a mañana."
+  },
+  {
+   "q": "A Mateo le duelen las rodillas. ¿Qué hizo en lugar de correr?",
+   "options": [
+    "Fue al gimnasio",
+    "Se quedó en el sofá",
+    "Hizo yoga",
+    "Dio un paseo tranquilo por el parque"
+   ],
+   "answer": 3,
+   "explain": "En lugar de correr, di un paseo muy tranquilo por el parque. — '몸의 소리를 듣는 것'이 승리였어요."
+  },
+  {
+   "q": "¿Cuál es la pequeña victoria nocturna de Sofía?",
+   "options": [
+    "Dejar el ordenador lejos de la cama",
+    "Leer veinte páginas",
+    "Cocinar algo especial",
+    "Organizar su calendario"
+   ],
+   "answer": 0,
+   "explain": "Mi pequeña victoria nocturna es dejar el ordenador lejos de la cama. — 일정표 정리는 '업무상의 승리'였어요."
+  },
+  {
+   "q": "Elige la forma correcta: «Vamos a resumir las victorias para que los oyentes se ___.»",
+   "options": [
+    "inspiran",
+    "inspiraron",
+    "inspiren",
+    "inspirar"
+   ],
+   "answer": 2,
+   "explain": "para que 뒤에는 접속법: para que los oyentes se inspiren (청취자들이 영감을 얻도록)."
+  }
+ ]
 }
