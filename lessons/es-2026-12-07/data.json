@@ -1,0 +1,4990 @@
+{
+ "id": "es-2026-12-07",
+ "lang": "es",
+ "date": "2026-12-07",
+ "title": "백만장자의 마인드셋 — 돈과 마음 6부작",
+ "es": "No pagas con dinero, pagas con tu tiempo de vida.",
+ "emoji": "💰",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "The Mindset OF THE Millionaire (B1) | Learn español with Podcast | episode 59 | Easy Spanish",
+ "youtube": "bxIS96oXos4",
+ "duration": "61:41",
+ "speakers": {
+  "S": "Sofía",
+  "M": "Mateo"
+ },
+ "hideCast": true,
+ "summary": "소피아와 마테오가 '돈과 마음'을 여섯 부에 걸쳐 이야기하는 1시간짜리 특집이에요. ① 어린 시절에 생긴 돈에 대한 두려움, 감정적 소비, SNS와 친구들의 압력 ② 예산·50-30-20 법칙·비상금·개미 지출·미니멀리즘 ③ 인플레이션, 투자와 복리, 부수입, 아이들 금융 교육, 은퇴 ④ 좋은 빚과 나쁜 빚, 눈덩이 방법, 월급 인상 협상 ⑤ 커플의 돈 — 비율 분담, 재정적 외도, 세 개의 통장, 경제적 독립 ⑥ 돈과 행복 — 물건보다 경험, 베풂, 균형. 돈·은행·직장 어휘와 si 조건문, 접속법, 비교 표현을 B1 수준으로 듬뿍 들을 수 있어요.",
+ "topics": [
+  "1부 심리: la mentalidad de miedo · las compras emocionales · los gastos fantasmas · el FOMO",
+  "2부 해결책: el presupuesto · la regla del 50-30-20 · el fondo de emergencia · los gastos hormiga",
+  "3부 미래: la inflación · invertir a largo plazo · el interés compuesto · la jubilación",
+  "4부 빚과 월급: deuda buena / deuda mala · el método de la bola de nieve · pedir un aumento de sueldo",
+  "5부 돈과 사랑: dividir la cuenta · la división proporcional · la infidelidad financiera · la independencia financiera",
+  "6부 행복: comprar experiencias · la generosidad · ser tacaño · disfrutar del presente",
+  "문법: si + 현재 조건문 · como si + 접속법 과거 · cuando/aunque/para que + 접속법 · dar miedo/vergüenza · 긍정 명령 · 비교급 · suele + 동사원형"
+ ],
+ "grammar": [
+  {
+   "title": "① Si + 현재, 현재/미래 — 현실적인 조건문",
+   "lead": "실제로 일어날 수 있는 조건은 <b>si + 직설법 현재</b>로 말하고, 결과는 현재·미래·명령으로 써요. si 뒤에는 미래형이나 접속법 현재를 쓰지 않아요.",
+   "table": {
+    "head": [
+     "조건 (si + 현재)",
+     "결과"
+    ],
+    "rows": [
+     [
+      "Si espero a mañana,",
+      "quizás ya no quiero comprar esa camisa."
+     ],
+     [
+      "Si ahorro 50 € cada mes,",
+      "poco a poco el fondo va a crecer."
+     ],
+     [
+      "Si pido más dinero,",
+      "el jefe se va a enfadar."
+     ],
+     [
+      "Si dice que no,",
+      "el mundo no se acaba."
+     ],
+     [
+      "Si ganamos más,",
+      "debemos ahorrar más, no gastar más."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Si eres consciente de cuánto dinero gastas cada semana, tomas mejores decisiones.",
+     "매주 돈을 얼마나 쓰는지 의식하면 더 나은 결정을 내려요."
+    ],
+    [
+     "Si no tienes dinero guardado, perder el trabajo es una catástrofe.",
+     "모아 둔 돈이 없으면 실직은 재앙이에요."
+    ],
+    [
+     "Si dejas tu dinero allí durante mucho tiempo, la inflación no lo destruye.",
+     "돈을 거기에 오래 두면 인플레이션이 그 돈을 망가뜨리지 못해요."
+    ]
+   ],
+   "tip": "'~하면'이 si일 때는 현재형! Si <s>tendré</s> tiempo (X) → Si <b>tengo</b> tiempo (O)."
+  },
+  {
+   "title": "② como si + 접속법 과거 — 마치 ~인 것처럼",
+   "lead": "<b>como si</b> 뒤에는 항상 접속법 과거(ganaras, fuera, tuviera)가 와요. 사실이 아닌 것을 가정하는 표현이에요.",
+   "examples": [
+    [
+     "Si ganas 2000 €, vives como si ganaras 1500.",
+     "2000유로를 벌어도 1500을 버는 것처럼 살아요."
+    ],
+    [
+     "Gasta como si fuera millonario.",
+     "백만장자인 것처럼 돈을 써요."
+    ],
+    [
+     "Habla como si lo supiera todo.",
+     "모든 걸 아는 것처럼 말해요."
+    ]
+   ],
+   "tip": "vivir por debajo de tus posibilidades(버는 것보다 적게 쓰며 살기)를 설명할 때 나온 문장이에요. ganar → ganaron → gana<b>ras</b>."
+  },
+  {
+   "title": "③ cuando · aunque · para que · quizás + 접속법",
+   "lead": "아직 일어나지 않은 미래의 때(<b>cuando</b>), 양보(<b>aunque</b>), 목적(<b>para que</b>), 불확실(<b>quizás</b>), 감정·평가(<b>tener miedo de que</b>, <b>esperar que</b>) 뒤에는 접속법을 써요.",
+   "table": {
+    "head": [
+     "표현",
+     "예문"
+    ],
+    "rows": [
+     [
+      "cuando + 접속법 (미래)",
+      "No tendremos miedo cuando <b>tengamos</b> 60 años."
+     ],
+     [
+      "aunque + 접속법",
+      "Aunque <b>tengas</b> poco, siempre puedes compartir algo."
+     ],
+     [
+      "para que + 접속법",
+      "…para que su pareja no lo <b>sepa</b>."
+     ],
+     [
+      "quizás + 접속법",
+      "Quizás la pensión no <b>sea</b> suficiente."
+     ],
+     [
+      "tener miedo de que",
+      "Tienes miedo de que ellos <b>se diviertan</b> mucho."
+     ],
+     [
+      "por mucho que",
+      "Por mucho que <b>ahorremos</b>, necesitamos ganar más."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Muchas personas piensan que el gobierno pagará todo cuando sean mayores.",
+     "많은 사람이 나이 들면 정부가 다 내줄 거라고 생각해요."
+    ],
+    [
+     "No esperes a que llegue el último día del mes para mirar tu saldo.",
+     "잔액을 보려고 월말이 올 때까지 기다리지 마세요."
+    ],
+    [
+     "Esperamos que estas soluciones les ayuden mucho.",
+     "이 해결책들이 큰 도움이 되길 바라요."
+    ]
+   ],
+   "tip": "습관·과거의 cuando는 직설법이에요: Cuando <b>compras</b> los zapatos, te sientes genial. (살 때마다 기분이 좋아요)"
+  },
+  {
+   "title": "④ dar miedo / vergüenza / terror — 감정을 '주는' 동사",
+   "lead": "gustar처럼 쓰는 구조예요. 무서움·창피함을 느끼는 사람은 <b>me · te · le · nos</b>로, 원인이 주어가 돼요.",
+   "examples": [
+    [
+     "La palabra invertir me da mucho miedo.",
+     "투자라는 말은 너무 무서워요."
+    ],
+    [
+     "Me da mucha vergüenza.",
+     "너무 창피해요."
+    ],
+    [
+     "A mí me da terror.",
+     "난 끔찍하게 무서워요."
+    ],
+    [
+     "Nos da mucha vergüenza ser honestos.",
+     "솔직해지는 게 너무 창피해요."
+    ],
+    [
+     "No debería darte vergüenza.",
+     "창피해할 일이 아니에요."
+    ],
+    [
+     "Gastar dinero nos da una alegría muy rápida.",
+     "돈을 쓰면 아주 빠른 기쁨을 얻어요."
+    ]
+   ],
+   "tip": "비슷한 틀: me pongo nerviosa(초조해져요), me siento culpable(죄책감이 들어요), me suena a…(~처럼 들려요)."
+  },
+  {
+   "title": "⑤ 긍정 명령 — tú와 ustedes",
+   "lead": "친구에게 조언할 때는 <b>tú 명령형</b>(3인칭 단수 현재와 같은 꼴), 청취자에게는 <b>ustedes 명령형</b>(접속법)을 써요.",
+   "table": {
+    "head": [
+     "tú (너)",
+     "ustedes (여러분)"
+    ],
+    "rows": [
+     [
+      "Mira tu cuenta más seguido.",
+      "Repasen este vocabulario."
+     ],
+     [
+      "Piensa en esto.",
+      "Piensen en sus hábitos."
+     ],
+     [
+      "Escribe cuánto dinero ganas.",
+      "Escriban sus planes en español."
+     ],
+     [
+      "Practica frente al espejo.",
+      "Empiecen poco a poco."
+     ],
+     [
+      "Pregúntate…",
+      "Rompan el tabú hoy mismo."
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Imagina una bola de nieve en la cima de una montaña.",
+     "산꼭대기의 눈덩이를 상상해 봐."
+    ],
+    [
+     "Cuídense mucho.",
+     "건강 잘 챙기세요."
+    ],
+    [
+     "No se sientan mal si cometen errores.",
+     "실수하더라도 자책하지 마세요."
+    ]
+   ],
+   "tip": "부정 명령은 tú도 접속법이에요: No <b>esperes</b> a que llegue el último día del mes."
+  },
+  {
+   "title": "⑥ 비교 표현 — más/menos … que, 최상급",
+   "lead": "<b>más/menos + 형용사·명사 + que</b>로 비교하고, <b>el/la/lo más + 형용사</b>로 최상급을 만들어요. mejor(더 좋은), peor(더 나쁜)는 불규칙이에요.",
+   "examples": [
+    [
+     "Con 10 € hoy compro menos cosas que hace 10 años.",
+     "지금 10유로로는 10년 전보다 살 수 있는 게 적어요."
+    ],
+    [
+     "Comprar experiencias nos hace más felices que comprar cosas.",
+     "물건보다 경험을 사는 게 우리를 더 행복하게 해요."
+    ],
+    [
+     "Ver la sonrisa de tu amigo vale mucho más que 2 €.",
+     "친구의 미소는 2유로보다 훨씬 값져요."
+    ],
+    [
+     "Es la fuerza más poderosa del universo.",
+     "우주에서 가장 강력한 힘이에요."
+    ],
+    [
+     "Lo peor es que el dinero también desapareció.",
+     "최악은 돈도 사라졌다는 거예요."
+    ],
+    [
+     "Sigo igual de pobre al final del mes.",
+     "월말이면 똑같이 가난해요."
+    ]
+   ],
+   "tip": "lo + 형용사는 '~한 것': lo importante(중요한 것), lo ideal(이상적인 것), lo peor(최악인 것)."
+  },
+  {
+   "title": "⑦ soler · seguir · tener que — 자주 쓰는 동사 틀",
+   "lead": "<b>soler + 동사원형</b>(보통 ~하다), <b>seguir + 현재분사 / sin + 동사원형</b>(계속 ~하다 / 여전히 ~못 하다), <b>tener que + 동사원형</b>(~해야 하다).",
+   "examples": [
+    [
+     "La hipoteca de una casa suele ser una deuda buena.",
+     "주택 담보 대출은 대개 좋은 빚이에요."
+    ],
+    [
+     "¿Qué sueles hacer cuando ganas más dinero?",
+     "돈을 더 벌면 보통 뭘 해요?"
+    ],
+    [
+     "Sigues pagando el préstamo durante 2 años.",
+     "2년 동안 대출을 계속 갚아요."
+    ],
+    [
+     "Gano más dinero, pero sigo sin poder ahorrar nada.",
+     "돈을 더 벌어도 여전히 아무것도 저축을 못 해요."
+    ],
+    [
+     "Tienes que poner tu dinero a trabajar para ti.",
+     "돈이 당신을 위해 일하게 해야 해요."
+    ],
+    [
+     "Tardaré mucho tiempo en ahorrar todo eso.",
+     "그걸 다 모으려면 시간이 오래 걸릴 거예요."
+    ]
+   ],
+   "tip": "soler는 현재(suelo, sueles, suele)와 불완료과거(solía)로만 써요."
+  }
+ ],
+ "phrases": [
+  [
+   "El dinero entra despacio, pero se va volando.",
+   "돈은 천천히 들어오는데 나갈 땐 날아가 버려요."
+  ],
+  [
+   "El dinero no crece en los árboles.",
+   "돈은 나무에서 열리지 않아요."
+  ],
+  [
+   "Gasté todo el dinero en dos días.",
+   "이틀 만에 돈을 다 써 버렸어요."
+  ],
+  [
+   "Esta semana no quiero gastar mucho dinero. ¿Por qué no hacemos una cena en mi casa?",
+   "이번 주엔 돈을 많이 쓰고 싶지 않아. 우리 집에서 저녁 먹는 게 어때?"
+  ],
+  [
+   "Un presupuesto no es más que un mapa para tu dinero.",
+   "예산은 돈을 위한 지도일 뿐이에요."
+  ],
+  [
+   "No pagas con dinero, pagas con tu tiempo de vida.",
+   "돈으로 내는 게 아니라 인생의 시간으로 내는 거예요."
+  ],
+  [
+   "Tienes que poner tu dinero a trabajar para ti.",
+   "돈이 당신을 위해 일하게 해야 해요."
+  ],
+  [
+   "El tiempo es tu mejor amigo cuando hablamos de dinero.",
+   "돈에 관해서는 시간이 가장 좋은 친구예요."
+  ],
+  [
+   "¿Qué objetivos necesito cumplir para ganar más el próximo año?",
+   "내년에 더 받으려면 어떤 목표를 달성해야 하나요?"
+  ],
+  [
+   "Una pareja debe ser un equipo, no dos competidores.",
+   "커플은 두 명의 경쟁자가 아니라 한 팀이어야 해요."
+  ],
+  [
+   "Si ganamos más, debemos ahorrar más, no gastar más.",
+   "더 벌면 더 쓰는 게 아니라 더 저축해야 해요."
+  ],
+  [
+   "El dinero es una herramienta para vivir. No es el objetivo final.",
+   "돈은 살아가기 위한 도구예요. 최종 목표가 아니에요."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "la cuenta del banco",
+   "ko": "은행 계좌, 통장",
+   "ex": "Mira tu cuenta del banco más seguido.",
+   "exKo": "통장을 더 자주 들여다보세요."
+  },
+  {
+   "es": "el alquiler",
+   "ko": "월세, 임대료",
+   "ex": "Hoy tuve que pagar el alquiler.",
+   "exKo": "오늘 월세를 내야 했어요."
+  },
+  {
+   "es": "la mentalidad",
+   "ko": "사고방식, 마인드셋",
+   "ex": "Nos da una mentalidad de miedo.",
+   "exKo": "두려움의 사고방식을 심어 줘요."
+  },
+  {
+   "es": "gastar",
+   "ko": "(돈을) 쓰다",
+   "ex": "¿Por qué gastamos nuestro dinero?",
+   "exKo": "우리는 왜 돈을 쓸까요?"
+  },
+  {
+   "es": "la alcancía",
+   "ko": "저금통",
+   "ex": "Tenía una pequeña alcancía de plástico con forma de cerdo.",
+   "exKo": "돼지 모양의 작은 플라스틱 저금통이 있었어요."
+  },
+  {
+   "es": "la moneda",
+   "ko": "동전",
+   "ex": "Ponía mis monedas allí todos los domingos.",
+   "exKo": "일요일마다 거기에 동전을 넣었어요."
+  },
+  {
+   "es": "el salario / el sueldo",
+   "ko": "월급, 급여",
+   "ex": "¿Recuerdas tu primer salario?",
+   "exKo": "첫 월급 기억나요?"
+  },
+  {
+   "es": "la cartera",
+   "ko": "지갑",
+   "ex": "La cartera está vacía otra vez.",
+   "exKo": "지갑이 또 텅 비었어요."
+  },
+  {
+   "es": "las compras emocionales",
+   "ko": "감정적 소비",
+   "ex": "Hay un concepto en psicología llamado compras emocionales.",
+   "exKo": "심리학에 감정적 소비라는 개념이 있어요."
+  },
+  {
+   "es": "el consuelo",
+   "ko": "위안, 위로",
+   "ex": "Buscas consuelo.",
+   "exKo": "위안을 찾는 거예요."
+  },
+  {
+   "es": "el centro comercial",
+   "ko": "쇼핑몰",
+   "ex": "Caminas por el centro comercial y compras una camisa nueva.",
+   "exKo": "쇼핑몰을 돌아다니다 새 셔츠를 사요."
+  },
+  {
+   "es": "el saldo",
+   "ko": "잔액",
+   "ex": "No esperes al último día del mes para mirar tu saldo.",
+   "exKo": "잔액을 보려고 월말까지 기다리지 마세요."
+  },
+  {
+   "es": "la suscripción",
+   "ko": "구독",
+   "ex": "Cada suscripción cuesta solo 8 o 10 € al mes.",
+   "exKo": "구독 하나는 한 달에 8~10유로밖에 안 해요."
+  },
+  {
+   "es": "cancelar",
+   "ko": "해지하다, 취소하다",
+   "ex": "Tomé la decisión de cancelar tres suscripciones que no uso.",
+   "exKo": "안 쓰는 구독 세 개를 해지하기로 했어요."
+  },
+  {
+   "es": "las redes sociales",
+   "ko": "SNS, 소셜 미디어",
+   "ex": "Las redes sociales cambian completamente nuestra mente.",
+   "exKo": "SNS는 우리 생각을 완전히 바꿔 놓아요."
+  },
+  {
+   "es": "la trampa",
+   "ko": "함정",
+   "ex": "Esa es una trampa muy peligrosa.",
+   "exKo": "그건 아주 위험한 함정이에요."
+  },
+  {
+   "es": "la deuda",
+   "ko": "빚",
+   "ex": "No muestran cuando tienen deudas.",
+   "exKo": "빚이 있을 때는 보여 주지 않아요."
+  },
+  {
+   "es": "la tarjeta de crédito",
+   "ko": "신용카드",
+   "ex": "Están pagando sus coches con tarjetas de crédito.",
+   "exKo": "신용카드로 차 값을 갚고 있어요."
+  },
+  {
+   "es": "la presión social",
+   "ko": "사회적 압력",
+   "ex": "Esto me recuerda la presión social en nuestro grupo de amigos.",
+   "exKo": "친구들 사이의 사회적 압력이 떠올라요."
+  },
+  {
+   "es": "la madurez",
+   "ko": "성숙함",
+   "ex": "Ser honesto con tus amigos es un acto de gran madurez.",
+   "exKo": "친구에게 솔직한 건 아주 성숙한 행동이에요."
+  },
+  {
+   "es": "las rebajas",
+   "ko": "세일, 할인 행사",
+   "ex": "Las rebajas nos hacen pensar que ahorramos dinero.",
+   "exKo": "세일은 돈을 아끼고 있다고 생각하게 만들어요."
+  },
+  {
+   "es": "el presupuesto",
+   "ko": "예산",
+   "ex": "El presupuesto es nuestro mapa.",
+   "exKo": "예산은 우리의 지도예요."
+  },
+  {
+   "es": "anotar",
+   "ko": "적다, 기록하다",
+   "ex": "Tienes que anotar tus gastos fijos.",
+   "exKo": "고정 지출을 적어야 해요."
+  },
+  {
+   "es": "los gastos fijos",
+   "ko": "고정 지출",
+   "ex": "Las cosas que tienes que pagar obligatoriamente.",
+   "exKo": "의무적으로 내야 하는 것들이에요."
+  },
+  {
+   "es": "la factura",
+   "ko": "고지서, 청구서, 영수증",
+   "ex": "No podemos vivir solo para pagar facturas.",
+   "exKo": "고지서만 내려고 살 수는 없어요."
+  },
+  {
+   "es": "ahorrar / el ahorro",
+   "ko": "저축하다 / 저축",
+   "ex": "El 20% es para el futuro, para ahorrar.",
+   "exKo": "20%는 미래를 위한, 저축을 위한 돈이에요."
+  },
+  {
+   "es": "el fondo de emergencia",
+   "ko": "비상금",
+   "ex": "El fondo de emergencia te da paz mental.",
+   "exKo": "비상금은 마음의 평화를 줘요."
+  },
+  {
+   "es": "la paz mental",
+   "ko": "마음의 평화",
+   "ex": "Es un seguro para tu tranquilidad.",
+   "exKo": "평온을 위한 보험이에요."
+  },
+  {
+   "es": "los gastos hormiga",
+   "ko": "개미 지출(자잘하게 새는 돈)",
+   "ex": "Son gastos muy pequeños, como una hormiga, pero hay muchos.",
+   "exKo": "개미처럼 아주 작은 지출인데 수가 많아요."
+  },
+  {
+   "es": "a largo plazo / a corto plazo",
+   "ko": "장기적으로 / 단기적으로",
+   "ex": "Esas pequeñas acciones cambian tu cuenta bancaria a largo plazo.",
+   "exKo": "그런 작은 행동들이 장기적으로 통장을 바꿔요."
+  },
+  {
+   "es": "de segunda mano",
+   "ko": "중고의",
+   "ex": "Me encanta comprar cosas de segunda mano.",
+   "exKo": "중고 물건 사는 걸 정말 좋아해요."
+  },
+  {
+   "es": "el bolsillo",
+   "ko": "주머니 (사정)",
+   "ex": "Es mejor para el planeta y para el bolsillo.",
+   "exKo": "지구에도 좋고 주머니 사정에도 좋아요."
+  },
+  {
+   "es": "estrenar",
+   "ko": "새것을 처음 쓰다",
+   "ex": "No necesitas estrenar todo para ser feliz.",
+   "exKo": "행복해지려고 모든 걸 새것으로 살 필요는 없어요."
+  },
+  {
+   "es": "la abundancia / la escasez",
+   "ko": "풍요 / 결핍",
+   "ex": "La mentalidad de abundancia versus escasez.",
+   "exKo": "풍요의 사고방식 대 결핍의 사고방식."
+  },
+  {
+   "es": "llegar a fin de mes",
+   "ko": "월말까지 (돈으로) 버티다",
+   "ex": "Sientes que te falta dinero para llegar a fin de mes.",
+   "exKo": "월말까지 버틸 돈이 모자란다고 느껴요."
+  },
+  {
+   "es": "la inflación",
+   "ko": "인플레이션, 물가 상승",
+   "ex": "La inflación significa que las cosas son más caras cada año.",
+   "exKo": "인플레이션은 물건이 해마다 비싸진다는 뜻이에요."
+  },
+  {
+   "es": "el colchón",
+   "ko": "매트리스",
+   "ex": "Guardar todo tu dinero bajo el colchón es una mala idea.",
+   "exKo": "돈을 전부 매트리스 밑에 두는 건 나쁜 생각이에요."
+  },
+  {
+   "es": "invertir / la inversión",
+   "ko": "투자하다 / 투자",
+   "ex": "Invertir es como plantar una semilla en el jardín.",
+   "exKo": "투자는 정원에 씨앗을 심는 것과 같아요."
+  },
+  {
+   "es": "la semilla",
+   "ko": "씨앗",
+   "ex": "Tu dinero inicial es la semilla.",
+   "exKo": "처음 돈이 씨앗이에요."
+  },
+  {
+   "es": "las ganancias",
+   "ko": "수익, 이익",
+   "ex": "Las manzanas son tus ganancias.",
+   "exKo": "사과가 수익이에요."
+  },
+  {
+   "es": "la bolsa de valores",
+   "ko": "주식 시장, 증권 거래소",
+   "ex": "La bolsa de valores sube y baja muy rápido.",
+   "exKo": "주식 시장은 아주 빠르게 오르내려요."
+  },
+  {
+   "es": "la montaña rusa",
+   "ko": "롤러코스터",
+   "ex": "A corto plazo es una montaña rusa.",
+   "exKo": "단기적으로는 롤러코스터예요."
+  },
+  {
+   "es": "el interés compuesto",
+   "ko": "복리",
+   "ex": "El interés compuesto es la magia que hace crecer el árbol.",
+   "exKo": "복리는 나무를 자라게 하는 마법이에요."
+  },
+  {
+   "es": "la bola de nieve",
+   "ko": "눈덩이",
+   "ex": "Imagina una bola de nieve en la cima de una montaña.",
+   "exKo": "산꼭대기의 눈덩이를 상상해 보세요."
+  },
+  {
+   "es": "los ingresos",
+   "ko": "수입, 소득",
+   "ex": "¿Cómo podemos aumentar nuestros ingresos?",
+   "exKo": "어떻게 수입을 늘릴 수 있을까요?"
+  },
+  {
+   "es": "el pasatiempo",
+   "ko": "취미",
+   "ex": "Usar tus habilidades o tus pasatiempos para generar dinero adicional.",
+   "exKo": "재능이나 취미로 추가 수입을 만드는 거예요."
+  },
+  {
+   "es": "la paga semanal",
+   "ko": "주간 용돈",
+   "ex": "¿Qué piensas de dar una pequeña paga semanal a los niños?",
+   "exKo": "아이들에게 매주 용돈을 조금 주는 건 어때요?"
+  },
+  {
+   "es": "el frasco de cristal",
+   "ko": "유리병",
+   "ex": "Es mejor usar un frasco de cristal transparente.",
+   "exKo": "투명한 유리병을 쓰는 게 더 좋아요."
+  },
+  {
+   "es": "la jubilación",
+   "ko": "은퇴, 퇴직",
+   "ex": "La paciencia también es vital cuando pensamos en la jubilación.",
+   "exKo": "은퇴를 생각할 때도 인내가 꼭 필요해요."
+  },
+  {
+   "es": "la pensión",
+   "ko": "연금",
+   "ex": "Quizás la pensión del gobierno no sea suficiente.",
+   "exKo": "정부 연금만으로는 충분하지 않을 수 있어요."
+  },
+  {
+   "es": "la mochila",
+   "ko": "배낭",
+   "ex": "Vivir con deudas es como caminar con una mochila muy pesada.",
+   "exKo": "빚을 지고 사는 건 무거운 배낭을 메고 걷는 것 같아요."
+  },
+  {
+   "es": "el préstamo",
+   "ko": "대출",
+   "ex": "Yo tengo un préstamo del banco para mi casa.",
+   "exKo": "집 때문에 은행 대출이 있어요."
+  },
+  {
+   "es": "pedir prestado",
+   "ko": "빌리다",
+   "ex": "Es dinero que pides prestado para comprar algo que aumenta su valor.",
+   "exKo": "가치가 오르는 걸 사려고 빌리는 돈이에요."
+  },
+  {
+   "es": "la hipoteca",
+   "ko": "주택 담보 대출",
+   "ex": "La hipoteca de una casa suele ser una deuda buena.",
+   "exKo": "주택 담보 대출은 대개 좋은 빚이에요."
+  },
+  {
+   "es": "los intereses",
+   "ko": "이자",
+   "ex": "Lo peor de la deuda mala son los intereses.",
+   "exKo": "나쁜 빚에서 최악은 이자예요."
+  },
+  {
+   "es": "el aumento de sueldo",
+   "ko": "월급 인상",
+   "ex": "¿Te refieres a pedir un aumento de sueldo?",
+   "exKo": "월급 인상을 요구하는 것 말이에요?"
+  },
+  {
+   "es": "despedir",
+   "ko": "해고하다",
+   "ex": "El jefe se va a enfadar y me va a despedir.",
+   "exKo": "상사가 화내고 날 해고할 거예요."
+  },
+  {
+   "es": "el logro",
+   "ko": "성과, 업적",
+   "ex": "Llevando una lista de nuestros logros.",
+   "exKo": "우리 성과 목록을 들고 가요."
+  },
+  {
+   "es": "la pesadilla",
+   "ko": "악몽",
+   "ex": "Esa es mi peor pesadilla.",
+   "exKo": "그게 내 최악의 악몽이에요."
+  },
+  {
+   "es": "la cita",
+   "ko": "데이트, 약속",
+   "ex": "Yo prefiero dividir la cuenta en la primera cita.",
+   "exKo": "첫 데이트에서는 나눠 내는 게 더 좋아요."
+  },
+  {
+   "es": "dividir la cuenta",
+   "ko": "계산서를 나누다, 더치페이하다",
+   "ex": "Muchas personas prefieren dividir la cuenta, pagar mitad y mitad.",
+   "exKo": "많은 사람이 반반씩 나눠 내는 걸 좋아해요."
+  },
+  {
+   "es": "la pareja",
+   "ko": "연인, 배우자, 커플",
+   "ex": "Hablar de dinero con nuestra pareja sin pelear.",
+   "exKo": "싸우지 않고 연인과 돈 이야기를 하는 것."
+  },
+  {
+   "es": "la infidelidad financiera",
+   "ko": "재정적 외도(돈을 숨기는 것)",
+   "ex": "Esconder gastos destruye la confianza.",
+   "exKo": "지출을 숨기면 신뢰가 무너져요."
+  },
+  {
+   "es": "esconder / ocultar",
+   "ko": "숨기다",
+   "ex": "Compra cosas y esconde la factura.",
+   "exKo": "물건을 사고 영수증을 숨겨요."
+  },
+  {
+   "es": "la cuenta compartida",
+   "ko": "공동 계좌",
+   "ex": "Tienen una cuenta bancaria juntos, una cuenta compartida.",
+   "exKo": "함께 쓰는 은행 계좌, 공동 계좌를 가져요."
+  },
+  {
+   "es": "la independencia financiera",
+   "ko": "경제적 독립",
+   "ex": "No es tener objetos de lujo, es tener libertad de tiempo.",
+   "exKo": "사치품이 아니라 시간의 자유를 갖는 거예요."
+  },
+  {
+   "es": "vivir por debajo de tus posibilidades",
+   "ko": "버는 것보다 적게 쓰며 살다",
+   "ex": "Requiere mucha paciencia y vivir por debajo de tus posibilidades.",
+   "exKo": "많은 인내와, 버는 것보다 적게 쓰는 생활이 필요해요."
+  },
+  {
+   "es": "la riqueza",
+   "ko": "부, 재산",
+   "ex": "La verdadera riqueza es invisible.",
+   "exKo": "진짜 부는 눈에 보이지 않아요."
+  },
+  {
+   "es": "el estilo de vida",
+   "ko": "생활 방식, 생활 수준",
+   "ex": "Tu estilo de vida sube al mismo nivel que tu nuevo salario.",
+   "exKo": "생활 수준이 새 월급과 같은 수준으로 올라가요."
+  },
+  {
+   "es": "el recuerdo",
+   "ko": "추억, 기억",
+   "ex": "Los recuerdos no envejecen.",
+   "exKo": "추억은 늙지 않아요."
+  },
+  {
+   "es": "la generosidad",
+   "ko": "베풂, 너그러움",
+   "ex": "Me refiero a gastar dinero en otras personas. La generosidad.",
+   "exKo": "다른 사람을 위해 돈을 쓰는 것, 베풂을 말하는 거예요."
+  },
+  {
+   "es": "donar",
+   "ko": "기부하다",
+   "ex": "Donar dinero a una organización benéfica.",
+   "exKo": "자선 단체에 돈을 기부하는 것."
+  },
+  {
+   "es": "tacaño/a",
+   "ko": "인색한, 구두쇠인",
+   "ex": "Se vuelven personas muy tacañas.",
+   "exKo": "아주 인색한 사람이 돼요."
+  },
+  {
+   "es": "rendirse",
+   "ko": "포기하다",
+   "ex": "Lo importante es no rendirse.",
+   "exKo": "중요한 건 포기하지 않는 거예요."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Por qué está estresada Sofía al principio?",
+   "options": [
+    "Porque tiene problemas en el trabajo",
+    "Porque tuvo que pagar el alquiler y miró su cuenta del banco",
+    "Porque perdió su cartera",
+    "Porque su jefe la despidió"
+   ],
+   "answer": 1,
+   "explain": "No es el trabajo, es mi cuenta del banco. Hoy tuve que pagar el alquiler."
+  },
+  {
+   "q": "¿Qué hizo Sofía con su primer salario?",
+   "options": [
+    "Lo guardó en el banco",
+    "Lo invirtió en la bolsa",
+    "Lo gastó todo en dos días y compró zapatos",
+    "Se lo dio a sus padres"
+   ],
+   "answer": 2,
+   "explain": "Gasté todo el dinero en dos días. Compré zapatos nuevos."
+  },
+  {
+   "q": "¿Qué recomiendan los expertos antes de comprar algo caro?",
+   "options": [
+    "Esperar 24 horas",
+    "Pagar con tarjeta",
+    "Preguntar a los amigos",
+    "Ir al centro comercial"
+   ],
+   "answer": 0,
+   "explain": "Los expertos recomiendan esperar 24 horas antes de comprar algo caro. 하루 지나면 사고 싶은 마음이 사라질 수 있어요."
+  },
+  {
+   "q": "Según la regla del 50-30-20, ¿para qué es el 30%?",
+   "options": [
+    "Para las necesidades básicas",
+    "Para los deseos, las cosas que te hacen feliz",
+    "Para ahorrar",
+    "Para pagar deudas"
+   ],
+   "answer": 1,
+   "explain": "El 50% es para las necesidades básicas, el 30% para tus deseos y el 20% para ahorrar."
+  },
+  {
+   "q": "¿Qué son los \"gastos hormiga\"?",
+   "options": [
+    "Dinero para comprar insectos",
+    "Gastos grandes como el alquiler",
+    "Gastos muy pequeños pero muy frecuentes, como el café diario",
+    "Las suscripciones del gimnasio"
+   ],
+   "answer": 2,
+   "explain": "Se llaman así porque son gastos muy pequeños, como una hormiga, pero hay muchos. 매일 사 마시는 커피, 생수 같은 지출이에요."
+  },
+  {
+   "q": "¿Con qué compara Mateo la inversión?",
+   "options": [
+    "Con una montaña rusa",
+    "Con plantar una semilla que se convierte en un árbol",
+    "Con una mochila pesada",
+    "Con un colchón"
+   ],
+   "answer": 1,
+   "explain": "Invertir es como plantar una semilla en el jardín. 처음 돈이 씨앗, 사과가 수익이에요."
+  },
+  {
+   "q": "¿Por qué es mejor un frasco de cristal que una alcancía cerrada para los niños?",
+   "options": [
+    "Porque es más barato",
+    "Porque no se rompe",
+    "Porque pueden ver cómo suben las monedas",
+    "Porque es más grande"
+   ],
+   "answer": 2,
+   "explain": "Así pueden ver cómo las monedas suben poco a poco cada semana. Ven el crecimiento visualmente."
+  },
+  {
+   "q": "¿Cuál de estas es una \"deuda buena\"?",
+   "options": [
+    "Un préstamo para ir de vacaciones",
+    "Comprar un televisor con la tarjeta de crédito",
+    "La hipoteca de una casa",
+    "Comprar zapatos a crédito"
+   ],
+   "answer": 2,
+   "explain": "Una deuda buena es dinero que pides prestado para comprar algo que aumenta su valor: una casa o los estudios."
+  },
+  {
+   "q": "En el método de la bola de nieve para pagar deudas, ¿qué deuda se paga primero?",
+   "options": [
+    "La más grande",
+    "La más pequeña",
+    "La que tiene más intereses",
+    "La del coche"
+   ],
+   "answer": 1,
+   "explain": "Pagas el mínimo en las grandes y pones todo tu dinero extra en la deuda más pequeña. 작은 승리가 뇌에 동기를 줘요."
+  },
+  {
+   "q": "¿Qué es la división proporcional en una pareja?",
+   "options": [
+    "Pagar todo mitad y mitad",
+    "Que pague siempre quien gana más",
+    "Que cada uno pague según su salario",
+    "Tener una sola cuenta bancaria"
+   ],
+   "answer": 2,
+   "explain": "Significa que pagas según tu salario: si ganas el 70% del dinero de la casa, pagas el 70% de los gastos comunes."
+  },
+  {
+   "q": "¿Qué significa \"la inflación del estilo de vida\"?",
+   "options": [
+    "Que los precios suben cada año",
+    "Que cuando ganas más, gastas más",
+    "Que ahorras más cuando ganas más",
+    "Que vives con menos cosas"
+   ],
+   "answer": 1,
+   "explain": "Tu estilo de vida sube al mismo nivel que tu nuevo salario. 비결은 더 벌어도 똑같이 소박하게 사는 거예요."
+  },
+  {
+   "q": "Según los psicólogos, ¿qué nos hace más felices?",
+   "options": [
+    "Comprar cosas físicas",
+    "Ahorrar cada céntimo",
+    "Comprar experiencias",
+    "Tener un coche de lujo"
+   ],
+   "answer": 2,
+   "explain": "Los psicólogos dicen que comprar experiencias nos hace más felices que comprar cosas. 추억은 늙지 않아요."
+  }
+ ],
+ "sections": [
+  {
+   "title": "1부 인사 — 통장만 보면 스트레스",
+   "lines": [
+    {
+     "t": 0.4,
+     "s": "S",
+     "es": "Bienvenidos a Easy Spanish Podcast.",
+     "ko": "이지 스패니시 팟캐스트에 오신 걸 환영해요."
+    },
+    {
+     "t": 3.4,
+     "s": "S",
+     "es": "Hola a todos, bienvenidos a un nuevo episodio de Easy Spanish Podcast.",
+     "ko": "여러분 안녕하세요, 이지 스패니시 팟캐스트 새 에피소드에 오신 걸 환영해요."
+    },
+    {
+     "t": 9.3,
+     "s": "M",
+     "es": "Hola, amigos, qué bueno estar aquí con ustedes otra vez.",
+     "ko": "안녕하세요, 여러분. 또 이렇게 함께하게 되어 정말 좋네요."
+    },
+    {
+     "t": 13.9,
+     "s": "M",
+     "es": "¿Cómo estás hoy?",
+     "ko": "오늘 기분 어때?"
+    },
+    {
+     "t": 15.3,
+     "s": "S",
+     "es": "Hola, estoy bien, pero la verdad estoy un poco estresada hoy.",
+     "ko": "안녕, 난 괜찮아. 근데 사실 오늘 스트레스를 좀 받았어."
+    },
+    {
+     "t": 20.1,
+     "s": "M",
+     "es": "¿Estrés? ¿Por qué? ¿Pasa algo malo en el trabajo?",
+     "ko": "스트레스? 왜? 직장에서 안 좋은 일 있어?"
+    },
+    {
+     "t": 24.4,
+     "s": "S",
+     "es": "No es el trabajo, es mi cuenta del banco.",
+     "ko": "일 때문이 아니라 내 통장 때문이야."
+    },
+    {
+     "t": 27.4,
+     "s": "S",
+     "es": "Hoy tuve que pagar el alquiler.",
+     "ko": "오늘 월세를 내야 했거든."
+    },
+    {
+     "t": 29.7,
+     "s": "M",
+     "es": "Ah, ya entiendo. Mirar la aplicación del banco a principios de mes siempre da miedo.",
+     "ko": "아, 알겠다. 월초에 은행 앱을 들여다보는 건 늘 무섭지."
+    },
+    {
+     "t": 35.9,
+     "s": "S",
+     "es": "Sí, da mucho miedo. El dinero sale de la cuenta muy rápido.",
+     "ko": "응, 정말 무서워. 돈이 통장에서 순식간에 빠져나가."
+    },
+    {
+     "t": 40.5,
+     "s": "M",
+     "es": "Yo también siento eso. El dinero entra despacio, pero se va volando.",
+     "ko": "나도 그렇게 느껴. 돈은 천천히 들어오는데 나갈 땐 날아가 버려."
+    },
+    {
+     "t": 46.3,
+     "s": "S",
+     "es": "Menos mal que no soy la única.",
+     "ko": "나만 그런 게 아니라 다행이다."
+    },
+    {
+     "t": 48.5,
+     "s": "S",
+     "es": "El dinero causa mucho estrés en nuestra vida diaria.",
+     "ko": "돈은 우리 일상에 스트레스를 많이 줘."
+    },
+    {
+     "t": 52.2,
+     "s": "M",
+     "es": "Es muy cierto. Por eso hemos preparado un episodio especial y muy largo.",
+     "ko": "정말 맞는 말이야. 그래서 우리가 특별하고 아주 긴 에피소드를 준비했어요."
+    },
+    {
+     "t": 57.3,
+     "s": "S",
+     "es": "Exactamente.",
+     "ko": "맞아요."
+    },
+    {
+     "t": 58.2,
+     "s": "S",
+     "es": "Vamos a hablar del dinero y nuestra mentalidad. Será en varias partes.",
+     "ko": "돈과 우리의 사고방식에 대해 이야기할 거예요. 여러 부로 나뉘어 있어요."
+    },
+    {
+     "t": 63.2,
+     "s": "S",
+     "es": "Hoy en esta primera parte vamos a hablar de la psicología.",
+     "ko": "오늘 이 1부에서는 심리에 대해 이야기할 거예요."
+    },
+    {
+     "t": 67.5,
+     "s": "M",
+     "es": "¿Por qué gastamos nuestro dinero?",
+     "ko": "우리는 왜 돈을 쓸까요?"
+    },
+    {
+     "t": 70.1,
+     "s": "S",
+     "es": "Como siempre usamos un español natural y claro para ayudarlos a aprender. Empecemos.",
+     "ko": "늘 그렇듯이 여러분의 학습을 돕기 위해 자연스럽고 또렷한 스페인어를 써요. 시작해요."
+    }
+   ]
+  },
+  {
+   "title": "돈에 대한 생각은 어린 시절에 시작돼요",
+   "lines": [
+    {
+     "t": 76.0,
+     "s": "M",
+     "es": "¿Sabes? Nuestra relación con el dinero empieza cuando somos muy pequeños.",
+     "ko": "있잖아, 돈과 우리의 관계는 아주 어릴 때 시작돼."
+    },
+    {
+     "t": 80.9,
+     "s": "S",
+     "es": "Es verdad, cuando yo era niña tenía una pequeña alcancía de plástico con forma de cerdo.",
+     "ko": "맞아, 난 어렸을 때 돼지 모양의 작은 플라스틱 저금통이 있었어."
+    },
+    {
+     "t": 87.2,
+     "s": "M",
+     "es": "Yo también tenía un cerdo. Ponía mis monedas allí todos los domingos.",
+     "ko": "나도 돼지 저금통이 있었어. 일요일마다 거기에 동전을 넣었지."
+    },
+    {
+     "t": 92.4,
+     "s": "S",
+     "es": "Sí, sentíamos que éramos millonarias con 10 monedas en la mano.",
+     "ko": "응, 손에 동전 열 개만 있어도 백만장자가 된 기분이었어."
+    },
+    {
+     "t": 96.9,
+     "s": "S",
+     "es": "Era una sensación muy bonita y muy simple. El dinero era solo para comprar dulces.",
+     "ko": "참 예쁘고 단순한 기분이었지. 돈은 그저 사탕을 사기 위한 거였으니까."
+    },
+    {
+     "t": 102.4,
+     "s": "M",
+     "es": "Pero nuestros padres nos enseñaban cosas diferentes sobre el dinero, cosas que se quedan en la mente.",
+     "ko": "하지만 부모님은 돈에 대해 다른 것들을 가르치셨어. 머릿속에 남는 것들 말이야."
+    },
+    {
+     "t": 109.0,
+     "s": "M",
+     "es": "¿Qué te decían tus padres antes? ¿Recuerdas alguna frase famosa?",
+     "ko": "예전에 부모님이 뭐라고 하셨어? 유명한 말 기억나는 거 있어?"
+    },
+    {
+     "t": 113.4,
+     "s": "S",
+     "es": "Mi madre siempre me decía: \"El dinero no crece en los árboles, tienes que trabajar muy duro\".",
+     "ko": "우리 엄마는 늘 \"돈은 나무에서 열리지 않아, 아주 열심히 일해야 해.\"라고 하셨어."
+    },
+    {
+     "t": 120.2,
+     "s": "M",
+     "es": "Mi padre decía exactamente lo mismo. Decía que ganar dinero era muy difícil y cansado.",
+     "ko": "우리 아빠도 똑같은 말씀을 하셨어. 돈 버는 건 아주 어렵고 고된 일이라고 하셨지."
+    },
+    {
+     "t": 126.2,
+     "s": "S",
+     "es": "Esa es una lección importante para un niño, pero también nos da una mentalidad de miedo.",
+     "ko": "아이에게 중요한 교훈이긴 한데, 두려움의 사고방식도 심어 줘."
+    },
+    {
+     "t": 131.7,
+     "s": "M",
+     "es": "¿Qué quieres decir con mentalidad de miedo?",
+     "ko": "두려움의 사고방식이라니, 무슨 뜻이야?"
+    },
+    {
+     "t": 134.4,
+     "s": "S",
+     "es": "Quiero decir que crecemos pensando que el dinero siempre falta, que nunca hay suficiente.",
+     "ko": "돈은 늘 모자라고 결코 충분하지 않다고 생각하면서 자란다는 뜻이야."
+    },
+    {
+     "t": 140.2,
+     "s": "M",
+     "es": "Ah, claro, siempre pensamos: \"No puedo comprar esto porque me voy a quedar pobre mañana\".",
+     "ko": "아, 그렇지. 늘 \"이걸 사면 안 돼, 내일 가난해질 테니까.\"라고 생각하지."
+    },
+    {
+     "t": 146.3,
+     "s": "S",
+     "es": "Y ese miedo nos acompaña cuando somos adultos.",
+     "ko": "그리고 그 두려움은 어른이 되어서도 우리를 따라다녀."
+    },
+    {
+     "t": 149.5,
+     "s": "S",
+     "es": "Siempre estamos preocupados por el dinero.",
+     "ko": "우리는 늘 돈 걱정을 해."
+    }
+   ]
+  },
+  {
+   "title": "첫 월급과 빠른 기쁨",
+   "lines": [
+    {
+     "t": 152.6,
+     "s": "M",
+     "es": "Y luego crecemos y llega nuestro primer trabajo.",
+     "ko": "그러다 자라서 첫 직장을 갖게 되지."
+    },
+    {
+     "t": 155.9,
+     "s": "M",
+     "es": "¿Recuerdas tu primer salario?",
+     "ko": "첫 월급 기억나?"
+    },
+    {
+     "t": 158.0,
+     "s": "S",
+     "es": "Claro que sí. Trabajé en una tienda de ropa los fines de semana. Estaba muy emocionada.",
+     "ko": "당연하지. 주말마다 옷 가게에서 일했어. 정말 설렜지."
+    },
+    {
+     "t": 164.2,
+     "s": "M",
+     "es": "¿Y qué hiciste con ese primer dinero? ¿Lo guardaste en el banco?",
+     "ko": "그 첫 돈으로 뭘 했어? 은행에 넣어 뒀어?"
+    },
+    {
+     "t": 168.8,
+     "s": "S",
+     "es": "Para nada. Gasté todo el dinero en dos días. Compré zapatos nuevos.",
+     "ko": "전혀. 이틀 만에 다 써 버렸어. 새 신발을 샀지."
+    },
+    {
+     "t": 173.5,
+     "s": "M",
+     "es": "Es muy común. De repente tenemos nuestro propio dinero y queremos gastar todo inmediatamente.",
+     "ko": "아주 흔한 일이야. 갑자기 내 돈이 생기니까 당장 다 쓰고 싶어지는 거지."
+    },
+    {
+     "t": 180.0,
+     "s": "S",
+     "es": "Porque gastar dinero nos da una alegría muy rápida. Es una emoción muy fuerte en el cerebro.",
+     "ko": "돈을 쓰면 아주 빠른 기쁨을 얻으니까. 뇌에서 아주 강한 감정이야."
+    },
+    {
+     "t": 186.4,
+     "s": "M",
+     "es": "Sí, es una alegría rápida. Cuando compras los zapatos te sientes genial ese día.",
+     "ko": "응, 빠른 기쁨이지. 신발을 사면 그날은 기분이 끝내주잖아."
+    },
+    {
+     "t": 192.7,
+     "s": "S",
+     "es": "Exacto. Pero después de una semana, los zapatos ya no son nuevos y la emoción desaparece.",
+     "ko": "맞아. 하지만 일주일이 지나면 신발은 더 이상 새것이 아니고 그 감정도 사라져."
+    },
+    {
+     "t": 199.3,
+     "s": "M",
+     "es": "Y lo peor es que el dinero también desapareció.",
+     "ko": "최악은 돈도 사라졌다는 거야."
+    },
+    {
+     "t": 202.4,
+     "s": "M",
+     "es": "La cartera está vacía otra vez.",
+     "ko": "지갑은 또 텅 비었고."
+    },
+    {
+     "t": 204.6,
+     "s": "S",
+     "es": "Y entonces tenemos que esperar un mes entero para tener dinero otra vez.",
+     "ko": "그러면 다시 돈이 생길 때까지 꼬박 한 달을 기다려야 해."
+    },
+    {
+     "t": 209.3,
+     "s": "S",
+     "es": "Es un ciclo muy frustrante.",
+     "ko": "정말 답답한 악순환이야."
+    }
+   ]
+  },
+  {
+   "title": "감정적 소비와 쇼핑 테라피",
+   "lines": [
+    {
+     "t": 211.3,
+     "s": "M",
+     "es": "¿Sabes? Hay un concepto en psicología llamado compras emocionales.",
+     "ko": "있잖아, 심리학에 '감정적 소비'라는 개념이 있어."
+    },
+    {
+     "t": 216.0,
+     "s": "S",
+     "es": "¿Compras emocionales significa comprar cuando estamos tristes?",
+     "ko": "감정적 소비는 슬플 때 물건을 사는 걸 말하는 거야?"
+    },
+    {
+     "t": 220.4,
+     "s": "M",
+     "es": "Exactamente. Muchas personas van a las tiendas cuando tienen un mal día en el trabajo.",
+     "ko": "바로 그거야. 많은 사람이 직장에서 안 좋은 하루를 보내면 가게에 가."
+    },
+    {
+     "t": 226.7,
+     "s": "S",
+     "es": "Ah, lo entiendo. Es como comer chocolate cuando estás triste. Buscas consuelo.",
+     "ko": "아, 이해돼. 슬플 때 초콜릿을 먹는 것과 같네. 위안을 찾는 거지."
+    },
+    {
+     "t": 233.3,
+     "s": "M",
+     "es": "Sí, se llama terapia de compras. Caminas por el centro comercial y compras una camisa nueva.",
+     "ko": "응, 쇼핑 테라피라고 불러. 쇼핑몰을 돌아다니다가 새 셔츠를 하나 사는 거야."
+    },
+    {
+     "t": 239.5,
+     "s": "M",
+     "es": "Durante 10 minutos te sientes mejor. Piensas que la camisa nueva va a cambiar tu vida.",
+     "ko": "10분 동안은 기분이 나아져. 새 셔츠가 인생을 바꿔 줄 거라고 생각하지."
+    },
+    {
+     "t": 245.3,
+     "s": "S",
+     "es": "Pero la camisa no cambia tu vida y cuando llegas a casa todavía estás triste por tu trabajo.",
+     "ko": "하지만 셔츠는 인생을 바꿔 주지 않고, 집에 오면 여전히 일 때문에 슬퍼."
+    },
+    {
+     "t": 251.8,
+     "s": "M",
+     "es": "Tienes razón, el problema original todavía existe, solo que ahora tienes menos dinero.",
+     "ko": "네 말이 맞아, 원래 문제는 그대로 있고 이제 돈만 줄어든 거지."
+    },
+    {
+     "t": 257.9,
+     "s": "S",
+     "es": "Por eso los expertos recomiendan esperar 24 horas antes de comprar algo caro.",
+     "ko": "그래서 전문가들은 비싼 걸 사기 전에 24시간을 기다리라고 권해."
+    },
+    {
+     "t": 263.7,
+     "s": "M",
+     "es": "Es un consejo fantástico. Si espero a mañana, quizás ya no quiero comprar esa camisa.",
+     "ko": "훌륭한 조언이야. 내일까지 기다리면 그 셔츠를 더는 사고 싶지 않을 수도 있으니까."
+    },
+    {
+     "t": 269.9,
+     "s": "S",
+     "es": "Ahora, ante esta realidad, ¿cuál es tu primer consejo para nosotros?",
+     "ko": "자, 이런 현실 앞에서 우리에게 줄 첫 번째 조언은 뭐야?"
+    },
+    {
+     "t": 274.9,
+     "s": "M",
+     "es": "Este es un consejo muy simple, pero importante. Mira tu cuenta del banco más seguido.",
+     "ko": "아주 간단하지만 중요한 조언이야. 통장을 더 자주 들여다봐."
+    },
+    {
+     "t": 280.7,
+     "s": "S",
+     "es": "¿Qué quieres decir?",
+     "ko": "무슨 뜻이야?"
+    },
+    {
+     "t": 282.0,
+     "s": "M",
+     "es": "Quiero decir que no esperes a que llegue el último día del mes para mirar tu saldo.",
+     "ko": "잔액을 확인하려고 월말이 될 때까지 기다리지 말라는 뜻이야."
+    },
+    {
+     "t": 287.5,
+     "s": "M",
+     "es": "No siempre es agradable, pero es necesario para controlar el dinero cada semana.",
+     "ko": "늘 기분 좋은 일은 아니지만 매주 돈을 관리하려면 꼭 필요해."
+    },
+    {
+     "t": 293.2,
+     "s": "M",
+     "es": "Si eres consciente de cuánto dinero gastas cada semana, tomas mejores decisiones.",
+     "ko": "매주 돈을 얼마나 쓰는지 의식하면 더 나은 결정을 내리게 돼."
+    },
+    {
+     "t": 298.9,
+     "s": "S",
+     "es": "Esto es muy cierto. Gracias por ese consejo.",
+     "ko": "정말 맞는 말이야. 그 조언 고마워."
+    }
+   ]
+  },
+  {
+   "title": "구독료와 유령 지출",
+   "lines": [
+    {
+     "t": 302.6,
+     "s": "M",
+     "es": "Piensa en esto. Pagamos por Netflix, por Spotify, por el gimnasio, por Amazon Prime y cada suscripción cuesta solo 8 o 10 € al mes.",
+     "ko": "이걸 생각해 봐. 넷플릭스, 스포티파이, 헬스장, 아마존 프라임에 돈을 내는데 구독 하나는 한 달에 8유로나 10유로밖에 안 해."
+    },
+    {
+     "t": 315.1,
+     "s": "S",
+     "es": "Parece muy poco dinero. Decimos: \"Son solo 10 €, no es nada\".",
+     "ko": "아주 적은 돈처럼 보이지. \"겨우 10유로잖아, 아무것도 아니야.\"라고 말하고."
+    },
+    {
+     "t": 321.2,
+     "s": "M",
+     "es": "Pero si tienes cinco suscripciones son 50 € al mes, son 600 € al año y muchas veces ni siquiera usamos esos servicios.",
+     "ko": "하지만 구독이 다섯 개면 한 달에 50유로, 1년이면 600유로야. 그런데 그 서비스들을 쓰지도 않을 때가 많아."
+    },
+    {
+     "t": 333.0,
+     "s": "S",
+     "es": "Yo pagué el gimnasio durante 8 meses y solo fui dos veces. Me da mucha vergüenza.",
+     "ko": "난 8개월 동안 헬스장 회비를 내고 딱 두 번 갔어. 너무 창피해."
+    },
+    {
+     "t": 339.5,
+     "s": "M",
+     "es": "Es normal. Los gimnasios ganan mucho dinero con personas que pagan y nunca van.",
+     "ko": "그럴 수 있어. 헬스장은 돈만 내고 절대 안 오는 사람들 덕분에 돈을 많이 벌거든."
+    },
+    {
+     "t": 345.5,
+     "s": "S",
+     "es": "Ayer tomé la decisión de cancelar tres suscripciones que no uso. Me sentí muy libre.",
+     "ko": "어제 안 쓰는 구독 세 개를 해지하기로 결심했어. 정말 홀가분했어."
+    },
+    {
+     "t": 351.8,
+     "s": "M",
+     "es": "Es un gran paso. Debemos revisar nuestras cuentas y eliminar los gastos fantasmas.",
+     "ko": "큰 한 걸음이야. 우리는 계좌를 점검하고 유령 지출을 없애야 해."
+    }
+   ]
+  },
+  {
+   "title": "SNS와 가짜 인생",
+   "lines": [
+    {
+     "t": 358.6,
+     "s": "M",
+     "es": "Hoy en día tenemos otro problema psicológico muy grande, las redes sociales y el dinero.",
+     "ko": "요즘은 또 하나의 아주 큰 심리적 문제가 있어. 바로 SNS와 돈이야."
+    },
+    {
+     "t": 365.9,
+     "s": "S",
+     "es": "¡Uf! Sí. Las redes sociales cambian completamente nuestra mente y nuestros deseos de vida.",
+     "ko": "휴, 맞아. SNS는 우리의 생각과 삶에 대한 욕망을 완전히 바꿔 놓아."
+    },
+    {
+     "t": 372.1,
+     "s": "M",
+     "es": "Antes solo veíamos la vida de nuestros vecinos o nuestros familiares. La vida era más local y tranquila.",
+     "ko": "예전에는 이웃이나 가족의 삶만 봤잖아. 삶이 더 좁은 동네 안에 있었고 평온했지."
+    },
+    {
+     "t": 379.4,
+     "s": "S",
+     "es": "Pero ahora abrimos Instagram y vemos a personas en Dubai o en Bali de vacaciones.",
+     "ko": "하지만 지금은 인스타그램을 열면 두바이나 발리에서 휴가를 보내는 사람들이 보여."
+    },
+    {
+     "t": 385.8,
+     "s": "M",
+     "es": "Vemos personas jóvenes con coches deportivos, ropa de diseño y comiendo en restaurantes de lujo.",
+     "ko": "스포츠카를 몰고 디자이너 옷을 입고 고급 레스토랑에서 식사하는 젊은 사람들을 보지."
+    },
+    {
+     "t": 393.6,
+     "s": "S",
+     "es": "Entonces, nuestro cerebro piensa: \"Yo también necesito eso para ser feliz. Mi vida es aburrida\".",
+     "ko": "그러면 우리 뇌는 \"나도 행복해지려면 저게 필요해. 내 인생은 지루해.\"라고 생각해."
+    },
+    {
+     "t": 400.7,
+     "s": "M",
+     "es": "Y esa es una trampa muy peligrosa. Empezamos a comparar nuestra vida real con la vida falsa de internet.",
+     "ko": "그건 아주 위험한 함정이야. 우리의 진짜 삶을 인터넷의 가짜 삶과 비교하기 시작하거든."
+    },
+    {
+     "t": 408.4,
+     "s": "S",
+     "es": "Porque la gente en internet solo muestra lo bueno. No muestran cuando están tristes o cuando tienen deudas.",
+     "ko": "인터넷에서 사람들은 좋은 것만 보여 주니까. 슬플 때나 빚이 있을 때는 보여 주지 않아."
+    },
+    {
+     "t": 415.2,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "맞아."
+    },
+    {
+     "t": 415.9,
+     "s": "M",
+     "es": "Muchas de esas personas ricas en internet están pagando sus coches con tarjetas de crédito.",
+     "ko": "인터넷의 그 부자들 중 상당수는 신용카드로 차 값을 갚고 있어."
+    },
+    {
+     "t": 422.8,
+     "s": "S",
+     "es": "Y nosotros compramos cosas que no necesitamos con dinero que no tenemos para impresionarlos a ellos.",
+     "ko": "그리고 우리는 그들에게 잘 보이려고, 있지도 않은 돈으로 필요 없는 물건을 사지."
+    }
+   ]
+  },
+  {
+   "title": "친구들의 압력과 FOMO",
+   "lines": [
+    {
+     "t": 430.3,
+     "s": "M",
+     "es": "Esto me recuerda la presión social en nuestro propio grupo de amigos.",
+     "ko": "이 얘기를 하니 우리 친구들 사이의 사회적 압력이 떠올라."
+    },
+    {
+     "t": 435.2,
+     "s": "S",
+     "es": "¿Los amigos? ¿A qué te refieres?",
+     "ko": "친구들? 무슨 말이야?"
+    },
+    {
+     "t": 437.5,
+     "s": "S",
+     "es": "Yo quiero mucho a mis amigos. Ellos no son malos.",
+     "ko": "난 내 친구들을 정말 좋아해. 나쁜 애들이 아니야."
+    },
+    {
+     "t": 441.1,
+     "s": "M",
+     "es": "Todos queremos a nuestros amigos, pero a veces ellos influyen en cómo gastamos el dinero.",
+     "ko": "우리 모두 친구를 좋아하지. 하지만 가끔은 친구들이 우리가 돈 쓰는 방식에 영향을 줘."
+    },
+    {
+     "t": 448.4,
+     "s": "S",
+     "es": "Ah, ya sé. Cuando dicen: \"Vamos a cenar a ese restaurante nuevo y luego a tomar unos cócteles\".",
+     "ko": "아, 알겠다. \"그 새로 생긴 식당에서 저녁 먹고 칵테일 마시러 가자.\"라고 할 때 말이지."
+    },
+    {
+     "t": 455.6,
+     "s": "M",
+     "es": "Exacto. Un restaurante muy caro. Y tú por vergüenza dices que sí.",
+     "ko": "맞아. 아주 비싼 식당이지. 그리고 넌 창피해서 그러자고 해."
+    },
+    {
+     "t": 460.5,
+     "s": "S",
+     "es": "Es difícil decir: \"No puedo ir porque no tengo dinero esta semana\".",
+     "ko": "\"이번 주에는 돈이 없어서 못 가.\"라고 말하기가 어려워."
+    },
+    {
+     "t": 465.6,
+     "s": "S",
+     "es": "Nos da mucha vergüenza ser honestos.",
+     "ko": "솔직해지는 게 너무 창피하거든."
+    },
+    {
+     "t": 468.8,
+     "s": "M",
+     "es": "El miedo a perderse algo en inglés se llama FOMO. Fear of missing out.",
+     "ko": "뭔가를 놓칠까 봐 두려워하는 걸 영어로 포모(FOMO)라고 해. Fear of missing out."
+    },
+    {
+     "t": 474.6,
+     "s": "S",
+     "es": "Sí. Tienes miedo de que ellos se diviertan mucho y tú estés aburrido en casa.",
+     "ko": "응. 친구들은 신나게 노는데 나만 집에서 심심할까 봐 두려운 거지."
+    },
+    {
+     "t": 480.6,
+     "s": "M",
+     "es": "Pero no debería dar vergüenza. Ser honesto con tus amigos es un acto de gran madurez.",
+     "ko": "하지만 창피해할 일이 아니야. 친구들에게 솔직한 건 아주 성숙한 행동이야."
+    },
+    {
+     "t": 486.5,
+     "s": "S",
+     "es": "Tienes mucha razón. Ahora cuando mis amigos proponen algo muy caro, yo digo la verdad.",
+     "ko": "네 말이 정말 맞아. 이제 난 친구들이 아주 비싼 걸 제안하면 사실대로 말해."
+    },
+    {
+     "t": 492.6,
+     "s": "M",
+     "es": "¿Y qué les dices exactamente? ¿Cómo reaccionan ellos?",
+     "ko": "정확히 뭐라고 말해? 친구들 반응은 어때?"
+    },
+    {
+     "t": 496.6,
+     "s": "S",
+     "es": "Les digo: \"Esta semana no quiero gastar mucho dinero. ¿Por qué no hacemos una cena en mi casa?\".",
+     "ko": "\"이번 주에는 돈을 많이 쓰고 싶지 않아. 우리 집에서 저녁 먹는 게 어때?\"라고 말해."
+    },
+    {
+     "t": 503.6,
+     "s": "M",
+     "es": "Es una idea fantástica. Cocinar juntos es mucho más barato y pueden hablar más tranquilos.",
+     "ko": "훌륭한 생각이야. 같이 요리하면 훨씬 싸고 더 편하게 이야기할 수 있잖아."
+    },
+    {
+     "t": 510.0,
+     "s": "S",
+     "es": "Y los verdaderos amigos siempre lo entienden. Ellos prefieren tu compañía, no el restaurante caro.",
+     "ko": "그리고 진짜 친구들은 늘 이해해 줘. 그들이 원하는 건 비싼 식당이 아니라 너와 함께하는 시간이야."
+    }
+   ]
+  },
+  {
+   "title": "1부 정리",
+   "lines": [
+    {
+     "t": 516.8,
+     "s": "M",
+     "es": "Vamos a hacer una pausa aquí y hacer un pequeño resumen de esta primera parte.",
+     "ko": "여기서 잠깐 멈추고 이 1부를 간단히 정리해 보자."
+    },
+    {
+     "t": 522.4,
+     "s": "S",
+     "es": "Me parece una excelente idea, Mateo. Hemos hablado de muchos problemas psicológicos hoy.",
+     "ko": "아주 좋은 생각이야, 마테오. 오늘 심리적인 문제를 많이 이야기했네."
+    },
+    {
+     "t": 528.6,
+     "s": "M",
+     "es": "Primero, vimos que nuestras ideas sobre el dinero vienen de nuestra infancia, de lo que decían nuestros padres.",
+     "ko": "첫째, 돈에 대한 우리의 생각은 어린 시절, 부모님이 하시던 말씀에서 온다는 걸 봤어요."
+    },
+    {
+     "t": 536.4,
+     "s": "S",
+     "es": "Segundo, descubrimos el peligro de las compras emocionales. Comprar ropa nueva no soluciona la tristeza profunda.",
+     "ko": "둘째, 감정적 소비의 위험을 알게 됐어요. 새 옷을 산다고 깊은 슬픔이 해결되지는 않아요."
+    },
+    {
+     "t": 544.4,
+     "s": "M",
+     "es": "Tercero, hablamos de las trampas de las tiendas. Las rebajas nos hacen pensar que ahorramos dinero cuando en realidad gastamos.",
+     "ko": "셋째, 가게의 함정에 대해 이야기했어요. 세일은 실제로는 돈을 쓰는데도 아끼고 있다고 생각하게 만들죠."
+    },
+    {
+     "t": 553.9,
+     "s": "S",
+     "es": "También mencionamos el dinero invisible. Pagar con tarjeta o tener suscripciones hace que no sintamos el gasto.",
+     "ko": "보이지 않는 돈도 언급했어요. 카드로 결제하거나 구독을 하면 지출을 실감하지 못하게 돼요."
+    },
+    {
+     "t": 561.2,
+     "s": "M",
+     "es": "Y finalmente analizamos la presión social, la vida falsa de Instagram y el miedo a decir no a nuestros amigos.",
+     "ko": "마지막으로 사회적 압력, 인스타그램의 가짜 인생, 친구에게 '아니'라고 말하는 두려움을 분석했어요."
+    },
+    {
+     "t": 569.8,
+     "s": "S",
+     "es": "Son muchos problemas.",
+     "ko": "문제가 정말 많네요."
+    },
+    {
+     "t": 571.5,
+     "s": "M",
+     "es": "Es verdad. El mundo moderno está diseñado para hacernos gastar nuestro dinero rápidamente.",
+     "ko": "맞아요. 현대 사회는 우리가 돈을 빨리 쓰도록 설계되어 있어요."
+    },
+    {
+     "t": 577.9,
+     "s": "S",
+     "es": "Pero no se preocupen, amigos, reconocer el problema es el primer paso.",
+     "ko": "하지만 걱정 마세요, 여러분. 문제를 인식하는 것이 첫걸음이에요."
+    },
+    {
+     "t": 582.8,
+     "s": "M",
+     "es": "Así es. En la segunda parte de este gran episodio vamos a hablar de las soluciones.",
+     "ko": "그렇죠. 이 긴 에피소드의 2부에서는 해결책을 이야기할 거예요."
+    },
+    {
+     "t": 588.7,
+     "s": "M",
+     "es": "Hablaremos de cómo organizar nuestro dinero, la magia del presupuesto y cómo cambiar hacia una mentalidad de abundancia.",
+     "ko": "돈을 정리하는 법, 예산의 마법, 그리고 풍요의 사고방식으로 바꾸는 법을 이야기할게요."
+    },
+    {
+     "t": 597.2,
+     "s": "S",
+     "es": "Así que los esperamos en el próximo episodio de Easy Spanish Podcast. Repasen este vocabulario y piensen en sus hábitos.",
+     "ko": "그러니 이지 스패니시 팟캐스트 다음 에피소드에서 기다릴게요. 이 어휘를 복습하고 자신의 습관을 생각해 보세요."
+    },
+    {
+     "t": 605.9,
+     "s": "M",
+     "es": "Nos vemos en la segunda parte.",
+     "ko": "2부에서 만나요."
+    },
+    {
+     "t": 608.3,
+     "s": "S",
+     "es": "Adiós y cuídense mucho.",
+     "ko": "안녕, 건강 잘 챙기세요."
+    }
+   ]
+  },
+  {
+   "title": "2부 인사 — 오늘은 해결책",
+   "lines": [
+    {
+     "t": 610.1,
+     "s": "M",
+     "es": "Hola de nuevo, amigos. Estamos muy felices de continuar con este tema.",
+     "ko": "다시 안녕하세요, 여러분. 이 주제를 이어 가게 되어 정말 기뻐요."
+    },
+    {
+     "t": 615.7,
+     "s": "S",
+     "es": "Hola a todos. Qué bueno que están aquí para la segunda parte.",
+     "ko": "여러분 안녕하세요. 2부에도 함께해 주셔서 반가워요."
+    },
+    {
+     "t": 619.9,
+     "s": "M",
+     "es": "En la primera parte hablamos de los problemas, de por qué gastamos dinero sin pensar.",
+     "ko": "1부에서는 문제들, 그러니까 우리가 왜 생각 없이 돈을 쓰는지 이야기했어요."
+    },
+    {
+     "t": 625.8,
+     "s": "S",
+     "es": "Sí, hablamos de las emociones, las redes sociales y la presión de los amigos.",
+     "ko": "네, 감정, SNS, 친구들의 압력에 대해 이야기했죠."
+    },
+    {
+     "t": 631.7,
+     "s": "M",
+     "es": "Pero hoy en esta segunda parte vamos a hablar de las soluciones.",
+     "ko": "하지만 오늘 이 2부에서는 해결책을 이야기할 거예요."
+    },
+    {
+     "t": 637.3,
+     "s": "S",
+     "es": "Exacto. Porque el dinero no tiene que ser un problema, puede ser una herramienta para ser libres.",
+     "ko": "맞아요. 돈이 꼭 문제일 필요는 없으니까요. 자유로워지기 위한 도구가 될 수 있어요."
+    },
+    {
+     "t": 644.4,
+     "s": "M",
+     "es": "Como siempre, usamos un español natural y claro para ayudarlos a aprender. Continuamos.",
+     "ko": "늘 그렇듯이 여러분의 학습을 돕기 위해 자연스럽고 또렷한 스페인어를 써요. 계속할게요."
+    }
+   ]
+  },
+  {
+   "title": "예산은 돈의 지도",
+   "lines": [
+    {
+     "t": 651.4,
+     "s": "M",
+     "es": "Bueno, la primera solución y la más importante es el famoso presupuesto.",
+     "ko": "자, 첫 번째이자 가장 중요한 해결책은 그 유명한 예산이야."
+    },
+    {
+     "t": 657.4,
+     "s": "S",
+     "es": "Ay, Mateo, esa palabra todavía me suena a matemáticas aburridas de la escuela.",
+     "ko": "아이고, 마테오, 그 단어는 아직도 학교 때 지루한 수학처럼 들려."
+    },
+    {
+     "t": 663.3,
+     "s": "M",
+     "es": "Te entiendo perfectamente, pero un presupuesto no es más que un mapa para tu dinero.",
+     "ko": "충분히 이해해. 하지만 예산은 네 돈을 위한 지도일 뿐이야."
+    },
+    {
+     "t": 669.4,
+     "s": "S",
+     "es": "¿Un mapa? ¿Qué quieres decir con eso exactamente?",
+     "ko": "지도라고? 그게 정확히 무슨 뜻이야?"
+    },
+    {
+     "t": 673.1,
+     "s": "M",
+     "es": "Si vas a una ciudad nueva, usas un mapa para no perderte, ¿verdad?",
+     "ko": "새로운 도시에 가면 길을 잃지 않으려고 지도를 쓰잖아, 그렇지?"
+    },
+    {
+     "t": 678.2,
+     "s": "S",
+     "es": "Claro, así sé dónde está el hotel y dónde están los monumentos.",
+     "ko": "물론이지, 그래야 호텔이 어디 있고 유적지가 어디 있는지 아니까."
+    },
+    {
+     "t": 683.0,
+     "s": "M",
+     "es": "Pues el presupuesto es igual. Te dice a dónde va tu dinero antes de gastarlo.",
+     "ko": "예산도 똑같아. 돈을 쓰기 전에 돈이 어디로 가는지 알려 주거든."
+    },
+    {
+     "t": 689.4,
+     "s": "S",
+     "es": "Ah, entiendo. En lugar de preguntar \"¿a dónde se fue mi dinero?\", yo decido a dónde va.",
+     "ko": "아, 알겠어. \"내 돈이 어디로 갔지?\" 하고 묻는 대신 돈이 어디로 갈지 내가 정하는 거네."
+    },
+    {
+     "t": 696.3,
+     "s": "M",
+     "es": "Exactamente. Esa es la clave de la mentalidad de éxito. Tú tienes el control.",
+     "ko": "바로 그거야. 그게 성공하는 사고방식의 핵심이야. 통제권은 너에게 있어."
+    },
+    {
+     "t": 702.4,
+     "s": "S",
+     "es": "Pero, ¿cómo empiezo un presupuesto? Yo no sé usar programas de ordenador difíciles.",
+     "ko": "그런데 예산은 어떻게 시작해? 난 어려운 컴퓨터 프로그램은 쓸 줄 몰라."
+    },
+    {
+     "t": 708.5,
+     "s": "M",
+     "es": "No necesitas programas difíciles. Puedes usar un cuaderno y un bolígrafo o una aplicación simple.",
+     "ko": "어려운 프로그램은 필요 없어. 공책과 볼펜, 아니면 간단한 앱을 쓰면 돼."
+    },
+    {
+     "t": 715.0,
+     "s": "S",
+     "es": "¿Y qué es lo primero que debo escribir en mi cuaderno?",
+     "ko": "그럼 공책에 제일 먼저 뭘 써야 해?"
+    },
+    {
+     "t": 719.0,
+     "s": "M",
+     "es": "Primero, escribe cuánto dinero ganas cada mes, tu salario total.",
+     "ko": "먼저 매달 얼마를 버는지, 그러니까 총 월급을 적어."
+    },
+    {
+     "t": 724.7,
+     "s": "S",
+     "es": "De acuerdo. Eso es fácil.",
+     "ko": "알았어. 그건 쉽네."
+    },
+    {
+     "t": 726.9,
+     "s": "S",
+     "es": "Es un número fijo todos los meses.",
+     "ko": "매달 고정된 숫자니까."
+    },
+    {
+     "t": 729.6,
+     "s": "M",
+     "es": "Y después tienes que anotar tus gastos fijos, las cosas que tienes que pagar obligatoriamente.",
+     "ko": "그다음에는 고정 지출, 즉 의무적으로 내야 하는 것들을 적어야 해."
+    },
+    {
+     "t": 736.9,
+     "s": "S",
+     "es": "Como el alquiler de la casa, la luz, el agua y el internet.",
+     "ko": "집 월세, 전기, 수도, 인터넷 같은 것들 말이지."
+    },
+    {
+     "t": 741.3,
+     "s": "M",
+     "es": "Exacto. Y también la comida del supermercado y el transporte para ir a trabajar.",
+     "ko": "맞아. 그리고 마트 식비와 출근 교통비도."
+    },
+    {
+     "t": 747.8,
+     "s": "S",
+     "es": "Cuando escribo todo eso, me doy cuenta de que el dinero desaparece muy rápido.",
+     "ko": "그걸 다 적어 보니 돈이 정말 빨리 사라진다는 걸 깨닫게 돼."
+    },
+    {
+     "t": 753.5,
+     "s": "M",
+     "es": "Es normal, pero ahora sabes exactamente cuánto dinero te queda para el resto de las cosas.",
+     "ko": "그럴 수 있어. 하지만 이제 나머지에 쓸 돈이 정확히 얼마 남는지 알게 됐잖아."
+    }
+   ]
+  },
+  {
+   "title": "50-30-20 법칙",
+   "lines": [
+    {
+     "t": 759.6,
+     "s": "S",
+     "es": "He oído hablar de una regla muy famosa, la regla del 50-30-20.",
+     "ko": "아주 유명한 법칙을 들어 봤어. 50-30-20 법칙이야."
+    },
+    {
+     "t": 765.1,
+     "s": "M",
+     "es": "Es mi regla favorita. Es la mejor manera de organizar el dinero sin sufrir.",
+     "ko": "내가 제일 좋아하는 법칙이야. 고생하지 않고 돈을 정리하는 가장 좋은 방법이지."
+    },
+    {
+     "t": 771.5,
+     "s": "S",
+     "es": "Cuéntame cómo funciona porque los números me confunden un poco.",
+     "ko": "어떻게 하는 건지 말해 줘. 난 숫자가 좀 헷갈리거든."
+    },
+    {
+     "t": 776.3,
+     "s": "M",
+     "es": "Es muy sencillo. El 50% de tu salario es para tus necesidades básicas.",
+     "ko": "아주 간단해. 월급의 50%는 기본적인 필요를 위한 거야."
+    },
+    {
+     "t": 782.2,
+     "s": "S",
+     "es": "Lo que dijimos antes, la casa, la comida y las facturas de la luz.",
+     "ko": "아까 말한 것들이네. 집, 식비, 전기 요금 고지서."
+    },
+    {
+     "t": 787.6,
+     "s": "M",
+     "es": "Exacto. La mitad de tu dinero es para vivir de forma normal y segura.",
+     "ko": "맞아. 돈의 절반은 평범하고 안전하게 살기 위한 거야."
+    },
+    {
+     "t": 793.4,
+     "s": "S",
+     "es": "Y el 30%, ¿para qué es ese dinero?",
+     "ko": "그럼 30%는? 그 돈은 뭘 위한 거야?"
+    },
+    {
+     "t": 796.8,
+     "s": "M",
+     "es": "El 30% es para tus deseos, para las cosas que te hacen feliz, pero no son vitales.",
+     "ko": "30%는 네가 원하는 것들, 꼭 필요하진 않지만 너를 행복하게 해 주는 것들을 위한 거야."
+    },
+    {
+     "t": 803.9,
+     "s": "S",
+     "es": "Ah, como ir al cine, comprar un libro nuevo o cenar con amigos el fin de semana.",
+     "ko": "아, 영화 보러 가거나, 새 책을 사거나, 주말에 친구들과 저녁 먹는 것처럼."
+    },
+    {
+     "t": 810.1,
+     "s": "M",
+     "es": "Sí, es muy importante tener este dinero. No podemos vivir solo para pagar facturas.",
+     "ko": "응, 이 돈을 갖고 있는 게 아주 중요해. 고지서만 내려고 살 수는 없으니까."
+    },
+    {
+     "t": 816.4,
+     "s": "S",
+     "es": "Me gusta esta regla. Me permite divertirme sin sentirme culpable por gastar.",
+     "ko": "이 법칙 마음에 들어. 돈을 쓰면서 죄책감 없이 즐길 수 있게 해 주네."
+    },
+    {
+     "t": 822.4,
+     "s": "M",
+     "es": "Exacto. Y finalmente, el 20% es para el futuro, para ahorrar.",
+     "ko": "맞아. 그리고 마지막으로 20%는 미래를 위한, 저축을 위한 돈이야."
+    },
+    {
+     "t": 828.2,
+     "s": "S",
+     "es": "El 20% parece mucho dinero para guardar cada mes.",
+     "ko": "20%는 매달 모으기에 큰돈 같은데."
+    },
+    {
+     "t": 832.8,
+     "s": "M",
+     "es": "Al principio sí, pero si ahorras ese 20% tu mentalidad cambia completamente.",
+     "ko": "처음엔 그래. 하지만 그 20%를 저축하면 사고방식이 완전히 바뀌어."
+    }
+   ]
+  },
+  {
+   "title": "비상금",
+   "lines": [
+    {
+     "t": 839.7,
+     "s": "M",
+     "es": "Y ese ahorro nos lleva a la solución más importante, el fondo de emergencia.",
+     "ko": "그리고 그 저축이 가장 중요한 해결책으로 이어져. 바로 비상금이야."
+    },
+    {
+     "t": 846.1,
+     "s": "S",
+     "es": "El fondo de emergencia es dinero para cuando pasa algo malo.",
+     "ko": "비상금은 안 좋은 일이 생겼을 때를 위한 돈이지."
+    },
+    {
+     "t": 850.8,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "바로 그거야."
+    },
+    {
+     "t": 851.7,
+     "s": "M",
+     "es": "Es dinero que tienes guardado solo para sorpresas negativas de la vida.",
+     "ko": "인생의 나쁜 깜짝 사건만을 위해 따로 모아 둔 돈이야."
+    },
+    {
+     "t": 856.7,
+     "s": "S",
+     "es": "Como si el coche se rompe o si pierdo el teléfono y necesito comprar uno nuevo.",
+     "ko": "차가 고장 나거나, 휴대폰을 잃어버려서 새로 사야 할 때처럼."
+    },
+    {
+     "t": 862.2,
+     "s": "M",
+     "es": "O lo más importante, si pierdes tu trabajo de repente y necesitas dinero para vivir.",
+     "ko": "아니면 가장 중요한 경우로, 갑자기 직장을 잃어서 생활비가 필요할 때."
+    },
+    {
+     "t": 868.8,
+     "s": "S",
+     "es": "Eso da mucho miedo. Si no tienes dinero guardado, perder el trabajo es una catástrofe.",
+     "ko": "그건 정말 무섭다. 모아 둔 돈이 없으면 실직은 재앙이야."
+    },
+    {
+     "t": 875.2,
+     "s": "M",
+     "es": "Por eso, el fondo de emergencia te da paz mental, es un seguro para tu tranquilidad.",
+     "ko": "그래서 비상금은 마음의 평화를 줘. 네 평온을 위한 보험이야."
+    },
+    {
+     "t": 881.3,
+     "s": "S",
+     "es": "¿Y cuánto dinero debo tener en ese fondo? ¿1000 € es suficiente?",
+     "ko": "그럼 그 비상금은 얼마나 있어야 해? 1000유로면 충분해?"
+    },
+    {
+     "t": 886.2,
+     "s": "M",
+     "es": "1000 € es un buen comienzo, pero lo ideal es tener dinero para tres o seis meses.",
+     "ko": "1000유로면 좋은 시작이야. 하지만 이상적인 건 3개월에서 6개월 치 생활비를 갖는 거야."
+    },
+    {
+     "t": 892.8,
+     "s": "S",
+     "es": "Wow, eso es mucho dinero. Tardaré mucho tiempo en ahorrar todo eso.",
+     "ko": "와, 그건 큰돈인데. 그걸 다 모으려면 시간이 오래 걸리겠어."
+    },
+    {
+     "t": 899.1,
+     "s": "M",
+     "es": "No pasa nada, no tienes que hacerlo en un día. Lo importante es empezar hoy.",
+     "ko": "괜찮아, 하루 만에 할 필요는 없어. 중요한 건 오늘 시작하는 거야."
+    },
+    {
+     "t": 905.5,
+     "s": "S",
+     "es": "Tienes razón. Si ahorro 50 € cada mes, poco a poco el fondo va a crecer.",
+     "ko": "네 말이 맞아. 매달 50유로씩 모으면 비상금이 조금씩 불어나겠지."
+    }
+   ]
+  },
+  {
+   "title": "개미 지출",
+   "lines": [
+    {
+     "t": 911.4,
+     "s": "M",
+     "es": "Hablemos de otra solución, evitar los gastos hormiga.",
+     "ko": "다른 해결책을 이야기해 보자. 개미 지출 피하기야."
+    },
+    {
+     "t": 915.8,
+     "s": "S",
+     "es": "¿Gastos hormiga? ¿Qué quieres decir con eso? ¿Dinero para las hormigas?",
+     "ko": "개미 지출? 그게 무슨 뜻이야? 개미한테 주는 돈이야?"
+    },
+    {
+     "t": 921.2,
+     "s": "M",
+     "es": "No, se llaman así porque son gastos muy pequeños, como una hormiga, pero hay muchos.",
+     "ko": "아니, 개미처럼 아주 작은 지출인데 수가 많아서 그렇게 불러."
+    },
+    {
+     "t": 927.5,
+     "s": "S",
+     "es": "¿Puedes darme un ejemplo? No estoy segura de entenderlo bien.",
+     "ko": "예를 하나 들어 줄래? 내가 제대로 이해했는지 모르겠어."
+    },
+    {
+     "t": 932.1,
+     "s": "M",
+     "es": "El café que compras fuera de casa todos los días o la botella de agua en la calle.",
+     "ko": "매일 밖에서 사 마시는 커피나 길에서 사는 생수 한 병 같은 거야."
+    },
+    {
+     "t": 938.2,
+     "s": "S",
+     "es": "Ah, claro. Y comprar un chicle o un chocolate cuando vas a pagar en el supermercado.",
+     "ko": "아, 그렇구나. 마트에서 계산할 때 껌이나 초콜릿을 사는 것도."
+    },
+    {
+     "t": 944.7,
+     "s": "M",
+     "es": "Exacto. Individualmente cuestan poco dinero.",
+     "ko": "맞아. 하나하나는 돈이 얼마 안 들어."
+    },
+    {
+     "t": 948.9,
+     "s": "M",
+     "es": "1 € o 2 €.",
+     "ko": "1유로나 2유로."
+    },
+    {
+     "t": 950.0,
+     "s": "S",
+     "es": "Sí, piensas: \"Es solo 1 €, no importa nada\".",
+     "ko": "응, \"겨우 1유로인데 아무 상관 없어.\"라고 생각하지."
+    },
+    {
+     "t": 953.9,
+     "s": "M",
+     "es": "Pero si sumas todos esos euros al final del mes es mucho dinero.",
+     "ko": "하지만 월말에 그 유로들을 다 더하면 큰돈이야."
+    },
+    {
+     "t": 959.2,
+     "s": "S",
+     "es": "Es verdad. Ayer compré un café y un bollo de camino al trabajo. Gasté 5 € sin pensar.",
+     "ko": "맞아. 어제 출근길에 커피 한 잔과 빵을 하나 샀어. 생각 없이 5유로를 썼지."
+    },
+    {
+     "t": 966.3,
+     "s": "M",
+     "es": "Si haces eso todos los días laborables, son 100 € al mes, muchísimo dinero.",
+     "ko": "평일마다 그렇게 하면 한 달에 100유로야. 엄청난 돈이지."
+    },
+    {
+     "t": 972.5,
+     "s": "S",
+     "es": "Entonces, una solución es preparar el café en casa y llevar una botella de agua reutilizable.",
+     "ko": "그럼 해결책 하나는 집에서 커피를 준비하고 다회용 물병을 갖고 다니는 거네."
+    },
+    {
+     "t": 979.0,
+     "s": "M",
+     "es": "Exacto. Esas pequeñas acciones cambian tu cuenta bancaria a largo plazo.",
+     "ko": "맞아. 그런 작은 행동들이 장기적으로 네 통장을 바꿔."
+    }
+   ]
+  },
+  {
+   "title": "미니멀리즘 — 물건값은 시간으로 내요",
+   "lines": [
+    {
+     "t": 984.9,
+     "s": "M",
+     "es": "Otra solución muy moderna es el minimalismo. ¿Qué piensas tú del minimalismo?",
+     "ko": "또 하나의 아주 현대적인 해결책은 미니멀리즘이야. 넌 미니멀리즘을 어떻게 생각해?"
+    },
+    {
+     "t": 990.7,
+     "s": "S",
+     "es": "Creo que es fantástico para la mente y para el dinero vivir con menos cosas.",
+     "ko": "더 적은 물건으로 사는 건 정신에도 돈에도 정말 좋다고 생각해."
+    },
+    {
+     "t": 996.7,
+     "s": "M",
+     "es": "Sí, la idea es no comprar cosas por impulso, solo tener lo que realmente usas.",
+     "ko": "응, 충동적으로 물건을 사지 않고 정말 쓰는 것만 갖자는 생각이지."
+    },
+    {
+     "t": 1002.8,
+     "s": "S",
+     "es": "A veces compramos cosas porque estamos aburridos o porque hay una oferta en internet.",
+     "ko": "가끔 우리는 심심해서, 아니면 인터넷에 할인 행사가 있어서 물건을 사."
+    },
+    {
+     "t": 1008.7,
+     "s": "M",
+     "es": "Pero cada cosa que compramos ocupa espacio en nuestra casa y en nuestra mente.",
+     "ko": "하지만 우리가 사는 물건 하나하나가 집과 머릿속에서 자리를 차지해."
+    },
+    {
+     "t": 1014.2,
+     "s": "M",
+     "es": "Y también nos quita libertad porque tenemos que trabajar para pagar esas cosas.",
+     "ko": "그리고 자유도 빼앗아 가. 그 물건값을 내려고 일해야 하니까."
+    },
+    {
+     "t": 1019.5,
+     "s": "S",
+     "es": "Es verdad. Si quiero comprar un teléfono de 1000 €, tengo que trabajar muchas horas.",
+     "ko": "맞아. 1000유로짜리 휴대폰을 사려면 난 여러 시간을 일해야 해."
+    },
+    {
+     "t": 1026.3,
+     "s": "M",
+     "es": "Exacto. No pagas con dinero, pagas con tu tiempo de vida y el tiempo no vuelve.",
+     "ko": "맞아. 돈으로 내는 게 아니라 네 인생의 시간으로 내는 거야. 그리고 시간은 돌아오지 않아."
+    },
+    {
+     "t": 1033.4,
+     "s": "S",
+     "es": "Wow, esa frase es muy potente. Pagamos con nuestro tiempo. Me hace pensar mucho.",
+     "ko": "와, 그 말 정말 강렬하다. 우리는 시간으로 값을 치른다. 많은 생각을 하게 하네."
+    },
+    {
+     "t": 1039.8,
+     "s": "M",
+     "es": "Por eso, antes de comprar algo, pregúntate: \"¿Cuántas horas de mi vida cuesta este objeto?\".",
+     "ko": "그래서 뭔가를 사기 전에 스스로에게 물어봐. \"이 물건은 내 인생의 몇 시간짜리일까?\""
+    }
+   ]
+  },
+  {
+   "title": "중고로 사기",
+   "lines": [
+    {
+     "t": 1045.9,
+     "s": "S",
+     "es": "También podemos hablar de comprar cosas de segunda mano. Es muy inteligente.",
+     "ko": "중고 물건을 사는 것도 이야기할 수 있겠다. 아주 현명한 일이야."
+    },
+    {
+     "t": 1050.8,
+     "s": "M",
+     "es": "Me encanta comprar cosas de segunda mano. Es mejor para el planeta y para el bolsillo.",
+     "ko": "난 중고 물건 사는 걸 정말 좋아해. 지구에도 좋고 주머니 사정에도 좋으니까."
+    },
+    {
+     "t": 1056.7,
+     "s": "S",
+     "es": "Sí. Yo compré mi bicicleta en una aplicación de objetos usados. Estaba casi nueva.",
+     "ko": "응. 난 중고 거래 앱에서 자전거를 샀어. 거의 새것이었어."
+    },
+    {
+     "t": 1063.1,
+     "s": "M",
+     "es": "¿Y cuánto dinero ahorraste comprando la bicicleta usada?",
+     "ko": "중고 자전거를 사서 얼마나 아꼈어?"
+    },
+    {
+     "t": 1067.5,
+     "s": "S",
+     "es": "Ahorré más de 200 €. Con ese dinero pude comprarme ropa de buena calidad para el invierno.",
+     "ko": "200유로 넘게 아꼈어. 그 돈으로 질 좋은 겨울옷을 살 수 있었지."
+    },
+    {
+     "t": 1073.8,
+     "s": "M",
+     "es": "Eso es tener una mentalidad de abundancia. Sabes que no necesitas estrenar todo para ser feliz.",
+     "ko": "그게 바로 풍요의 사고방식이야. 행복해지려고 모든 걸 새것으로 살 필요는 없다는 걸 아는 거지."
+    },
+    {
+     "t": 1080.1,
+     "s": "S",
+     "es": "Antes me daba un poco de vergüenza decir que mi ropa era usada.",
+     "ko": "예전에는 내 옷이 중고라고 말하기가 좀 창피했어."
+    },
+    {
+     "t": 1084.3,
+     "s": "M",
+     "es": "No debería darte vergüenza. Es una señal de que eres una persona consciente y madura.",
+     "ko": "창피해할 일이 아니야. 네가 의식 있고 성숙한 사람이라는 표시야."
+    },
+    {
+     "t": 1090.3,
+     "s": "S",
+     "es": "Gracias. Ahora me siento muy orgullosa de mis compras inteligentes.",
+     "ko": "고마워. 이제는 내 현명한 소비가 아주 자랑스러워."
+    }
+   ]
+  },
+  {
+   "title": "풍요 vs 결핍의 사고방식",
+   "lines": [
+    {
+     "t": 1095.2,
+     "s": "M",
+     "es": "Vamos a hablar de la mentalidad final. La mentalidad de abundancia versus escasez.",
+     "ko": "마지막 사고방식에 대해 이야기해 보자. 풍요의 사고방식 대 결핍의 사고방식이야."
+    },
+    {
+     "t": 1101.6,
+     "s": "S",
+     "es": "Hablamos un poco de esto antes, pero ¿cómo puedo practicar la abundancia cada día?",
+     "ko": "아까 조금 이야기했지만, 어떻게 하면 매일 풍요를 실천할 수 있어?"
+    },
+    {
+     "t": 1107.8,
+     "s": "M",
+     "es": "La abundancia empieza con la gratitud. Agradecer lo que ya tienes hoy.",
+     "ko": "풍요는 감사에서 시작돼. 오늘 이미 가진 것에 감사하는 거야."
+    },
+    {
+     "t": 1112.7,
+     "s": "S",
+     "es": "Es verdad, a veces es difícil agradecer cuando sientes que te falta dinero para llegar a fin de mes.",
+     "ko": "맞아, 월말까지 버틸 돈이 모자란다고 느낄 때는 감사하기가 어려울 때도 있어."
+    },
+    {
+     "t": 1119.3,
+     "s": "M",
+     "es": "Te entiendo, pero si siempre piensas en lo que te falta, tu cerebro vive en estado de miedo.",
+     "ko": "이해해. 하지만 늘 모자란 것만 생각하면 뇌는 두려움 상태로 살게 돼."
+    },
+    {
+     "t": 1126.0,
+     "s": "S",
+     "es": "Y el miedo no nos deja ver las oportunidades nuevas.",
+     "ko": "그리고 두려움은 새로운 기회를 보지 못하게 하지."
+    },
+    {
+     "t": 1129.6,
+     "s": "M",
+     "es": "Exacto. Una persona con mentalidad de abundancia piensa: \"Hoy tengo poco, pero puedo aprender a ganar más\".",
+     "ko": "맞아. 풍요의 사고방식을 가진 사람은 \"오늘은 가진 게 적지만 더 버는 법을 배울 수 있어.\"라고 생각해."
+    },
+    {
+     "t": 1137.5,
+     "s": "S",
+     "es": "Es ver el vaso medio lleno en lugar de medio vacío.",
+     "ko": "컵이 반이나 비었다고 보는 대신 반이나 찼다고 보는 거네."
+    },
+    {
+     "t": 1141.4,
+     "s": "M",
+     "es": "Sí. Y también es ayudar a otros. Aunque tengas poco, siempre puedes compartir algo.",
+     "ko": "응. 그리고 다른 사람을 돕는 것이기도 해. 가진 게 적어도 언제나 뭔가를 나눌 수 있어."
+    },
+    {
+     "t": 1147.6,
+     "s": "S",
+     "es": "Es verdad. Dar a los demás nos hace sentir que tenemos suficiente. Es una sensación mágica.",
+     "ko": "맞아. 남에게 베풀면 우리가 충분히 가졌다고 느끼게 돼. 마법 같은 기분이야."
+    }
+   ]
+  },
+  {
+   "title": "2부 정리",
+   "lines": [
+    {
+     "t": 1153.9,
+     "s": "M",
+     "es": "Bueno, creo que hemos dado muchas soluciones hoy. Vamos a resumir para nuestros amigos.",
+     "ko": "자, 오늘 해결책을 많이 드린 것 같아요. 여러분을 위해 정리해 봐요."
+    },
+    {
+     "t": 1160.0,
+     "s": "S",
+     "es": "Me parece perfecto. Ha sido un episodio muy completo y útil.",
+     "ko": "아주 좋아요. 정말 알차고 유용한 에피소드였어요."
+    },
+    {
+     "t": 1164.7,
+     "s": "M",
+     "es": "Primero vimos que el presupuesto es nuestro mapa. Nos da el control total sobre nuestro dinero.",
+     "ko": "첫째, 예산이 우리의 지도라는 걸 봤어요. 돈에 대한 완전한 통제권을 주죠."
+    },
+    {
+     "t": 1171.4,
+     "s": "S",
+     "es": "Segundo, aprendimos la regla del 50-30-20, una forma equilibrada de vivir y ahorrar al mismo tiempo.",
+     "ko": "둘째, 50-30-20 법칙을 배웠어요. 살면서 동시에 저축하는 균형 잡힌 방법이에요."
+    },
+    {
+     "t": 1180.0,
+     "s": "M",
+     "es": "Tercero, hablamos del fondo de emergencia, ese paracaídas que nos da paz mental para dormir tranquilos.",
+     "ko": "셋째, 비상금에 대해 이야기했어요. 편히 잠들 수 있게 마음의 평화를 주는 낙하산이죠."
+    },
+    {
+     "t": 1187.6,
+     "s": "S",
+     "es": "También mencionamos los gastos hormiga, esos pequeños euros que desaparecen en cafés y dulces.",
+     "ko": "개미 지출도 언급했어요. 커피와 간식으로 사라지는 그 작은 유로들이요."
+    },
+    {
+     "t": 1194.6,
+     "s": "M",
+     "es": "Y finalmente hablamos del minimalismo y de comprar cosas de segunda mano para valorar nuestro tiempo.",
+     "ko": "마지막으로 미니멀리즘과, 우리의 시간을 소중히 하기 위해 중고 물건을 사는 것에 대해 이야기했어요."
+    },
+    {
+     "t": 1201.4,
+     "s": "S",
+     "es": "Ser dueño de tu dinero es posible para todos. No importa cuánto ganes hoy, lo importante es cómo piensas.",
+     "ko": "돈의 주인이 되는 건 누구에게나 가능해요. 오늘 얼마를 버는지는 중요하지 않아요. 중요한 건 어떻게 생각하느냐예요."
+    },
+    {
+     "t": 1209.0,
+     "s": "M",
+     "es": "Exactamente. Empiecen poco a poco. 1 € ahorrado hoy es una victoria para mañana.",
+     "ko": "맞아요. 조금씩 시작하세요. 오늘 아낀 1유로가 내일의 승리예요."
+    },
+    {
+     "t": 1216.0,
+     "s": "S",
+     "es": "Bueno amigos, esperamos que estas soluciones les ayuden mucho en su vida diaria.",
+     "ko": "자, 여러분, 이 해결책들이 일상생활에 큰 도움이 되길 바라요."
+    },
+    {
+     "t": 1221.3,
+     "s": "M",
+     "es": "Recuerden practicar su español escuchando este episodio varias veces.",
+     "ko": "이 에피소드를 여러 번 들으면서 스페인어를 연습하는 것 잊지 마세요."
+    },
+    {
+     "t": 1225.9,
+     "s": "S",
+     "es": "Intenten usar estas palabras nuevas y piensen cuál será su primera acción hoy. ¿Hacer un presupuesto o cancelar una suscripción?",
+     "ko": "이 새 단어들을 써 보고, 오늘 첫 행동이 무엇일지 생각해 보세요. 예산 짜기일까요, 구독 해지일까요?"
+    },
+    {
+     "t": 1235.2,
+     "s": "M",
+     "es": "Escriban sus planes en español en su cuaderno. Es un ejercicio excelente.",
+     "ko": "계획을 공책에 스페인어로 써 보세요. 아주 좋은 연습이에요."
+    },
+    {
+     "t": 1240.6,
+     "s": "S",
+     "es": "Gracias por acompañarnos una vez más en Easy Spanish Podcast.",
+     "ko": "이지 스패니시 팟캐스트와 또 한 번 함께해 주셔서 감사해요."
+    },
+    {
+     "t": 1246.3,
+     "s": "M",
+     "es": "Nos vemos en el próximo episodio.",
+     "ko": "다음 에피소드에서 만나요."
+    },
+    {
+     "t": 1249.9,
+     "s": "S",
+     "es": "Hasta pronto, amigos.",
+     "ko": "곧 만나요, 여러분."
+    },
+    {
+     "t": 1254.1,
+     "s": "M",
+     "es": "Adiós. Cuídense mucho y mucha suerte con su nueva mentalidad.",
+     "ko": "안녕. 건강 잘 챙기시고 새로운 사고방식에 행운이 따르길 바라요."
+    }
+   ]
+  },
+  {
+   "title": "3부 인사 — 오늘은 미래 이야기",
+   "lines": [
+    {
+     "t": 1265.9,
+     "s": "M",
+     "es": "Hola a todos, bienvenidos a la tercera parte de este gran tema.",
+     "ko": "여러분 안녕하세요, 이 큰 주제의 3부에 오신 걸 환영해요."
+    },
+    {
+     "t": 1271.4,
+     "s": "S",
+     "es": "Hola, amigos, qué alegría estar aquí para continuar esta conversación tan importante.",
+     "ko": "안녕하세요, 여러분. 이렇게 중요한 대화를 이어 가게 되어 정말 기뻐요."
+    },
+    {
+     "t": 1277.7,
+     "s": "M",
+     "es": "Hemos hablado mucho en los episodios anteriores. Hablamos de la psicología y de los presupuestos.",
+     "ko": "지난 에피소드들에서 많은 이야기를 했어요. 심리와 예산에 대해 이야기했죠."
+    },
+    {
+     "t": 1285.3,
+     "s": "S",
+     "es": "Sí, en la segunda parte aprendimos a ahorrar y a crear un fondo de emergencia, pero hoy vamos a dar un paso más.",
+     "ko": "네, 2부에서는 저축하는 법과 비상금 만드는 법을 배웠어요. 하지만 오늘은 한 걸음 더 나아갈 거예요."
+    },
+    {
+     "t": 1294.2,
+     "s": "M",
+     "es": "Hoy vamos a hablar del futuro.",
+     "ko": "오늘은 미래에 대해 이야기할 거예요."
+    },
+    {
+     "t": 1296.7,
+     "s": "S",
+     "es": "Exactamente. Ahorrar es muy bueno, pero no es suficiente. Tenemos que hacer crecer ese dinero.",
+     "ko": "맞아요. 저축은 아주 좋지만 충분하지 않아요. 그 돈을 불려야 해요."
+    },
+    {
+     "t": 1304.0,
+     "s": "M",
+     "es": "Como siempre, usamos un español natural y claro para ayudarlos a aprender. Empecemos.",
+     "ko": "늘 그렇듯이 여러분의 학습을 돕기 위해 자연스럽고 또렷한 스페인어를 써요. 시작해요."
+    }
+   ]
+  },
+  {
+   "title": "보이지 않는 적, 인플레이션",
+   "lines": [
+    {
+     "t": 1310.5,
+     "s": "M",
+     "es": "¿Sabes? Hay un enemigo invisible que se come nuestro dinero.",
+     "ko": "있잖아, 우리 돈을 갉아먹는 보이지 않는 적이 있어."
+    },
+    {
+     "t": 1315.7,
+     "s": "S",
+     "es": "Un enemigo invisible suena como una película de miedo. ¿Qué es?",
+     "ko": "보이지 않는 적이라니 공포 영화 같네. 그게 뭐야?"
+    },
+    {
+     "t": 1321.3,
+     "s": "M",
+     "es": "Se llama inflación. Es una palabra económica, pero afecta nuestra vida diaria.",
+     "ko": "인플레이션이라고 해. 경제 용어지만 우리 일상에 영향을 줘."
+    },
+    {
+     "t": 1327.9,
+     "s": "S",
+     "es": "Ah, la inflación. Sí, escucho esa palabra en las noticias todo el tiempo.",
+     "ko": "아, 인플레이션. 응, 뉴스에서 그 단어를 늘 들어."
+    },
+    {
+     "t": 1333.8,
+     "s": "M",
+     "es": "La inflación significa que las cosas son más caras cada año. Los precios suben.",
+     "ko": "인플레이션은 물건이 해마다 더 비싸진다는 뜻이야. 물가가 오르는 거지."
+    },
+    {
+     "t": 1341.1,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "맞아."
+    },
+    {
+     "t": 1342.0,
+     "s": "S",
+     "es": "Hace 10 años un café en mi barrio costaba 1 €.",
+     "ko": "10년 전에는 우리 동네에서 커피 한 잔이 1유로였어."
+    },
+    {
+     "t": 1346.5,
+     "s": "M",
+     "es": "¿Y cuánto cuesta ese mismo café hoy?",
+     "ko": "그럼 그 똑같은 커피가 지금은 얼마야?"
+    },
+    {
+     "t": 1349.8,
+     "s": "M",
+     "es": "¿En el mismo bar?",
+     "ko": "같은 바에서?"
+    },
+    {
+     "t": 1351.2,
+     "s": "S",
+     "es": "Hoy cuesta 1 € con 50 céntimos. Es mucho más caro.",
+     "ko": "지금은 1유로 50센트야. 훨씬 비싸졌어."
+    },
+    {
+     "t": 1355.5,
+     "s": "M",
+     "es": "Exacto. El café es el mismo, pero tu dinero ahora tiene menos poder.",
+     "ko": "맞아. 커피는 그대로인데 네 돈은 이제 힘이 약해진 거야."
+    },
+    {
+     "t": 1362.3,
+     "s": "S",
+     "es": "Entonces, con 10 € hoy compro menos cosas que hace 10 años.",
+     "ko": "그러니까 지금 10유로로는 10년 전보다 살 수 있는 게 적다는 거네."
+    },
+    {
+     "t": 1368.0,
+     "s": "M",
+     "es": "Por eso, guardar todo tu dinero bajo el colchón de la cama es una mala idea.",
+     "ko": "그래서 돈을 전부 침대 매트리스 밑에 넣어 두는 건 나쁜 생각이야."
+    },
+    {
+     "t": 1373.8,
+     "s": "S",
+     "es": "Claro, si guardo 1000 € en una caja durante 10 años, sigo teniendo 1000 €.",
+     "ko": "그렇지, 1000유로를 상자에 10년 동안 넣어 두면 여전히 1000유로를 갖고 있겠지."
+    },
+    {
+     "t": 1379.8,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "응."
+    },
+    {
+     "t": 1380.1,
+     "s": "M",
+     "es": "Tienes el mismo billete, pero puedes comprar menos comida con él. Has perdido dinero.",
+     "ko": "지폐는 그대로지만 그걸로 살 수 있는 음식은 줄어들어. 돈을 잃은 거야."
+    }
+   ]
+  },
+  {
+   "title": "투자는 씨앗 심기",
+   "lines": [
+    {
+     "t": 1386.9,
+     "s": "S",
+     "es": "Entonces, si no puedo guardar el dinero en una caja, ¿qué debo hacer con él?",
+     "ko": "그럼 돈을 상자에 넣어 둘 수 없다면 그걸로 뭘 해야 해?"
+    },
+    {
+     "t": 1392.6,
+     "s": "M",
+     "es": "Tienes que invertirlo. Tienes que poner tu dinero a trabajar para ti.",
+     "ko": "투자해야 해. 네 돈이 너를 위해 일하게 해야 해."
+    },
+    {
+     "t": 1397.8,
+     "s": "S",
+     "es": "La palabra invertir me da mucho miedo. Suena a personas ricas de Wall Street.",
+     "ko": "투자라는 말은 너무 무서워. 월스트리트의 부자들 얘기처럼 들려."
+    },
+    {
+     "t": 1403.6,
+     "s": "M",
+     "es": "A mucha gente le da miedo, pero invertir no es solo para los millonarios en Nueva York.",
+     "ko": "많은 사람이 무서워해. 하지만 투자는 뉴욕의 백만장자들만 하는 게 아니야."
+    },
+    {
+     "t": 1409.4,
+     "s": "S",
+     "es": "¿Y cómo puede invertir una persona normal como yo? Yo gano un salario normal.",
+     "ko": "나 같은 평범한 사람은 어떻게 투자할 수 있어? 난 평범한 월급을 받는데."
+    },
+    {
+     "t": 1415.1,
+     "s": "M",
+     "es": "Invertir es como plantar una semilla en el jardín. Al principio es muy pequeña.",
+     "ko": "투자는 정원에 씨앗을 심는 것과 같아. 처음엔 아주 작지."
+    },
+    {
+     "t": 1421.6,
+     "s": "S",
+     "es": "De acuerdo. Pongo la semilla en la tierra y le doy agua.",
+     "ko": "알았어. 씨앗을 땅에 심고 물을 주는 거네."
+    },
+    {
+     "t": 1426.7,
+     "s": "M",
+     "es": "Exacto. Al principio no ves nada, pero con el tiempo crece y se convierte en un árbol.",
+     "ko": "맞아. 처음엔 아무것도 안 보이지만 시간이 지나면 자라서 나무가 돼."
+    },
+    {
+     "t": 1433.5,
+     "s": "S",
+     "es": "Y después de unos años, el árbol me da manzanas gratis cada verano.",
+     "ko": "그리고 몇 년 뒤에는 그 나무가 여름마다 공짜로 사과를 주는 거고."
+    },
+    {
+     "t": 1438.8,
+     "s": "M",
+     "es": "Esa es la idea perfecta. Tu dinero inicial es la semilla. Las manzanas son tus ganancias.",
+     "ko": "완벽한 생각이야. 네 처음 돈이 씨앗이고 사과가 네 수익이야."
+    },
+    {
+     "t": 1446.0,
+     "s": "S",
+     "es": "Entonces, ¿dónde puedo plantar esa semilla de dinero?",
+     "ko": "그럼 그 돈의 씨앗은 어디에 심을 수 있어?"
+    },
+    {
+     "t": 1450.5,
+     "s": "M",
+     "es": "Hay muchas opciones.",
+     "ko": "선택지는 많아."
+    },
+    {
+     "t": 1452.0,
+     "s": "M",
+     "es": "Puedes comprar una pequeña parte de una empresa en la bolsa de valores.",
+     "ko": "주식 시장에서 한 회사의 작은 일부를 살 수 있어."
+    },
+    {
+     "t": 1457.3,
+     "s": "S",
+     "es": "Pero la bolsa de valores sube y baja muy rápido, ¿verdad?",
+     "ko": "하지만 주식 시장은 아주 빠르게 오르내리잖아, 그렇지?"
+    },
+    {
+     "t": 1461.5,
+     "s": "S",
+     "es": "Es como una montaña rusa.",
+     "ko": "롤러코스터 같아."
+    },
+    {
+     "t": 1463.5,
+     "s": "M",
+     "es": "Sí, a corto plazo es una montaña rusa. Un día sube, otro día baja.",
+     "ko": "응, 단기적으로는 롤러코스터야. 하루는 오르고 하루는 내리지."
+    },
+    {
+     "t": 1468.9,
+     "s": "S",
+     "es": "Y eso produce mucho estrés. Si veo que mi dinero baja, me pongo muy nerviosa.",
+     "ko": "그게 스트레스를 많이 줘. 내 돈이 내려가는 걸 보면 난 너무 초조해져."
+    },
+    {
+     "t": 1475.3,
+     "s": "M",
+     "es": "Por eso las inversiones deben ser a largo plazo, pensando en 10 o 20 años.",
+     "ko": "그래서 투자는 10년이나 20년을 내다보는 장기 투자여야 해."
+    },
+    {
+     "t": 1481.9,
+     "s": "S",
+     "es": "Ah, entiendo. A largo plazo, la economía mundial siempre crece poco a poco.",
+     "ko": "아, 알겠어. 장기적으로 세계 경제는 늘 조금씩 성장하니까."
+    },
+    {
+     "t": 1488.6,
+     "s": "M",
+     "es": "Exactamente. Si dejas tu dinero allí durante mucho tiempo, la inflación no lo destruye.",
+     "ko": "바로 그거야. 돈을 거기에 오랫동안 두면 인플레이션이 그 돈을 망가뜨리지 못해."
+    }
+   ]
+  },
+  {
+   "title": "복리는 눈덩이",
+   "lines": [
+    {
+     "t": 1495.2,
+     "s": "S",
+     "es": "Hay un concepto mágico en las inversiones. Me lo explicaste el otro día.",
+     "ko": "투자에는 마법 같은 개념이 있잖아. 저번에 네가 설명해 줬지."
+    },
+    {
+     "t": 1500.8,
+     "s": "M",
+     "es": "Sí, el interés compuesto. Albert Einstein decía que es la fuerza más poderosa del universo.",
+     "ko": "응, 복리야. 알베르트 아인슈타인은 그게 우주에서 가장 강력한 힘이라고 했어."
+    },
+    {
+     "t": 1508.0,
+     "s": "S",
+     "es": "El interés compuesto. ¿Quieres explicarlo de forma muy sencilla para que todos lo entiendan?",
+     "ko": "복리. 모두가 이해할 수 있게 아주 쉽게 설명해 줄래?"
+    },
+    {
+     "t": 1515.0,
+     "s": "M",
+     "es": "Imagina una bola de nieve en la cima de una montaña. Es una bola pequeña.",
+     "ko": "산꼭대기에 있는 눈덩이를 상상해 봐. 작은 눈덩이야."
+    },
+    {
+     "t": 1520.5,
+     "s": "S",
+     "es": "Vale. Una bola de nieve pequeña que empieza a bajar por la montaña.",
+     "ko": "좋아. 산 아래로 굴러 내려가기 시작하는 작은 눈덩이."
+    },
+    {
+     "t": 1526.1,
+     "s": "M",
+     "es": "Mientras baja, recoge más nieve, se hace más grande y al ser más grande recoge aún más nieve.",
+     "ko": "내려가면서 눈을 더 모아 점점 커지고, 커지니까 눈을 훨씬 더 많이 모으게 돼."
+    },
+    {
+     "t": 1534.8,
+     "s": "S",
+     "es": "Wow. Entonces, al final de la montaña es una bola de nieve gigante.",
+     "ko": "와. 그럼 산 아래에 다다르면 거대한 눈덩이가 되는 거네."
+    },
+    {
+     "t": 1540.3,
+     "s": "M",
+     "es": "Eso es el interés compuesto. Ganas dinero sobre tu dinero original y luego ganas dinero sobre las ganancias.",
+     "ko": "그게 복리야. 원래 돈에 대해 돈을 벌고, 그다음엔 그 수익에 대해서도 돈을 버는 거지."
+    },
+    {
+     "t": 1548.9,
+     "s": "S",
+     "es": "Es como magia matemática. Por eso es tan importante empezar a invertir cuando somos jóvenes.",
+     "ko": "수학의 마법 같아. 그래서 젊을 때 투자를 시작하는 게 그렇게 중요한 거구나."
+    },
+    {
+     "t": 1556.1,
+     "s": "M",
+     "es": "Exacto. El tiempo es tu mejor amigo cuando hablamos de dinero. El tiempo hace crecer la bola de nieve.",
+     "ko": "맞아. 돈에 관해서는 시간이 가장 좋은 친구야. 시간이 눈덩이를 키워 주거든."
+    }
+   ]
+  },
+  {
+   "title": "부수입 만들기",
+   "lines": [
+    {
+     "t": 1563.8,
+     "s": "S",
+     "es": "¿Sabes? Para invertir más, necesitamos ahorrar más, pero a veces el salario no es suficiente.",
+     "ko": "있잖아, 더 많이 투자하려면 더 많이 저축해야 하는데 가끔은 월급으로 부족해."
+    },
+    {
+     "t": 1571.1,
+     "s": "M",
+     "es": "Es una realidad muy dura. A veces, por mucho que ahorremos, necesitamos ganar más dinero.",
+     "ko": "아주 냉혹한 현실이지. 아무리 아껴도 돈을 더 벌어야 할 때가 있어."
+    },
+    {
+     "t": 1577.5,
+     "s": "S",
+     "es": "¿Y cómo podemos aumentar nuestros ingresos sin trabajar 24 horas al día?",
+     "ko": "하루 24시간 일하지 않고 어떻게 수입을 늘릴 수 있을까?"
+    },
+    {
+     "t": 1582.7,
+     "s": "M",
+     "es": "Mucha gente tiene un trabajo extra o un proyecto pequeño los fines de semana.",
+     "ko": "많은 사람이 주말에 부업이나 작은 프로젝트를 해."
+    },
+    {
+     "t": 1588.5,
+     "s": "S",
+     "es": "En inglés lo llaman side hustle, una forma de ganar un poco más de dinero extra.",
+     "ko": "영어로는 사이드 허슬이라고 하지. 추가로 돈을 조금 더 버는 방법이야."
+    },
+    {
+     "t": 1594.8,
+     "s": "M",
+     "es": "Sí. Por ejemplo, si eres muy bueno haciendo pasteles, puedes vender pasteles a tus vecinos.",
+     "ko": "응. 예를 들어 케이크를 아주 잘 만들면 이웃에게 케이크를 팔 수 있어."
+    },
+    {
+     "t": 1601.8,
+     "s": "S",
+     "es": "O si hablas muy bien español, puedes dar clases por internet a personas de otros países.",
+     "ko": "아니면 스페인어를 아주 잘하면 인터넷으로 다른 나라 사람들에게 수업을 할 수도 있고."
+    },
+    {
+     "t": 1608.6,
+     "s": "M",
+     "es": "Exactamente. Usar tus habilidades o tus pasatiempos para generar dinero adicional.",
+     "ko": "바로 그거야. 네 재능이나 취미를 활용해 추가 수입을 만드는 거지."
+    },
+    {
+     "t": 1615.5,
+     "s": "S",
+     "es": "Eso me gusta. No es un segundo trabajo aburrido, es hacer algo que te gusta.",
+     "ko": "그거 마음에 든다. 지루한 두 번째 직업이 아니라 좋아하는 일을 하는 거잖아."
+    },
+    {
+     "t": 1621.8,
+     "s": "M",
+     "es": "Y todo ese dinero extra que ganas no lo gastas en ropa, lo pones en tus inversiones.",
+     "ko": "그리고 그렇게 번 추가 수입은 옷에 쓰지 않고 전부 투자에 넣는 거야."
+    },
+    {
+     "t": 1629.0,
+     "s": "S",
+     "es": "Así la bola de nieve crece mucho más rápido y llegas a tu meta antes.",
+     "ko": "그러면 눈덩이가 훨씬 빨리 커져서 목표에 더 일찍 도달하겠네."
+    }
+   ]
+  },
+  {
+   "title": "아이들에게 돈 이야기하기",
+   "lines": [
+    {
+     "t": 1635.3,
+     "s": "M",
+     "es": "Ahora quiero hablar de algo muy importante. Hablar de dinero con los niños.",
+     "ko": "이제 아주 중요한 걸 이야기하고 싶어. 아이들과 돈 이야기를 하는 거야."
+    },
+    {
+     "t": 1642.3,
+     "s": "S",
+     "es": "Oh, sí. La educación financiera y la familia. Es un tema fundamental.",
+     "ko": "오, 맞아. 금융 교육과 가족. 정말 근본적인 주제야."
+    },
+    {
+     "t": 1648.0,
+     "s": "M",
+     "es": "En nuestra infancia hablar de dinero en la mesa era casi un tabú, era de mala educación.",
+     "ko": "우리 어린 시절에는 식탁에서 돈 얘기를 하는 게 거의 금기였어. 예의 없는 일이었지."
+    },
+    {
+     "t": 1655.7,
+     "s": "S",
+     "es": "Sí, mis padres nunca me decían cuánto ganaban o cuánto costaba la casa. Era un secreto.",
+     "ko": "응, 우리 부모님은 얼마를 버는지, 집이 얼마였는지 한 번도 말해 주지 않으셨어. 비밀이었지."
+    },
+    {
+     "t": 1663.2,
+     "s": "M",
+     "es": "Y eso nos hizo crecer con miedo y mucha ignorancia sobre las finanzas.",
+     "ko": "그래서 우리는 두려움과 금융에 대한 큰 무지 속에서 자랐어."
+    },
+    {
+     "t": 1668.8,
+     "s": "S",
+     "es": "Si no hablamos de dinero con los niños, ellos aprenden de la televisión o de los amigos. Y ya vimos que eso es peligroso.",
+     "ko": "아이들과 돈 얘기를 하지 않으면 아이들은 텔레비전이나 친구들한테서 배워. 그게 위험하다는 건 이미 봤고."
+    },
+    {
+     "t": 1677.8,
+     "s": "S",
+     "es": "¿Cómo podemos enseñarles mejor?",
+     "ko": "어떻게 하면 더 잘 가르칠 수 있을까?"
+    },
+    {
+     "t": 1680.5,
+     "s": "M",
+     "es": "Primero, debemos ser honestos. Si no podemos comprar un juguete, explicamos por qué de forma tranquila.",
+     "ko": "먼저 솔직해야 해. 장난감을 사 줄 수 없으면 왜 그런지 차분하게 설명하는 거야."
+    },
+    {
+     "t": 1688.6,
+     "s": "S",
+     "es": "En lugar de decir \"no tenemos dinero\", podemos decir \"ese juguete no está en nuestro presupuesto hoy\".",
+     "ko": "\"우리는 돈이 없어.\"라고 하는 대신 \"그 장난감은 오늘 우리 예산에 없어.\"라고 말할 수 있겠네."
+    },
+    {
+     "t": 1696.9,
+     "s": "M",
+     "es": "Exacto. Así les enseñamos que el dinero se planifica. No es un castigo, es una organización.",
+     "ko": "맞아. 그렇게 해서 돈은 계획하는 것이라고 가르치는 거야. 벌이 아니라 정리하는 일이라고."
+    },
+    {
+     "t": 1704.0,
+     "s": "S",
+     "es": "¿Y qué piensas de dar una pequeña paga semanal a los niños?",
+     "ko": "아이들에게 매주 용돈을 조금씩 주는 건 어떻게 생각해?"
+    },
+    {
+     "t": 1708.4,
+     "s": "M",
+     "es": "Creo que es una herramienta excelente. Les das 5 € a la semana, por ejemplo, pero tienen que aprender a administrarlo.",
+     "ko": "훌륭한 도구라고 생각해. 예를 들어 일주일에 5유로를 주되, 그걸 관리하는 법을 배워야 하는 거지."
+    },
+    {
+     "t": 1717.2,
+     "s": "S",
+     "es": "Si gastan todo el lunes, no tienen nada el viernes.",
+     "ko": "월요일에 다 써 버리면 금요일엔 아무것도 없는 거네."
+    },
+    {
+     "t": 1721.1,
+     "s": "M",
+     "es": "Exactamente. Esa es la lección. Aprender a sentir las consecuencias de sus decisiones en un entorno seguro.",
+     "ko": "바로 그거야. 그게 교훈이야. 안전한 환경에서 자기 결정의 결과를 직접 느껴 보며 배우는 거지."
+    },
+    {
+     "t": 1729.4,
+     "s": "S",
+     "es": "Escuché un consejo muy bueno una vez. No usar una alcancía de cerdo de plástico cerrada.",
+     "ko": "예전에 아주 좋은 조언을 들은 적이 있어. 속이 안 보이는 플라스틱 돼지 저금통을 쓰지 말라는 거야."
+    },
+    {
+     "t": 1736.4,
+     "s": "M",
+     "es": "¿Por qué no? A nosotros nos gustaba mucho la alcancía del cerdo.",
+     "ko": "왜? 우리는 돼지 저금통을 정말 좋아했잖아."
+    },
+    {
+     "t": 1741.3,
+     "s": "S",
+     "es": "Porque los niños no pueden ver el dinero adentro. Es mejor usar un frasco de cristal transparente.",
+     "ko": "아이들이 안에 든 돈을 볼 수 없으니까. 투명한 유리병을 쓰는 게 더 좋아."
+    },
+    {
+     "t": 1749.3,
+     "s": "M",
+     "es": "Ah, así pueden ver cómo las monedas suben poco a poco cada semana.",
+     "ko": "아, 그러면 매주 동전이 조금씩 쌓여 올라가는 걸 볼 수 있겠네."
+    },
+    {
+     "t": 1754.4,
+     "s": "S",
+     "es": "Sí, ven el crecimiento visualmente. Eso les da mucha motivación para seguir ahorrando.",
+     "ko": "응, 불어나는 걸 눈으로 보는 거야. 그게 계속 저축할 동기를 많이 줘."
+    },
+    {
+     "t": 1761.3,
+     "s": "M",
+     "es": "Es una idea brillante. Así crecen con una mentalidad de abundancia y de paciencia.",
+     "ko": "기발한 생각이야. 그렇게 풍요와 인내의 사고방식을 갖고 자라게 되겠지."
+    }
+   ]
+  },
+  {
+   "title": "은퇴 준비",
+   "lines": [
+    {
+     "t": 1767.2,
+     "s": "M",
+     "es": "La paciencia también es vital cuando pensamos en la jubilación.",
+     "ko": "인내는 은퇴를 생각할 때도 꼭 필요해."
+    },
+    {
+     "t": 1772.1,
+     "s": "S",
+     "es": "La jubilación, dejar de trabajar cuando seamos mayores, parece muy lejos todavía.",
+     "ko": "은퇴, 나이 들어 일을 그만두는 거. 아직 아주 먼 일 같은데."
+    },
+    {
+     "t": 1779.0,
+     "s": "M",
+     "es": "Parece lejos, pero los años pasan muy rápido y debemos estar preparados.",
+     "ko": "멀어 보이지만 세월은 아주 빨리 가니까 준비가 되어 있어야 해."
+    },
+    {
+     "t": 1785.4,
+     "s": "S",
+     "es": "Muchas personas piensan que el gobierno pagará todo cuando sean mayores, pero la realidad económica está cambiando.",
+     "ko": "많은 사람이 나이 들면 정부가 다 내줄 거라고 생각하지만 경제 현실은 변하고 있어."
+    },
+    {
+     "t": 1793.3,
+     "s": "M",
+     "es": "Quizás la pensión del gobierno no sea suficiente para vivir bien.",
+     "ko": "어쩌면 정부 연금만으로는 잘 살기에 충분하지 않을 수도 있어."
+    },
+    {
+     "t": 1798.0,
+     "s": "S",
+     "es": "Por eso, nuestra responsabilidad es construir nuestra propia pensión privada, nuestra propia seguridad.",
+     "ko": "그래서 우리 자신의 개인 연금, 우리 자신의 안전망을 쌓는 게 우리 책임이야."
+    },
+    {
+     "t": 1805.8,
+     "s": "M",
+     "es": "Si empezamos a ahorrar e invertir ahora, no tendremos miedo cuando tengamos 60 años.",
+     "ko": "지금 저축하고 투자하기 시작하면 예순 살이 됐을 때 두렵지 않을 거야."
+    },
+    {
+     "t": 1812.0,
+     "s": "S",
+     "es": "Tendremos la libertad de viajar, descansar y disfrutar de la familia sin preocupaciones económicas.",
+     "ko": "돈 걱정 없이 여행하고, 쉬고, 가족과 시간을 즐길 자유가 있겠지."
+    }
+   ]
+  },
+  {
+   "title": "3부 정리",
+   "lines": [
+    {
+     "t": 1819.2,
+     "s": "M",
+     "es": "Bueno, creo que hoy hemos hablado de cosas muy profundas. Vamos a hacer un resumen.",
+     "ko": "자, 오늘은 아주 깊은 이야기를 한 것 같아요. 정리해 봐요."
+    },
+    {
+     "t": 1825.8,
+     "s": "S",
+     "es": "Me parece muy bien. Vamos a repasar estos conceptos avanzados pero simples.",
+     "ko": "좋아요. 수준은 높지만 단순한 이 개념들을 복습해 봐요."
+    },
+    {
+     "t": 1831.5,
+     "s": "M",
+     "es": "Primero aprendimos qué es la inflación. Es el motivo por el cual no debemos guardar el dinero bajo el colchón.",
+     "ko": "첫째, 인플레이션이 무엇인지 배웠어요. 돈을 매트리스 밑에 넣어 두면 안 되는 이유죠."
+    },
+    {
+     "t": 1839.9,
+     "s": "S",
+     "es": "Segundo, hablamos de invertir. Invertir es como plantar una semilla para tener un árbol que dé manzanas en el futuro.",
+     "ko": "둘째, 투자에 대해 이야기했어요. 투자는 미래에 사과를 주는 나무를 얻으려고 씨앗을 심는 것과 같아요."
+    },
+    {
+     "t": 1848.2,
+     "s": "M",
+     "es": "Tercero, descubrimos la magia del interés compuesto, la bola de nieve que crece y crece con el tiempo.",
+     "ko": "셋째, 복리의 마법을 알게 됐어요. 시간이 갈수록 커지고 또 커지는 눈덩이죠."
+    },
+    {
+     "t": 1856.1,
+     "s": "S",
+     "es": "También mencionamos cómo aumentar los ingresos con trabajos extra basados en nuestras habilidades o pasatiempos.",
+     "ko": "우리의 재능이나 취미를 바탕으로 한 부업으로 수입을 늘리는 방법도 언급했어요."
+    },
+    {
+     "t": 1864.3,
+     "s": "M",
+     "es": "Y finalmente hablamos de educar a los niños con frascos transparentes y hablando honestamente sobre el presupuesto.",
+     "ko": "마지막으로 투명한 병을 쓰고 예산에 대해 솔직하게 이야기하면서 아이들을 교육하는 것에 대해 이야기했어요."
+    },
+    {
+     "t": 1872.6,
+     "s": "S",
+     "es": "Planear para el futuro, como la jubilación, no debe darnos miedo. Nos da esperanza y control sobre nuestra vida.",
+     "ko": "은퇴 같은 미래를 계획하는 일을 두려워할 필요는 없어요. 우리 삶에 대한 희망과 통제권을 주니까요."
+    },
+    {
+     "t": 1880.7,
+     "s": "M",
+     "es": "Todo es posible con tiempo y paciencia. Ustedes son muy capaces de lograr esta tranquilidad financiera.",
+     "ko": "시간과 인내가 있으면 모든 게 가능해요. 여러분은 이런 재정적 평온을 충분히 이룰 수 있어요."
+    },
+    {
+     "t": 1888.9,
+     "s": "S",
+     "es": "Bueno, amigos, esperamos que hayan disfrutado muchísimo de esta tercera parte de \"El dinero y la mente\".",
+     "ko": "자, 여러분, '돈과 마음' 3부를 정말 즐겁게 들으셨길 바라요."
+    },
+    {
+     "t": 1896.6,
+     "s": "M",
+     "es": "Ha sido un viaje largo y lleno de aprendizajes importantes para la vida diaria.",
+     "ko": "길고, 일상에 중요한 배움으로 가득한 여정이었어요."
+    },
+    {
+     "t": 1902.1,
+     "s": "S",
+     "es": "Les invitamos a practicar su español con este episodio. Hablen sobre estos temas con sus familiares en español y piensen qué pequeña acción pueden hacer hoy para su futuro.",
+     "ko": "이 에피소드로 스페인어를 연습해 보세요. 가족과 스페인어로 이 주제들을 이야기하고, 오늘 미래를 위해 할 수 있는 작은 행동이 무엇인지 생각해 보세요."
+    },
+    {
+     "t": 1914.2,
+     "s": "M",
+     "es": "Quizás leer un libro sobre inversión.",
+     "ko": "어쩌면 투자에 관한 책을 한 권 읽는 것일 수도 있겠죠."
+    },
+    {
+     "t": 1917.4,
+     "s": "S",
+     "es": "Muchas gracias por acompañarnos en Easy Spanish Podcast. Sigan aprendiendo paso a paso.",
+     "ko": "이지 스패니시 팟캐스트와 함께해 주셔서 정말 감사해요. 한 걸음씩 계속 배워 가세요."
+    },
+    {
+     "t": 1925.1,
+     "s": "M",
+     "es": "Nos vemos en el próximo episodio.",
+     "ko": "다음 에피소드에서 만나요."
+    },
+    {
+     "t": 1927.8,
+     "s": "S",
+     "es": "Hasta pronto, amigos.",
+     "ko": "곧 만나요, 여러분."
+    },
+    {
+     "t": 1929.5,
+     "s": "M",
+     "es": "Adiós. Cuídense mucho y que su bola de nieve siga creciendo.",
+     "ko": "안녕. 건강 잘 챙기시고 여러분의 눈덩이가 계속 커지길 바라요."
+    }
+   ]
+  },
+  {
+   "title": "4부 인사 — 빚이라는 현실",
+   "lines": [
+    {
+     "t": 1934.1,
+     "s": "M",
+     "es": "Hola a todos. Bienvenidos a la cuarta parte de nuestra gran serie sobre el dinero.",
+     "ko": "여러분 안녕하세요. 돈에 관한 우리의 대형 시리즈 4부에 오신 걸 환영해요."
+    },
+    {
+     "t": 1940.4,
+     "s": "S",
+     "es": "Hola, amigos, qué bueno estar juntos otra vez. Ya casi somos expertos financieros. Hemos aprendido muchísimo.",
+     "ko": "안녕하세요, 여러분. 다시 함께하게 되어 좋네요. 이제 우리 거의 금융 전문가예요. 정말 많이 배웠어요."
+    },
+    {
+     "t": 1949.0,
+     "s": "S",
+     "es": "En los episodios pasados hablamos de ahorrar, de invertir y del futuro.",
+     "ko": "지난 에피소드들에서는 저축, 투자, 미래에 대해 이야기했어요."
+    },
+    {
+     "t": 1954.5,
+     "s": "M",
+     "es": "Sí, hablamos de hacer crecer nuestro dinero, pero hoy tenemos que hablar de un problema muy real.",
+     "ko": "네, 돈을 불리는 것에 대해 이야기했죠. 하지만 오늘은 아주 현실적인 문제를 이야기해야 해요."
+    },
+    {
+     "t": 1961.8,
+     "s": "S",
+     "es": "¿De qué problema hablas, Mateo? ¿Qué puede ser peor que la inflación?",
+     "ko": "무슨 문제를 말하는 거야, 마테오? 인플레이션보다 더 나쁜 게 뭐가 있어?"
+    },
+    {
+     "t": 1967.2,
+     "s": "M",
+     "es": "Las deudas. ¿Qué pasa si quieres invertir, pero tienes una tarjeta de crédito en negativo?",
+     "ko": "빚이야. 투자하고 싶은데 신용카드가 마이너스라면 어떻게 될까?"
+    },
+    {
+     "t": 1974.1,
+     "s": "S",
+     "es": "¡Uf! Las deudas. Es una palabra muy pesada, causa mucho estrés a las personas.",
+     "ko": "휴, 빚. 정말 무거운 단어야. 사람들에게 엄청난 스트레스를 주지."
+    },
+    {
+     "t": 1980.7,
+     "s": "M",
+     "es": "Exactamente. Por eso hoy vamos a aprender cómo salir de las deudas y cómo aumentar nuestro salario.",
+     "ko": "바로 그거예요. 그래서 오늘은 빚에서 벗어나는 법과 월급을 올리는 법을 배울 거예요."
+    },
+    {
+     "t": 1987.9,
+     "s": "S",
+     "es": "Como siempre, usamos un español natural y fácil de entender. Empecemos.",
+     "ko": "늘 그렇듯이 자연스럽고 이해하기 쉬운 스페인어를 써요. 시작해요."
+    }
+   ]
+  },
+  {
+   "title": "좋은 빚과 나쁜 빚",
+   "lines": [
+    {
+     "t": 1993.3,
+     "s": "M",
+     "es": "¿Sabes? Vivir con deudas es como caminar con una mochila muy pesada.",
+     "ko": "있잖아, 빚을 지고 사는 건 아주 무거운 배낭을 메고 걷는 것과 같아."
+    },
+    {
+     "t": 1999.0,
+     "s": "S",
+     "es": "Es una buena comparación. Cada día la mochila pesa más y te cansas mucho.",
+     "ko": "좋은 비유야. 날마다 배낭이 더 무거워지고 몹시 지치지."
+    },
+    {
+     "t": 2005.7,
+     "s": "M",
+     "es": "Sí, cuando tienes deudas no puedes dormir bien. Tienes miedo de contestar el teléfono.",
+     "ko": "응, 빚이 있으면 잠을 잘 못 자. 전화 받기가 두려워지고."
+    },
+    {
+     "t": 2011.7,
+     "s": "S",
+     "es": "Tengo una amiga que tiene muchas deudas. Ella siempre está de mal humor por culpa de eso.",
+     "ko": "빚이 많은 친구가 한 명 있어. 그 친구는 그것 때문에 늘 기분이 안 좋아."
+    },
+    {
+     "t": 2018.3,
+     "s": "M",
+     "es": "Es normal. El estrés financiero afecta nuestra salud mental y nuestras relaciones personales.",
+     "ko": "그럴 수 있어. 돈 스트레스는 정신 건강과 인간관계에 영향을 주니까."
+    },
+    {
+     "t": 2025.1,
+     "s": "S",
+     "es": "Pero ¿todas las deudas son malas? Yo tengo un préstamo del banco para mi casa.",
+     "ko": "그런데 빚은 다 나쁜 거야? 난 집 때문에 은행 대출이 있거든."
+    },
+    {
+     "t": 2031.2,
+     "s": "M",
+     "es": "Esa es una gran pregunta. No, no todas las deudas son malas. Hay deudas buenas y deudas malas.",
+     "ko": "아주 좋은 질문이야. 아니, 모든 빚이 나쁜 건 아니야. 좋은 빚과 나쁜 빚이 있어."
+    },
+    {
+     "t": 2038.3,
+     "s": "S",
+     "es": "¿Puedes explicar la diferencia? ¿Qué es una deuda buena?",
+     "ko": "차이를 설명해 줄래? 좋은 빚이 뭐야?"
+    },
+    {
+     "t": 2042.3,
+     "s": "M",
+     "es": "Una deuda buena es dinero que pides prestado para comprar algo que aumenta su valor.",
+     "ko": "좋은 빚은 가치가 오르는 것을 사려고 빌리는 돈이야."
+    },
+    {
+     "t": 2048.1,
+     "s": "S",
+     "es": "Ah, como mi casa. Una casa o un apartamento normalmente vale más dinero en el futuro.",
+     "ko": "아, 내 집처럼. 집이나 아파트는 보통 미래에 값이 더 나가니까."
+    },
+    {
+     "t": 2055.8,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "맞아."
+    },
+    {
+     "t": 2056.4,
+     "s": "M",
+     "es": "La hipoteca de una casa suele ser una deuda buena.",
+     "ko": "집 주택 담보 대출은 대개 좋은 빚이야."
+    },
+    {
+     "t": 2059.9,
+     "s": "S",
+     "es": "O un préstamo para estudiar en la universidad, porque la educación te ayuda a conseguir un mejor trabajo y ganar más dinero después.",
+     "ko": "아니면 대학 학자금 대출도. 교육은 더 좋은 직장을 구하고 나중에 돈을 더 벌게 도와주니까."
+    },
+    {
+     "t": 2068.9,
+     "s": "M",
+     "es": "Muy bien, eso es una inversión en ti mismo. La deuda buena te ayuda a crecer.",
+     "ko": "아주 좋아, 그건 너 자신에 대한 투자야. 좋은 빚은 네가 성장하도록 도와줘."
+    },
+    {
+     "t": 2074.8,
+     "s": "S",
+     "es": "Entonces, ¿qué es una deuda mala?",
+     "ko": "그럼 나쁜 빚은 뭐야?"
+    },
+    {
+     "t": 2077.4,
+     "s": "M",
+     "es": "Una deuda mala es pedir dinero prestado para comprar cosas que pierden su valor rápidamente.",
+     "ko": "나쁜 빚은 가치가 빨리 떨어지는 물건을 사려고 돈을 빌리는 거야."
+    },
+    {
+     "t": 2083.8,
+     "s": "S",
+     "es": "Como comprar un televisor muy grande con la tarjeta de crédito.",
+     "ko": "신용카드로 아주 큰 텔레비전을 사는 것처럼."
+    },
+    {
+     "t": 2088.1,
+     "s": "M",
+     "es": "Exacto. O pedir un préstamo al banco para ir de vacaciones a la playa una semana.",
+     "ko": "맞아. 아니면 일주일 동안 바닷가로 휴가를 가려고 은행에서 대출을 받는 것."
+    },
+    {
+     "t": 2094.0,
+     "s": "S",
+     "es": "Las vacaciones terminan en 7 días, pero sigues pagando el préstamo durante 2 años.",
+     "ko": "휴가는 7일 만에 끝나는데 대출은 2년 동안 계속 갚는 거네."
+    },
+    {
+     "t": 2100.0,
+     "s": "M",
+     "es": "Y lo peor de la deuda mala son los intereses. Las tarjetas de crédito cobran muchísimo dinero extra.",
+     "ko": "그리고 나쁜 빚에서 최악은 이자야. 신용카드는 추가로 엄청난 돈을 받아 가."
+    },
+    {
+     "t": 2107.3,
+     "s": "S",
+     "es": "Es verdad, si compras unos zapatos de 100 € con la tarjeta, al final pagas 150 €.",
+     "ko": "맞아, 100유로짜리 신발을 카드로 사면 결국 150유로를 내게 돼."
+    },
+    {
+     "t": 2114.0,
+     "s": "M",
+     "es": "Por eso, nuestra prioridad número uno debe ser pagar esas deudas malas.",
+     "ko": "그래서 우리의 최우선 순위는 그 나쁜 빚을 갚는 것이어야 해."
+    }
+   ]
+  },
+  {
+   "title": "눈덩이 방법으로 빚 갚기",
+   "lines": [
+    {
+     "t": 2119.7,
+     "s": "S",
+     "es": "¿Y cómo lo hacemos? Mi amiga tiene tres deudas diferentes. No sabe por dónde empezar.",
+     "ko": "그건 어떻게 해? 내 친구는 서로 다른 빚이 세 개 있어. 어디서부터 시작해야 할지 몰라."
+    },
+    {
+     "t": 2126.5,
+     "s": "M",
+     "es": "Hay un método psicológico muy famoso. Se llama el método de la bola de nieve.",
+     "ko": "아주 유명한 심리적 방법이 있어. 눈덩이 방법이라고 해."
+    },
+    {
+     "t": 2132.5,
+     "s": "S",
+     "es": "¿Otra bola de nieve? En el episodio anterior hablamos de la bola de nieve para invertir.",
+     "ko": "또 눈덩이야? 지난 에피소드에서는 투자를 위한 눈덩이를 이야기했잖아."
+    },
+    {
+     "t": 2138.8,
+     "s": "M",
+     "es": "Sí, es la misma idea, pero al revés. Esta vez la usamos para eliminar deudas.",
+     "ko": "응, 같은 개념인데 반대 방향이야. 이번에는 빚을 없애는 데 쓰는 거지."
+    },
+    {
+     "t": 2144.5,
+     "s": "S",
+     "es": "¿Cómo funciona este método para pagar? Suena interesante.",
+     "ko": "갚을 때 이 방법은 어떻게 하는 거야? 흥미롭게 들리네."
+    },
+    {
+     "t": 2148.8,
+     "s": "M",
+     "es": "Primero tienes que hacer una lista de todas tus deudas, desde la más pequeña hasta la más grande.",
+     "ko": "먼저 가장 작은 빚부터 가장 큰 빚까지 모든 빚의 목록을 만들어야 해."
+    },
+    {
+     "t": 2156.0,
+     "s": "S",
+     "es": "Vale, por ejemplo, 100 € en la tienda de ropa, 500 en la tarjeta y 1000 en el coche.",
+     "ko": "알았어. 예를 들어 옷 가게에 100유로, 카드에 500유로, 자동차에 1000유로."
+    },
+    {
+     "t": 2162.9,
+     "s": "M",
+     "es": "Exacto. No importa el interés, solo importa el tamaño de la deuda.",
+     "ko": "맞아. 이자는 상관없어. 빚의 크기만 중요해."
+    },
+    {
+     "t": 2168.6,
+     "s": "S",
+     "es": "¿Y después qué hago? ¿Pago la más grande primero?",
+     "ko": "그다음엔 뭘 해? 가장 큰 것부터 갚아?"
+    },
+    {
+     "t": 2172.7,
+     "s": "M",
+     "es": "No, al contrario, pagas el mínimo en las grandes y pones todo tu dinero extra en la deuda más pequeña.",
+     "ko": "아니, 반대야. 큰 빚들은 최소 금액만 내고 남는 돈은 전부 가장 작은 빚에 넣는 거야."
+    },
+    {
+     "t": 2180.6,
+     "s": "S",
+     "es": "Ah, entonces pago los 100 € de la ropa muy rápido.",
+     "ko": "아, 그럼 옷값 100유로는 아주 빨리 갚겠네."
+    },
+    {
+     "t": 2184.4,
+     "s": "M",
+     "es": "Sí. Y cuando pagas esa primera deuda, tu cerebro siente una victoria enorme.",
+     "ko": "응. 그리고 그 첫 번째 빚을 갚으면 뇌가 엄청난 승리감을 느껴."
+    },
+    {
+     "t": 2190.4,
+     "s": "S",
+     "es": "Claro. Me siento feliz, poderosa y motivada para continuar con la siguiente.",
+     "ko": "그렇지. 기쁘고, 힘이 나고, 다음 빚으로 계속 나아갈 의욕이 생길 거야."
+    },
+    {
+     "t": 2196.6,
+     "s": "M",
+     "es": "Esa es la psicología. El cerebro necesita pequeñas victorias para no perder la esperanza.",
+     "ko": "그게 심리학이야. 뇌는 희망을 잃지 않으려면 작은 승리들이 필요해."
+    },
+    {
+     "t": 2211.5,
+     "s": "S",
+     "es": "Me encanta este método. Voy a llamarlo el método de la victoria rápida. Se lo diré a mi amiga.",
+     "ko": "이 방법 정말 마음에 들어. '빠른 승리의 방법'이라고 불러야겠어. 내 친구에게 알려 줄게."
+    }
+   ]
+  },
+  {
+   "title": "월급 인상 요구하기",
+   "lines": [
+    {
+     "t": 2219.2,
+     "s": "M",
+     "es": "Ahora, para pagar esas deudas más rápido, necesitamos más dinero, ¿verdad?",
+     "ko": "자, 그 빚들을 더 빨리 갚으려면 돈이 더 필요하지, 그렇지?"
+    },
+    {
+     "t": 2225.8,
+     "s": "S",
+     "es": "Por supuesto, hablamos de los trabajos extra los fines de semana en el episodio anterior.",
+     "ko": "물론이지. 지난 에피소드에서 주말 부업 이야기를 했잖아."
+    },
+    {
+     "t": 2232.3,
+     "s": "M",
+     "es": "Sí, pero también hay una forma de ganar más dinero en tu trabajo principal.",
+     "ko": "응, 하지만 본업에서 돈을 더 버는 방법도 있어."
+    },
+    {
+     "t": 2237.7,
+     "s": "S",
+     "es": "¿Te refieres a pedir un aumento de sueldo? ¿Pedir más dinero al jefe?",
+     "ko": "월급 인상을 요구하는 것 말이야? 상사에게 돈을 더 달라고 하는 거?"
+    },
+    {
+     "t": 2243.4,
+     "s": "M",
+     "es": "Exactamente. La negociación del salario es un tema que da muchísimo miedo a la gente.",
+     "ko": "바로 그거야. 연봉 협상은 사람들이 엄청나게 두려워하는 주제지."
+    },
+    {
+     "t": 2250.2,
+     "s": "S",
+     "es": "A mí me da terror. Siento que si pido más dinero, el jefe se va a enfadar y me va a despedir.",
+     "ko": "난 끔찍하게 무서워. 돈을 더 달라고 하면 상사가 화내고 날 해고할 것 같아."
+    },
+    {
+     "t": 2256.9,
+     "s": "M",
+     "es": "Es un miedo muy común. Es la mentalidad de escasez de la que hablamos antes.",
+     "ko": "아주 흔한 두려움이야. 우리가 앞에서 이야기한 결핍의 사고방식이지."
+    },
+    {
+     "t": 2262.2,
+     "s": "S",
+     "es": "Pensamos: \"Tengo suerte de tener este trabajo. Mejor me quedo callada\".",
+     "ko": "\"이 직장이 있는 것만도 운이 좋은 거야. 조용히 있는 게 낫겠어.\"라고 생각하지."
+    },
+    {
+     "t": 2267.3,
+     "s": "M",
+     "es": "Pero esa mentalidad te hace perder mucho dinero a lo largo de tu vida.",
+     "ko": "하지만 그 사고방식 때문에 평생에 걸쳐 많은 돈을 잃게 돼."
+    },
+    {
+     "t": 2273.4,
+     "s": "S",
+     "es": "Entonces, ¿cómo podemos cambiar nuestra mentalidad para negociar sin miedo?",
+     "ko": "그럼 두려움 없이 협상하려면 사고방식을 어떻게 바꿀 수 있을까?"
+    },
+    {
+     "t": 2278.8,
+     "s": "M",
+     "es": "Primero, tienes que ver tu trabajo como un negocio. Tú eres una empresa.",
+     "ko": "먼저 네 일을 하나의 사업으로 봐야 해. 네가 곧 회사야."
+    },
+    {
+     "t": 2284.6,
+     "s": "S",
+     "es": "Yo soy una empresa y estoy vendiendo mi tiempo y mis habilidades a mi jefe.",
+     "ko": "내가 회사이고, 내 시간과 능력을 상사에게 팔고 있는 거네."
+    },
+    {
+     "t": 2291.0,
+     "s": "M",
+     "es": "Exacto. Tu jefe no te hace un favor por darte trabajo. Él necesita tu tiempo para ganar dinero.",
+     "ko": "맞아. 상사는 일자리를 줘서 네게 호의를 베푸는 게 아니야. 돈을 벌려면 네 시간이 필요한 거야."
+    },
+    {
+     "t": 2298.9,
+     "s": "S",
+     "es": "Es verdad. Es un intercambio. Mi tiempo por su dinero. Somos iguales en el contrato.",
+     "ko": "맞아. 교환이지. 내 시간과 그의 돈. 계약에서 우리는 동등해."
+    },
+    {
+     "t": 2305.5,
+     "s": "M",
+     "es": "Y como los precios en el supermercado suben por inflación, tu precio también debe subir.",
+     "ko": "그리고 마트 물가가 인플레이션으로 오르듯이 네 값도 올라야 해."
+    },
+    {
+     "t": 2312.3,
+     "s": "S",
+     "es": "Si tengo más experiencia hoy que hace 3 años, mi trabajo vale más dinero.",
+     "ko": "3년 전보다 지금 경험이 더 많다면 내 일은 더 많은 돈의 가치가 있지."
+    },
+    {
+     "t": 2318.3,
+     "s": "M",
+     "es": "Así es. Tienes que conocer tu propio valor. Tienes que creer en tu trabajo.",
+     "ko": "그렇지. 자기 자신의 가치를 알아야 해. 자기 일을 믿어야 해."
+    },
+    {
+     "t": 2323.9,
+     "s": "S",
+     "es": "Pero, ¿cómo me preparo para esa reunión con el jefe? No puedo ir y decir: \"Quiero más dinero\".",
+     "ko": "그런데 상사와의 면담은 어떻게 준비해? 가서 그냥 \"돈을 더 받고 싶어요.\"라고 할 수는 없잖아."
+    },
+    {
+     "t": 2331.1,
+     "s": "M",
+     "es": "No, claro que no. Tienes que ir preparado con datos reales, como un abogado.",
+     "ko": "물론 안 되지. 변호사처럼 실제 데이터를 준비해서 가야 해."
+    },
+    {
+     "t": 2337.2,
+     "s": "S",
+     "es": "¿Datos reales? ¿Como escribir una lista de las cosas buenas que he hecho por la empresa?",
+     "ko": "실제 데이터? 내가 회사를 위해 한 좋은 일들을 목록으로 적는 것처럼?"
+    },
+    {
+     "t": 2344.4,
+     "s": "M",
+     "es": "Exactamente. \"Jefe, este año ayudé a conseguir 10 clientes nuevos\" o \"trabajé horas extra en este proyecto\".",
+     "ko": "바로 그거야. \"팀장님, 올해 저는 신규 고객 10명을 유치하는 데 기여했습니다.\"라거나 \"이 프로젝트에서 초과 근무를 했습니다.\"처럼."
+    },
+    {
+     "t": 2353.6,
+     "s": "S",
+     "es": "Ah, entiendo. Mostrar resultados. Demostrar que soy una persona valiosa para su equipo.",
+     "ko": "아, 알겠어. 결과를 보여 주는 거네. 내가 팀에 소중한 사람이라는 걸 증명하는 거지."
+    },
+    {
+     "t": 2360.5,
+     "s": "M",
+     "es": "Y también es buena idea buscar en internet cuánto ganan otras personas en tu misma ciudad con tu mismo trabajo.",
+     "ko": "그리고 같은 도시에서 같은 일을 하는 다른 사람들이 얼마를 버는지 인터넷에서 찾아보는 것도 좋은 생각이야."
+    },
+    {
+     "t": 2369.6,
+     "s": "S",
+     "es": "Claro, si el mercado paga 2000 € y yo gano 1500, tengo un buen argumento.",
+     "ko": "그렇지, 시장에서는 2000유로를 주는데 내가 1500을 번다면 좋은 근거가 되겠네."
+    },
+    {
+     "t": 2376.0,
+     "s": "M",
+     "es": "Exacto. Y lo más importante, practica lo que vas a decir frente al espejo de tu casa.",
+     "ko": "맞아. 그리고 가장 중요한 건, 할 말을 집 거울 앞에서 연습하는 거야."
+    },
+    {
+     "t": 2384.5,
+     "s": "S",
+     "es": "Practicar frente al espejo siempre ayuda a perder los nervios y hablar con voz más segura.",
+     "ko": "거울 앞에서 연습하면 긴장이 풀리고 더 자신 있는 목소리로 말하는 데 늘 도움이 돼."
+    },
+    {
+     "t": 2390.5,
+     "s": "M",
+     "es": "Y una cosa más sobre la negociación. ¿Qué pasa si el jefe dice que no?",
+     "ko": "협상에 대해 한 가지 더. 상사가 안 된다고 하면 어떻게 될까?"
+    },
+    {
+     "t": 2395.9,
+     "s": "S",
+     "es": "Esa es mi peor pesadilla, que el jefe diga: \"No hay dinero para ti. Lo siento\".",
+     "ko": "그게 내 최악의 악몽이야. 상사가 \"자네에게 줄 돈은 없네. 미안하네.\"라고 하는 거."
+    },
+    {
+     "t": 2402.1,
+     "s": "M",
+     "es": "Si dice que no, el mundo no se acaba. No te van a despedir por preguntar con educación.",
+     "ko": "안 된다고 해도 세상이 끝나는 건 아니야. 예의 바르게 물어봤다고 해고하지는 않아."
+    },
+    {
+     "t": 2409.0,
+     "s": "S",
+     "es": "Tienes razón.",
+     "ko": "네 말이 맞아."
+    },
+    {
+     "t": 2410.1,
+     "s": "S",
+     "es": "Preguntar es un derecho.",
+     "ko": "물어보는 건 권리지."
+    },
+    {
+     "t": 2412.2,
+     "s": "M",
+     "es": "Y si dice que no, puedes preguntar: \"¿Qué objetivos necesito cumplir para ganar más el próximo año?\".",
+     "ko": "그리고 안 된다고 하면 이렇게 물어볼 수 있어. \"내년에 더 받으려면 어떤 목표를 달성해야 하나요?\""
+    },
+    {
+     "t": 2420.0,
+     "s": "S",
+     "es": "Qué buena respuesta. Así demuestras que quieres seguir mejorando y creciendo en la empresa.",
+     "ko": "정말 좋은 대답이다. 그러면 회사에서 계속 발전하고 성장하고 싶다는 걸 보여 주게 되네."
+    },
+    {
+     "t": 2426.3,
+     "s": "M",
+     "es": "Sí, cambias la mentalidad. No eres una víctima, eres un profesional buscando mejorar.",
+     "ko": "응, 사고방식을 바꾸는 거야. 넌 피해자가 아니라 더 나아지려는 전문가야."
+    }
+   ]
+  },
+  {
+   "title": "4부 정리",
+   "lines": [
+    {
+     "t": 2433.7,
+     "s": "M",
+     "es": "Wow, hemos hablado de cosas muy útiles hoy. Vamos a hacer nuestro resumen habitual.",
+     "ko": "와, 오늘 아주 유용한 이야기를 했네요. 늘 하던 대로 정리해 봐요."
+    },
+    {
+     "t": 2439.9,
+     "s": "S",
+     "es": "Perfecto. Repasar nos ayuda a guardar la información en la memoria. Con calma y claro.",
+     "ko": "좋아요. 복습은 정보를 기억에 저장하는 데 도움이 돼요. 차분하고 분명하게요."
+    },
+    {
+     "t": 2445.8,
+     "s": "M",
+     "es": "Primero, aprendimos que las deudas son como una mochila pesada, causan mucho estrés e insomnio.",
+     "ko": "첫째, 빚은 무거운 배낭 같다는 걸 배웠어요. 큰 스트레스와 불면증을 일으키죠."
+    },
+    {
+     "t": 2453.4,
+     "s": "S",
+     "es": "Segundo, vimos la diferencia. Una deuda buena compra cosas que ganan valor, como una casa.",
+     "ko": "둘째, 차이를 봤어요. 좋은 빚은 집처럼 가치가 오르는 것을 사요."
+    },
+    {
+     "t": 2460.6,
+     "s": "M",
+     "es": "Y una deuda mala es usar la tarjeta de crédito para comprar zapatos o vacaciones que pierden valor muy rápido.",
+     "ko": "그리고 나쁜 빚은 가치가 아주 빨리 떨어지는 신발이나 휴가에 신용카드를 쓰는 거예요."
+    },
+    {
+     "t": 2468.7,
+     "s": "S",
+     "es": "Tercero, explicamos el método de la bola de nieve, pagar la deuda más pequeña primero para ganar confianza.",
+     "ko": "셋째, 눈덩이 방법을 설명했어요. 자신감을 얻기 위해 가장 작은 빚부터 갚는 거죠."
+    },
+    {
+     "t": 2476.7,
+     "s": "M",
+     "es": "Esa victoria psicológica es fundamental para seguir adelante y pagar todo poco a poco.",
+     "ko": "그 심리적 승리가 계속 나아가 조금씩 전부 갚는 데 꼭 필요해요."
+    },
+    {
+     "t": 2482.6,
+     "s": "S",
+     "es": "También hablamos de negociar nuestro salario.",
+     "ko": "연봉 협상에 대해서도 이야기했어요."
+    },
+    {
+     "t": 2485.8,
+     "s": "M",
+     "es": "Recordamos que somos una empresa vendiendo nuestro tiempo y aprendimos a prepararnos para la reunión con el jefe, llevando una lista de nuestros logros y sin tener miedo al no.",
+     "ko": "우리는 시간을 파는 회사라는 걸 기억했고, 성과 목록을 들고 '안 돼'라는 대답을 두려워하지 않으면서 상사와의 면담을 준비하는 법을 배웠어요."
+    },
+    {
+     "t": 2497.4,
+     "s": "S",
+     "es": "Si creen en su propio valor, los demás también lo harán. Ustedes merecen un buen salario.",
+     "ko": "여러분이 자신의 가치를 믿으면 다른 사람들도 믿을 거예요. 여러분은 좋은 월급을 받을 자격이 있어요."
+    },
+    {
+     "t": 2504.8,
+     "s": "M",
+     "es": "Bueno, amigos, este cuarto episodio ha estado lleno de energía y soluciones prácticas para ganar más.",
+     "ko": "자, 여러분, 이번 4부는 더 벌기 위한 에너지와 실용적인 해결책으로 가득했어요."
+    },
+    {
+     "t": 2511.5,
+     "s": "S",
+     "es": "Salir de las deudas y pedir un aumento toma tiempo y mucho valor, pero es posible cambiar su realidad.",
+     "ko": "빚에서 벗어나고 인상을 요구하는 데는 시간과 큰 용기가 필요하지만, 현실을 바꾸는 건 가능해요."
+    },
+    {
+     "t": 2519.6,
+     "s": "M",
+     "es": "Les invitamos a practicar estas ideas. Pongan sus deudas en una lista o escriban sus logros del trabajo en español.",
+     "ko": "이 아이디어들을 실천해 보세요. 빚을 목록으로 정리하거나 직장에서의 성과를 스페인어로 써 보세요."
+    },
+    {
+     "t": 2528.0,
+     "s": "S",
+     "es": "Todo paso cuenta.",
+     "ko": "모든 걸음이 의미가 있어요."
+    },
+    {
+     "t": 2529.4,
+     "s": "M",
+     "es": "Muchas gracias por acompañarnos una vez más en Easy Spanish Podcast.",
+     "ko": "이지 스패니시 팟캐스트와 또 한 번 함께해 주셔서 정말 감사해요."
+    },
+    {
+     "t": 2536.1,
+     "s": "S",
+     "es": "Nos vemos en el próximo episodio, la parte número cinco.",
+     "ko": "다음 에피소드, 5부에서 만나요."
+    },
+    {
+     "t": 2540.7,
+     "s": "M",
+     "es": "Adiós, amigos.",
+     "ko": "안녕, 여러분."
+    },
+    {
+     "t": 2541.7,
+     "s": "S",
+     "es": "Cuídense mucho y mucha fuerza con sus metas financieras.",
+     "ko": "건강 잘 챙기시고 재정 목표를 향해 힘내세요."
+    }
+   ]
+  },
+  {
+   "title": "5부 인사 — 돈과 사랑",
+   "lines": [
+    {
+     "t": 2545.9,
+     "s": "M",
+     "es": "Hola a todos, bienvenidos a la quinta parte de nuestra serie sobre el dinero y la mente.",
+     "ko": "여러분 안녕하세요, 돈과 마음에 관한 우리 시리즈 5부에 오신 걸 환영해요."
+    },
+    {
+     "t": 2551.4,
+     "s": "S",
+     "es": "Hola, amigos, qué alegría continuar con ustedes. Hemos aprendido mucho en estos episodios.",
+     "ko": "안녕하세요, 여러분. 계속 함께하게 되어 정말 기뻐요. 이 에피소드들에서 많이 배웠죠."
+    },
+    {
+     "t": 2557.4,
+     "s": "M",
+     "es": "Sí, muchísimo. En el episodio 4 hablamos de cómo salir de las deudas y también hablamos de cómo perder el miedo para pedir un aumento de salario al jefe.",
+     "ko": "네, 정말 많이요. 4부에서는 빚에서 벗어나는 법을 이야기했고, 상사에게 월급 인상을 요구하는 두려움을 없애는 법도 이야기했어요."
+    },
+    {
+     "t": 2567.9,
+     "s": "M",
+     "es": "Hoy vamos a hablar de un tema muy diferente. Un tema que a veces es un tabú.",
+     "ko": "오늘은 아주 다른 주제를 이야기할 거야. 가끔은 금기시되는 주제지."
+    },
+    {
+     "t": 2572.9,
+     "s": "S",
+     "es": "¿Un tabú? ¿Qué tema es ese?",
+     "ko": "금기? 그게 무슨 주제인데?"
+    },
+    {
+     "t": 2574.6,
+     "s": "M",
+     "es": "El dinero y el amor. ¿Cómo manejamos el dinero cuando estamos en una relación de pareja?",
+     "ko": "돈과 사랑이야. 연인 관계에 있을 때 돈을 어떻게 관리할까?"
+    },
+    {
+     "t": 2580.4,
+     "s": "S",
+     "es": "¡Uf! Ese es un tema difícil. El dinero puede destruir muchas relaciones románticas.",
+     "ko": "휴, 어려운 주제네. 돈은 수많은 연인 관계를 망가뜨릴 수 있어."
+    },
+    {
+     "t": 2586.3,
+     "s": "M",
+     "es": "Exactamente. Por eso hoy vamos a aprender a hablar de dinero con nuestra pareja sin pelear.",
+     "ko": "바로 그거예요. 그래서 오늘은 연인과 싸우지 않고 돈 이야기를 하는 법을 배울 거예요."
+    },
+    {
+     "t": 2591.8,
+     "s": "S",
+     "es": "Como siempre, usamos un español natural, claro y muy útil. Empecemos.",
+     "ko": "늘 그렇듯이 자연스럽고 또렷하며 아주 유용한 스페인어를 써요. 시작해요."
+    }
+   ]
+  },
+  {
+   "title": "첫 데이트, 누가 계산할까",
+   "lines": [
+    {
+     "t": 2596.7,
+     "s": "M",
+     "es": "¿Sabes? La relación entre el dinero y el amor empieza en la primera cita.",
+     "ko": "있잖아, 돈과 사랑의 관계는 첫 데이트에서 시작돼."
+    },
+    {
+     "t": 2601.4,
+     "s": "S",
+     "es": "Es verdad. La famosa pregunta de la primera cena, ¿quién paga la cuenta del restaurante?",
+     "ko": "맞아. 첫 저녁 식사의 그 유명한 질문, 식당 계산은 누가 하느냐지."
+    },
+    {
+     "t": 2606.6,
+     "s": "M",
+     "es": "Antes, la tradición decía que el hombre siempre debía pagar la cena.",
+     "ko": "예전 전통으로는 남자가 늘 저녁값을 내야 했어."
+    },
+    {
+     "t": 2610.3,
+     "s": "S",
+     "es": "Sí, era una regla social muy antigua, pero hoy en día las cosas han cambiado mucho.",
+     "ko": "응, 아주 오래된 사회적 규칙이었지. 하지만 요즘은 많이 달라졌어."
+    },
+    {
+     "t": 2616.0,
+     "s": "M",
+     "es": "Ahora muchas personas prefieren dividir la cuenta, pagar mitad y mitad.",
+     "ko": "이제는 많은 사람이 계산서를 나눠서 반반씩 내는 걸 더 좋아해."
+    },
+    {
+     "t": 2620.3,
+     "s": "M",
+     "es": "¿Y tú qué piensas de eso? Cuando tienes una cita, ¿qué prefieres hacer?",
+     "ko": "넌 그걸 어떻게 생각해? 데이트할 때 어떻게 하는 게 더 좋아?"
+    },
+    {
+     "t": 2624.3,
+     "s": "S",
+     "es": "Yo prefiero dividir la cuenta en la primera cita. Me hace sentir más independiente y tranquila.",
+     "ko": "난 첫 데이트에서는 나눠 내는 게 더 좋아. 더 독립적이고 마음이 편해지거든."
+    },
+    {
+     "t": 2629.7,
+     "s": "M",
+     "es": "Entiendo. Si tú pagas tu parte, no sientes que le debes un favor a la otra persona.",
+     "ko": "이해해. 네 몫을 네가 내면 상대방에게 신세 졌다고 느끼지 않으니까."
+    },
+    {
+     "t": 2634.8,
+     "s": "S",
+     "es": "Exacto. Y si la cita es horrible y no quiero verlo nunca más, no me siento culpable.",
+     "ko": "맞아. 그리고 데이트가 끔찍해서 다시는 그 사람을 보고 싶지 않아도 죄책감이 안 들어."
+    },
+    {
+     "t": 2639.9,
+     "s": "M",
+     "es": "Es una estrategia muy inteligente, pero hablar de la cuenta siempre es un momento un poco incómodo.",
+     "ko": "아주 현명한 전략이야. 하지만 계산 얘기를 하는 건 늘 좀 어색한 순간이지."
+    },
+    {
+     "t": 2645.8,
+     "s": "S",
+     "es": "Sí, hay 5 segundos de silencio cuando llega el camarero con el papel.",
+     "ko": "응, 웨이터가 계산서를 들고 오면 5초 동안 침묵이 흘러."
+    },
+    {
+     "t": 2650.1,
+     "s": "S",
+     "es": "Todos nos miramos.",
+     "ko": "다들 서로 쳐다보기만 하지."
+    }
+   ]
+  },
+  {
+   "title": "생활비 나누기 — 반반 대신 비율대로",
+   "lines": [
+    {
+     "t": 2651.2,
+     "s": "M",
+     "es": "Y después de muchas citas, la relación avanza.",
+     "ko": "그리고 데이트를 여러 번 하고 나면 관계가 진전돼."
+    },
+    {
+     "t": 2653.9,
+     "s": "M",
+     "es": "Llega el momento de vivir juntos.",
+     "ko": "함께 살 때가 오는 거지."
+    },
+    {
+     "t": 2655.8,
+     "s": "S",
+     "es": "Vivir juntos es maravilloso, pero también es el principio de las grandes responsabilidades compartidas.",
+     "ko": "함께 사는 건 멋진 일이지만 함께 지는 큰 책임들의 시작이기도 해."
+    },
+    {
+     "t": 2661.9,
+     "s": "S",
+     "es": "Porque ahora hay que pagar el alquiler de la casa, la electricidad, el agua y la comida para dos.",
+     "ko": "이제는 집 월세, 전기, 수도, 두 사람 식비를 내야 하니까."
+    },
+    {
+     "t": 2667.7,
+     "s": "M",
+     "es": "Y aquí es donde empiezan los problemas para muchas parejas. ¿Cómo se dividen los gastos?",
+     "ko": "그리고 바로 여기서 많은 커플의 문제가 시작돼. 지출을 어떻게 나눌까?"
+    },
+    {
+     "t": 2673.3,
+     "s": "S",
+     "es": "Muchas parejas deciden dividir todo 50-50. Mitad tú, mitad yo.",
+     "ko": "많은 커플이 모든 걸 50 대 50으로 나누기로 해. 반은 너, 반은 나."
+    },
+    {
+     "t": 2678.0,
+     "s": "S",
+     "es": "Parece muy justo, ¿verdad? Es una división matemáticamente perfecta.",
+     "ko": "아주 공평해 보이지, 안 그래? 수학적으로 완벽한 분할이잖아."
+    },
+    {
+     "t": 2682.6,
+     "s": "M",
+     "es": "Parece justo, pero a veces no lo es.",
+     "ko": "공평해 보이지만 가끔은 그렇지 않아."
+    },
+    {
+     "t": 2685.1,
+     "s": "M",
+     "es": "Imagina que yo gano 3000 € al mes.",
+     "ko": "내가 한 달에 3000유로를 번다고 상상해 봐."
+    },
+    {
+     "t": 2687.9,
+     "s": "S",
+     "es": "Vale, tú ganas 3000 y yo gano 1500 € al mes. Tú ganas el doble.",
+     "ko": "좋아, 넌 3000을 벌고 난 한 달에 1500유로를 벌어. 네가 두 배를 버는 거네."
+    },
+    {
+     "t": 2693.6,
+     "s": "M",
+     "es": "Si el alquiler cuesta 1000 € y dividimos mitad y mitad, tú pagas 500 y yo pago 500.",
+     "ko": "월세가 1000유로이고 반반으로 나누면 넌 500을 내고 나도 500을 내."
+    },
+    {
+     "t": 2700.7,
+     "s": "S",
+     "es": "Ah, 500 € es una parte muy grande de mi salario, pero es muy poco dinero para ti.",
+     "ko": "아, 500유로는 내 월급에서 아주 큰 부분인데 너한테는 아주 적은 돈이네."
+    },
+    {
+     "t": 2706.0,
+     "s": "M",
+     "es": "Exactamente. Tú vas a vivir con mucho estrés financiero y yo voy a tener mucho dinero libre.",
+     "ko": "바로 그거야. 넌 돈 스트레스를 많이 받으며 살고 난 여윳돈이 많겠지."
+    },
+    {
+     "t": 2712.3,
+     "s": "S",
+     "es": "Es verdad. 50-50 no siempre es justo cuando los salarios son muy diferentes.",
+     "ko": "맞아. 월급 차이가 크면 50 대 50이 늘 공평한 건 아니네."
+    },
+    {
+     "t": 2717.0,
+     "s": "M",
+     "es": "Por eso los expertos recomiendan la división proporcional.",
+     "ko": "그래서 전문가들은 비율에 따른 분담을 권해."
+    },
+    {
+     "t": 2720.3,
+     "s": "S",
+     "es": "¿Qué quieres decir con división proporcional?",
+     "ko": "비율에 따른 분담이 무슨 뜻이야?"
+    },
+    {
+     "t": 2723.0,
+     "s": "M",
+     "es": "Significa que pagas según tu salario.",
+     "ko": "자기 월급에 따라 낸다는 뜻이야."
+    },
+    {
+     "t": 2725.2,
+     "s": "M",
+     "es": "Si yo gano el 70 % del dinero de la casa,",
+     "ko": "내가 가계 수입의 70%를 번다면,"
+    },
+    {
+     "t": 2728.3,
+     "s": "S",
+     "es": "tú pagas el 70 % de los gastos comunes de la casa.",
+     "ko": "네가 집 공동 지출의 70%를 내는 거구나."
+    },
+    {
+     "t": 2731.9,
+     "s": "M",
+     "es": "Exacto. Y tú pagas el 30 % porque ganas el 30 % del dinero.",
+     "ko": "맞아. 그리고 넌 수입의 30%를 버니까 30%를 내는 거고."
+    },
+    {
+     "t": 2736.3,
+     "s": "S",
+     "es": "Me encanta esa idea. Así el esfuerzo es igual para los dos. Los dos ahorramos proporcionalmente.",
+     "ko": "그 생각 정말 마음에 든다. 그러면 두 사람의 노력이 똑같아지네. 둘 다 비율대로 저축하고."
+    },
+    {
+     "t": 2743.3,
+     "s": "M",
+     "es": "Es un acto de empatía y de equipo. Una pareja debe ser un equipo, no dos competidores.",
+     "ko": "공감과 팀워크의 행동이야. 커플은 두 명의 경쟁자가 아니라 한 팀이어야 해."
+    }
+   ]
+  },
+  {
+   "title": "재정적 외도",
+   "lines": [
+    {
+     "t": 2748.7,
+     "s": "M",
+     "es": "Pero para hacer eso, primero tienen que hablar de cuánto ganan. Y la gente miente mucho.",
+     "ko": "하지만 그러려면 먼저 서로 얼마를 버는지 이야기해야 해. 그런데 사람들은 거짓말을 많이 해."
+    },
+    {
+     "t": 2754.0,
+     "s": "S",
+     "es": "¿Miente? ¿Quieres decir que las parejas se ocultan dinero?",
+     "ko": "거짓말을 해? 커플이 서로 돈을 숨긴다는 말이야?"
+    },
+    {
+     "t": 2757.7,
+     "s": "M",
+     "es": "Sí. Hay un concepto psicológico muy triste. Se llama infidelidad financiera.",
+     "ko": "응. 아주 슬픈 심리학 개념이 있어. 재정적 외도라고 해."
+    },
+    {
+     "t": 2762.9,
+     "s": "S",
+     "es": "Infidelidad financiera. Engañar con el dinero, no con otra persona.",
+     "ko": "재정적 외도. 다른 사람이 아니라 돈으로 속이는 거네."
+    },
+    {
+     "t": 2767.4,
+     "s": "M",
+     "es": "Exacto. Es cuando una persona compra cosas y esconde la factura para que su pareja no lo sepa.",
+     "ko": "맞아. 한 사람이 물건을 사고는 상대가 모르게 영수증을 숨기는 경우야."
+    },
+    {
+     "t": 2773.1,
+     "s": "S",
+     "es": "O cuando una persona tiene una deuda secreta en una tarjeta de crédito y no dice nada.",
+     "ko": "아니면 한 사람이 신용카드에 비밀 빚이 있는데 아무 말도 안 하는 경우."
+    },
+    {
+     "t": 2778.0,
+     "s": "M",
+     "es": "Eso destruye la confianza. Si no puedes confiar en tu pareja con el dinero, la relación está en peligro.",
+     "ko": "그건 신뢰를 무너뜨려. 돈 문제로 연인을 믿을 수 없다면 그 관계는 위험해."
+    },
+    {
+     "t": 2784.3,
+     "s": "M",
+     "es": "¿Y por qué crees que las personas hacen eso? ¿Por qué esconden sus compras?",
+     "ko": "사람들은 왜 그런다고 생각해? 왜 산 걸 숨길까?"
+    },
+    {
+     "t": 2788.4,
+     "s": "S",
+     "es": "Por vergüenza. O saben que su pareja se va a enojar. Tienen miedo a la discusión.",
+     "ko": "창피해서지. 아니면 상대가 화낼 걸 아니까. 말다툼이 두려운 거야."
+    },
+    {
+     "t": 2794.1,
+     "s": "M",
+     "es": "Claro, si yo compro un videojuego muy caro y sé que a ti no te gusta, lo escondo.",
+     "ko": "그렇지, 내가 아주 비싼 비디오 게임을 사는데 네가 싫어한다는 걸 알면 숨기겠지."
+    },
+    {
+     "t": 2799.1,
+     "s": "S",
+     "es": "Pero el problema no es el videojuego, el problema es la falta de comunicación entre los dos.",
+     "ko": "하지만 문제는 비디오 게임이 아니야. 문제는 둘 사이의 소통 부족이야."
+    }
+   ]
+  },
+  {
+   "title": "세 개의 통장 시스템",
+   "lines": [
+    {
+     "t": 2804.5,
+     "s": "M",
+     "es": "Para evitar estos problemas hay una solución muy práctica. El sistema de las tres cuentas bancarias.",
+     "ko": "이런 문제를 피할 아주 실용적인 해결책이 있어. 세 개의 은행 계좌 시스템이야."
+    },
+    {
+     "t": 2810.6,
+     "s": "S",
+     "es": "Oh, sí. He leído mucho sobre ese sistema. Es muy famoso para las parejas modernas.",
+     "ko": "오, 맞아. 그 시스템에 대해 많이 읽었어. 요즘 커플들에게 아주 유명하지."
+    },
+    {
+     "t": 2816.0,
+     "s": "M",
+     "es": "¿Puedes explicar cómo funciona el sistema de las tres cuentas?",
+     "ko": "세 계좌 시스템이 어떻게 돌아가는지 설명해 줄래?"
+    },
+    {
+     "t": 2819.7,
+     "s": "S",
+     "es": "Es muy sencillo. Primero, tienen una cuenta bancaria juntos, una cuenta compartida.",
+     "ko": "아주 간단해. 먼저 둘이 함께 쓰는 은행 계좌, 공동 계좌를 하나 가져."
+    },
+    {
+     "t": 2825.1,
+     "s": "M",
+     "es": "Bien, la cuenta de nosotros.",
+     "ko": "좋아, '우리'의 계좌."
+    },
+    {
+     "t": 2827.3,
+     "s": "S",
+     "es": "Exacto. Esa cuenta sirve para pagar el alquiler, la luz, el supermercado y las vacaciones juntos.",
+     "ko": "맞아. 그 계좌는 월세, 전기 요금, 장보기, 함께 가는 휴가 비용을 내는 데 써."
+    },
+    {
+     "t": 2833.7,
+     "s": "M",
+     "es": "Entonces, los dos ponen dinero en esa cuenta todos los meses de forma proporcional.",
+     "ko": "그럼 두 사람이 매달 비율에 맞게 그 계좌에 돈을 넣는 거네."
+    },
+    {
+     "t": 2838.7,
+     "s": "S",
+     "es": "Sí, pero después cada persona mantiene su propia cuenta bancaria privada, una para ti y otra para mí.",
+     "ko": "응, 하지만 그다음엔 각자 자기만의 개인 계좌를 유지해. 너를 위한 것 하나, 나를 위한 것 하나."
+    },
+    {
+     "t": 2845.0,
+     "s": "M",
+     "es": "Ah, así yo tengo mi propio dinero para comprar mis videojuegos o tomar café con mis amigos.",
+     "ko": "아, 그러면 내 비디오 게임을 사거나 친구들과 커피 마실 내 돈이 따로 있는 거네."
+    },
+    {
+     "t": 2850.8,
+     "s": "S",
+     "es": "Exactamente. Y yo tengo mi cuenta privada para comprar mi ropa o libros sin pedirte permiso.",
+     "ko": "바로 그거야. 그리고 난 네 허락을 구하지 않고 내 옷이나 책을 살 개인 계좌가 있는 거고."
+    },
+    {
+     "t": 2856.5,
+     "s": "M",
+     "es": "Es un sistema brillante. Tienen la responsabilidad de la casa juntos, pero mantienen su independencia personal.",
+     "ko": "기발한 시스템이야. 집에 대한 책임은 함께 지면서 각자의 독립성은 지키는 거지."
+    },
+    {
+     "t": 2863.3,
+     "s": "S",
+     "es": "Así evitamos la infidelidad financiera. Tú no te enfadas por mis zapatos porque los pago con mi dinero privado.",
+     "ko": "그렇게 재정적 외도를 피하는 거야. 내 신발은 내 개인 돈으로 사니까 넌 화낼 일이 없고."
+    }
+   ]
+  },
+  {
+   "title": "경제적 독립이란",
+   "lines": [
+    {
+     "t": 2869.8,
+     "s": "M",
+     "es": "¿Sabes? Esa palabra es muy importante. Independencia. Ese es el objetivo final.",
+     "ko": "있잖아, 그 단어가 아주 중요해. 독립. 그게 최종 목표야."
+    },
+    {
+     "t": 2875.2,
+     "s": "S",
+     "es": "Sí. Trabajar, ahorrar e invertir no es solo para tener mucho dinero en el banco.",
+     "ko": "응. 일하고 저축하고 투자하는 건 단지 은행에 돈을 많이 갖기 위해서가 아니야."
+    },
+    {
+     "t": 2880.6,
+     "s": "M",
+     "es": "No, el dinero en el banco son solo números en una pantalla. No sirven de nada si no eres feliz.",
+     "ko": "아니지, 은행에 있는 돈은 화면 속 숫자일 뿐이야. 행복하지 않으면 아무 소용 없어."
+    },
+    {
+     "t": 2886.2,
+     "s": "M",
+     "es": "Entonces, ¿para qué hacemos todo este esfuerzo con nuestro dinero?",
+     "ko": "그럼 우리는 뭘 위해 돈에 이 모든 노력을 기울이는 걸까?"
+    },
+    {
+     "t": 2890.1,
+     "s": "S",
+     "es": "Para comprar nuestra libertad, para lograr la famosa independencia financiera.",
+     "ko": "우리의 자유를 사기 위해서, 그 유명한 경제적 독립을 이루기 위해서지."
+    },
+    {
+     "t": 2894.6,
+     "s": "M",
+     "es": "He escuchado mucho ese término, la independencia financiera. Pero, ¿qué significa realmente en la vida diaria?",
+     "ko": "그 용어, 경제적 독립이라는 말은 많이 들어 봤어. 그런데 일상에서 실제로는 무슨 뜻이야?"
+    },
+    {
+     "t": 2901.3,
+     "s": "S",
+     "es": "Significa que tus ahorros y tus inversiones generan suficiente dinero para pagar tus gastos básicos sin tener que trabajar en una oficina de lunes a viernes.",
+     "ko": "월요일부터 금요일까지 사무실에서 일하지 않아도, 저축과 투자가 기본 생활비를 낼 만큼 충분한 돈을 만들어 낸다는 뜻이야."
+    },
+    {
+     "t": 2910.3,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "바로 그거야."
+    },
+    {
+     "t": 2911.1,
+     "s": "M",
+     "es": "Si tus inversiones te dan 1500 € al mes y tus gastos son 1000 €,",
+     "ko": "투자에서 한 달에 1500유로가 나오고 네 지출이 1000유로라면,"
+    },
+    {
+     "t": 2915.8,
+     "s": "S",
+     "es": "entonces soy libre.",
+     "ko": "그럼 난 자유로운 거네."
+    },
+    {
+     "t": 2917.2,
+     "s": "S",
+     "es": "No tengo que trabajar si no quiero. El dinero trabaja por mí todo el tiempo.",
+     "ko": "원하지 않으면 일하지 않아도 돼. 돈이 늘 나를 위해 일하니까."
+    },
+    {
+     "t": 2922.2,
+     "s": "M",
+     "es": "Esa es la verdadera libertad. Cuando trabajas porque te gusta, no porque necesitas el dinero para sobrevivir.",
+     "ko": "그게 진정한 자유야. 살아남으려고 돈이 필요해서가 아니라 좋아서 일할 때 말이야."
+    },
+    {
+     "t": 2928.8,
+     "s": "S",
+     "es": "Es un sueño hermoso, pero parece muy difícil de conseguir para una persona normal.",
+     "ko": "아름다운 꿈이지만 평범한 사람이 이루기엔 아주 어려워 보여."
+    },
+    {
+     "t": 2934.0,
+     "s": "M",
+     "es": "Es un camino largo, sí, requiere mucha paciencia y vivir por debajo de tus posibilidades.",
+     "ko": "긴 길이야. 맞아, 많은 인내와 버는 것보다 적게 쓰며 사는 생활이 필요해."
+    },
+    {
+     "t": 2939.1,
+     "s": "S",
+     "es": "¿Qué quieres decir con vivir por debajo de tus posibilidades?",
+     "ko": "버는 것보다 적게 쓰며 산다는 게 무슨 뜻이야?"
+    },
+    {
+     "t": 2943.0,
+     "s": "M",
+     "es": "Significa que si ganas 2000 €, vives como si ganaras 1500. Ahorras la diferencia.",
+     "ko": "2000유로를 벌어도 1500을 버는 것처럼 산다는 뜻이야. 그 차액을 저축하는 거지."
+    },
+    {
+     "t": 2948.6,
+     "s": "S",
+     "es": "Ah, entiendo. No gastar todo tu salario. No comprar un carro de lujo solo porque tienes el dinero hoy.",
+     "ko": "아, 알겠어. 월급을 다 쓰지 않는 것. 오늘 돈이 있다고 해서 고급 차를 사지 않는 것."
+    },
+    {
+     "t": 2955.2,
+     "s": "M",
+     "es": "Exacto. Las personas que logran la independencia financiera suelen vivir una vida muy sencilla y tranquila.",
+     "ko": "맞아. 경제적 독립을 이루는 사람들은 대개 아주 소박하고 평온한 삶을 살아."
+    }
+   ]
+  },
+  {
+   "title": "진짜 부자의 모습",
+   "lines": [
+    {
+     "t": 2961.3,
+     "s": "S",
+     "es": "Esto cambia completamente nuestra definición de lo que es ser rico.",
+     "ko": "이건 부자가 된다는 것의 정의를 완전히 바꿔 놓네."
+    },
+    {
+     "t": 2965.1,
+     "s": "M",
+     "es": "Totalmente. Cuando éramos jóvenes pensábamos que un rico era una persona con un carro italiano rojo.",
+     "ko": "완전히. 어릴 때 우리는 부자란 빨간 이탈리아 차를 가진 사람이라고 생각했잖아."
+    },
+    {
+     "t": 2971.3,
+     "s": "S",
+     "es": "Sí. Una persona con relojes de oro, una mansión enorme y ropa de marcas famosas.",
+     "ko": "응. 금시계와 거대한 저택, 유명 브랜드 옷을 가진 사람."
+    },
+    {
+     "t": 2977.3,
+     "s": "M",
+     "es": "Pero la realidad es que muchas de esas personas tienen deudas gigantes. Están atrapados en su estilo de vida.",
+     "ko": "하지만 현실은 그런 사람들 중 상당수가 어마어마한 빚을 지고 있다는 거야. 자기 생활 방식에 갇혀 있지."
+    },
+    {
+     "t": 2983.6,
+     "s": "S",
+     "es": "Tienen que trabajar 80 horas a la semana para pagar su mansión y su carro italiano.",
+     "ko": "저택과 이탈리아 차 값을 내려고 일주일에 80시간을 일해야 해."
+    },
+    {
+     "t": 2988.7,
+     "s": "M",
+     "es": "No son libres, son prisioneros de sus cosas. Si dejan de trabajar un mes, lo pierden todo.",
+     "ko": "자유롭지 않아, 자기 물건의 포로야. 한 달만 일을 쉬어도 모든 걸 잃어."
+    },
+    {
+     "t": 2994.7,
+     "s": "S",
+     "es": "Entonces, la verdadera riqueza es invisible. Es el dinero que tienes invertido y nadie puede ver.",
+     "ko": "그럼 진짜 부는 눈에 보이지 않는 거네. 투자해 둬서 아무도 볼 수 없는 돈이지."
+    },
+    {
+     "t": 3000.7,
+     "s": "M",
+     "es": "Exactamente. La verdadera riqueza es despertarte un martes por la mañana y decir: \"¿Qué quiero hacer hoy?\".",
+     "ko": "바로 그거야. 진짜 부는 화요일 아침에 눈을 떠서 \"오늘 뭘 하고 싶지?\"라고 말하는 거야."
+    },
+    {
+     "t": 3007.0,
+     "s": "S",
+     "es": "Es tener tiempo para caminar por el parque, leer un libro o estar con tus hijos sin prisa.",
+     "ko": "공원을 걷고, 책을 읽고, 서두르지 않고 아이들과 함께 있을 시간이 있는 거지."
+    }
+   ]
+  },
+  {
+   "title": "생활 수준 인플레이션",
+   "lines": [
+    {
+     "t": 3012.2,
+     "s": "M",
+     "es": "Esa mentalidad nos ayuda a evitar otra trampa muy grande, la inflación del estilo de vida.",
+     "ko": "그런 사고방식은 또 하나의 큰 함정을 피하게 해 줘. 생활 수준 인플레이션이야."
+    },
+    {
+     "t": 3018.0,
+     "s": "S",
+     "es": "\"Inflación del estilo de vida\" es una frase nueva para mí. ¿Qué significa?",
+     "ko": "생활 수준 인플레이션은 나한테 새로운 표현이야. 무슨 뜻이야?"
+    },
+    {
+     "t": 3022.7,
+     "s": "M",
+     "es": "Cuando consigues un aumento de salario y ganas más dinero, ¿qué sueles hacer?",
+     "ko": "월급이 올라서 돈을 더 벌게 되면 보통 뭘 해?"
+    },
+    {
+     "t": 3027.6,
+     "s": "S",
+     "es": "Bueno, normalmente empiezo a gastar más. Compro comida más cara o me mudo a un apartamento más grande.",
+     "ko": "음, 보통은 더 쓰기 시작하지. 더 비싼 음식을 사거나 더 큰 아파트로 이사해."
+    },
+    {
+     "t": 3034.1,
+     "s": "M",
+     "es": "Exactamente. Tu estilo de vida sube al mismo nivel que tu nuevo salario. Esa es la inflación del estilo de vida.",
+     "ko": "바로 그거야. 생활 수준이 새 월급과 같은 수준으로 올라가. 그게 생활 수준 인플레이션이야."
+    },
+    {
+     "t": 3041.9,
+     "s": "S",
+     "es": "Ah, entiendo. Gano más dinero, pero sigo sin poder ahorrar nada. Sigo igual de pobre al final del mes.",
+     "ko": "아, 알겠어. 돈을 더 벌어도 여전히 아무것도 저축을 못 하는 거네. 월말이면 똑같이 가난하고."
+    },
+    {
+     "t": 3048.8,
+     "s": "M",
+     "es": "Sí. Si ganas 1000 € más, pero gastas 1000 € más, no has avanzado nada en tu camino hacia la libertad.",
+     "ko": "응. 1000유로를 더 벌어도 1000유로를 더 쓰면 자유를 향한 길에서 한 발짝도 나아가지 못한 거야."
+    },
+    {
+     "t": 3055.2,
+     "s": "S",
+     "es": "Entonces, el secreto es ganar más dinero, pero mantener el mismo estilo de vida sencillo.",
+     "ko": "그럼 비결은 돈은 더 벌되 똑같이 소박한 생활 방식을 유지하는 거네."
+    },
+    {
+     "t": 3060.3,
+     "s": "M",
+     "es": "Ese es el gran secreto. Así todo ese dinero nuevo va directamente a tus inversiones.",
+     "ko": "그게 큰 비결이야. 그러면 새로 생긴 돈이 전부 곧장 투자로 가지."
+    },
+    {
+     "t": 3065.6,
+     "s": "S",
+     "es": "Me gusta mucho esta idea. Es como proteger tu futuro de ti mismo y de tus propios deseos rápidos.",
+     "ko": "이 생각 정말 마음에 들어. 나 자신과 내 순간적인 욕망으로부터 내 미래를 지키는 것 같아."
+    }
+   ]
+  },
+  {
+   "title": "5부 정리",
+   "lines": [
+    {
+     "t": 3071.9,
+     "s": "M",
+     "es": "Bueno, creo que hemos tocado temas muy profundos y humanos hoy. Vamos a resumir.",
+     "ko": "자, 오늘은 아주 깊고 인간적인 주제를 다룬 것 같아요. 정리해 봐요."
+    },
+    {
+     "t": 3077.0,
+     "s": "S",
+     "es": "Me parece excelente. Hoy hablamos de la relación entre el dinero y el amor en nuestra vida diaria.",
+     "ko": "아주 좋아요. 오늘은 일상에서 돈과 사랑의 관계에 대해 이야기했어요."
+    },
+    {
+     "t": 3082.3,
+     "s": "M",
+     "es": "Primero vimos que dividir la cuenta al 50% no siempre es lo más justo si los salarios son distintos.",
+     "ko": "첫째, 월급이 다르면 계산을 50%씩 나누는 게 늘 가장 공평한 건 아니라는 걸 봤어요."
+    },
+    {
+     "t": 3088.3,
+     "s": "S",
+     "es": "Aprendimos que la división proporcional ayuda a que la pareja sea un equipo equilibrado, sin estrés.",
+     "ko": "비율에 따른 분담이 커플을 스트레스 없는 균형 잡힌 팀으로 만들어 준다는 걸 배웠어요."
+    },
+    {
+     "t": 3094.5,
+     "s": "M",
+     "es": "Segundo, hablamos del peligro de la infidelidad financiera. Esconder gastos destruye la confianza, que es lo más importante.",
+     "ko": "둘째, 재정적 외도의 위험에 대해 이야기했어요. 지출을 숨기면 가장 중요한 신뢰가 무너져요."
+    },
+    {
+     "t": 3101.7,
+     "s": "S",
+     "es": "Para evitar eso, recomendamos el sistema de las tres cuentas bancarias, la tuya, la mía y la nuestra.",
+     "ko": "그걸 피하려고 세 개의 은행 계좌 시스템을 권했어요. 네 것, 내 것, 우리 것이죠."
+    },
+    {
+     "t": 3108.0,
+     "s": "M",
+     "es": "Así mantenemos nuestra independencia personal y cuidamos juntos de nuestra casa.",
+     "ko": "그렇게 각자의 독립성을 지키면서 함께 집을 돌보는 거예요."
+    },
+    {
+     "t": 3112.7,
+     "s": "S",
+     "es": "Tercero, aprendimos el verdadero significado de la independencia financiera.",
+     "ko": "셋째, 경제적 독립의 진짜 의미를 배웠어요."
+    },
+    {
+     "t": 3117.3,
+     "s": "M",
+     "es": "No es tener objetos de lujo, es tener inversiones que paguen nuestros gastos básicos.",
+     "ko": "사치품을 갖는 게 아니라 기본 생활비를 대 주는 투자를 갖는 거예요."
+    },
+    {
+     "t": 3122.4,
+     "s": "S",
+     "es": "Es comprar tiempo y libertad para elegir cómo vivir.",
+     "ko": "어떻게 살지 선택할 시간과 자유를 사는 거죠."
+    },
+    {
+     "t": 3125.5,
+     "s": "M",
+     "es": "Y finalmente, recordamos el peligro de la inflación del estilo de vida. Si ganamos más, debemos ahorrar más, no gastar más.",
+     "ko": "마지막으로 생활 수준 인플레이션의 위험을 기억했어요. 더 벌면 더 쓰는 게 아니라 더 저축해야 해요."
+    },
+    {
+     "t": 3133.7,
+     "s": "S",
+     "es": "Todo esto requiere comunicación, paciencia y mucha honestidad con nosotros mismos y con nuestra pareja.",
+     "ko": "이 모든 건 소통과 인내, 그리고 우리 자신과 연인에 대한 큰 솔직함을 필요로 해요."
+    },
+    {
+     "t": 3140.4,
+     "s": "M",
+     "es": "Amigos, esperamos que este quinto episodio les haya dado muchas ideas para hablar con sus parejas esta noche.",
+     "ko": "여러분, 이번 5부가 오늘 밤 연인과 이야기할 거리를 많이 드렸길 바라요."
+    },
+    {
+     "t": 3146.6,
+     "s": "S",
+     "es": "Hablar de dinero no debe ser motivo de pelea, debe ser un plan para construir un futuro juntos, libres de estrés.",
+     "ko": "돈 이야기가 싸움의 이유가 되어서는 안 돼요. 스트레스 없이 함께 미래를 만들어 가기 위한 계획이어야 해요."
+    },
+    {
+     "t": 3153.3,
+     "s": "M",
+     "es": "Les invitamos a practicar su español. Intenten explicarle el sistema de las tres cuentas a un amigo usando estas palabras.",
+     "ko": "스페인어를 연습해 보세요. 이 단어들을 써서 친구에게 세 계좌 시스템을 설명해 보세요."
+    },
+    {
+     "t": 3160.4,
+     "s": "S",
+     "es": "Muchas gracias por acompañarnos una vez más en este viaje tan largo e interesante en Easy Spanish Podcast. Ha sido genial.",
+     "ko": "이지 스패니시 팟캐스트의 이 길고 흥미로운 여정에 또 한 번 함께해 주셔서 정말 감사해요. 정말 좋았어요."
+    },
+    {
+     "t": 3168.2,
+     "s": "M",
+     "es": "Repeat with us estas frases para mejorar su pronunciación, y prepárense porque el próximo será el sexto y último episodio de esta gran serie sobre la mente y el dinero.",
+     "ko": "발음이 좋아지도록 이 문장들을 저희와 함께 따라 해 보세요. 그리고 준비하세요, 다음이 돈과 마음에 관한 이 대형 시리즈의 여섯 번째이자 마지막 에피소드니까요."
+    },
+    {
+     "t": 3178.7,
+     "s": "S",
+     "es": "Nos vemos en el gran final.",
+     "ko": "대단원에서 만나요."
+    },
+    {
+     "t": 3180.4,
+     "s": "M",
+     "es": "Adiós, amigos, y cuídense mucho.",
+     "ko": "안녕, 여러분, 건강 잘 챙기세요."
+    },
+    {
+     "t": 3182.3,
+     "s": "S",
+     "es": "Hasta pronto.",
+     "ko": "곧 만나요."
+    },
+    {
+     "t": 3183.2,
+     "s": "M",
+     "es": "Y recuerden que el mejor equipo es el que habla con honestidad.",
+     "ko": "그리고 가장 좋은 팀은 솔직하게 이야기하는 팀이라는 걸 기억하세요."
+    }
+   ]
+  },
+  {
+   "title": "6부 인사 — 돈으로 행복을 살 수 있을까",
+   "lines": [
+    {
+     "t": 3187.0,
+     "s": "M",
+     "es": "Hola a todos, bienvenidos al sexto y último episodio de esta gran serie.",
+     "ko": "여러분 안녕하세요, 이 대형 시리즈의 여섯 번째이자 마지막 에피소드에 오신 걸 환영해요."
+    },
+    {
+     "t": 3193.9,
+     "s": "S",
+     "es": "Hola, amigos, qué viaje tan increíble hemos hecho juntos estas semanas.",
+     "ko": "안녕하세요, 여러분. 지난 몇 주 동안 우리 정말 놀라운 여정을 함께했네요."
+    },
+    {
+     "t": 3200.0,
+     "s": "M",
+     "es": "Sí, hemos hablado durante muchas horas sobre el dinero, la mente y la vida.",
+     "ko": "네, 돈과 마음, 그리고 삶에 대해 여러 시간 동안 이야기했어요."
+    },
+    {
+     "t": 3206.3,
+     "s": "S",
+     "es": "Hemos aprendido a controlar nuestro dinero y a no dejar que el dinero nos controle a nosotros.",
+     "ko": "돈을 관리하는 법, 그리고 돈이 우리를 지배하지 못하게 하는 법을 배웠죠."
+    },
+    {
+     "t": 3213.7,
+     "s": "M",
+     "es": "Hoy es el gran final y tenemos que hablar de la pregunta más antigua del mundo.",
+     "ko": "오늘은 대단원이고, 세상에서 가장 오래된 질문을 이야기해야 해요."
+    },
+    {
+     "t": 3219.9,
+     "s": "S",
+     "es": "¿Cuál es esa pregunta tan famosa?",
+     "ko": "그렇게 유명한 질문이 뭔데요?"
+    },
+    {
+     "t": 3222.9,
+     "s": "M",
+     "es": "La pregunta es: ¿el dinero compra la felicidad? ¿Tú qué piensas?",
+     "ko": "질문은 이거야. 돈으로 행복을 살 수 있을까? 넌 어떻게 생각해?"
+    },
+    {
+     "t": 3228.4,
+     "s": "S",
+     "es": "Es una pregunta muy profunda. Yo creo que el dinero no compra la felicidad directamente.",
+     "ko": "아주 깊은 질문이네. 난 돈이 행복을 직접 사 주지는 않는다고 생각해."
+    },
+    {
+     "t": 3235.9,
+     "s": "M",
+     "es": "Es verdad. Puedes tener millones de euros y estar muy triste o enfermo.",
+     "ko": "맞아. 수백만 유로가 있어도 아주 슬프거나 아플 수 있으니까."
+    },
+    {
+     "t": 3242.4,
+     "s": "S",
+     "es": "Pero el dinero sí compra algo muy parecido a la felicidad. Compra la tranquilidad.",
+     "ko": "하지만 돈은 행복과 아주 비슷한 걸 사 주긴 해. 평온을 사 주지."
+    },
+    {
+     "t": 3249.3,
+     "s": "M",
+     "es": "Ah, la paz mental. Saber que puedes pagar la comida y el hospital si es necesario.",
+     "ko": "아, 마음의 평화. 필요하면 식비와 병원비를 낼 수 있다는 걸 아는 것."
+    },
+    {
+     "t": 3256.5,
+     "s": "S",
+     "es": "Exactamente. El dinero elimina los problemas básicos de la vida y sin esos problemas es más fácil ser feliz.",
+     "ko": "바로 그거야. 돈은 삶의 기본적인 문제들을 없애 주고, 그런 문제가 없으면 행복해지기가 더 쉬워."
+    }
+   ]
+  },
+  {
+   "title": "물건보다 경험을 사요",
+   "lines": [
+    {
+     "t": 3265.6,
+     "s": "M",
+     "es": "Pero hay estudios muy interesantes sobre esto, sobre cómo gastamos el dinero.",
+     "ko": "그런데 이것, 우리가 돈을 어떻게 쓰느냐에 대한 아주 흥미로운 연구들이 있어."
+    },
+    {
+     "t": 3271.2,
+     "s": "S",
+     "es": "¿Qué dicen esos estudios? ¿Hay una forma correcta de gastar para ser feliz?",
+     "ko": "그 연구들은 뭐라고 해? 행복해지려면 돈을 쓰는 올바른 방법이 있어?"
+    },
+    {
+     "t": 3277.4,
+     "s": "M",
+     "es": "Sí. Los psicólogos dicen que comprar experiencias nos hace más felices que comprar cosas.",
+     "ko": "응. 심리학자들은 물건을 사는 것보다 경험을 사는 게 우리를 더 행복하게 한다고 말해."
+    },
+    {
+     "t": 3285.2,
+     "s": "S",
+     "es": "Experiencias en lugar de cosas. ¿Puedes dar un ejemplo para nuestros oyentes?",
+     "ko": "물건 대신 경험. 청취자분들을 위해 예를 하나 들어 줄래?"
+    },
+    {
+     "t": 3292.4,
+     "s": "M",
+     "es": "Por ejemplo, puedes comprar un teléfono móvil de 1000 €, una cosa física.",
+     "ko": "예를 들어 1000유로짜리 휴대폰, 그러니까 물건을 살 수 있어."
+    },
+    {
+     "t": 3298.9,
+     "s": "S",
+     "es": "Vale.",
+     "ko": "그래."
+    },
+    {
+     "t": 3299.1,
+     "s": "S",
+     "es": "Y al principio estoy muy feliz con mi teléfono nuevo. Tiene una cámara fantástica.",
+     "ko": "처음에는 새 휴대폰 때문에 아주 행복해. 카메라가 끝내주거든."
+    },
+    {
+     "t": 3306.0,
+     "s": "M",
+     "es": "Sí, pero después de un mes tu cerebro se acostumbra. Ya no es especial, es solo un teléfono.",
+     "ko": "응, 하지만 한 달이 지나면 뇌가 익숙해져. 더는 특별하지 않고 그냥 휴대폰일 뿐이야."
+    },
+    {
+     "t": 3313.8,
+     "s": "S",
+     "es": "Es verdad, la emoción desaparece muy rápido y luego quiero otro teléfono más nuevo.",
+     "ko": "맞아, 그 감정은 아주 빨리 사라지고 나는 또 더 새로운 휴대폰을 원하게 돼."
+    },
+    {
+     "t": 3321.1,
+     "s": "M",
+     "es": "Exacto. Pero, ¿qué pasa si gastas esos 1000 € en un viaje a la montaña con tus mejores amigos?",
+     "ko": "맞아. 하지만 그 1000유로를 가장 친한 친구들과 산으로 여행 가는 데 쓰면 어떨까?"
+    },
+    {
+     "t": 3328.8,
+     "s": "S",
+     "es": "Oh, eso es muy diferente. Un viaje está lleno de momentos, risas y aventuras.",
+     "ko": "오, 그건 아주 달라. 여행은 순간들과 웃음과 모험으로 가득하잖아."
+    },
+    {
+     "t": 3335.3,
+     "s": "M",
+     "es": "Y cuando el viaje termina, no desaparece, se convierte en un recuerdo en tu mente y los recuerdos no envejecen.",
+     "ko": "그리고 여행이 끝나도 사라지지 않고 마음속 추억이 돼. 추억은 늙지 않아."
+    },
+    {
+     "t": 3344.8,
+     "s": "S",
+     "es": "5 años después todavía hablas de ese viaje con tus amigos.",
+     "ko": "5년이 지나도 여전히 친구들과 그 여행 얘기를 하지."
+    },
+    {
+     "t": 3349.3,
+     "s": "M",
+     "es": "Esa es la clave. Las experiencias nos conectan con otras personas, las cosas físicas no.",
+     "ko": "그게 핵심이야. 경험은 우리를 다른 사람들과 이어 주지만 물건은 그렇지 않아."
+    },
+    {
+     "t": 3356.3,
+     "s": "S",
+     "es": "Por eso, invertir dinero en viajar, en aprender a cocinar o en ir a un concierto siempre es una buena idea.",
+     "ko": "그래서 여행, 요리 배우기, 콘서트 가기에 돈을 투자하는 건 언제나 좋은 생각이야."
+    }
+   ]
+  },
+  {
+   "title": "베풂이 주는 풍요",
+   "lines": [
+    {
+     "t": 3364.9,
+     "s": "M",
+     "es": "¿Sabes? Hay otra forma maravillosa de gastar el dinero para sentir mucha felicidad.",
+     "ko": "있잖아, 큰 행복을 느끼게 해 주는 또 하나의 멋진 돈 쓰는 방법이 있어."
+    },
+    {
+     "t": 3371.9,
+     "s": "S",
+     "es": "¿Cuál es? ¿Comprar algo de segunda mano? Hablamos de eso antes.",
+     "ko": "뭔데? 중고로 뭔가 사는 거? 그건 아까 이야기했잖아."
+    },
+    {
+     "t": 3378.4,
+     "s": "M",
+     "es": "No, no es eso. Me refiero a gastar dinero en otras personas. La generosidad.",
+     "ko": "아니, 그게 아니야. 다른 사람을 위해 돈을 쓰는 걸 말하는 거야. 베풂이지."
+    },
+    {
+     "t": 3385.6,
+     "s": "S",
+     "es": "Ah, ser generoso, dar dinero o regalos a los demás.",
+     "ko": "아, 너그러워지는 것, 남에게 돈이나 선물을 주는 것."
+    },
+    {
+     "t": 3389.8,
+     "s": "M",
+     "es": "Sí, ayudar a un amigo que tiene problemas o donar dinero a una organización benéfica.",
+     "ko": "응, 어려움에 처한 친구를 돕거나 자선 단체에 돈을 기부하는 거야."
+    },
+    {
+     "t": 3396.4,
+     "s": "S",
+     "es": "Muchas personas con mentalidad de escasez tienen miedo de hacer eso.",
+     "ko": "결핍의 사고방식을 가진 많은 사람은 그렇게 하기를 두려워해."
+    },
+    {
+     "t": 3401.6,
+     "s": "M",
+     "es": "Claro. Piensan: \"Si doy 50 €, yo tengo 50 € menos. Soy más pobre\".",
+     "ko": "그렇지. \"50유로를 주면 나는 50유로가 줄어. 더 가난해져.\"라고 생각하니까."
+    },
+    {
+     "t": 3408.3,
+     "s": "S",
+     "es": "Matemáticamente tienes menos dinero, sí, pero psicológicamente ganas muchísima riqueza.",
+     "ko": "수학적으로는 돈이 줄지, 맞아. 하지만 심리적으로는 엄청난 부를 얻어."
+    },
+    {
+     "t": 3416.2,
+     "s": "M",
+     "es": "Cuando ayudas a otra persona, tu cerebro siente que tienes más que suficiente. Sientes abundancia.",
+     "ko": "다른 사람을 도우면 뇌는 네가 충분하고도 남게 가졌다고 느껴. 풍요를 느끼는 거야."
+    },
+    {
+     "t": 3424.2,
+     "s": "S",
+     "es": "Es verdad. Invitar a un amigo a tomar un café no cuesta mucho dinero, pero fortalece la amistad.",
+     "ko": "맞아. 친구에게 커피 한 잔 사는 건 돈이 많이 들지 않지만 우정을 단단하게 해 줘."
+    },
+    {
+     "t": 3431.9,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "맞아."
+    },
+    {
+     "t": 3432.6,
+     "s": "M",
+     "es": "Ver la sonrisa de tu amigo cuando pagas el café vale mucho más que 2 €.",
+     "ko": "커피값을 낼 때 친구의 미소를 보는 건 2유로보다 훨씬 값져."
+    },
+    {
+     "t": 3438.8,
+     "s": "S",
+     "es": "Y el universo funciona de forma extraña.",
+     "ko": "그리고 우주는 묘하게 돌아가."
+    },
+    {
+     "t": 3442.1,
+     "s": "S",
+     "es": "Cuando das dinero con buena energía, normalmente recibes cosas buenas en la vida.",
+     "ko": "좋은 마음으로 돈을 주면 보통 삶에서 좋은 것들을 받게 되거든."
+    }
+   ]
+  },
+  {
+   "title": "돈에 집착하는 위험",
+   "lines": [
+    {
+     "t": 3448.2,
+     "s": "M",
+     "es": "Pero también debemos hablar de un peligro.",
+     "ko": "하지만 한 가지 위험에 대해서도 이야기해야 해."
+    },
+    {
+     "t": 3451.4,
+     "s": "M",
+     "es": "El peligro de obsesionarse con el dinero.",
+     "ko": "돈에 집착하게 되는 위험이야."
+    },
+    {
+     "t": 3454.9,
+     "s": "S",
+     "es": "Es un punto muy importante.",
+     "ko": "아주 중요한 지적이야."
+    },
+    {
+     "t": 3457.0,
+     "s": "S",
+     "es": "En esta serie hemos hablado mucho de ahorrar e invertir para el futuro.",
+     "ko": "이 시리즈에서 우리는 미래를 위해 저축하고 투자하는 이야기를 많이 했잖아."
+    },
+    {
+     "t": 3462.3,
+     "s": "S",
+     "es": "Y algunas personas llevan esto al extremo. Quieren ahorrar cada céntimo.",
+     "ko": "그런데 어떤 사람들은 이걸 극단까지 끌고 가. 1센트까지 다 아끼려고 해."
+    },
+    {
+     "t": 3467.7,
+     "s": "M",
+     "es": "Se vuelven personas muy tacañas. No quieren salir de casa porque salir cuesta dinero.",
+     "ko": "아주 인색한 사람이 되는 거지. 나가면 돈이 드니까 집 밖으로 나가려 하지 않아."
+    },
+    {
+     "t": 3474.0,
+     "s": "S",
+     "es": "Y revisan la aplicación del banco cinco veces al día. Viven con mucha ansiedad.",
+     "ko": "그리고 하루에 다섯 번씩 은행 앱을 확인해. 큰 불안 속에서 사는 거야."
+    },
+    {
+     "t": 3480.4,
+     "s": "M",
+     "es": "Eso tampoco es sano. Olvidan que el dinero es una herramienta para vivir. No es el objetivo final.",
+     "ko": "그것도 건강하지 않아. 돈은 살아가기 위한 도구라는 걸 잊은 거야. 최종 목표가 아니야."
+    },
+    {
+     "t": 3487.3,
+     "s": "S",
+     "es": "Si tienes 50 000 € en el banco, pero no tienes amigos porque nunca sales, eres muy pobre.",
+     "ko": "은행에 5만 유로가 있어도 한 번도 안 나가서 친구가 없다면 넌 아주 가난한 거야."
+    },
+    {
+     "t": 3494.9,
+     "s": "M",
+     "es": "Exactamente. Por eso la regla del 50-30-20 es tan buena, te obliga a divertirte un poco.",
+     "ko": "바로 그거야. 그래서 50-30-20 법칙이 그렇게 좋은 거야. 조금은 즐기도록 강제하니까."
+    },
+    {
+     "t": 3502.7,
+     "s": "S",
+     "es": "Tienes que disfrutar del presente porque el futuro no está garantizado para nadie.",
+     "ko": "현재를 즐겨야 해. 미래는 누구에게도 보장되어 있지 않으니까."
+    },
+    {
+     "t": 3509.0,
+     "s": "M",
+     "es": "Es un equilibrio difícil: pensar en la jubilación, pero también disfrutar de una buena cena hoy.",
+     "ko": "어려운 균형이야. 은퇴를 생각하면서도 오늘 맛있는 저녁을 즐기는 것."
+    }
+   ]
+  },
+  {
+   "title": "시리즈 전체 정리",
+   "lines": [
+    {
+     "t": 3516.0,
+     "s": "S",
+     "es": "Bueno, Mateo, creo que ha llegado el momento de hacer nuestro gran resumen final.",
+     "ko": "자, 마테오, 이제 우리의 마지막 총정리를 할 때가 된 것 같아."
+    },
+    {
+     "t": 3522.1,
+     "s": "M",
+     "es": "Sí, hemos hablado durante seis episodios. Vamos a recordar todo el viaje paso a paso.",
+     "ko": "네, 여섯 편에 걸쳐 이야기했어요. 여정 전체를 한 걸음씩 되짚어 봐요."
+    },
+    {
+     "t": 3528.6,
+     "s": "S",
+     "es": "En el episodio uno vimos que nuestra mentalidad sobre el dinero empieza en nuestra infancia.",
+     "ko": "1부에서는 돈에 대한 우리의 사고방식이 어린 시절에 시작된다는 걸 봤어요."
+    },
+    {
+     "t": 3535.2,
+     "s": "M",
+     "es": "Vimos el peligro de las compras emocionales y cómo las rebajas nos engañan para hacernos gastar.",
+     "ko": "감정적 소비의 위험과, 세일이 우리를 속여 돈을 쓰게 만드는 방식을 봤죠."
+    },
+    {
+     "t": 3542.3,
+     "s": "S",
+     "es": "En el episodio 2 trajimos las primeras soluciones. Aprendimos a crear un presupuesto escrito.",
+     "ko": "2부에서는 첫 해결책들을 가져왔어요. 글로 적은 예산을 만드는 법을 배웠죠."
+    },
+    {
+     "t": 3549.7,
+     "s": "M",
+     "es": "Hablamos del fondo de emergencia, ese dinero guardado que nos da paz mental si perdemos el trabajo.",
+     "ko": "비상금에 대해 이야기했어요. 직장을 잃어도 마음의 평화를 주는, 모아 둔 돈이죠."
+    },
+    {
+     "t": 3556.7,
+     "s": "S",
+     "es": "También descubrimos que los gastos hormiga y las pequeñas suscripciones arruinan nuestras cuentas a final de mes.",
+     "ko": "개미 지출과 자잘한 구독료가 월말에 우리 통장을 망친다는 것도 알게 됐어요."
+    },
+    {
+     "t": 3564.6,
+     "s": "M",
+     "es": "En el episodio 3 hablamos de la inflación y por qué es peligroso dejar el dinero bajo el colchón.",
+     "ko": "3부에서는 인플레이션과, 돈을 매트리스 밑에 두는 게 왜 위험한지 이야기했어요."
+    },
+    {
+     "t": 3572.2,
+     "s": "S",
+     "es": "Aprendimos que invertir es como plantar una semilla y el interés compuesto es la magia que hace crecer el árbol.",
+     "ko": "투자는 씨앗을 심는 것과 같고 복리는 나무를 자라게 하는 마법이라는 걸 배웠어요."
+    },
+    {
+     "t": 3580.4,
+     "s": "M",
+     "es": "En la parte cuatro enfrentamos al monstruo de las deudas.",
+     "ko": "4부에서는 빚이라는 괴물에 맞섰어요."
+    },
+    {
+     "t": 3584.8,
+     "s": "S",
+     "es": "Usamos el método de la bola de nieve para pagar poco a poco y perdimos el miedo a pedir un aumento de salario.",
+     "ko": "눈덩이 방법으로 조금씩 갚아 나갔고, 월급 인상을 요구하는 두려움을 떨쳤어요."
+    },
+    {
+     "t": 3592.9,
+     "s": "M",
+     "es": "Aprendimos a vender nuestro valor y nuestro tiempo.",
+     "ko": "우리의 가치와 시간을 파는 법을 배웠죠."
+    },
+    {
+     "t": 3596.7,
+     "s": "S",
+     "es": "En el episodio 5 hablamos del dinero en pareja.",
+     "ko": "5부에서는 커플 사이의 돈에 대해 이야기했어요."
+    },
+    {
+     "t": 3600.2,
+     "s": "M",
+     "es": "Evitamos la infidelidad financiera con el sistema de tres cuentas bancarias y descubrimos que la independencia financiera no es tener cosas de lujo, es tener libertad de tiempo.",
+     "ko": "세 개의 은행 계좌 시스템으로 재정적 외도를 피했고, 경제적 독립은 사치품을 갖는 게 아니라 시간의 자유를 갖는 것임을 알게 됐어요."
+    },
+    {
+     "t": 3613.9,
+     "s": "S",
+     "es": "Y hoy en nuestro último episodio aprendimos que comprar experiencias y ser generosos nos hace mucho más felices.",
+     "ko": "그리고 오늘 마지막 에피소드에서는 경험을 사고 너그럽게 베푸는 것이 우리를 훨씬 더 행복하게 한다는 걸 배웠어요."
+    }
+   ]
+  },
+  {
+   "title": "마지막 인사 — 금기를 깨세요",
+   "lines": [
+    {
+     "t": 3622.2,
+     "s": "M",
+     "es": "Ha sido muchísima información.",
+     "ko": "정말 많은 정보였어요."
+    },
+    {
+     "t": 3624.6,
+     "s": "S",
+     "es": "Estamos muy orgullosos de ustedes por llegar hasta aquí.",
+     "ko": "여기까지 오신 여러분이 정말 자랑스러워요."
+    },
+    {
+     "t": 3629.1,
+     "s": "M",
+     "es": "Si aplican solo dos o tres cosas de esta serie, su vida financiera va a cambiar para siempre.",
+     "ko": "이 시리즈에서 두세 가지만 실천해도 여러분의 재정 생활은 영원히 달라질 거예요."
+    },
+    {
+     "t": 3636.5,
+     "s": "S",
+     "es": "No se sientan mal si cometen errores en el futuro. Todos compramos cosas estúpidas a veces. Es humano.",
+     "ko": "앞으로 실수를 하더라도 자책하지 마세요. 우리 모두 가끔은 바보 같은 물건을 사요. 그게 사람이에요."
+    },
+    {
+     "t": 3644.2,
+     "s": "M",
+     "es": "Lo importante es no rendirse. Cada mes es una nueva oportunidad para organizar su presupuesto y su mente.",
+     "ko": "중요한 건 포기하지 않는 거예요. 매달이 예산과 마음을 정리할 새로운 기회예요."
+    },
+    {
+     "t": 3651.6,
+     "s": "S",
+     "es": "Recuerden que ustedes tienen el poder. Ustedes pueden romper la mentalidad de escasez de su familia.",
+     "ko": "힘은 여러분에게 있다는 걸 기억하세요. 여러분은 집안에 내려온 결핍의 사고방식을 깰 수 있어요."
+    },
+    {
+     "t": 3659.1,
+     "s": "M",
+     "es": "Ustedes pueden crear abundancia y vivir una vida tranquila y libre de deudas.",
+     "ko": "여러분은 풍요를 만들고, 평온하고 빚 없는 삶을 살 수 있어요."
+    },
+    {
+     "t": 3665.2,
+     "s": "S",
+     "es": "Les invitamos a escuchar esta serie de seis partes muchas veces. El vocabulario es excelente para practicar su español.",
+     "ko": "여섯 부로 된 이 시리즈를 여러 번 들어 보세요. 어휘가 스페인어 연습에 아주 좋아요."
+    },
+    {
+     "t": 3673.6,
+     "s": "M",
+     "es": "Hablen de dinero con sus amigos, con sus parejas y con sus hijos. Rompan el tabú hoy mismo.",
+     "ko": "친구들과, 연인과, 자녀들과 돈 이야기를 하세요. 오늘 당장 금기를 깨세요."
+    },
+    {
+     "t": 3680.3,
+     "s": "S",
+     "es": "Ha sido un honor hacer este viaje con ustedes.",
+     "ko": "여러분과 이 여정을 함께해서 영광이었어요."
+    },
+    {
+     "t": 3683.8,
+     "s": "M",
+     "es": "Muchas gracias por ser parte de Easy Spanish Podcast.",
+     "ko": "이지 스패니시 팟캐스트의 일원이 되어 주셔서 정말 감사해요."
+    },
+    {
+     "t": 3689.2,
+     "s": "S",
+     "es": "Nos vemos en nuestras próximas aventuras con temas nuevos.",
+     "ko": "새로운 주제로 다음 모험에서 만나요."
+    },
+    {
+     "t": 3693.7,
+     "s": "M",
+     "es": "Adiós y sean muy felices.",
+     "ko": "안녕, 아주 행복하세요."
+    },
+    {
+     "t": 3695.8,
+     "s": "S",
+     "es": "Hasta siempre, amigos.",
+     "ko": "언제까지나 안녕, 여러분."
+    },
+    {
+     "t": 3697.7,
+     "s": "M",
+     "es": "Cuiden su mente y cuiden su dinero.",
+     "ko": "마음을 돌보고 돈도 돌보세요."
+    }
+   ]
+  }
+ ]
+}
