@@ -1,0 +1,2423 @@
+{
+ "id": "es-2026-12-08",
+ "translation": "en",
+ "lang": "es",
+ "date": "2026-12-08",
+ "title": "자유 vs 책임 — 혼자 살아 보니 알게 된 어른의 현실",
+ "es": "Tienes la libertad de comer dulces, pero la responsabilidad de cuidar tu salud.",
+ "emoji": "⚖️",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "Freedom vs Responsibility (B1) | Learn español with Podcast | episode 58 | Easy Spanish",
+ "youtube": "9Z8AT9UhPZo",
+ "duration": "16:00",
+ "speakers": {
+  "S": "Sofía",
+  "M": "Mateo"
+ },
+ "hideCast": true,
+ "summary": "막 독립해서 혼자 살기 시작한 진행자가 '화장지는 저절로 생기지 않는다'는 깨달음으로 이야기를 열어요. 어릴 때 꿈꾸던 자유(하루 종일 과자 먹기)부터 파티 뒤 청소, 첫 월급과 공과금·예산, 배달 음식과 요리, 강아지 입양, 혼자 여행, 어른의 우정, 병원 예약, 인터넷에서의 말, 환경까지 — 자유에는 늘 책임이 따른다는 것을 일상 예시로 풀어 가요. 불완료과거와 부정과거 대비, tener que, la libertad de + 동사원형, lo que + 접속법을 익히기 좋은 B1 회화예요.",
+ "topics": [
+  "독립: me mudé · firmé el contrato · vivo sola · el papel higiénico",
+  "어린 시절: quería ser grande · comer dulces todo el día",
+  "집안일: limpiar la cocina · lavar los platos · organizarse",
+  "돈: el primer salario · las facturas · hacer un presupuesto · ahorrar",
+  "음식·반려동물: pedir comida a domicilio · dar pereza · sacar a pasear al perro",
+  "여행·우정: perder el avión · el tren equivocado · mantener una amistad",
+  "건강·인터넷·환경: hacer una cita · la huella digital · reciclar",
+  "문법: 불완료과거 vs 부정과거 · tener que · la libertad de + inf. · lo que + 접속법 · si + 현재"
+ ],
+ "grammar": [
+  {
+   "title": "① 불완료과거 — 어릴 때는 늘 그랬다 (-aba, -ía)",
+   "lead": "과거의 습관·반복·상태는 <b>불완료과거</b>로 말해요. -ar: <b>-aba</b>, -er/-ir: <b>-ía</b>. ser·ir는 불규칙(era, iba).",
+   "table": {
+    "head": [
+     "verb",
+     "form",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "tener",
+      "tenía",
+      "I had / was (10 years old)"
+     ],
+     [
+      "decir",
+      "decía",
+      "I used to say"
+     ],
+     [
+      "pensar",
+      "pensaba",
+      "I used to think"
+     ],
+     [
+      "querer",
+      "quería",
+      "I wanted"
+     ],
+     [
+      "ser",
+      "eran / éramos",
+      "they were / we were"
+     ],
+     [
+      "ir",
+      "íbamos",
+      "we used to go"
+     ],
+     [
+      "gastar",
+      "gastaba",
+      "I used to spend"
+     ],
+     [
+      "comprar",
+      "compraba",
+      "I used to buy"
+     ]
+    ]
+   },
+   "tip": "Antes yo gastaba el dinero sin pensar. Ahora guardo una parte todos los meses. — antes + 불완료 / ahora + 현재로 대비해요."
+  },
+  {
+   "title": "② 부정과거 — 한 번 일어나고 끝난 일",
+   "lead": "어제·토요일·지난주처럼 <b>끝난 한 번의 사건</b>은 부정과거로 말해요. tener→tuve, ir/ser→fui·fue, hacer→hiciste는 불규칙이에요.",
+   "examples": [
+    [
+     "Por fin me mudé. Ayer firmé el contrato.",
+     "I finally moved. Yesterday I signed the lease."
+    ],
+    [
+     "Invité a unos amigos el sábado. Fue muy divertido.",
+     "I had some friends over on Saturday. It was a lot of fun."
+    ],
+    [
+     "Yo tuve que limpiar toda la cocina sola.",
+     "I had to clean the whole kitchen by myself."
+    ],
+    [
+     "Mi hermano adoptó un perro la semana pasada.",
+     "My brother adopted a dog last week."
+    ],
+    [
+     "Una vez en Italia tomé el tren equivocado.",
+     "Once in Italy I took the wrong train."
+    ],
+    [
+     "¿Y qué hiciste?",
+     "And what did you do?"
+    ]
+   ],
+   "tip": "배경은 불완료, 사건은 부정과거: Ayer llovía muchísimo, hacía mucho frío y mi hermano tuvo que salir a las 6."
+  },
+  {
+   "title": "③ tener que + 동사원형 — 해야 한다",
+   "lead": "<b>tener que + inf.</b>는 의무·필요를 나타내요. 이 에피소드의 '책임'은 거의 다 이 구문으로 말해요.",
+   "examples": [
+    [
+     "Yo tengo que comprarlo.",
+     "I have to buy it myself."
+    ],
+    [
+     "Tienes que pagar por los servicios que usas.",
+     "You have to pay for the services you use."
+    ],
+    [
+     "Tienes que hacer un presupuesto.",
+     "You have to make a budget."
+    ],
+    [
+     "Mi hermano tiene que sacarlo a pasear tres veces al día.",
+     "My brother has to take him for a walk three times a day."
+    ],
+    [
+     "No teníamos que preocuparnos de nada.",
+     "We didn't have to worry about anything."
+    ],
+    [
+     "Tuve que pagar con mi dinero.",
+     "I had to pay with my own money."
+    ]
+   ],
+   "tip": "대명사는 동사원형 뒤에 붙여요: tengo que comprarlo = lo tengo que comprar."
+  },
+  {
+   "title": "④ la libertad de / la responsabilidad de + 동사원형",
+   "lead": "명사 뒤에 <b>de + 동사원형</b>을 붙여 '~할 자유 / ~할 책임'을 말해요. pero로 둘을 대비하는 것이 이 에피소드의 기본 문형이에요.",
+   "examples": [
+    [
+     "Tienes la libertad de comer dulces, pero tienes la responsabilidad de cuidar tu salud.",
+     "You have the freedom to eat sweets, but you have the responsibility to take care of your health."
+    ],
+    [
+     "Tenía la libertad de hacer una fiesta, pero la responsabilidad de limpiar el suelo.",
+     "I had the freedom to throw a party, but the responsibility of cleaning the floor."
+    ],
+    [
+     "Tenemos la libertad de elegir a nuestros amigos.",
+     "We have the freedom to choose our friends."
+    ],
+    [
+     "Tenemos la responsabilidad de no hacer daño a otras personas.",
+     "We have the responsibility not to hurt other people."
+    ],
+    [
+     "Aprendes que eres capaz de sobrevivir.",
+     "You learn that you're capable of surviving."
+    ]
+   ],
+   "tip": "같은 틀: tener miedo de, ser capaz de, tener ganas de + 동사원형."
+  },
+  {
+   "title": "⑤ lo que / cuando / donde + 접속법 — 무엇이든, 언제든",
+   "lead": "아직 정해지지 않은 것(무엇이든·언제든·어디든)을 말할 때 관계절에 <b>접속법</b>을 써요. antes de que, aunque 뒤에도 접속법이 와요.",
+   "examples": [
+    [
+     "Quiero ser grande para hacer lo que yo quiera.",
+     "I want to be grown up so I can do whatever I want."
+    ],
+    [
+     "Puedes invitar a tus amigos cuando quieras.",
+     "You can invite your friends whenever you want."
+    ],
+    [
+     "Tenemos la libertad de decir lo que queramos.",
+     "We have the freedom to say whatever we want."
+    ],
+    [
+     "El capitán puede navegar hacia donde él quiera.",
+     "The captain can sail wherever he wants."
+    ],
+    [
+     "Llamar al dentista antes de que empeore.",
+     "Call the dentist before it gets worse."
+    ],
+    [
+     "Hacer las cosas bien, aunque tomen más tiempo.",
+     "Doing things right, even if they take more time."
+    ]
+   ],
+   "tip": "사실을 말하면 직설법: aunque estoy cansada(실제로 피곤함) / aunque tomen más tiempo(걸릴지도 모르지만)."
+  },
+  {
+   "title": "⑥ Si + 현재, 현재/미래 — 실제로 있을 법한 조건",
+   "lead": "<b>si + 직설법 현재</b> 뒤에 현재·미래·ir a를 써서 '~하면 ~한다'를 말해요. si 뒤에는 미래형이나 접속법 현재를 쓰지 않아요.",
+   "examples": [
+    [
+     "Si no pagas la luz, te cortan la electricidad.",
+     "If you don't pay the electric bill, they cut off your power."
+    ],
+    [
+     "Si pierdes el avión, nadie te va a ayudar.",
+     "If you miss your flight, nobody is going to help you."
+    ],
+    [
+     "Si como chocolate por la mañana, me duele el estómago.",
+     "If I eat chocolate in the morning, my stomach hurts."
+    ],
+    [
+     "Si el barco se hunde, es su culpa.",
+     "If the ship sinks, it's his fault."
+    ],
+    [
+     "Si todos usamos nuestra libertad para cuidar nuestro barrio, la ciudad será un lugar mucho mejor.",
+     "If we all use our freedom to take care of our neighborhood, the city will be a much better place."
+    ]
+   ]
+  },
+  {
+   "title": "⑦ dar pereza · doler · importar · encantar — gustar형 동사",
+   "lead": "<b>me/te/le/nos + 동사(3인칭)</b>: 느끼는 사람이 간접목적어, 원인이 주어예요.",
+   "examples": [
+    [
+     "A veces da mucha pereza.",
+     "Sometimes you really can't be bothered."
+    ],
+    [
+     "Nos da pereza o tenemos miedo de los médicos.",
+     "We can't be bothered, or we're afraid of doctors."
+    ],
+    [
+     "Me duele el estómago. / Si me duele una muela…",
+     "My stomach hurts. / If I have a toothache…"
+    ],
+    [
+     "Al perro no le importa.",
+     "The dog doesn't care."
+    ],
+    [
+     "Me encantan los perros.",
+     "I love dogs."
+    ],
+    [
+     "Me gustaba la libertad de cambiar mi estilo.",
+     "I liked the freedom to change my style."
+    ]
+   ],
+   "tip": "dar miedo(무섭다), dar pereza(귀찮다), dar igual(상관없다)처럼 dar + 명사 표현이 많아요: Da un poco de miedo."
+  }
+ ],
+ "phrases": [
+  [
+   "El papel higiénico no aparece mágicamente en el baño.",
+   "Toilet paper doesn't magically appear in the bathroom."
+  ],
+  [
+   "Tienes la libertad de comer dulces, pero tienes la responsabilidad de cuidar tu salud.",
+   "You have the freedom to eat sweets, but you have the responsibility to take care of your health."
+  ],
+  [
+   "La libertad no significa hacer cosas tontas, significa elegir lo mejor para ti.",
+   "Freedom doesn't mean doing silly things; it means choosing what's best for you."
+  ],
+  [
+   "Es que todo tiene un precio.",
+   "The thing is, everything has a price."
+  ],
+  [
+   "Eso es ser responsable: sacrificar un poco de libertad hoy para tener tranquilidad en el futuro.",
+   "That's being responsible: giving up a little freedom today to have peace of mind in the future."
+  ],
+  [
+   "Un animal es un compromiso de muchos años, no es un juguete.",
+   "An animal is a commitment of many years, not a toy."
+  ],
+  [
+   "Lo que escribes en internet se queda en internet.",
+   "What you write on the internet stays on the internet."
+  ],
+  [
+   "Ser adulto es como ser el capitán de un barco.",
+   "Being an adult is like being the captain of a ship."
+  ],
+  [
+   "Lo importante es no tener miedo a cometer errores.",
+   "The important thing is not to be afraid of making mistakes."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "la libertad",
+   "ko": "freedom",
+   "ex": "Tienes mucha libertad ahora.",
+   "exKo": "You have a lot of freedom now."
+  },
+  {
+   "es": "la responsabilidad",
+   "ko": "responsibility",
+   "ex": "Es nuestra responsabilidad cuidar nuestro cuerpo.",
+   "exKo": "It's our responsibility to take care of our body."
+  },
+  {
+   "es": "responsable",
+   "ko": "responsible",
+   "ex": "Nuestros padres eran los responsables.",
+   "exKo": "Our parents were the responsible ones."
+  },
+  {
+   "es": "mudarse",
+   "ko": "to move (house)",
+   "ex": "Por fin me mudé.",
+   "exKo": "I finally moved."
+  },
+  {
+   "es": "firmar el contrato",
+   "ko": "to sign the contract / lease",
+   "ex": "Ayer firmé el contrato.",
+   "exKo": "Yesterday I signed the lease."
+  },
+  {
+   "es": "darse cuenta de",
+   "ko": "to realize",
+   "ex": "Hoy me di cuenta de algo importante.",
+   "exKo": "Today I realized something important."
+  },
+  {
+   "es": "el papel higiénico",
+   "ko": "toilet paper",
+   "ex": "El papel higiénico no aparece mágicamente en el baño.",
+   "exKo": "Toilet paper doesn't magically appear in the bathroom."
+  },
+  {
+   "es": "tomar decisiones",
+   "ko": "to make decisions",
+   "ex": "Crecemos y tomamos nuestras propias decisiones.",
+   "exKo": "We grow up and make our own decisions."
+  },
+  {
+   "es": "crecer",
+   "ko": "to grow up",
+   "ex": "La vida cambia cuando crecemos.",
+   "exKo": "Life changes when we grow up."
+  },
+  {
+   "es": "los dulces",
+   "ko": "sweets, candy",
+   "ex": "La libertad era comer dulces todo el día.",
+   "exKo": "Freedom meant eating sweets all day."
+  },
+  {
+   "es": "el almuerzo",
+   "ko": "lunch",
+   "ex": "Chocolate en el desayuno, en el almuerzo y en la cena.",
+   "exKo": "Chocolate for breakfast, lunch, and dinner."
+  },
+  {
+   "es": "la clave",
+   "ko": "the key (point)",
+   "ex": "Ahí está la clave.",
+   "exKo": "That's the key."
+  },
+  {
+   "es": "cuidar",
+   "ko": "to take care of",
+   "ex": "Tienes la responsabilidad de cuidar tu salud.",
+   "exKo": "You have the responsibility to take care of your health."
+  },
+  {
+   "es": "tonto",
+   "ko": "silly, foolish",
+   "ex": "La libertad no significa hacer cosas tontas.",
+   "exKo": "Freedom doesn't mean doing silly things."
+  },
+  {
+   "es": "la mentalidad",
+   "ko": "mindset",
+   "ex": "Es un cambio de mentalidad.",
+   "exKo": "It's a change of mindset."
+  },
+  {
+   "es": "decorar",
+   "ko": "to decorate",
+   "ex": "Puedo decorar el apartamento como me gusta.",
+   "exKo": "I can decorate the apartment the way I like."
+  },
+  {
+   "es": "la limpieza",
+   "ko": "cleaning",
+   "ex": "La famosa limpieza del domingo por la mañana.",
+   "exKo": "The famous Sunday-morning cleanup."
+  },
+  {
+   "es": "lavar los platos",
+   "ko": "to wash the dishes",
+   "ex": "La responsabilidad de limpiar el suelo y lavar los platos.",
+   "exKo": "The responsibility of cleaning the floor and washing the dishes."
+  },
+  {
+   "es": "el suelo",
+   "ko": "floor",
+   "ex": "Tuve que limpiar el suelo.",
+   "exKo": "I had to clean the floor."
+  },
+  {
+   "es": "organizarse",
+   "ko": "to get organized",
+   "ex": "Estoy aprendiendo a organizarme.",
+   "exKo": "I'm learning to get organized."
+  },
+  {
+   "es": "el salario",
+   "ko": "salary, paycheck",
+   "ex": "Recuerdo mi primer salario.",
+   "exKo": "I remember my first paycheck."
+  },
+  {
+   "es": "gastar",
+   "ko": "to spend",
+   "ex": "Nadie te pregunta en qué lo gastas.",
+   "exKo": "Nobody asks what you spend it on."
+  },
+  {
+   "es": "el buzón",
+   "ko": "mailbox",
+   "ex": "Llegan las cartas en el buzón.",
+   "exKo": "The letters arrive in the mailbox."
+  },
+  {
+   "es": "la factura",
+   "ko": "bill, invoice",
+   "ex": "Tenemos la responsabilidad de pagar facturas.",
+   "exKo": "We have the responsibility to pay bills."
+  },
+  {
+   "es": "la luz",
+   "ko": "electricity; light",
+   "ex": "Si no pagas la luz, te cortan la electricidad.",
+   "exKo": "If you don't pay the electric bill, they cut off your power."
+  },
+  {
+   "es": "el alquiler",
+   "ko": "rent",
+   "ex": "Cuánto vas a gastar en alquiler.",
+   "exKo": "How much you're going to spend on rent."
+  },
+  {
+   "es": "el presupuesto",
+   "ko": "budget",
+   "ex": "Tienes que hacer un presupuesto.",
+   "exKo": "You have to make a budget."
+  },
+  {
+   "es": "ahorrar",
+   "ko": "to save (money)",
+   "ex": "Decidir cuánto para ahorrar.",
+   "exKo": "Deciding how much to save."
+  },
+  {
+   "es": "la tranquilidad",
+   "ko": "peace of mind",
+   "ex": "Para tener tranquilidad en el futuro.",
+   "exKo": "To have peace of mind in the future."
+  },
+  {
+   "es": "pedir comida a domicilio",
+   "ko": "to order food delivery",
+   "ex": "Puedes pedir comida a domicilio todos los días.",
+   "exKo": "You can order delivery every day."
+  },
+  {
+   "es": "la comida rápida",
+   "ko": "fast food",
+   "ex": "La comida rápida tiene mucha sal y grasa.",
+   "exKo": "Fast food has a lot of salt and fat."
+  },
+  {
+   "es": "la grasa",
+   "ko": "fat, grease",
+   "ex": "Tiene mucha sal y grasa.",
+   "exKo": "It has a lot of salt and fat."
+  },
+  {
+   "es": "el amor propio",
+   "ko": "self-love",
+   "ex": "Cocinar es un acto de amor propio.",
+   "exKo": "Cooking is an act of self-love."
+  },
+  {
+   "es": "dar pereza",
+   "ko": "to feel like too much effort",
+   "ex": "A veces da mucha pereza.",
+   "exKo": "Sometimes you really can't be bothered."
+  },
+  {
+   "es": "adoptar",
+   "ko": "to adopt",
+   "ex": "Mi hermano adoptó un perro.",
+   "exKo": "My brother adopted a dog."
+  },
+  {
+   "es": "el cachorro",
+   "ko": "puppy",
+   "ex": "Un cachorro precioso.",
+   "exKo": "A gorgeous puppy."
+  },
+  {
+   "es": "portarse mal",
+   "ko": "to misbehave",
+   "ex": "¿El perro se porta mal?",
+   "exKo": "Does the dog misbehave?"
+  },
+  {
+   "es": "sacar a pasear",
+   "ko": "to take for a walk",
+   "ex": "Tiene que sacarlo a pasear tres veces al día.",
+   "exKo": "He has to take him for a walk three times a day."
+  },
+  {
+   "es": "el compromiso",
+   "ko": "commitment",
+   "ex": "Un animal es un compromiso de muchos años.",
+   "exKo": "An animal is a commitment of many years."
+  },
+  {
+   "es": "el juguete",
+   "ko": "toy",
+   "ex": "No es un juguete.",
+   "exKo": "It's not a toy."
+  },
+  {
+   "es": "el veterinario",
+   "ko": "vet",
+   "ex": "Un perro necesita ir al veterinario.",
+   "exKo": "A dog needs to go to the vet."
+  },
+  {
+   "es": "discutir",
+   "ko": "to argue",
+   "ex": "No tienes que discutir con nadie.",
+   "exKo": "You don't have to argue with anyone."
+  },
+  {
+   "es": "perder el avión",
+   "ko": "to miss the flight",
+   "ex": "Si pierdes el avión, nadie te va a ayudar.",
+   "exKo": "If you miss your flight, nobody is going to help you."
+  },
+  {
+   "es": "el billete",
+   "ko": "ticket",
+   "ex": "Tienes que comprar otro billete.",
+   "exKo": "You have to buy another ticket."
+  },
+  {
+   "es": "equivocado",
+   "ko": "wrong, mistaken",
+   "ex": "Tomé el tren equivocado.",
+   "exKo": "I took the wrong train."
+  },
+  {
+   "es": "solucionar",
+   "ko": "to solve",
+   "ex": "Tienes que solucionar el problema tú mismo.",
+   "exKo": "You have to solve the problem yourself."
+  },
+  {
+   "es": "la planificación",
+   "ko": "planning",
+   "ex": "Requiere mucha atención y buena planificación.",
+   "exKo": "It requires a lot of attention and good planning."
+  },
+  {
+   "es": "la amistad",
+   "ko": "friendship",
+   "ex": "La amistad puede desaparecer poco a poco.",
+   "exKo": "The friendship can fade away little by little."
+  },
+  {
+   "es": "el recreo",
+   "ko": "recess, break time",
+   "ex": "Solo juegas con ellos en el recreo.",
+   "exKo": "You just play with them at recess."
+  },
+  {
+   "es": "la pareja",
+   "ko": "partner; couple",
+   "ex": "Todos tenemos trabajos, parejas, problemas.",
+   "exKo": "We all have jobs, partners, problems."
+  },
+  {
+   "es": "el esfuerzo",
+   "ko": "effort",
+   "ex": "Mantener una amistad requiere esfuerzo.",
+   "exKo": "Keeping up a friendship takes effort."
+  },
+  {
+   "es": "la cita",
+   "ko": "appointment",
+   "ex": "Hacer citas para ir al médico o al dentista.",
+   "exKo": "Making appointments to go to the doctor or the dentist."
+  },
+  {
+   "es": "la muela",
+   "ko": "molar, back tooth",
+   "ex": "Si me duele una muela…",
+   "exKo": "If I have a toothache…"
+  },
+  {
+   "es": "empeorar",
+   "ko": "to get worse",
+   "ex": "Llamar al dentista antes de que empeore.",
+   "exKo": "Call the dentist before it gets worse."
+  },
+  {
+   "es": "las redes sociales",
+   "ko": "social media",
+   "ex": "¿Qué piensas sobre internet y las redes sociales?",
+   "exKo": "What do you think about the internet and social media?"
+  },
+  {
+   "es": "la huella digital",
+   "ko": "digital footprint",
+   "ex": "Es verdad, tu huella digital.",
+   "exKo": "That's true — your digital footprint."
+  },
+  {
+   "es": "hacer daño",
+   "ko": "to hurt, to harm",
+   "ex": "No hacer daño a otras personas con nuestras palabras.",
+   "exKo": "Not to hurt other people with our words."
+  },
+  {
+   "es": "la pantalla",
+   "ko": "screen",
+   "ex": "Detrás de la pantalla hay personas reales.",
+   "exKo": "Behind the screen there are real people."
+  },
+  {
+   "es": "la herramienta",
+   "ko": "tool",
+   "ex": "Una excelente manera de usar esa herramienta.",
+   "exKo": "An excellent way to use that tool."
+  },
+  {
+   "es": "el medio ambiente",
+   "ko": "the environment",
+   "ex": "El medio ambiente es responsabilidad de todos.",
+   "exKo": "The environment is everyone's responsibility."
+  },
+  {
+   "es": "contaminar",
+   "ko": "to pollute",
+   "ex": "Las fábricas contaminan el aire y el agua.",
+   "exKo": "Factories pollute the air and the water."
+  },
+  {
+   "es": "reciclar",
+   "ko": "to recycle",
+   "ex": "Siempre reciclo el plástico y el cartón.",
+   "exKo": "I always recycle plastic and cardboard."
+  },
+  {
+   "es": "el cartón",
+   "ko": "cardboard",
+   "ex": "Reciclo el plástico y el cartón en mi casa.",
+   "exKo": "I recycle plastic and cardboard at home."
+  },
+  {
+   "es": "la basura",
+   "ko": "trash, garbage",
+   "ex": "Es muy fácil tirar todo a la misma basura.",
+   "exKo": "It's very easy to throw everything in the same trash can."
+  },
+  {
+   "es": "el barrio",
+   "ko": "neighborhood",
+   "ex": "Cuidar nuestro barrio.",
+   "exKo": "Taking care of our neighborhood."
+  },
+  {
+   "es": "a flote",
+   "ko": "afloat",
+   "ex": "Mantener el barco a flote.",
+   "exKo": "To keep the ship afloat."
+  },
+  {
+   "es": "hundirse",
+   "ko": "to sink",
+   "ex": "Si el barco se hunde, es su culpa.",
+   "exKo": "If the ship sinks, it's his fault."
+  },
+  {
+   "es": "culpar",
+   "ko": "to blame",
+   "ex": "No puede culpar a sus padres.",
+   "exKo": "He can't blame his parents."
+  },
+  {
+   "es": "la mascota",
+   "ko": "pet",
+   "ex": "Tener mascotas requiere disciplina.",
+   "exKo": "Having pets takes discipline."
+  },
+  {
+   "es": "perezoso",
+   "ko": "lazy",
+   "ex": "No podemos ser perezosos.",
+   "exKo": "We can't be lazy."
+  },
+  {
+   "es": "el equilibrio",
+   "ko": "balance",
+   "ex": "Ser adultos es un equilibrio constante.",
+   "exKo": "Being adults is a constant balancing act."
+  },
+  {
+   "es": "pesado",
+   "ko": "heavy; tiresome",
+   "ex": "A veces sienten que ser adulto es muy pesado.",
+   "exKo": "Sometimes you feel that being an adult is a heavy load."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Por qué está cansada Sofía al principio del episodio?",
+   "options": [
+    "Trabajó toda la noche",
+    "Se mudó a su nuevo apartamento",
+    "Viajó a Italia",
+    "Paseó a su perro"
+   ],
+   "answer": 1,
+   "explain": "Sí, por fin me mudé. Ayer firmé el contrato y ahora vivo sola. — 막 이사해서 혼자 살기 시작했어요."
+  },
+  {
+   "q": "¿De qué se dio cuenta Sofía hoy?",
+   "options": [
+    "De que el alquiler es muy caro",
+    "De que no tiene amigos",
+    "De que el papel higiénico no aparece mágicamente",
+    "De que no sabe cocinar"
+   ],
+   "answer": 2,
+   "explain": "El papel higiénico no aparece mágicamente en el baño. Yo tengo que comprarlo. — 부모님 집의 '마법'이 사라진 거예요."
+  },
+  {
+   "q": "Cuando era niño, ¿qué pensaba Mateo que era la libertad?",
+   "options": [
+    "Vivir solo",
+    "Comer dulces todo el día y no dormir",
+    "Tener mucho dinero",
+    "Viajar por el mundo"
+   ],
+   "answer": 1,
+   "explain": "Yo pensaba que la libertad era comer dulces todo el día y no dormir. — 불완료과거 pensaba, era."
+  },
+  {
+   "q": "¿Qué tuvo que hacer Sofía después de la fiesta del sábado?",
+   "options": [
+    "Pagar la comida",
+    "Llamar a sus padres",
+    "Limpiar toda la cocina sola",
+    "Buscar un hotel"
+   ],
+   "answer": 2,
+   "explain": "Mis amigos se fueron a sus casas y yo tuve que limpiar toda la cocina sola. — tener que의 부정과거 tuve que."
+  },
+  {
+   "q": "¿Qué pasa si no pagas la luz?",
+   "options": [
+    "Te cortan la electricidad",
+    "Te suben el alquiler",
+    "Te llaman tus padres",
+    "No pasa nada"
+   ],
+   "answer": 0,
+   "explain": "Si no pagas la luz, te cortan la electricidad. — si + 현재, 현재."
+  },
+  {
+   "q": "¿Qué es «hacer un presupuesto»?",
+   "options": [
+    "Gastar sin pensar",
+    "Planear tu dinero",
+    "Pedir dinero al banco",
+    "Comprar ropa nueva"
+   ],
+   "answer": 1,
+   "explain": "Hacer un presupuesto es planear tu dinero: decidir cuánto vas a gastar en comida, cuánto en alquiler y cuánto para ahorrar."
+  },
+  {
+   "q": "¿Cuáles son los dos problemas de pedir comida todos los días?",
+   "options": [
+    "Es lento y aburrido",
+    "Es caro y no es bueno para el cuerpo",
+    "Llega fría y tarde",
+    "Es difícil y complicado"
+   ],
+   "answer": 1,
+   "explain": "Primero, es muy caro… y segundo, no es bueno para el cuerpo."
+  },
+  {
+   "q": "¿Por qué está estresado el hermano de Mateo?",
+   "options": [
+    "El perro se porta mal",
+    "El perro está enfermo",
+    "Tiene que sacar al perro a pasear tres veces al día",
+    "Perdió al perro"
+   ],
+   "answer": 2,
+   "explain": "El perro es bueno, pero mi hermano tiene que sacarlo a pasear tres veces al día. — 비 오는 새벽 6시에도 나가야 했어요."
+  },
+  {
+   "q": "¿Qué le pasó a Mateo en Italia?",
+   "options": [
+    "Perdió su pasaporte",
+    "Tomó el tren equivocado",
+    "Perdió el avión",
+    "Le robaron el dinero"
+   ],
+   "answer": 1,
+   "explain": "Una vez en Italia tomé el tren equivocado. Me fui a otra ciudad por error. — 밤늦게 호텔을 찾아 자기 돈으로 냈어요."
+  },
+  {
+   "q": "Según Sofía, ¿qué requiere mantener una amistad de adulto?",
+   "options": [
+    "Dinero",
+    "Esfuerzo",
+    "Suerte",
+    "Estar en la misma clase"
+   ],
+   "answer": 1,
+   "explain": "Mantener una amistad de adulto es una gran responsabilidad, requiere esfuerzo: llamar, organizar cenas, escuchar sus problemas."
+  },
+  {
+   "q": "Completa: «Quiero ser grande para hacer lo que yo ___».",
+   "options": [
+    "quiero",
+    "quería",
+    "quiera",
+    "querré"
+   ],
+   "answer": 2,
+   "explain": "lo que + 접속법: 아직 정해지지 않은 '무엇이든'이라서 quiera를 써요. (cuando quieras, lo que queramos도 같은 원리)"
+  },
+  {
+   "q": "¿Con qué comparan ser adulto al final?",
+   "options": [
+    "Con ser el capitán de un barco",
+    "Con conducir un coche",
+    "Con subir una montaña",
+    "Con tener un perro"
+   ],
+   "answer": 0,
+   "explain": "Ser adulto es como ser el capitán de un barco: 어디로든 갈 자유가 있지만 배를 띄워 두고 승객을 돌볼 책임도 있어요."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Greetings — living alone for the first time",
+   "lines": [
+    {
+     "t": 0.4,
+     "s": "M",
+     "es": "Bienvenidos a Easy Spanish Podcast.",
+     "ko": "Welcome to Easy Spanish Podcast."
+    },
+    {
+     "t": 3.8,
+     "s": "M",
+     "es": "Hola a todos, bienvenidos a un nuevo episodio de Easy Spanish Podcast.",
+     "ko": "Hi everyone, welcome to a new episode of Easy Spanish Podcast."
+    },
+    {
+     "t": 10.6,
+     "s": "S",
+     "es": "Hola, amigos, qué bueno estar aquí con ustedes otra vez.",
+     "ko": "Hi, friends, it's so good to be here with you again."
+    },
+    {
+     "t": 14.9,
+     "s": "M",
+     "es": "¿Cómo estás hoy?",
+     "ko": "How are you today?"
+    },
+    {
+     "t": 16.1,
+     "s": "S",
+     "es": "Estoy muy feliz, la verdad, pero también estoy muy cansada.",
+     "ko": "I'm really happy, honestly, but I'm also very tired."
+    },
+    {
+     "t": 20.7,
+     "s": "M",
+     "es": "¿Cansada?",
+     "ko": "Tired?"
+    },
+    {
+     "t": 21.4,
+     "s": "M",
+     "es": "¿Hiciste algo especial este fin de semana?",
+     "ko": "Did you do something special this weekend?"
+    },
+    {
+     "t": 24.5,
+     "s": "S",
+     "es": "Sí, por fin me mudé.",
+     "ko": "Yes, I finally moved."
+    },
+    {
+     "t": 26.0,
+     "s": "S",
+     "es": "Ayer firmé el contrato y ahora vivo sola en mi nuevo apartamento.",
+     "ko": "Yesterday I signed the lease, and now I live alone in my new apartment."
+    },
+    {
+     "t": 31.1,
+     "s": "M",
+     "es": "¡Qué maravilla!",
+     "ko": "How wonderful!"
+    },
+    {
+     "t": 32.3,
+     "s": "M",
+     "es": "¡Felicidades!",
+     "ko": "Congratulations!"
+    },
+    {
+     "t": 33.2,
+     "s": "M",
+     "es": "Eso es un paso muy grande.",
+     "ko": "That's a very big step."
+    },
+    {
+     "t": 35.4,
+     "s": "M",
+     "es": "Tienes mucha libertad ahora.",
+     "ko": "You have a lot of freedom now."
+    },
+    {
+     "t": 37.7,
+     "s": "S",
+     "es": "Muchas gracias.",
+     "ko": "Thank you so much."
+    },
+    {
+     "t": 38.9,
+     "s": "S",
+     "es": "Sí, tengo mucha libertad, pero hoy me di cuenta de algo importante.",
+     "ko": "Yes, I have a lot of freedom, but today I realized something important."
+    },
+    {
+     "t": 44.3,
+     "s": "M",
+     "es": "¿De qué te diste cuenta?",
+     "ko": "What did you realize?"
+    },
+    {
+     "t": 46.0,
+     "s": "S",
+     "es": "Me di cuenta de que el papel higiénico no aparece mágicamente en el baño.",
+     "ko": "I realized that toilet paper doesn't magically appear in the bathroom."
+    },
+    {
+     "t": 50.9,
+     "s": "S",
+     "es": "Yo tengo que comprarlo.",
+     "ko": "I have to buy it myself."
+    },
+    {
+     "t": 52.8,
+     "s": "M",
+     "es": "Claro, la magia de la casa de los padres desaparece, y de eso vamos a hablar hoy.",
+     "ko": "Of course, the magic of your parents' house disappears, and that's what we're going to talk about today."
+    },
+    {
+     "t": 59.2,
+     "s": "S",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 60.3,
+     "s": "S",
+     "es": "El tema de hoy es libertad versus responsabilidad, una realidad de la vida diaria.",
+     "ko": "Today's topic is freedom versus responsibility, a reality of everyday life."
+    },
+    {
+     "t": 67.3,
+     "s": "M",
+     "es": "Es un tema perfecto.",
+     "ko": "It's a perfect topic."
+    },
+    {
+     "t": 68.6,
+     "s": "M",
+     "es": "Vamos a hablar de cómo la vida cambia cuando crecemos y tomamos nuestras propias decisiones.",
+     "ko": "We're going to talk about how life changes when we grow up and make our own decisions."
+    },
+    {
+     "t": 74.5,
+     "s": "S",
+     "es": "Como siempre, usamos un español natural y claro para ayudarlos a mejorar su nivel.",
+     "ko": "As always, we use natural, clear Spanish to help you improve your level."
+    },
+    {
+     "t": 80.6,
+     "s": "S",
+     "es": "Empecemos.",
+     "ko": "Let's begin."
+    }
+   ]
+  },
+  {
+   "title": "When we were kids — sweets all day",
+   "lines": [
+    {
+     "t": 81.5,
+     "s": "M",
+     "es": "¿Sabes?",
+     "ko": "You know what?"
+    },
+    {
+     "t": 82.1,
+     "s": "M",
+     "es": "Cuando somos niños, siempre queremos ser adultos.",
+     "ko": "When we're kids, we always want to be adults."
+    },
+    {
+     "t": 86.2,
+     "s": "S",
+     "es": "Sí, es verdad.",
+     "ko": "Yes, that's true."
+    },
+    {
+     "t": 87.3,
+     "s": "S",
+     "es": "Yo recuerdo que cuando tenía 10 años decía: «Quiero ser grande para hacer lo que yo quiera».",
+     "ko": "I remember that when I was 10, I used to say, \"I want to be grown up so I can do whatever I want.\""
+    },
+    {
+     "t": 93.7,
+     "s": "M",
+     "es": "Todos decíamos eso.",
+     "ko": "We all used to say that."
+    },
+    {
+     "t": 95.2,
+     "s": "M",
+     "es": "Yo pensaba que la libertad era comer dulces todo el día y no dormir.",
+     "ko": "I thought freedom meant eating sweets all day and not sleeping."
+    },
+    {
+     "t": 100.2,
+     "s": "S",
+     "es": "Yo también quería comer chocolate en el desayuno, en el almuerzo y en la cena.",
+     "ko": "I also wanted to eat chocolate for breakfast, lunch, and dinner."
+    },
+    {
+     "t": 106.2,
+     "s": "M",
+     "es": "Y ahora... ahora eres adulta.",
+     "ko": "And now... now you're an adult."
+    },
+    {
+     "t": 108.2,
+     "s": "M",
+     "es": "Puedes comer chocolate en el desayuno si quieres.",
+     "ko": "You can eat chocolate for breakfast if you want."
+    },
+    {
+     "t": 111.5,
+     "s": "M",
+     "es": "¿Lo haces?",
+     "ko": "Do you?"
+    },
+    {
+     "t": 112.8,
+     "s": "S",
+     "es": "No, no lo hago, porque si como chocolate por la mañana me duele el estómago y luego tengo que trabajar.",
+     "ko": "No, I don't, because if I eat chocolate in the morning my stomach hurts, and then I have to work."
+    },
+    {
+     "t": 119.9,
+     "s": "M",
+     "es": "Ahí está la clave.",
+     "ko": "That's the key."
+    },
+    {
+     "t": 121.2,
+     "s": "M",
+     "es": "Tienes la libertad de comer dulces, pero tienes la responsabilidad de cuidar tu salud.",
+     "ko": "You have the freedom to eat sweets, but you have the responsibility to take care of your health."
+    },
+    {
+     "t": 127.4,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 128.1,
+     "s": "S",
+     "es": "La libertad no significa hacer cosas tontas, significa elegir lo mejor para ti.",
+     "ko": "Freedom doesn't mean doing silly things; it means choosing what's best for you."
+    },
+    {
+     "t": 134.0,
+     "s": "M",
+     "es": "Es un cambio de mentalidad.",
+     "ko": "It's a change of mindset."
+    },
+    {
+     "t": 136.1,
+     "s": "M",
+     "es": "Antes nuestros padres nos decían: «No comas eso» o «Vete a dormir».",
+     "ko": "Before, our parents would tell us, \"Don't eat that\" or \"Go to bed.\""
+    },
+    {
+     "t": 141.1,
+     "s": "S",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 141.3,
+     "s": "S",
+     "es": "Nuestros padres eran los responsables.",
+     "ko": "Our parents were the responsible ones."
+    },
+    {
+     "t": 144.1,
+     "s": "S",
+     "es": "Nosotros solo éramos libres para jugar.",
+     "ko": "We were just free to play."
+    }
+   ]
+  },
+  {
+   "title": "Freedom at home — the party and the cleanup",
+   "lines": [
+    {
+     "t": 147.0,
+     "s": "M",
+     "es": "Y ahora que vives sola, ¿cómo sientes esa libertad en tu casa?",
+     "ko": "And now that you live alone, how does that freedom feel at home?"
+    },
+    {
+     "t": 151.5,
+     "s": "S",
+     "es": "Oh, es genial.",
+     "ko": "Oh, it's great."
+    },
+    {
+     "t": 152.5,
+     "s": "S",
+     "es": "Puedo decorar el apartamento como me gusta.",
+     "ko": "I can decorate the apartment the way I like."
+    },
+    {
+     "t": 155.4,
+     "s": "S",
+     "es": "Puedo poner música a las 10 de la noche.",
+     "ko": "I can put on music at 10 at night."
+    },
+    {
+     "t": 158.1,
+     "s": "M",
+     "es": "Y puedes invitar a tus amigos cuando quieras.",
+     "ko": "And you can invite your friends over whenever you want."
+    },
+    {
+     "t": 161.4,
+     "s": "M",
+     "es": "Nadie te dice que no.",
+     "ko": "Nobody tells you no."
+    },
+    {
+     "t": 162.9,
+     "s": "S",
+     "es": "Sí, es verdad.",
+     "ko": "Yes, that's true."
+    },
+    {
+     "t": 164.0,
+     "s": "S",
+     "es": "Invité a unos amigos el sábado.",
+     "ko": "I had some friends over on Saturday."
+    },
+    {
+     "t": 166.4,
+     "s": "S",
+     "es": "Fue muy divertido.",
+     "ko": "It was a lot of fun."
+    },
+    {
+     "t": 168.0,
+     "s": "M",
+     "es": "Pero escucho un «pero» en tu voz.",
+     "ko": "But I hear a \"but\" in your voice."
+    },
+    {
+     "t": 170.8,
+     "s": "M",
+     "es": "¿Qué pasó después?",
+     "ko": "What happened afterwards?"
+    },
+    {
+     "t": 172.3,
+     "s": "S",
+     "es": "Después mis amigos se fueron a sus casas y yo tuve que limpiar toda la cocina sola.",
+     "ko": "Afterwards my friends went home, and I had to clean the whole kitchen by myself."
+    },
+    {
+     "t": 178.9,
+     "s": "M",
+     "es": "Ah, la famosa limpieza del domingo por la mañana no es divertida.",
+     "ko": "Ah, the famous Sunday-morning cleanup is no fun."
+    },
+    {
+     "t": 183.6,
+     "s": "S",
+     "es": "Para nada.",
+     "ko": "Not at all."
+    },
+    {
+     "t": 184.4,
+     "s": "S",
+     "es": "Tenía la libertad de hacer una fiesta, pero la responsabilidad de limpiar el suelo y lavar los platos.",
+     "ko": "I had the freedom to throw a party, but the responsibility of cleaning the floor and washing the dishes."
+    },
+    {
+     "t": 191.3,
+     "s": "M",
+     "es": "Es que todo tiene un precio.",
+     "ko": "The thing is, everything has a price."
+    },
+    {
+     "t": 193.1,
+     "s": "M",
+     "es": "Si vives con otras personas, divides el trabajo.",
+     "ko": "If you live with other people, you split the work."
+    },
+    {
+     "t": 196.5,
+     "s": "M",
+     "es": "Si vives sola, todo es para ti.",
+     "ko": "If you live alone, it's all on you."
+    },
+    {
+     "t": 198.9,
+     "s": "S",
+     "es": "Es cierto, pero poco a poco estoy aprendiendo a organizarme.",
+     "ko": "That's true, but little by little I'm learning to get organized."
+    },
+    {
+     "t": 203.2,
+     "s": "S",
+     "es": "Ahora limpio un poco cada día.",
+     "ko": "Now I clean a little every day."
+    }
+   ]
+  },
+  {
+   "title": "Money — first salary, bills and a budget",
+   "lines": [
+    {
+     "t": 205.4,
+     "s": "M",
+     "es": "Hablemos de otra cosa muy importante: el dinero, el trabajo y el dinero.",
+     "ko": "Let's talk about another very important thing: money — work and money."
+    },
+    {
+     "t": 210.8,
+     "s": "S",
+     "es": "¡Uf!",
+     "ko": "Phew!"
+    },
+    {
+     "t": 211.1,
+     "s": "S",
+     "es": "Ese es el mayor ejemplo de libertad y responsabilidad.",
+     "ko": "That's the biggest example of freedom and responsibility."
+    },
+    {
+     "t": 215.4,
+     "s": "M",
+     "es": "Recuerdo mi primer salario.",
+     "ko": "I remember my first paycheck."
+    },
+    {
+     "t": 217.4,
+     "s": "M",
+     "es": "Fue una sensación increíble.",
+     "ko": "It was an incredible feeling."
+    },
+    {
+     "t": 219.6,
+     "s": "M",
+     "es": "Pensé: «Soy rico, puedo comprar de todo».",
+     "ko": "I thought, \"I'm rich, I can buy anything.\""
+    },
+    {
+     "t": 222.5,
+     "s": "S",
+     "es": "Sí, sientes que tienes el mundo en las manos.",
+     "ko": "Yes, you feel like you have the world in your hands."
+    },
+    {
+     "t": 226.4,
+     "s": "S",
+     "es": "Fui directamente a comprar ropa nueva.",
+     "ko": "I went straight out to buy new clothes."
+    },
+    {
+     "t": 229.6,
+     "s": "M",
+     "es": "Es la libertad financiera.",
+     "ko": "It's financial freedom."
+    },
+    {
+     "t": 231.4,
+     "s": "M",
+     "es": "Tienes tu propio dinero y nadie te pregunta en qué lo gastas.",
+     "ko": "You have your own money, and nobody asks what you spend it on."
+    },
+    {
+     "t": 235.8,
+     "s": "S",
+     "es": "Pero luego llega el fin de mes y las cartas en el buzón.",
+     "ko": "But then the end of the month comes, and so do the letters in the mailbox."
+    },
+    {
+     "t": 240.4,
+     "s": "M",
+     "es": "Ah, las facturas: la luz, el agua, el internet, el alquiler de la casa.",
+     "ko": "Ah, the bills: electricity, water, internet, rent."
+    },
+    {
+     "t": 246.0,
+     "s": "S",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 246.8,
+     "s": "S",
+     "es": "Tienes que pagar por los servicios que usas.",
+     "ko": "You have to pay for the services you use."
+    },
+    {
+     "t": 249.9,
+     "s": "S",
+     "es": "Si no pagas la luz, te cortan la electricidad.",
+     "ko": "If you don't pay the electric bill, they cut off your power."
+    },
+    {
+     "t": 252.9,
+     "s": "M",
+     "es": "Entonces te das cuenta de que no eres tan rico y que tienes que hacer un presupuesto.",
+     "ko": "Then you realize you're not that rich and that you have to make a budget."
+    },
+    {
+     "t": 258.5,
+     "s": "S",
+     "es": "¿Qué quieres decir con hacer un presupuesto?",
+     "ko": "What do you mean by making a budget?"
+    },
+    {
+     "t": 261.3,
+     "s": "M",
+     "es": "Hacer un presupuesto es planear tu dinero: decidir cuánto vas a gastar en comida, cuánto en alquiler y cuánto para ahorrar.",
+     "ko": "Making a budget means planning your money: deciding how much you'll spend on food, how much on rent, and how much to save."
+    },
+    {
+     "t": 270.0,
+     "s": "S",
+     "es": "Claro, es necesario.",
+     "ko": "Of course, it's necessary."
+    },
+    {
+     "t": 271.5,
+     "s": "S",
+     "es": "Antes yo gastaba el dinero sin pensar.",
+     "ko": "I used to spend money without thinking."
+    },
+    {
+     "t": 274.4,
+     "s": "S",
+     "es": "Ahora guardo una parte todos los meses.",
+     "ko": "Now I put some aside every month."
+    },
+    {
+     "t": 277.3,
+     "s": "M",
+     "es": "Eso es ser responsable: sacrificar un poco de libertad hoy para tener tranquilidad en el futuro.",
+     "ko": "That's being responsible: giving up a little freedom today to have peace of mind in the future."
+    }
+   ]
+  },
+  {
+   "title": "Food — delivery every day or cooking",
+   "lines": [
+    {
+     "t": 283.8,
+     "s": "S",
+     "es": "¿Sabes?",
+     "ko": "You know what?"
+    },
+    {
+     "t": 284.3,
+     "s": "S",
+     "es": "La comida también es un buen ejemplo.",
+     "ko": "Food is a good example too."
+    },
+    {
+     "t": 286.8,
+     "s": "S",
+     "es": "Cuando vives solo, puedes pedir comida a domicilio todos los días.",
+     "ko": "When you live alone, you can order delivery every day."
+    },
+    {
+     "t": 291.8,
+     "s": "M",
+     "es": "Uy, sí.",
+     "ko": "Oh, yes."
+    },
+    {
+     "t": 292.5,
+     "s": "M",
+     "es": "Pizza, hamburguesas, sushi.",
+     "ko": "Pizza, burgers, sushi."
+    },
+    {
+     "t": 295.1,
+     "s": "M",
+     "es": "Es muy fácil y rápido.",
+     "ko": "It's really easy and fast."
+    },
+    {
+     "t": 297.1,
+     "s": "M",
+     "es": "Solo usas una aplicación en el teléfono.",
+     "ko": "You just use an app on your phone."
+    },
+    {
+     "t": 299.9,
+     "s": "S",
+     "es": "Pero pedir comida todos los días tiene dos problemas grandes.",
+     "ko": "But ordering food every day has two big problems."
+    },
+    {
+     "t": 304.2,
+     "s": "M",
+     "es": "¿Cuáles son?",
+     "ko": "What are they?"
+    },
+    {
+     "t": 305.1,
+     "s": "S",
+     "es": "Primero, es muy caro.",
+     "ko": "First, it's very expensive."
+    },
+    {
+     "t": 306.8,
+     "s": "S",
+     "es": "El dinero desaparece muy rápido, y segundo, no es bueno para el cuerpo.",
+     "ko": "The money disappears very quickly, and second, it's not good for your body."
+    },
+    {
+     "t": 312.4,
+     "s": "M",
+     "es": "Es verdad, la comida rápida tiene mucha sal y grasa, te sientes cansado.",
+     "ko": "That's true, fast food has a lot of salt and fat; you feel tired."
+    },
+    {
+     "t": 318.0,
+     "s": "S",
+     "es": "Entonces, tienes la libertad de pedir pizza, pero la responsabilidad de ir al supermercado y cocinar.",
+     "ko": "So you have the freedom to order pizza, but the responsibility to go to the supermarket and cook."
+    },
+    {
+     "t": 324.6,
+     "s": "M",
+     "es": "Bueno, cocinar es un acto de amor propio, es cuidar de tu cuerpo, aunque a veces da mucha pereza.",
+     "ko": "Well, cooking is an act of self-love, it's taking care of your body, even though sometimes you really can't be bothered."
+    },
+    {
+     "t": 331.4,
+     "s": "S",
+     "es": "Da muchísima pereza, especialmente después de un día largo de trabajo, pero es necesario.",
+     "ko": "It's such a drag, especially after a long day at work, but it's necessary."
+    }
+   ]
+  },
+  {
+   "title": "A dog is a commitment",
+   "lines": [
+    {
+     "t": 338.5,
+     "s": "M",
+     "es": "Y hablando de cuidar, mi hermano adoptó un perro la semana pasada, un cachorro precioso.",
+     "ko": "And speaking of taking care, my brother adopted a dog last week, a gorgeous puppy."
+    },
+    {
+     "t": 344.6,
+     "s": "S",
+     "es": "Ay, qué lindo.",
+     "ko": "Aw, how cute."
+    },
+    {
+     "t": 345.8,
+     "s": "S",
+     "es": "Me encantan los perros, dan muchísima compañía y alegría.",
+     "ko": "I love dogs; they give you so much company and joy."
+    },
+    {
+     "t": 350.4,
+     "s": "M",
+     "es": "Sí, son maravillosos.",
+     "ko": "Yes, they're wonderful."
+    },
+    {
+     "t": 352.2,
+     "s": "M",
+     "es": "Mi hermano estaba muy feliz.",
+     "ko": "My brother was very happy."
+    },
+    {
+     "t": 354.1,
+     "s": "M",
+     "es": "Pero ahora está muy estresado.",
+     "ko": "But now he's really stressed."
+    },
+    {
+     "t": 356.1,
+     "s": "S",
+     "es": "¿Por qué está estresado?",
+     "ko": "Why is he stressed?"
+    },
+    {
+     "t": 357.7,
+     "s": "S",
+     "es": "¿El perro se porta mal?",
+     "ko": "Does the dog misbehave?"
+    },
+    {
+     "t": 359.3,
+     "s": "M",
+     "es": "No, el perro es bueno, pero mi hermano tiene que sacarlo a pasear tres veces al día.",
+     "ko": "No, the dog is good, but my brother has to take him for a walk three times a day."
+    },
+    {
+     "t": 365.7,
+     "s": "S",
+     "es": "Ah, claro.",
+     "ko": "Ah, of course."
+    },
+    {
+     "t": 366.6,
+     "s": "S",
+     "es": "Un animal es un compromiso de muchos años, no es un juguete.",
+     "ko": "An animal is a commitment of many years, not a toy."
+    },
+    {
+     "t": 372.4,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 373.1,
+     "s": "M",
+     "es": "Ayer llovía muchísimo, hacía mucho frío y mi hermano tuvo que salir a las 6 de la mañana con el perro.",
+     "ko": "Yesterday it was pouring, it was very cold, and my brother had to go out at 6 in the morning with the dog."
+    },
+    {
+     "t": 383.1,
+     "s": "S",
+     "es": "Pobre, a esa hora uno solo quiere estar en la cama caliente.",
+     "ko": "Poor guy, at that hour all you want is to be in your warm bed."
+    },
+    {
+     "t": 388.3,
+     "s": "M",
+     "es": "Él quería la libertad de tener un perro y jugar con él, pero un perro necesita comer, ir al veterinario y pasear.",
+     "ko": "He wanted the freedom of having a dog and playing with him, but a dog needs to eat, go to the vet, and go for walks."
+    },
+    {
+     "t": 397.9,
+     "s": "S",
+     "es": "Es como tener un hijo pequeño.",
+     "ko": "It's like having a small child."
+    },
+    {
+     "t": 400.6,
+     "s": "S",
+     "es": "Depende totalmente de ti.",
+     "ko": "He depends on you completely."
+    },
+    {
+     "t": 402.9,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 403.3,
+     "s": "M",
+     "es": "Si tú tienes dolor de cabeza, al perro no le importa.",
+     "ko": "If you have a headache, the dog doesn't care."
+    },
+    {
+     "t": 408.2,
+     "s": "M",
+     "es": "Él necesita salir.",
+     "ko": "He needs to go out."
+    },
+    {
+     "t": 409.8,
+     "s": "S",
+     "es": "Esa es la responsabilidad absoluta.",
+     "ko": "That's absolute responsibility."
+    }
+   ]
+  },
+  {
+   "title": "Traveling alone — maximum freedom, all the responsibility",
+   "lines": [
+    {
+     "t": 413.0,
+     "s": "S",
+     "es": "Y esto pasa también cuando viajamos, ¿verdad?",
+     "ko": "And this happens when we travel too, right?"
+    },
+    {
+     "t": 417.1,
+     "s": "S",
+     "es": "Viajar solo es una gran experiencia.",
+     "ko": "Traveling alone is a great experience."
+    },
+    {
+     "t": 420.1,
+     "s": "M",
+     "es": "Me encanta viajar solo, es la máxima libertad.",
+     "ko": "I love traveling alone; it's the ultimate freedom."
+    },
+    {
+     "t": 424.1,
+     "s": "M",
+     "es": "Tú decides a qué hora te levantas y qué museo visitas.",
+     "ko": "You decide what time you get up and which museum you visit."
+    },
+    {
+     "t": 428.5,
+     "s": "S",
+     "es": "Sí, no tienes que discutir con nadie.",
+     "ko": "Yes, you don't have to argue with anyone."
+    },
+    {
+     "t": 431.6,
+     "s": "S",
+     "es": "Si quieres comer una hamburguesa en París, la comes.",
+     "ko": "If you want to eat a burger in Paris, you eat it."
+    },
+    {
+     "t": 436.2,
+     "s": "M",
+     "es": "Pero viajar solo también significa que tú eres el único responsable de todo.",
+     "ko": "But traveling alone also means you're the only one responsible for everything."
+    },
+    {
+     "t": 443.5,
+     "s": "S",
+     "es": "¿A qué te refieres exactamente?",
+     "ko": "What do you mean exactly?"
+    },
+    {
+     "t": 446.2,
+     "s": "M",
+     "es": "Si pierdes el avión, nadie te va a ayudar.",
+     "ko": "If you miss your flight, nobody is going to help you."
+    },
+    {
+     "t": 450.0,
+     "s": "M",
+     "es": "Tú tienes que comprar otro billete.",
+     "ko": "You have to buy another ticket."
+    },
+    {
+     "t": 452.9,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 453.8,
+     "s": "S",
+     "es": "Y si pierdes tu pasaporte o tu dinero, tienes que solucionar el problema tú mismo.",
+     "ko": "And if you lose your passport or your money, you have to solve the problem yourself."
+    },
+    {
+     "t": 460.6,
+     "s": "M",
+     "es": "Una vez en Italia tomé el tren equivocado.",
+     "ko": "Once in Italy I took the wrong train."
+    },
+    {
+     "t": 464.6,
+     "s": "M",
+     "es": "Me fui a otra ciudad por error.",
+     "ko": "I ended up in another city by mistake."
+    },
+    {
+     "t": 467.6,
+     "s": "S",
+     "es": "Oh, no.",
+     "ko": "Oh, no."
+    },
+    {
+     "t": 468.3,
+     "s": "S",
+     "es": "¿Y qué hiciste?",
+     "ko": "And what did you do?"
+    },
+    {
+     "t": 469.4,
+     "s": "M",
+     "es": "Tuve que buscar un hotel muy tarde en la noche.",
+     "ko": "I had to look for a hotel very late at night."
+    },
+    {
+     "t": 473.2,
+     "s": "M",
+     "es": "Fue mi error, así que tuve que pagar con mi dinero.",
+     "ko": "It was my mistake, so I had to pay with my own money."
+    },
+    {
+     "t": 477.2,
+     "s": "S",
+     "es": "Es una lección dura.",
+     "ko": "That's a hard lesson."
+    },
+    {
+     "t": 478.9,
+     "s": "S",
+     "es": "La libertad de viajar solo requiere mucha atención y buena planificación.",
+     "ko": "The freedom of traveling alone requires a lot of attention and good planning."
+    },
+    {
+     "t": 484.9,
+     "s": "M",
+     "es": "Pero es hermoso.",
+     "ko": "But it's beautiful."
+    },
+    {
+     "t": 486.4,
+     "s": "M",
+     "es": "Aprendes que eres capaz de sobrevivir, y solucionar problemas te hace más fuerte.",
+     "ko": "You learn that you're capable of surviving, and solving problems makes you stronger."
+    }
+   ]
+  },
+  {
+   "title": "Friendships as adults take effort",
+   "lines": [
+    {
+     "t": 493.4,
+     "s": "S",
+     "es": "¿Sabes?",
+     "ko": "You know what?"
+    },
+    {
+     "t": 494.0,
+     "s": "S",
+     "es": "Ser adulto también cambia nuestras amistades, las relaciones humanas.",
+     "ko": "Being an adult also changes our friendships, our human relationships."
+    },
+    {
+     "t": 500.1,
+     "s": "M",
+     "es": "Eso es muy cierto.",
+     "ko": "That's very true."
+    },
+    {
+     "t": 501.6,
+     "s": "M",
+     "es": "En la escuela ves a tus amigos todos los días.",
+     "ko": "At school you see your friends every day."
+    },
+    {
+     "t": 505.3,
+     "s": "M",
+     "es": "Es muy fácil ser amigo de alguien.",
+     "ko": "It's very easy to be someone's friend."
+    },
+    {
+     "t": 508.6,
+     "s": "S",
+     "es": "Sí, solo juegas con ellos en el recreo, pero de adultos todos tenemos trabajos, parejas, problemas.",
+     "ko": "Yes, you just play with them at recess, but as adults we all have jobs, partners, problems."
+    },
+    {
+     "t": 516.7,
+     "s": "M",
+     "es": "Tenemos la libertad de elegir a nuestros amigos.",
+     "ko": "We have the freedom to choose our friends."
+    },
+    {
+     "t": 520.6,
+     "s": "M",
+     "es": "Ya no somos amigos solo porque estamos en la misma clase.",
+     "ko": "We're no longer friends just because we're in the same class."
+    },
+    {
+     "t": 525.0,
+     "s": "S",
+     "es": "Pero mantener una amistad de adulto es una gran responsabilidad, requiere esfuerzo.",
+     "ko": "But keeping up a friendship as an adult is a big responsibility; it takes effort."
+    },
+    {
+     "t": 531.2,
+     "s": "M",
+     "es": "¿Qué quieres decir con esfuerzo?",
+     "ko": "What do you mean by effort?"
+    },
+    {
+     "t": 533.5,
+     "s": "S",
+     "es": "Quiero decir que tienes que llamar por teléfono, tienes que organizar cenas, tienes que escuchar sus problemas.",
+     "ko": "I mean you have to call, you have to organize dinners, you have to listen to their problems."
+    },
+    {
+     "t": 542.3,
+     "s": "M",
+     "es": "Es verdad, si no escribes un mensaje, la amistad puede desaparecer poco a poco.",
+     "ko": "That's true; if you never send a message, the friendship can fade away little by little."
+    },
+    {
+     "t": 549.6,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 550.3,
+     "s": "S",
+     "es": "Yo tengo la libertad de quedarme en casa viendo Netflix el viernes por la noche.",
+     "ko": "I have the freedom to stay home watching Netflix on Friday night."
+    },
+    {
+     "t": 556.0,
+     "s": "M",
+     "es": "Pero si siempre te quedas en casa y nunca ves a tus amigos, al final te quedas solo.",
+     "ko": "But if you always stay home and never see your friends, in the end you're left alone."
+    },
+    {
+     "t": 562.9,
+     "s": "S",
+     "es": "Por eso, aunque estoy cansada, intento ver a mi mejor amiga al menos una vez a la semana.",
+     "ko": "That's why, even though I'm tired, I try to see my best friend at least once a week."
+    },
+    {
+     "t": 570.4,
+     "s": "S",
+     "es": "Es mi responsabilidad emocional.",
+     "ko": "It's my emotional responsibility."
+    }
+   ]
+  },
+  {
+   "title": "Health — making your own appointments",
+   "lines": [
+    {
+     "t": 573.1,
+     "s": "M",
+     "es": "Oye, hay otra cosa de los adultos que nadie te cuenta cuando eres niño.",
+     "ko": "Hey, there's another thing about being an adult that nobody tells you when you're a kid."
+    },
+    {
+     "t": 578.8,
+     "s": "S",
+     "es": "¿Qué es?",
+     "ko": "What is it?"
+    },
+    {
+     "t": 579.4,
+     "s": "S",
+     "es": "Hay muchas cosas que nadie nos cuenta, la verdad.",
+     "ko": "There are a lot of things nobody tells us, honestly."
+    },
+    {
+     "t": 584.0,
+     "s": "M",
+     "es": "Ir al médico, hacer citas para ir al médico o al dentista.",
+     "ko": "Going to the doctor — making appointments to go to the doctor or the dentist."
+    },
+    {
+     "t": 589.9,
+     "s": "S",
+     "es": "Ay, sí.",
+     "ko": "Oh, yes."
+    },
+    {
+     "t": 590.6,
+     "s": "S",
+     "es": "Cuando éramos pequeños, nuestra madre llamaba y decía: «Mañana tienes dentista».",
+     "ko": "When we were little, our mother would call and say, \"You have the dentist tomorrow.\""
+    },
+    {
+     "t": 597.2,
+     "s": "M",
+     "es": "Y nosotros solo íbamos en el coche, no teníamos que preocuparnos de nada.",
+     "ko": "And we just rode along in the car; we didn't have to worry about anything."
+    },
+    {
+     "t": 603.0,
+     "s": "S",
+     "es": "Ahora yo tengo que llamar por teléfono, tengo que mirar mi calendario para ver si tengo tiempo libre.",
+     "ko": "Now I have to make the call, I have to check my calendar to see if I have free time."
+    },
+    {
+     "t": 610.5,
+     "s": "M",
+     "es": "Y muchas veces lo dejamos para después.",
+     "ko": "And a lot of the time we put it off."
+    },
+    {
+     "t": 613.7,
+     "s": "M",
+     "es": "Decimos: «Ya llamaré mañana, no es tan urgente».",
+     "ko": "We say, \"I'll call tomorrow, it's not that urgent.\""
+    },
+    {
+     "t": 617.8,
+     "s": "S",
+     "es": "Porque nos da pereza o tenemos miedo de los médicos, pero es nuestra responsabilidad cuidar nuestro cuerpo.",
+     "ko": "Because we can't be bothered or we're afraid of doctors, but it's our responsibility to take care of our body."
+    },
+    {
+     "t": 626.2,
+     "s": "M",
+     "es": "Si me duele una muela, tengo la libertad de ignorarlo, pero la responsabilidad es llamar al dentista antes de que empeore.",
+     "ko": "If I have a toothache, I have the freedom to ignore it, but the responsible thing is to call the dentist before it gets worse."
+    }
+   ]
+  },
+  {
+   "title": "The internet — freedom of expression and your digital footprint",
+   "lines": [
+    {
+     "t": 635.7,
+     "s": "S",
+     "es": "¿Y qué piensas sobre internet y las redes sociales?",
+     "ko": "And what do you think about the internet and social media?"
+    },
+    {
+     "t": 639.6,
+     "s": "S",
+     "es": "Ahí también hay mucha libertad.",
+     "ko": "There's a lot of freedom there too."
+    },
+    {
+     "t": 642.0,
+     "s": "M",
+     "es": "Ese es un tema muy moderno.",
+     "ko": "That's a very modern topic."
+    },
+    {
+     "t": 644.5,
+     "s": "M",
+     "es": "En internet tenemos la libertad de decir lo que queramos.",
+     "ko": "On the internet we have the freedom to say whatever we want."
+    },
+    {
+     "t": 649.9,
+     "s": "S",
+     "es": "Sí, puedes escribir un comentario en Twitter o en Instagram.",
+     "ko": "Yes, you can write a comment on Twitter or Instagram."
+    },
+    {
+     "t": 654.5,
+     "s": "S",
+     "es": "Puedes publicar una foto de tu desayuno o puedes criticar a una persona famosa.",
+     "ko": "You can post a photo of your breakfast, or you can criticize a famous person."
+    },
+    {
+     "t": 660.6,
+     "s": "M",
+     "es": "Tienes libertad de expresión.",
+     "ko": "You have freedom of expression."
+    },
+    {
+     "t": 663.1,
+     "s": "M",
+     "es": "Pero muchas personas olvidan la responsabilidad digital.",
+     "ko": "But many people forget digital responsibility."
+    },
+    {
+     "t": 667.7,
+     "s": "M",
+     "es": "Lo que escribes en internet se queda en internet.",
+     "ko": "What you write on the internet stays on the internet."
+    },
+    {
+     "t": 671.8,
+     "s": "S",
+     "es": "Es verdad, tu huella digital.",
+     "ko": "That's true — your digital footprint."
+    },
+    {
+     "t": 674.4,
+     "s": "S",
+     "es": "Si escribes algo malo hoy, tu futuro jefe puede leerlo en 5 años.",
+     "ko": "If you write something bad today, your future boss can read it five years from now."
+    },
+    {
+     "t": 680.4,
+     "s": "M",
+     "es": "Además, tenemos la responsabilidad de no hacer daño a otras personas con nuestras palabras.",
+     "ko": "Besides, we have the responsibility not to hurt other people with our words."
+    },
+    {
+     "t": 687.9,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 688.5,
+     "s": "S",
+     "es": "Detrás de la pantalla hay personas reales con sentimientos reales.",
+     "ko": "Behind the screen there are real people with real feelings."
+    },
+    {
+     "t": 693.7,
+     "s": "M",
+     "es": "Por eso yo uso mi libertad en redes sociales para compartir cosas positivas: fotos de viajes, recetas, música.",
+     "ko": "That's why I use my freedom on social media to share positive things: travel photos, recipes, music."
+    },
+    {
+     "t": 703.6,
+     "s": "S",
+     "es": "Es una excelente manera de usar esa herramienta: conciencia y respeto.",
+     "ko": "That's an excellent way to use that tool: awareness and respect."
+    }
+   ]
+  },
+  {
+   "title": "The planet — consuming with care",
+   "lines": [
+    {
+     "t": 709.7,
+     "s": "M",
+     "es": "Y para terminar con los ejemplos, creo que tenemos una gran responsabilidad con el planeta.",
+     "ko": "And to finish with the examples, I think we have a great responsibility toward the planet."
+    },
+    {
+     "t": 716.8,
+     "s": "S",
+     "es": "Totalmente de acuerdo.",
+     "ko": "Totally agree."
+    },
+    {
+     "t": 718.5,
+     "s": "S",
+     "es": "El medio ambiente es responsabilidad de todos.",
+     "ko": "The environment is everyone's responsibility."
+    },
+    {
+     "t": 722.2,
+     "s": "M",
+     "es": "Tenemos la libertad de comprar cosas: ropa nueva, teléfonos nuevos, botellas de plástico.",
+     "ko": "We have the freedom to buy things: new clothes, new phones, plastic bottles."
+    },
+    {
+     "t": 729.8,
+     "s": "M",
+     "es": "Pero consumir sin pensar tiene consecuencias.",
+     "ko": "But consuming without thinking has consequences."
+    },
+    {
+     "t": 733.4,
+     "s": "M",
+     "es": "Las fábricas contaminan el aire y el agua.",
+     "ko": "Factories pollute the air and the water."
+    },
+    {
+     "t": 736.8,
+     "s": "S",
+     "es": "Yo antes compraba ropa barata todos los meses.",
+     "ko": "I used to buy cheap clothes every month."
+    },
+    {
+     "t": 740.5,
+     "s": "S",
+     "es": "Me gustaba la libertad de cambiar mi estilo.",
+     "ko": "I liked the freedom to change my style."
+    },
+    {
+     "t": 744.4,
+     "s": "M",
+     "es": "¿Y ahora cambiaste ese hábito?",
+     "ko": "And have you changed that habit now?"
+    },
+    {
+     "t": 747.2,
+     "s": "S",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 747.7,
+     "s": "S",
+     "es": "Ahora compro menos ropa, pero de mejor calidad, y siempre reciclo el plástico y el cartón en mi casa.",
+     "ko": "Now I buy fewer clothes, but better quality, and I always recycle plastic and cardboard at home."
+    },
+    {
+     "t": 756.2,
+     "s": "M",
+     "es": "Eso es tomar responsabilidad.",
+     "ko": "That's taking responsibility."
+    },
+    {
+     "t": 758.4,
+     "s": "M",
+     "es": "Es muy fácil tirar todo a la misma basura.",
+     "ko": "It's very easy to throw everything in the same trash can."
+    },
+    {
+     "t": 761.8,
+     "s": "M",
+     "es": "Es más rápido.",
+     "ko": "It's quicker."
+    },
+    {
+     "t": 763.0,
+     "s": "S",
+     "es": "Es más rápido, sí.",
+     "ko": "It's quicker, yes."
+    },
+    {
+     "t": 764.6,
+     "s": "S",
+     "es": "Pero la responsabilidad significa hacer las cosas bien, aunque tomen más tiempo.",
+     "ko": "But responsibility means doing things right, even if they take more time."
+    },
+    {
+     "t": 770.5,
+     "s": "M",
+     "es": "Si todos usamos nuestra libertad para cuidar nuestro barrio, la ciudad será un lugar mucho mejor.",
+     "ko": "If we all use our freedom to take care of our neighborhood, the city will be a much better place."
+    }
+   ]
+  },
+  {
+   "title": "Being an adult is like being a ship's captain",
+   "lines": [
+    {
+     "t": 777.7,
+     "s": "S",
+     "es": "Creo que ser adulto es como ser el capitán de un barco.",
+     "ko": "I think being an adult is like being the captain of a ship."
+    },
+    {
+     "t": 782.1,
+     "s": "M",
+     "es": "Qué buena comparación.",
+     "ko": "What a good comparison."
+    },
+    {
+     "t": 783.9,
+     "s": "M",
+     "es": "¿Por qué lo dices?",
+     "ko": "Why do you say that?"
+    },
+    {
+     "t": 785.3,
+     "s": "S",
+     "es": "El capitán tiene la libertad de navegar hacia donde él quiera.",
+     "ko": "The captain has the freedom to sail wherever he wants."
+    },
+    {
+     "t": 790.0,
+     "s": "S",
+     "es": "Puede ir al norte o al sur, pero también tiene la responsabilidad de mantener el barco a flote, de cuidar a los pasajeros y evitar las tormentas.",
+     "ko": "He can go north or south, but he also has the responsibility to keep the ship afloat, to look after the passengers, and to avoid storms."
+    },
+    {
+     "t": 801.0,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 802.0,
+     "s": "M",
+     "es": "Si el barco se hunde, es su culpa.",
+     "ko": "If the ship sinks, it's his fault."
+    },
+    {
+     "t": 804.6,
+     "s": "M",
+     "es": "No puede culpar a sus padres o a sus profesores.",
+     "ko": "He can't blame his parents or his teachers."
+    },
+    {
+     "t": 808.4,
+     "s": "S",
+     "es": "Da un poco de miedo, pero también es muy hermoso.",
+     "ko": "It's a little scary, but it's also very beautiful."
+    },
+    {
+     "t": 812.0,
+     "s": "S",
+     "es": "Significa que tenemos el control de nuestra propia vida.",
+     "ko": "It means we're in control of our own lives."
+    }
+   ]
+  },
+  {
+   "title": "Summary of the episode",
+   "lines": [
+    {
+     "t": 816.2,
+     "s": "M",
+     "es": "Bueno, creo que hemos hablado de muchas cosas hoy.",
+     "ko": "Well, I think we've talked about a lot of things today."
+    },
+    {
+     "t": 819.8,
+     "s": "M",
+     "es": "Vamos a hacer un pequeño resumen para nuestros oyentes.",
+     "ko": "Let's do a short summary for our listeners."
+    },
+    {
+     "t": 823.9,
+     "s": "S",
+     "es": "Me parece una gran idea.",
+     "ko": "That sounds like a great idea."
+    },
+    {
+     "t": 825.8,
+     "s": "S",
+     "es": "Vamos a repasar las ideas principales de este largo e interesante episodio.",
+     "ko": "Let's go over the main ideas of this long and interesting episode."
+    },
+    {
+     "t": 831.6,
+     "s": "S",
+     "es": "¿De acuerdo?",
+     "ko": "All right?"
+    },
+    {
+     "t": 832.5,
+     "s": "M",
+     "es": "Primero vimos que cuando somos niños queremos libertad para hacer cosas divertidas, pero sin pensar en las consecuencias.",
+     "ko": "First, we saw that when we're kids we want freedom to do fun things, but without thinking about the consequences."
+    },
+    {
+     "t": 841.3,
+     "s": "S",
+     "es": "Segundo, al vivir solos tenemos la libertad de hacer nuestras reglas, pero la responsabilidad de limpiar, pagar facturas y cocinar.",
+     "ko": "Second, when we live alone we have the freedom to make our own rules, but the responsibility to clean, pay bills, and cook."
+    },
+    {
+     "t": 851.1,
+     "s": "M",
+     "es": "Tercero, hablamos de viajar solos y mantener amistades.",
+     "ko": "Third, we talked about traveling alone and keeping up friendships."
+    },
+    {
+     "t": 855.7,
+     "s": "M",
+     "es": "Ambas cosas requieren mucha atención, esfuerzo y buena comunicación.",
+     "ko": "Both things require a lot of attention, effort, and good communication."
+    },
+    {
+     "t": 861.8,
+     "s": "S",
+     "es": "También mencionamos que cuidar la salud y tener mascotas requiere disciplina.",
+     "ko": "We also mentioned that looking after your health and having pets takes discipline."
+    },
+    {
+     "t": 866.9,
+     "s": "S",
+     "es": "No podemos ser perezosos.",
+     "ko": "We can't be lazy."
+    },
+    {
+     "t": 868.7,
+     "s": "M",
+     "es": "Y por último, recordamos nuestra responsabilidad en internet y con el medio ambiente.",
+     "ko": "And lastly, we remembered our responsibility on the internet and toward the environment."
+    },
+    {
+     "t": 875.3,
+     "s": "M",
+     "es": "Nuestras pequeñas acciones importan mucho.",
+     "ko": "Our small actions matter a lot."
+    },
+    {
+     "t": 878.8,
+     "s": "S",
+     "es": "Ser adultos es un equilibrio constante.",
+     "ko": "Being adults is a constant balancing act."
+    },
+    {
+     "t": 882.0,
+     "s": "S",
+     "es": "A veces es difícil, a veces estamos cansados, pero poco a poco todos aprendemos a hacerlo bien.",
+     "ko": "Sometimes it's hard, sometimes we're tired, but little by little we all learn to do it well."
+    },
+    {
+     "t": 889.5,
+     "s": "M",
+     "es": "Lo importante es no tener miedo a cometer errores.",
+     "ko": "The important thing is not to be afraid of making mistakes."
+    },
+    {
+     "t": 893.4,
+     "s": "M",
+     "es": "De los errores aprendemos a ser más responsables.",
+     "ko": "From our mistakes we learn to be more responsible."
+    }
+   ]
+  },
+  {
+   "title": "Goodbye — a question for you",
+   "lines": [
+    {
+     "t": 897.5,
+     "s": "S",
+     "es": "Bueno, amigos, esperamos que hayan disfrutado muchísimo de este gran episodio sobre la libertad y la responsabilidad.",
+     "ko": "Well, friends, we hope you really enjoyed this great episode about freedom and responsibility."
+    },
+    {
+     "t": 905.5,
+     "s": "M",
+     "es": "No se preocupen si a veces sienten que ser adulto es muy pesado, es completamente normal.",
+     "ko": "Don't worry if sometimes you feel that being an adult is a heavy load; it's completely normal."
+    },
+    {
+     "t": 912.2,
+     "s": "M",
+     "es": "Pidan ayuda si la necesitan.",
+     "ko": "Ask for help if you need it."
+    },
+    {
+     "t": 914.3,
+     "s": "S",
+     "es": "Les invitamos a practicar su español con este episodio.",
+     "ko": "We invite you to practice your Spanish with this episode."
+    },
+    {
+     "t": 918.4,
+     "s": "S",
+     "es": "Recuerden escuchar cómo pronunciamos las palabras y el ritmo de las frases.",
+     "ko": "Remember to listen to how we pronounce the words and the rhythm of the sentences."
+    },
+    {
+     "t": 924.0,
+     "s": "M",
+     "es": "Y piensen en su propia vida.",
+     "ko": "And think about your own life."
+    },
+    {
+     "t": 926.2,
+     "s": "M",
+     "es": "¿En qué áreas sienten que tienen mucha libertad y cuáles son sus responsabilidades más difíciles hoy?",
+     "ko": "In which areas do you feel you have a lot of freedom, and what are your hardest responsibilities today?"
+    },
+    {
+     "t": 933.5,
+     "s": "S",
+     "es": "Pueden escribir sus pensamientos en español en un cuaderno.",
+     "ko": "You can write your thoughts in Spanish in a notebook."
+    },
+    {
+     "t": 937.8,
+     "s": "S",
+     "es": "Es un buen ejercicio de memoria y vocabulario.",
+     "ko": "It's a good exercise for memory and vocabulary."
+    },
+    {
+     "t": 941.2,
+     "s": "M",
+     "es": "Muchas gracias por acompañarnos una vez más en este viaje de aprendizaje.",
+     "ko": "Thank you so much for joining us once again on this learning journey."
+    },
+    {
+     "t": 948.0,
+     "s": "M",
+     "es": "Nos vemos en el próximo episodio de Easy Spanish Podcast.",
+     "ko": "See you in the next episode of Easy Spanish Podcast."
+    },
+    {
+     "t": 952.8,
+     "s": "M",
+     "es": "Hasta pronto, amigos.",
+     "ko": "See you soon, friends."
+    },
+    {
+     "t": 954.5,
+     "s": "S",
+     "es": "Adiós, cuídense mucho y disfruten de su libertad con mucha responsabilidad.",
+     "ko": "Goodbye, take good care of yourselves, and enjoy your freedom with a lot of responsibility."
+    }
+   ]
+  }
+ ]
+}
