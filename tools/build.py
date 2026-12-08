@@ -423,5 +423,6 @@ def build_vocab(index):
 FORCE.update({"这倒是": "zhè dào shì", "舒舒服服地": "shū shū fú fú de"})  # 2026-11-27 zh
 FORCE.update({"目的": "mù dì", "翻来翻去地找": "fān lái fān qù de zhǎo", "一根长一根短": "yì gēn cháng yì gēn duǎn", "温暖和尊重": "wēn nuǎn hé zūn zhòng", "得太有营养": "de tài yǒu yíng yǎng"})  # 2026-11-29 zh
 FORCE.update({"照片": "zhào piàn", "大声地": "dà shēng de", "吃惊地": "chī jīng de", "开始看中国": "kāi shǐ kàn zhōng guó", "一场马拉松": "yì chǎng mǎ lā sōng", "节目的你": "jié mù de nǐ", "一声平": "yī shēng píng"})  # 2026-12-06 zh
+FORCE.update({"我们得先": "wǒ men děi xiān", "我得查": "wǒ děi chá", "切开": "qiē kāi", "会计划": "huì jì huà"})  # 2026-12-08 zh
 if __name__ == "__main__":
     main()
