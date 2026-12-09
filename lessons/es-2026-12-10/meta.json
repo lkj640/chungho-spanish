@@ -1,0 +1,871 @@
+{
+ "translation": "en",
+ "lang": "es",
+ "date": "2026-12-10",
+ "title": "요즘 왜 이렇게 빨리 잊어버릴까? — 기억력과 스마트폰 시대",
+ "es": "Vivir el presente es el mejor ejercicio para la memoria.",
+ "emoji": "🧠",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "Why you forget quickly Nowadays ? (B1) | Learn español with Podcast | episode 57 | Easy Spanish",
+ "youtube": "alElxRiePlc",
+ "duration": "15:42",
+ "speakers": {
+  "S": "Sofía",
+  "M": "Mateo"
+ },
+ "hideCast": true,
+ "summary": "열쇠를 냉장고에서 찾은 소피아와 커피 잔을 집에 두고 온 마테오가 '요즘 왜 이렇게 잘 잊어버릴까'를 이야기해요. 눈뜨자마자 보는 휴대폰, 멀티태스킹, 전화번호·길을 대신 기억해 주는 GPS와 연락처, 사진 500장을 찍고도 남지 않는 기억, 물·음식·운동·스트레스, 비밀번호 지옥, 짧은 영상까지. 해결책은 종이와 펜, 운동, 물, 숙면이에요. 부정과거·불완료과거 대비, 조건법(me levantaría), ir a + 동사원형을 익히기 좋은 B1 회화예요.",
+ "topics": [
+  "아침의 건망증: pasé 20 minutos buscando mis llaves · estaban en la nevera",
+  "정보 과부하: multitarea · mi mente estaba en otra parte",
+  "예전과 지금: sabíamos los números de memoria · usábamos mapas de papel",
+  "사진과 기억: externalizamos la memoria · vivir el presente",
+  "몸과 뇌: la hidratación · la niebla mental · el estrés · quedarse en blanco",
+  "현대의 악몽: las contraseñas · los videos cortos · peces dorados",
+  "해결책: papel y bolígrafo · hacer ejercicio · beber agua · dormir bien",
+  "문법: 부정과거 · 불완료과거(antes) · 조건법 · ir a + inf. · pretérito perfecto · 접속법"
+ ],
+ "grammar": [
+  {
+   "title": "① 오늘 아침·어제 있었던 일 — pretérito indefinido",
+   "lead": "끝난 사건을 차례로 말할 때는 <b>부정과거</b>를 써요. -ar: <b>-é, -aste, -ó</b> / -er·-ir: <b>-í, -iste, -ió</b>. -car/-gar 동사는 yo에서 철자가 바뀌어요(busqué, llegué, apagué).",
+   "table": {
+    "head": [
+     "verb",
+     "yo",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "pasar",
+      "pasé",
+      "I spent"
+     ],
+     [
+      "apagar",
+      "apagué",
+      "I turned off"
+     ],
+     [
+      "leer",
+      "leí",
+      "I read"
+     ],
+     [
+      "ver",
+      "vi",
+      "I saw"
+     ],
+     [
+      "abrir",
+      "abrí",
+      "I opened"
+     ],
+     [
+      "ir",
+      "fui",
+      "I went"
+     ],
+     [
+      "llegar",
+      "llegué",
+      "I arrived"
+     ],
+     [
+      "buscar",
+      "busqué",
+      "I looked for"
+     ],
+     [
+      "olvidar",
+      "olvidé",
+      "I forgot"
+     ],
+     [
+      "tener",
+      "tuve",
+      "I had"
+     ]
+    ]
+   },
+   "tip": "Apagué la alarma y vi tres mensajes. Leí los mensajes, luego vi un correo y después abrí Instagram. (luego · después로 순서를 이어요)"
+  },
+  {
+   "title": "② Antes + 불완료과거 — 예전에는 ~하곤 했다",
+   "lead": "예전의 습관·상태는 <b>불완료과거</b>(-aba / -ía)로 말하고, <b>ahora</b> + 현재와 대비해요.",
+   "examples": [
+    [
+     "Antes me acordaba de todo.",
+     "I used to remember everything."
+    ],
+    [
+     "Cuando era niña, mi memoria era excelente.",
+     "When I was a little girl, my memory was excellent."
+    ],
+    [
+     "Sabía los números de teléfono de todos mis amigos.",
+     "I knew the phone numbers of all my friends."
+    ],
+    [
+     "Antes usábamos mapas de papel.",
+     "We used to use paper maps."
+    ],
+    [
+     "Antes comía mucha comida rápida porque no tenía tiempo.",
+     "I used to eat a lot of fast food because I didn't have time."
+    ],
+    [
+     "Ahora ponemos la dirección en Google Maps.",
+     "Now we put the address into Google Maps."
+    ]
+   ],
+   "tip": "불규칙은 ser(era), ir(iba), ver(veía) 셋뿐이에요."
+  },
+  {
+   "title": "③ 배경(불완료) + 사건(부정과거)",
+   "lead": "그때의 상태·진행 중이던 일은 <b>불완료과거</b>, 그 속에서 일어난 한 번의 사건은 <b>부정과거</b>로 말해요.",
+   "examples": [
+    [
+     "Fui a la cocina a preparar el café, pero mi mente estaba en otra parte.",
+     "I went to the kitchen to make coffee, but my mind was somewhere else."
+    ],
+    [
+     "Busqué mi café en mi mochila y recordé que estaba en casa.",
+     "I looked for my coffee in my backpack and remembered it was at home."
+    ],
+    [
+     "Estaba muy cansado.",
+     "I was very tired."
+    ],
+    [
+     "Al final estaban en la nevera.",
+     "In the end they were in the fridge."
+    ],
+    [
+     "Mi mente se quedó en blanco. No recordaba su nombre.",
+     "My mind went blank. I couldn't remember his name."
+    ]
+   ],
+   "tip": "estaba + -ando/-iendo: Ayer estaba viendo las fotos. / No estaba disfrutando el momento."
+  },
+  {
+   "title": "④ 조건법 — 이상적인 루틴 말하기 (-ría)",
+   "lead": "가정·바람은 <b>조건법</b>: 동사원형 + <b>-ía, -ías, -ía, -íamos, -íais, -ían</b>. Me gustaría + 동사원형은 '~하고 싶다'.",
+   "table": {
+    "head": [
+     "verb",
+     "yo",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "ser",
+      "sería",
+      "would be"
+     ],
+     [
+      "gustar",
+      "me gustaría",
+      "I would like"
+     ],
+     [
+      "levantarse",
+      "me levantaría",
+      "I would get up"
+     ],
+     [
+      "beber",
+      "bebería",
+      "I would drink"
+     ],
+     [
+      "leer",
+      "leería",
+      "I would read"
+     ],
+     [
+      "deber",
+      "debería",
+      "I should"
+     ]
+    ]
+   },
+   "tip": "¿Cuál sería la rutina ideal? — En mi rutina ideal leería un libro de papel mientras desayuno. / La verdad, debería hacer más."
+  },
+  {
+   "title": "⑤ ir a + 동사원형 / 단순미래 — 계획과 결심",
+   "lead": "가까운 계획은 <b>voy a + 동사원형</b>, 결과·예측은 <b>미래형</b>(-é, -ás, -á, -emos, -án)으로 말해요.",
+   "examples": [
+    [
+     "Mañana voy a intentar dejar el teléfono en la sala.",
+     "Tomorrow I'm going to try leaving my phone in the living room."
+    ],
+    [
+     "Voy a comprar un reloj de mesa pequeño.",
+     "I'm going to buy a small desk clock."
+    ],
+    [
+     "Así no veré mensajes al despertar.",
+     "That way I won't see messages when I wake up."
+    ],
+    [
+     "Vas a notar que duermes más profundo.",
+     "You'll notice that you sleep more deeply."
+    ],
+    [
+     "Poco a poco notarán la diferencia.",
+     "Little by little you'll notice the difference."
+    ]
+   ],
+   "tip": "al + 동사원형 = '~할 때': al despertar (when I wake up)."
+  },
+  {
+   "title": "⑥ Pretérito perfecto — hemos + 과거분사",
+   "lead": "지금까지의 변화·방금까지 한 이야기는 <b>haber 현재 + 과거분사</b>(-ado / -ido)로 말해요.",
+   "examples": [
+    [
+     "Hemos dejado de usar nuestra memoria espacial.",
+     "We've stopped using our spatial memory."
+    ],
+    [
+     "Hemos hablado de nuestra rutina real.",
+     "We've talked about our real routine."
+    ],
+    [
+     "Hemos externalizado nuestra memoria.",
+     "We've outsourced our memory."
+    ],
+    [
+     "Ha sido mucha información útil.",
+     "It's been a lot of useful information."
+    ]
+   ],
+   "tip": "dejar de + 동사원형 = '~하기를 그만두다': hemos dejado de usar."
+  },
+  {
+   "title": "⑦ 접속법이 나오는 자리 — 미래의 때·목적·바람",
+   "lead": "아직 일어나지 않은 때(<b>la próxima vez que</b>), 목적(<b>para que</b>), 바람(<b>esperamos que</b>), <b>hacer que</b> 뒤에는 접속법을 써요.",
+   "examples": [
+    [
+     "La próxima vez que vaya a un concierto voy a guardar el teléfono.",
+     "The next time I go to a concert, I'm going to put my phone away."
+    ],
+    [
+     "Vamos a repasar para que nadie olvide esto.",
+     "Let's review so that nobody forgets this."
+    ],
+    [
+     "Esperamos que hayan disfrutado mucho de este episodio.",
+     "We hope you've really enjoyed this episode."
+    ],
+    [
+     "Hacen que nuestra capacidad de atención sea más débil.",
+     "They make our attention span weaker."
+    ]
+   ],
+   "tip": "ustedes 명령형도 접속법 꼴이에요: No se preocupen · Recuerden · Escriban · Sigan aprendiendo."
+  },
+  {
+   "title": "⑧ 나에게 일어나는 일 — me pasa / me cuesta / me duele",
+   "lead": "gustar처럼 <b>간접목적대명사 + 3인칭 동사</b>로 '나에게 ~이 일어나다/힘들다/아프다'를 말해요.",
+   "examples": [
+    [
+     "A mí también me pasan cosas raras últimamente.",
+     "Weird things have been happening to me lately too."
+    ],
+    [
+     "Eso me pasó el mes pasado.",
+     "That happened to me last month."
+    ],
+    [
+     "Nos pasa a todos.",
+     "It happens to all of us."
+    ],
+    [
+     "Me cuesta mucho ver una película larga sin mirar mi teléfono.",
+     "I find it really hard to watch a long movie without looking at my phone."
+    ],
+    [
+     "A veces me duele la cabeza por la tarde.",
+     "Sometimes my head hurts in the afternoon."
+    ]
+   ],
+   "tip": "¿Qué te pasó ayer? = What happened to you yesterday?"
+  }
+ ],
+ "phrases": [
+  [
+   "Pasé 20 minutos buscando mis llaves.",
+   "I spent 20 minutes looking for my keys."
+  ],
+  [
+   "Menos mal que no soy la única.",
+   "Thank goodness I'm not the only one."
+  ],
+  [
+   "Mi mente estaba en otra parte.",
+   "My mind was somewhere else."
+  ],
+  [
+   "Lo sabíamos de memoria.",
+   "We knew them by heart."
+  ],
+  [
+   "¿Qué quieres decir con eso?",
+   "What do you mean by that?"
+  ],
+  [
+   "Mi mente se quedó en blanco.",
+   "My mind went blank."
+  ],
+  [
+   "Vivir el presente es el mejor ejercicio para la memoria.",
+   "Living in the present is the best exercise for your memory."
+  ],
+  [
+   "El estrés es el enemigo número uno de la memoria.",
+   "Stress is the number one enemy of memory."
+  ],
+  [
+   "Me cuesta mucho ver una película larga sin mirar mi teléfono.",
+   "I find it really hard to watch a long movie without looking at my phone."
+  ],
+  [
+   "No pasa nada si olvidan las cosas de vez en cuando.",
+   "It's okay if you forget things from time to time."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "la memoria",
+   "ko": "memory",
+   "ex": "Hoy vamos a hablar de la memoria.",
+   "exKo": "Today we're going to talk about memory."
+  },
+  {
+   "es": "olvidar",
+   "ko": "to forget",
+   "ex": "Siento que últimamente olvido todo muy rápido.",
+   "exKo": "I feel like I forget everything really fast lately."
+  },
+  {
+   "es": "recordar",
+   "ko": "to remember",
+   "ex": "No recordaba su nombre.",
+   "exKo": "I couldn't remember his name."
+  },
+  {
+   "es": "acordarse de",
+   "ko": "to remember",
+   "ex": "Antes me acordaba de todo.",
+   "exKo": "I used to remember everything."
+  },
+  {
+   "es": "las llaves",
+   "ko": "keys",
+   "ex": "Pasé 20 minutos buscando mis llaves.",
+   "exKo": "I spent 20 minutes looking for my keys."
+  },
+  {
+   "es": "la nevera",
+   "ko": "fridge",
+   "ex": "Estaban en la nevera, al lado de la leche.",
+   "exKo": "They were in the fridge, next to the milk."
+  },
+  {
+   "es": "frustrado/a",
+   "ko": "frustrated",
+   "ex": "También estoy un poco frustrada.",
+   "exKo": "I'm also a little frustrated."
+  },
+  {
+   "es": "últimamente",
+   "ko": "lately",
+   "ex": "Me pasan cosas raras últimamente.",
+   "exKo": "Weird things have been happening to me lately."
+  },
+  {
+   "es": "menos mal",
+   "ko": "thank goodness",
+   "ex": "Menos mal que no soy la única.",
+   "exKo": "Thank goodness I'm not the only one."
+  },
+  {
+   "es": "la época / la era",
+   "ko": "age, era",
+   "ex": "Es un problema de nuestra era.",
+   "exKo": "It's a problem of our era."
+  },
+  {
+   "es": "el cerebro",
+   "ko": "brain",
+   "ex": "Mi cerebro ya estaba lleno de información.",
+   "exKo": "My brain was already full of information."
+  },
+  {
+   "es": "la mente",
+   "ko": "mind",
+   "ex": "Mi mente estaba en otra parte.",
+   "exKo": "My mind was somewhere else."
+  },
+  {
+   "es": "la alarma",
+   "ko": "alarm",
+   "ex": "Mi alarma sonó a las 7 de la mañana.",
+   "exKo": "My alarm went off at 7 in the morning."
+  },
+  {
+   "es": "sonar",
+   "ko": "to ring, to go off",
+   "ex": "Mi alarma sonó a las 7.",
+   "exKo": "My alarm went off at 7."
+  },
+  {
+   "es": "apagar",
+   "ko": "to turn off",
+   "ex": "Apagué la alarma.",
+   "exKo": "I turned off the alarm."
+  },
+  {
+   "es": "apagarse",
+   "ko": "to turn off, to die (device)",
+   "ex": "Mi teléfono se apagó.",
+   "exKo": "My phone died."
+  },
+  {
+   "es": "el correo (electrónico)",
+   "ko": "email",
+   "ex": "Vi un correo de trabajo.",
+   "exKo": "I saw a work email."
+  },
+  {
+   "es": "la taza",
+   "ko": "cup, mug",
+   "ex": "Olvidé mi taza de café.",
+   "exKo": "I forgot my cup of coffee."
+  },
+  {
+   "es": "la mochila",
+   "ko": "backpack",
+   "ex": "Busqué mi café en mi mochila.",
+   "exKo": "I looked for my coffee in my backpack."
+  },
+  {
+   "es": "a la vez",
+   "ko": "at once, at the same time",
+   "ex": "Queremos hacer todo a la vez.",
+   "exKo": "We want to do everything at once."
+  },
+  {
+   "es": "la multitarea",
+   "ko": "multitasking",
+   "ex": "Nuestro cerebro no es bueno para la multitarea.",
+   "exKo": "Our brain isn't good at multitasking."
+  },
+  {
+   "es": "saber de memoria",
+   "ko": "to know by heart",
+   "ex": "Lo sabíamos de memoria.",
+   "exKo": "We knew them by heart."
+  },
+  {
+   "es": "la emergencia",
+   "ko": "emergency",
+   "ex": "Si había una emergencia, podíamos llamar.",
+   "exKo": "If there was an emergency, we could call."
+  },
+  {
+   "es": "el teléfono móvil",
+   "ko": "cell phone",
+   "ex": "Si pierdo mi teléfono móvil, no puedo llamar a nadie.",
+   "exKo": "If I lose my cell phone, I can't call anyone."
+  },
+  {
+   "es": "la dirección",
+   "ko": "address; direction",
+   "ex": "Ponemos la dirección en Google Maps.",
+   "exKo": "We put the address into Google Maps."
+  },
+  {
+   "es": "girar",
+   "ko": "to turn",
+   "ex": "Gira a la derecha después de la farmacia.",
+   "exKo": "Turn right after the pharmacy."
+  },
+  {
+   "es": "el edificio",
+   "ko": "building",
+   "ex": "Mirábamos los edificios y las calles.",
+   "exKo": "We'd look at the buildings and the streets."
+  },
+  {
+   "es": "obedecer",
+   "ko": "to obey",
+   "ex": "Solo obedecemos a la máquina.",
+   "exKo": "We just obey the machine."
+  },
+  {
+   "es": "perderse",
+   "ko": "to get lost",
+   "ex": "Nos perdemos en nuestra propia ciudad.",
+   "exKo": "We get lost in our own city."
+  },
+  {
+   "es": "tonto/a",
+   "ko": "silly, foolish",
+   "ex": "Me sentí un poco tonta.",
+   "exKo": "I felt a little silly."
+  },
+  {
+   "es": "ahorrar",
+   "ko": "to save",
+   "ex": "El cerebro ahorra energía.",
+   "exKo": "The brain saves energy."
+  },
+  {
+   "es": "la pantalla",
+   "ko": "screen",
+   "ex": "Estabas mirando la playa a través de la pantalla.",
+   "exKo": "You were looking at the beach through the screen."
+  },
+  {
+   "es": "disfrutar",
+   "ko": "to enjoy",
+   "ex": "No estaba disfrutando el momento.",
+   "exKo": "I wasn't enjoying the moment."
+  },
+  {
+   "es": "el deterioro",
+   "ko": "impairment, deterioration",
+   "ex": "Se llama el efecto de deterioro por tomar fotos.",
+   "exKo": "It's called the photo-taking impairment effect."
+  },
+  {
+   "es": "guardar",
+   "ko": "to keep, to store, to save",
+   "ex": "La guardamos en el teléfono, no en la mente.",
+   "exKo": "We store it in the phone, not in our mind."
+  },
+  {
+   "es": "robar",
+   "ko": "to steal",
+   "ex": "La cámara roba nuestra memoria.",
+   "exKo": "The camera steals our memory."
+  },
+  {
+   "es": "externalizar",
+   "ko": "to outsource, to externalize",
+   "ex": "Externalizamos la memoria visual.",
+   "exKo": "We outsource our visual memory."
+  },
+  {
+   "es": "el bolsillo",
+   "ko": "pocket",
+   "ex": "Voy a guardar el teléfono en el bolsillo.",
+   "exKo": "I'm going to keep my phone in my pocket."
+  },
+  {
+   "es": "la hidratación",
+   "ko": "hydration",
+   "ex": "La hidratación es clave.",
+   "exKo": "Hydration is key."
+  },
+  {
+   "es": "deshidratado/a",
+   "ko": "dehydrated",
+   "ex": "Si estás deshidratada, te sientes cansada.",
+   "exKo": "If you're dehydrated, you feel tired."
+  },
+  {
+   "es": "empeorar",
+   "ko": "to get worse",
+   "ex": "Eso empeora si solo bebemos café.",
+   "exKo": "That gets worse if we only drink coffee."
+  },
+  {
+   "es": "la comida rápida",
+   "ko": "fast food",
+   "ex": "Antes comía mucha comida rápida.",
+   "exKo": "I used to eat a lot of fast food."
+  },
+  {
+   "es": "la niebla mental",
+   "ko": "brain fog",
+   "ex": "Tenía esa famosa niebla mental.",
+   "exKo": "I had that famous brain fog."
+  },
+  {
+   "es": "enfocarse",
+   "ko": "to focus",
+   "ex": "No puedes enfocarte.",
+   "exKo": "You can't focus."
+  },
+  {
+   "es": "las nueces",
+   "ko": "walnuts, nuts",
+   "ex": "Las nueces y el pescado azul tienen omega-3.",
+   "exKo": "Walnuts and oily fish have omega-3."
+  },
+  {
+   "es": "el hábito",
+   "ko": "habit",
+   "ex": "Poco a poco estoy cambiando mis hábitos.",
+   "exKo": "Little by little I'm changing my habits."
+  },
+  {
+   "es": "el ordenador",
+   "ko": "computer (Spain)",
+   "ex": "Trabajo muchas horas sentado frente al ordenador.",
+   "exKo": "I work long hours sitting in front of the computer."
+  },
+  {
+   "es": "el estrés / estresado",
+   "ko": "stress / stressed",
+   "ex": "Termino muy estresado.",
+   "exKo": "I end up very stressed."
+  },
+  {
+   "es": "quedarse en blanco",
+   "ko": "to go blank",
+   "ex": "Mi mente se quedó en blanco.",
+   "exKo": "My mind went blank."
+  },
+  {
+   "es": "la contraseña",
+   "ko": "password",
+   "ex": "No pude recordar la contraseña de mi correo.",
+   "exKo": "I couldn't remember my email password."
+  },
+  {
+   "es": "la pesadilla",
+   "ko": "nightmare",
+   "ex": "Eso es una pesadilla moderna.",
+   "exKo": "That's a modern nightmare."
+  },
+  {
+   "es": "la letra mayúscula",
+   "ko": "capital letter",
+   "ex": "Necesita una letra mayúscula, un número y un símbolo.",
+   "exKo": "It needs a capital letter, a number, and a symbol."
+  },
+  {
+   "es": "bloquear",
+   "ko": "to block, to lock",
+   "ex": "Ayer bloqueé mi cuenta.",
+   "exKo": "Yesterday I locked my account."
+  },
+  {
+   "es": "fallar",
+   "ko": "to fail",
+   "ex": "Intenté escribir la contraseña tres veces y fallé.",
+   "exKo": "I tried to type the password three times and failed."
+  },
+  {
+   "es": "tener prisa",
+   "ko": "to be in a hurry",
+   "ex": "La realidad es que tenemos prisa.",
+   "exKo": "The reality is that we're in a hurry."
+  },
+  {
+   "es": "las redes sociales",
+   "ko": "social media",
+   "ex": "¿Cómo afectan las redes sociales a nuestra memoria?",
+   "exKo": "How does social media affect our memory?"
+  },
+  {
+   "es": "borrar",
+   "ko": "to erase, to delete",
+   "ex": "Mi cerebro borró la información inmediatamente.",
+   "exKo": "My brain erased the information immediately."
+  },
+  {
+   "es": "el pez dorado",
+   "ko": "goldfish",
+   "ex": "Somos como peces dorados.",
+   "exKo": "We're like goldfish."
+  },
+  {
+   "es": "costar",
+   "ko": "to be hard (for someone)",
+   "ex": "Me cuesta mucho ver una película larga.",
+   "exKo": "I find it really hard to watch a long movie."
+  },
+  {
+   "es": "atrapar",
+   "ko": "to catch, to capture",
+   "ex": "Las aplicaciones están diseñadas para atrapar nuestra atención.",
+   "exKo": "Apps are designed to capture our attention."
+  },
+  {
+   "es": "el bolígrafo",
+   "ko": "pen",
+   "ex": "El papel y el bolígrafo.",
+   "exKo": "Pen and paper."
+  },
+  {
+   "es": "escribir a mano",
+   "ko": "to write by hand",
+   "ex": "Escribir a mano es excelente para el cerebro.",
+   "exKo": "Writing by hand is excellent for the brain."
+  },
+  {
+   "es": "la lentitud",
+   "ko": "slowness",
+   "ex": "Esa lentitud es buena.",
+   "exKo": "That slowness is good."
+  },
+  {
+   "es": "repasar",
+   "ko": "to review",
+   "ex": "Vamos a repasar para que nadie olvide esto.",
+   "exKo": "Let's review so that nobody forgets this."
+  },
+  {
+   "es": "de vez en cuando",
+   "ko": "from time to time",
+   "ex": "No pasa nada si olvidan las cosas de vez en cuando.",
+   "exKo": "It's okay if you forget things from time to time."
+  },
+  {
+   "es": "en voz alta",
+   "ko": "out loud",
+   "ex": "Pueden repetirlas en voz alta.",
+   "exKo": "You can repeat them out loud."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Dónde estaban las llaves de Sofía?",
+   "options": [
+    "En su mochila",
+    "En la nevera, al lado de la leche",
+    "En la oficina",
+    "En el bolsillo"
+   ],
+   "answer": 1,
+   "explain": "Al final estaban en la nevera, al lado de la leche. — 20분이나 찾았어요(pasé 20 minutos buscando)."
+  },
+  {
+   "q": "¿Qué hizo Sofía antes de salir de la cama?",
+   "options": [
+    "Bebió un vaso de agua",
+    "Leyó un libro de papel",
+    "Leyó mensajes, vio un correo y abrió Instagram",
+    "Hizo ejercicio"
+   ],
+   "answer": 2,
+   "explain": "Leí los mensajes, luego vi un correo de trabajo y después abrí Instagram. 7시 15분 전에 이미 뇌가 정보로 가득 찼어요."
+  },
+  {
+   "q": "¿Qué olvidó Mateo ayer?",
+   "options": [
+    "Sus llaves",
+    "Su taza de café",
+    "Su teléfono",
+    "Su contraseña del banco"
+   ],
+   "answer": 1,
+   "explain": "No perdí nada en la nevera, pero olvidé mi taza de café. 사무실에서 가방을 뒤지다 집에 있다는 걸 기억했어요."
+  },
+  {
+   "q": "«Antes ___ los números de teléfono de todos mis amigos.»",
+   "options": [
+    "sé",
+    "supe",
+    "sabía",
+    "sabré"
+   ],
+   "answer": 2,
+   "explain": "예전의 지속된 상태는 불완료과거: sabía. 'Lo sabíamos de memoria.'"
+  },
+  {
+   "q": "¿Qué le pasó a Sofía cuando fue a un restaurante nuevo?",
+   "options": [
+    "Su teléfono se apagó y tuvo que preguntar a tres personas",
+    "Olvidó su cartera",
+    "Llegó muy temprano",
+    "Perdió las llaves"
+   ],
+   "answer": 0,
+   "explain": "Mi teléfono se apagó. Tuve que preguntar a tres personas en la calle. — GPS 없이는 길을 잃어요."
+  },
+  {
+   "q": "¿Qué significa el «efecto de deterioro por tomar fotos»?",
+   "options": [
+    "Las fotos salen mal con el tiempo",
+    "El teléfono se rompe por tomar muchas fotos",
+    "Si tomas una foto, tu cerebro no guarda el recuerdo",
+    "Las fotos ocupan mucha memoria del teléfono"
+   ],
+   "answer": 2,
+   "explain": "Tu cerebro piensa: «La cámara ya guardó esto. Yo no necesito recordarlo». 기억을 기기에 맡기는(externalizar) 거예요."
+  },
+  {
+   "q": "«La próxima vez que ___ a un concierto, voy a guardar el teléfono.»",
+   "options": [
+    "voy",
+    "vaya",
+    "iré",
+    "fui"
+   ],
+   "answer": 1,
+   "explain": "아직 일어나지 않은 미래의 때를 말하는 la próxima vez que 뒤에는 접속법: vaya."
+  },
+  {
+   "q": "¿Qué quiere decir «mi mente se quedó en blanco»?",
+   "options": [
+    "Estaba muy tranquilo",
+    "Recordé todo perfectamente",
+    "Mi mente estaba vacía y no recordaba nada",
+    "Me dolía la cabeza"
+   ],
+   "answer": 2,
+   "explain": "Mi mente estaba vacía, como una hoja de papel sin nada escrito. — quedarse en blanco = 머릿속이 하얘지다."
+  },
+  {
+   "q": "¿Qué ejercicio hace Sofía?",
+   "options": [
+    "Va al gimnasio todos los días",
+    "Corre por la playa",
+    "Camina media hora todos los días por el parque",
+    "Nada en la piscina"
+   ],
+   "answer": 2,
+   "explain": "No al gimnasio, pero camino media hora todos los días por el parque. 그때는 휴대폰을 집에 두고 나가요."
+  },
+  {
+   "q": "«En mi rutina ideal ___ un libro de papel mientras desayuno.»",
+   "options": [
+    "leí",
+    "leía",
+    "leería",
+    "lea"
+   ],
+   "answer": 2,
+   "explain": "가정·이상을 말할 때는 조건법: leería. 'Me levantaría y bebería un vaso de agua'도 같은 꼴이에요."
+  },
+  {
+   "q": "¿Qué va a comprar Mateo para no ver mensajes al despertar?",
+   "options": [
+    "Un teléfono nuevo",
+    "Un reloj de mesa pequeño",
+    "Un cuaderno",
+    "Un libro de papel"
+   ],
+   "answer": 1,
+   "explain": "Voy a comprar un reloj de mesa pequeño. Así no veré mensajes al despertar. 휴대폰은 거실(la sala)에 둘 거예요."
+  },
+  {
+   "q": "¿Cuál NO es una solución que dan en el episodio?",
+   "options": [
+    "Usar papel y bolígrafo",
+    "Beber agua y dormir bien",
+    "Hacer ejercicio",
+    "Ver más videos cortos"
+   ],
+   "answer": 3,
+   "explain": "Usar papel y bolígrafo, hacer ejercicio, beber agua y dormir bien. 짧은 영상은 오히려 집중력을 약하게 만든다고 했어요."
+  }
+ ]
+}
