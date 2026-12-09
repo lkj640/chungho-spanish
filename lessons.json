@@ -1,6 +1,52 @@
 {
  "lessons": [
   {
+   "id": "ja-2026-12-09",
+   "lang": "ja",
+   "date": "2026-12-09",
+   "title": "진화가 우리를 죽도록 설계한 이유 — 일본어 딥다이브",
+   "es": "終わりがあるからこそ、今日に意味がある",
+   "emoji": "🧬",
+   "level": "JLPT N2–N1",
+   "channel": "Deep Dive 오디오",
+   "youtube": null,
+   "duration": "23:20",
+   "summary": "노벨 화학상 수상자 벤키 라마크리슈난의 책과 인터뷰를 바탕으로, 두 진행자가 '우리는 왜 죽는가'를 일본어로 파고들어요. 사람 몸에는 전원 끄기 버튼이 없고, 죽음의 정의는 시대와 주(州)에 따라 달라요. 노화는 자궁 속에서 시작되고, DNA 레시피 책에 붙은 포스트잇(후성유전학)이 엉키고, 미토콘드리아 공장은 연기(활성산소)를 내뿜고, 좀비 세포는 젊을 땐 암을 막다가 늙으면 염증을 일으켜요. 진화를 '냉혹한 CFO'에 비유해 쥐·북극고래·그린란드상어·박쥐의 수명을 설명하고, 야마나카 인자, 젊은 피, 칼로리 제한과 라파마이신의 가능성과 대가, 엔트로피와 세대교체 문제, 아인슈타인의 선택, '10년 더 사는 약'의 역설, 그리고 진짜 불사는 남기는 유산이라는 생각으로 마무리해요. 같은 주제의 영어 강의(12/9)와 함께 들어 보세요.",
+   "topics": [
+    "死の定義は時代や州によって変わる",
+    "老化は子宮の中から始まる — オーブンの中のパン",
+    "エピジェネティクスの付箋 · ミトコンドリアの煙 · ゾンビ細胞",
+    "進化は冷酷なCFO — ネズミ · クジラ · サメ · コウモリ",
+    "山中ファクター · 若い血液 · カロリー制限とラパマイシン",
+    "エントロピーと世代交代 — 本当の不死はレガシー"
+   ],
+   "vocabCount": 67,
+   "lineCount": 262
+  },
+  {
+   "id": "en-2026-12-09",
+   "lang": "en",
+   "date": "2026-12-09",
+   "title": "노화는 자궁 속에서 시작된다 — 우리는 왜 죽는가",
+   "es": "Limited time might be the exact thing that gives your life its value.",
+   "emoji": "⏳",
+   "level": "B2–C1",
+   "channel": "Deep Dive 오디오",
+   "youtube": null,
+   "duration": "26:57",
+   "summary": "노벨 화학상 수상자 벤키 라마크리슈난의 책 『Why We Die』와 인터뷰를 바탕으로, 두 진행자가 노화와 죽음의 과학을 파고들어요. 노화는 자궁 속에서 이미 시작되고(오븐 안에서 늙는 빵), 죽음의 정의는 의학 기술에 따라 호흡→심장→뇌사로 바뀌어 왔어요. 후성유전학(설명서 여백의 메모), 잘못 접혀 엉기는 단백질, 활성산소를 내뿜는 미토콘드리아, 꺼지지 않는 화재경보기 같은 좀비 세포를 거쳐, 진화가 왜 우리를 고장 나게 설계했는지(적합도, 할머니 가설, 쥐와 박쥐, 700살 그린란드상어)를 살펴봐요. 젊은 피(병체결합), 칼로리 제한과 라파마이신, 야마나카 인자의 가능성과 위험, 엔트로피와 장수 사회의 정체, 아인슈타인의 선택, 그리고 '불멸은 우리를 겁쟁이로 만들까'라는 질문으로 마무리해요. 같은 주제의 일본어 강의(12/9)와 함께 들어 보세요.",
+   "topics": [
+    "aging starts in utero — the bread ages in the oven",
+    "death is defined by the limits of medical technology",
+    "damage: epigenetics, misfolded proteins, mitochondria, zombie cells",
+    "evolution only cares about fitness — mice, bats, the Greenland shark",
+    "parabiosis, rapamycin, Yamanaka factors — hype vs. science",
+    "entropy, stagnant societies, and courage in a mortal life"
+   ],
+   "vocabCount": 64,
+   "lineCount": 362
+  },
+  {
    "id": "zh-2026-12-08",
    "lang": "zh",
    "date": "2026-12-08",

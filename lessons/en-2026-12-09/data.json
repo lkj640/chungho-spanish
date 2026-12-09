@@ -1,0 +1,3049 @@
+{
+ "id": "en-2026-12-09",
+ "lang": "en",
+ "date": "2026-12-09",
+ "title": "노화는 자궁 속에서 시작된다 — 우리는 왜 죽는가",
+ "es": "Limited time might be the exact thing that gives your life its value.",
+ "emoji": "⏳",
+ "level": "B2–C1",
+ "channel": "Deep Dive 오디오",
+ "videoTitle": "Why Aging Starts in the Womb",
+ "audio": "audio.m4a",
+ "duration": "26:57",
+ "speakers": {
+  "A": "Host A",
+  "B": "Host B"
+ },
+ "hideCast": true,
+ "summary": "노벨 화학상 수상자 벤키 라마크리슈난의 책 『Why We Die』와 인터뷰를 바탕으로, 두 진행자가 노화와 죽음의 과학을 파고들어요. 노화는 자궁 속에서 이미 시작되고(오븐 안에서 늙는 빵), 죽음의 정의는 의학 기술에 따라 호흡→심장→뇌사로 바뀌어 왔어요. 후성유전학(설명서 여백의 메모), 잘못 접혀 엉기는 단백질, 활성산소를 내뿜는 미토콘드리아, 꺼지지 않는 화재경보기 같은 좀비 세포를 거쳐, 진화가 왜 우리를 고장 나게 설계했는지(적합도, 할머니 가설, 쥐와 박쥐, 700살 그린란드상어)를 살펴봐요. 젊은 피(병체결합), 칼로리 제한과 라파마이신, 야마나카 인자의 가능성과 위험, 엔트로피와 장수 사회의 정체, 아인슈타인의 선택, 그리고 '불멸은 우리를 겁쟁이로 만들까'라는 질문으로 마무리해요. 같은 주제의 일본어 강의(12/9)와 함께 들어 보세요.",
+ "topics": [
+  "aging starts in utero — the bread ages in the oven",
+  "death is defined by the limits of medical technology",
+  "damage: epigenetics, misfolded proteins, mitochondria, zombie cells",
+  "evolution only cares about fitness — mice, bats, the Greenland shark",
+  "parabiosis, rapamycin, Yamanaka factors — hype vs. science",
+  "entropy, stagnant societies, and courage in a mortal life"
+ ],
+ "grammar": [
+  {
+   "title": "① 노화의 메커니즘 한눈에",
+   "lead": "에피소드에 나온 손상의 종류를 비유와 함께 정리해요.",
+   "table": {
+    "head": [
+     "메커니즘",
+     "비유",
+     "핵심 문장"
+    ],
+    "rows": [
+     [
+      "epigenetics",
+      "설명서 여백의 메모 (notes in the margins)",
+      "Tags fall off, new ones get added in the wrong places."
+     ],
+     [
+      "misfolded proteins",
+      "영영 안 풀리는 교통 체증",
+      "It's just a cellular traffic jam that never clears."
+     ],
+     [
+      "mitochondria",
+      "양날의 검, 안에서 녹스는 엔진",
+      "It is actively rusting us from the inside out."
+     ],
+     [
+      "senescent (zombie) cells",
+      "켜진 채 고장 난 화재경보기",
+      "Later in life, the alarm gets stuck in the on position."
+     ],
+     [
+      "evolution",
+      "번식만 챙기는 거래",
+      "Once your grandchildren are self-sufficient, the evolutionary transaction is officially over."
+     ]
+    ]
+   }
+  },
+  {
+   "title": "② What if I told you …? / Let's say … — 가정으로 생각 열기",
+   "lead": "청자를 끌어들이는 가정 표현이에요.",
+   "examples": [
+    [
+     "But what if I told you that you didn't start aging when you turned 30?",
+     "서른 살에 늙기 시작한 게 아니라고 하면 어떨까요?"
+    ],
+    [
+     "Let's say we figure it out.",
+     "우리가 답을 알아냈다고 쳐요."
+    ],
+    [
+     "Let's say science actually delivers on this.",
+     "과학이 정말 이걸 이뤄 낸다고 해 봐요."
+    ],
+    [
+     "If someone offered you a pill right now…, would you take it?",
+     "누군가 지금 알약을 준다면 먹겠어요? (가정법 과거)"
+    ]
+   ]
+  },
+  {
+   "title": "③ It's not A, it's B / rather than — 대비로 바로잡기",
+   "lead": "흔한 오해를 바로잡을 때 쓰는 구조예요.",
+   "examples": [
+    [
+     "It's not some fixed biological absolute.",
+     "고정된 생물학적 절대 기준이 아니에요."
+    ],
+    [
+     "Epigenetics doesn't change the letters at all.",
+     "후성유전학은 글자를 전혀 바꾸지 않아요."
+    ],
+    [
+     "It was often the cytokine storm that caused death rather than the virus itself.",
+     "바이러스 자체보다 사이토카인 폭풍이 사망 원인인 경우가 많았어요. (It was … that 강조 구문)"
+    ],
+    [
+     "Fitness doesn't mean doing cardio. It means your ability to pass on your genes.",
+     "피트니스는 유산소 운동이 아니라 유전자를 물려주는 능력이에요."
+    ]
+   ]
+  },
+  {
+   "title": "④ 원인과 결과를 잇는 말",
+   "lead": "과학 설명에서 자주 나오는 연결어예요.",
+   "examples": [
+    [
+     "Because they can fly, they can easily escape the predators.",
+     "날 수 있기 때문에 포식자에게서 쉽게 도망쳐요."
+    ],
+    [
+     "Therefore, it becomes highly advantageous for evolution to invest energy into repair.",
+     "그래서 진화가 수리에 에너지를 쏟는 게 아주 유리해져요."
+    ],
+    [
+     "Which naturally spawned all these creepy unregulated clinics.",
+     "그래서 당연히 으스스한 무허가 클리닉들이 생겨났죠. (앞 문장을 받는 which)"
+    ],
+    [
+     "It's largely because about 40,000 years ago, we stepped out of the food chain.",
+     "대체로 약 4만 년 전에 먹이사슬에서 벗어났기 때문이에요."
+    ]
+   ]
+  },
+  {
+   "title": "⑤ 대화 맞장구 표현",
+   "lead": "딥다이브 진행자들이 자주 쓰는 반응이에요.",
+   "table": {
+    "head": [
+     "표현",
+     "뜻",
+     "쓰임"
+    ],
+    "rows": [
+     [
+      "Pretty much.",
+      "거의 그래요.",
+      "부분 동의"
+     ],
+     [
+      "Precisely. / Exactly that.",
+      "바로 그거예요.",
+      "강한 동의"
+     ],
+     [
+      "That's the million dollar question.",
+      "그게 핵심 질문이에요.",
+      "어려운 질문 받기"
+     ],
+     [
+      "Tell me if this holds up.",
+      "말이 되는지 봐 주세요.",
+      "비유·주장 검증 요청"
+     ],
+     [
+      "Hang on though.",
+      "그런데 잠깐만요.",
+      "반론 시작"
+     ],
+     [
+      "Let's play devil's advocate.",
+      "일부러 반대편에 서 볼게요.",
+      "가정·반론 제시"
+     ]
+    ]
+   }
+  },
+  {
+   "title": "⑥ 비유를 만드는 like / as / think of",
+   "lead": "어려운 개념을 비유로 풀어요.",
+   "examples": [
+    [
+     "Usually, we think of aging like a loaf of bread, right?",
+     "보통 노화를 빵 한 덩이처럼 생각하잖아요."
+    ],
+    [
+     "Think of epigenetics as taking a highlighter and making notes in the margins.",
+     "후성유전학을 형광펜으로 여백에 메모하는 거라고 생각하세요. (think of A as B)"
+    ],
+    [
+     "Senescent cells are like a fire alarm in a crowded building.",
+     "노쇠 세포는 붐비는 건물의 화재경보기 같아요."
+    ],
+    [
+     "The Yamanaka factors act like a chemical eraser.",
+     "야마나카 인자는 화학 지우개처럼 작용해요."
+    ]
+   ]
+  },
+  {
+   "title": "⑦ 관용 표현",
+   "lead": "이 에피소드에 나온 관용구를 모았어요.",
+   "table": {
+    "head": [
+     "표현",
+     "뜻",
+     "예문"
+    ],
+    "rows": [
+     [
+      "wrap your head around",
+      "이해하다, 받아들이다",
+      "a paradox to wrap your head around"
+     ],
+     [
+      "stop someone in their tracks",
+      "멈춰 서게 하다",
+      "the paradox that stopped me in my tracks"
+     ],
+     [
+      "move the goalposts",
+      "기준을 바꾸다",
+      "forced the medical community to move the goalposts again"
+     ],
+     [
+      "fall on one's sword",
+      "스스로 희생하다",
+      "it falls on its sword for the greater good"
+     ],
+     [
+      "wash one's hands of",
+      "손을 떼다",
+      "It just washes its hands of you."
+     ],
+     [
+      "play with fire",
+      "불장난하다, 위험한 짓을 하다",
+      "It is playing with fire."
+     ],
+     [
+      "ready for prime time",
+      "실전 준비가 된",
+      "nowhere near ready for prime time"
+     ]
+    ]
+   }
+  }
+ ],
+ "phrases": [
+  [
+   "You actually started aging in the womb.",
+   "사실은 엄마 배 속에서 이미 늙기 시작했어요."
+  ],
+  [
+   "The biological clock doesn't wait for your first breath.",
+   "생체 시계는 첫 숨을 기다려 주지 않아요."
+  ],
+  [
+   "It's completely by design.",
+   "그건 완전히 설계된 일이에요."
+  ],
+  [
+   "It's the cost of doing business with oxygen.",
+   "산소와 거래하는 대가예요."
+  ],
+  [
+   "It's a brutal, unforgiving trade-off.",
+   "잔인하고 냉혹한 맞교환이에요."
+  ],
+  [
+   "Progress happens one funeral at a time.",
+   "과학은 장례식 하나마다 한 걸음씩 나아간다."
+  ],
+  [
+   "I have done my share. It is time to go.",
+   "나는 내 몫을 다했다. 이제 갈 때다."
+  ],
+  [
+   "Limited time might be the exact thing that gives your life its value and its courage.",
+   "한정된 시간이야말로 삶에 가치와 용기를 주는 것일지 몰라요."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "milestone",
+   "ko": "이정표, 중요한 시점",
+   "ex": "You probably picture a very specific milestone.",
+   "exKo": "아마 아주 구체적인 시점을 떠올릴 거예요."
+  },
+  {
+   "es": "dreaded",
+   "ko": "끔찍한, 두려운",
+   "ex": "that dreaded moment your knees start making sound effects",
+   "exKo": "무릎에서 소리가 나기 시작하는 그 끔찍한 순간"
+  },
+  {
+   "es": "womb / in utero",
+   "ko": "자궁 / 자궁 속에서",
+   "ex": "You actually started aging in the womb.",
+   "exKo": "사실 자궁 속에서 늙기 시작했어요."
+  },
+  {
+   "es": "jarring",
+   "ko": "당혹스러운, 충격적인",
+   "ex": "It is a completely jarring paradox.",
+   "exKo": "완전히 당혹스러운 역설이에요."
+  },
+  {
+   "es": "conception",
+   "ko": "수정, 임신",
+   "ex": "It starts ticking at conception.",
+   "exKo": "수정되는 순간부터 째깍거려요."
+  },
+  {
+   "es": "Nobel laureate",
+   "ko": "노벨상 수상자",
+   "ex": "He's a Nobel laureate in chemistry.",
+   "exKo": "그는 노벨 화학상 수상자예요."
+  },
+  {
+   "es": "unpack",
+   "ko": "풀어 설명하다",
+   "ex": "Let's unpack this.",
+   "exKo": "이걸 풀어 봐요."
+  },
+  {
+   "es": "notoriously",
+   "ko": "악명 높게",
+   "ex": "Defining life is notoriously fuzzy.",
+   "exKo": "생명을 정의하는 건 악명 높을 만큼 모호해요."
+  },
+  {
+   "es": "fuzzy",
+   "ko": "모호한, 흐릿한",
+   "ex": "a fuzzy beginning and a fuzzy end",
+   "exKo": "흐릿한 시작과 흐릿한 끝"
+  },
+  {
+   "es": "self-replicate",
+   "ko": "자기 복제하다",
+   "ex": "a system that can self-replicate and evolve",
+   "exKo": "자기 복제하고 진화할 수 있는 시스템"
+  },
+  {
+   "es": "slippery",
+   "ko": "잡기 어려운, 미끄러운",
+   "ex": "It remains a really slippery concept.",
+   "exKo": "여전히 정말 잡기 어려운 개념이에요."
+  },
+  {
+   "es": "irreversible",
+   "ko": "되돌릴 수 없는",
+   "ex": "the irreversible loss of the ability to function",
+   "exKo": "기능하는 능력을 되돌릴 수 없이 잃는 것"
+  },
+  {
+   "es": "coherent whole",
+   "ko": "통합된 전체",
+   "ex": "to function as a coherent whole",
+   "exKo": "통합된 전체로 기능하다"
+  },
+  {
+   "es": "embryonic",
+   "ko": "배아의",
+   "ex": "during embryonic development",
+   "exKo": "배아가 발달하는 동안"
+  },
+  {
+   "es": "programmed cell death",
+   "ko": "계획된 세포 죽음",
+   "ex": "They have to undergo programmed cell death.",
+   "exKo": "그것들은 계획된 세포 죽음을 거쳐야 해요."
+  },
+  {
+   "es": "stale",
+   "ko": "(빵이) 굳은, 오래된",
+   "ex": "It starts getting stale on the counter.",
+   "exKo": "조리대 위에서 굳어 가요."
+  },
+  {
+   "es": "resuscitate",
+   "ko": "소생시키다",
+   "ex": "to resuscitate people whose hearts had stopped",
+   "exKo": "심장이 멈춘 사람을 소생시키다"
+  },
+  {
+   "es": "cessation",
+   "ko": "중단, 정지",
+   "ex": "the irreversible cessation of brain waves",
+   "exKo": "뇌파의 되돌릴 수 없는 정지"
+  },
+  {
+   "es": "murky",
+   "ko": "흐린, 불분명한",
+   "ex": "the murky space between a fuzzy beginning and a fuzzy end",
+   "exKo": "흐릿한 시작과 끝 사이의 뿌연 공간"
+  },
+  {
+   "es": "wear and tear",
+   "ko": "마모, 닳음",
+   "ex": "a lifelong ongoing process of wear and tear",
+   "exKo": "평생 계속되는 마모 과정"
+  },
+  {
+   "es": "accumulation",
+   "ko": "축적",
+   "ex": "Aging is fundamentally the accumulation of damage.",
+   "exKo": "노화는 근본적으로 손상의 축적이에요."
+  },
+  {
+   "es": "epigenetics",
+   "ko": "후성유전학",
+   "ex": "This is where the sources get into epigenetics.",
+   "exKo": "여기서 자료가 후성유전학으로 들어가요."
+  },
+  {
+   "es": "mix-up",
+   "ko": "혼동",
+   "ex": "Oh, that's a common mix-up.",
+   "exKo": "아, 흔한 혼동이에요."
+  },
+  {
+   "es": "dictate",
+   "ko": "결정하다, 지시하다",
+   "ex": "These tags dictate which genes get turned on or off.",
+   "exKo": "이 꼬리표가 어떤 유전자를 켜고 끌지 정해요."
+  },
+  {
+   "es": "workhorse",
+   "ko": "일꾼, 주력",
+   "ex": "proteins, the workhorses of the cell",
+   "exKo": "세포의 일꾼인 단백질"
+  },
+  {
+   "es": "deteriorate",
+   "ko": "악화되다",
+   "ex": "The quality of these proteins deteriorates.",
+   "exKo": "이 단백질들의 품질이 떨어져요."
+  },
+  {
+   "es": "misfold",
+   "ko": "잘못 접히다",
+   "ex": "They start to misfold and clump together.",
+   "exKo": "잘못 접히고 엉겨 붙기 시작해요."
+  },
+  {
+   "es": "aggregate",
+   "ko": "덩어리, 응집체",
+   "ex": "creating these massive tangled aggregates",
+   "exKo": "거대하게 엉킨 덩어리를 만들며"
+  },
+  {
+   "es": "neurodegenerative",
+   "ko": "신경퇴행성의",
+   "ex": "neurodegenerative diseases like Alzheimer's",
+   "exKo": "알츠하이머 같은 신경퇴행성 질환"
+  },
+  {
+   "es": "symbiotic",
+   "ko": "공생의",
+   "ex": "They formed a symbiotic relationship.",
+   "exKo": "그것들은 공생 관계를 맺었어요."
+  },
+  {
+   "es": "double-edged sword",
+   "ko": "양날의 검",
+   "ex": "They are the ultimate biological double-edged sword.",
+   "exKo": "그것들은 궁극의 생물학적 양날의 검이에요."
+  },
+  {
+   "es": "sloppy",
+   "ko": "엉성한",
+   "ex": "That chemistry is really sloppy.",
+   "exKo": "그 화학 반응은 정말 엉성해요."
+  },
+  {
+   "es": "free radical",
+   "ko": "자유 라디칼, 활성산소",
+   "ex": "Using oxygen creates what are called free radicals.",
+   "exKo": "산소를 쓰면 자유 라디칼이라는 게 생겨요."
+  },
+  {
+   "es": "byproduct",
+   "ko": "부산물",
+   "ex": "producing toxic byproducts inside our own cells",
+   "exKo": "우리 세포 안에서 독성 부산물을 만드는 것"
+  },
+  {
+   "es": "proofreading",
+   "ko": "교정",
+   "ex": "It lacks the strict proofreading mechanisms.",
+   "exKo": "엄격한 교정 장치가 없어요."
+  },
+  {
+   "es": "apoptosis",
+   "ko": "세포자멸사",
+   "ex": "a process called apoptosis",
+   "exKo": "세포자멸사라는 과정"
+  },
+  {
+   "es": "senescence",
+   "ko": "(세포) 노쇠",
+   "ex": "They enter a state called senescence.",
+   "exKo": "노쇠라는 상태에 들어가요."
+  },
+  {
+   "es": "secrete",
+   "ko": "분비하다",
+   "ex": "They begin secreting a toxic cocktail of inflammatory compounds.",
+   "exKo": "염증 물질로 된 독성 칵테일을 분비하기 시작해요."
+  },
+  {
+   "es": "inflammation",
+   "ko": "염증",
+   "ex": "That panic manifests as systemic inflammation.",
+   "exKo": "그 혼란이 전신 염증으로 나타나요."
+  },
+  {
+   "es": "collateral damage",
+   "ko": "부수적 피해",
+   "ex": "Those chemicals dissolve healthy tissue as collateral damage.",
+   "exKo": "그 물질이 부수적 피해로 건강한 조직을 녹여요."
+  },
+  {
+   "es": "mandate",
+   "ko": "임무, 명령",
+   "ex": "Evolution operates under a very specific mandate.",
+   "exKo": "진화는 아주 특정한 임무에 따라 움직여요."
+  },
+  {
+   "es": "twilight years",
+   "ko": "노년",
+   "ex": "how comfortable your twilight years are",
+   "exKo": "노년이 얼마나 편안한지"
+  },
+  {
+   "es": "demise",
+   "ko": "죽음, 종말",
+   "ex": "what causes your eventual demise",
+   "exKo": "결국 죽음에 이르게 하는 것"
+  },
+  {
+   "es": "quota",
+   "ko": "할당량",
+   "ex": "a biological quota that almost all mammals share",
+   "exKo": "거의 모든 포유류가 공유하는 생물학적 할당량"
+  },
+  {
+   "es": "prolifically",
+   "ko": "왕성하게, 다산으로",
+   "ex": "grow fast, burn bright, reproduce prolifically, and die quickly",
+   "exKo": "빨리 자라고, 화려하게 타오르고, 왕성하게 번식하고, 빨리 죽다"
+  },
+  {
+   "es": "forage",
+   "ko": "먹이를 찾아다니다",
+   "ex": "They can forage over massive geographical areas.",
+   "exKo": "아주 넓은 지역에서 먹이를 찾을 수 있어요."
+  },
+  {
+   "es": "roost",
+   "ko": "(새·박쥐가) 앉아 쉬다",
+   "ex": "They roost upside down on cave ceilings.",
+   "exKo": "동굴 천장에 거꾸로 매달려 쉬어요."
+  },
+  {
+   "es": "staggering",
+   "ko": "엄청난, 믿기 어려운",
+   "ex": "The upper limits are just staggering.",
+   "exKo": "그 상한선은 정말 엄청나요."
+  },
+  {
+   "es": "outlier",
+   "ko": "예외, 이상치",
+   "ex": "We are total outliers.",
+   "exKo": "우리는 완전한 예외예요."
+  },
+  {
+   "es": "apex predator",
+   "ko": "최상위 포식자",
+   "ex": "We became apex predators.",
+   "exKo": "우리는 최상위 포식자가 됐어요."
+  },
+  {
+   "es": "dilution",
+   "ko": "희석",
+   "ex": "The mechanism is largely about dilution.",
+   "exKo": "원리는 주로 희석이에요."
+  },
+  {
+   "es": "caloric restriction",
+   "ko": "칼로리 제한",
+   "ex": "There is hard science happening with caloric restriction.",
+   "exKo": "칼로리 제한에서는 탄탄한 과학이 진행 중이에요."
+  },
+  {
+   "es": "immunosuppressant",
+   "ko": "면역억제제",
+   "ex": "It's used as an immunosuppressant for organ transplants.",
+   "exKo": "장기 이식 때 면역억제제로 쓰여요."
+  },
+  {
+   "es": "hunker down",
+   "ko": "웅크리다, 버티다",
+   "ex": "They hunker down and enter a defensive state.",
+   "exKo": "웅크리고 방어 상태에 들어가요."
+  },
+  {
+   "es": "autophagy",
+   "ko": "자가포식",
+   "ex": "Autophagy is literally Greek for self-eating.",
+   "exKo": "자가포식은 그리스어로 '자기를 먹는다'는 뜻이에요."
+  },
+  {
+   "es": "temper",
+   "ko": "누그러뜨리다",
+   "ex": "We have to temper the excitement.",
+   "exKo": "흥분은 좀 가라앉혀야 해요."
+  },
+  {
+   "es": "pluripotent",
+   "ko": "만능의, 다능성의",
+   "ex": "a pluripotent stem cell",
+   "exKo": "만능 줄기세포"
+  },
+  {
+   "es": "hype",
+   "ko": "과장 광고, 과대 선전",
+   "ex": "The field of anti-aging is full of hype.",
+   "exKo": "노화 방지 분야는 과장이 넘쳐나요."
+  },
+  {
+   "es": "entropy",
+   "ko": "엔트로피",
+   "ex": "the second law of thermodynamics, entropy",
+   "exKo": "열역학 제2법칙, 엔트로피"
+  },
+  {
+   "es": "stagnant",
+   "ko": "정체된",
+   "ex": "You end up with a stagnant society.",
+   "exKo": "결국 정체된 사회가 돼요."
+  },
+  {
+   "es": "hoard",
+   "ko": "쌓아 두다, 움켜쥐다",
+   "ex": "the old relentlessly hoard wealth and power",
+   "exKo": "노인들이 부와 권력을 끈질기게 움켜쥔다"
+  },
+  {
+   "es": "foothold",
+   "ko": "발판",
+   "ex": "blocks the youth from ever gaining a foothold",
+   "exKo": "젊은이들이 발판을 얻지 못하게 막다"
+  },
+  {
+   "es": "hypocrisy",
+   "ko": "위선",
+   "ex": "There is a massive hypocrisy here.",
+   "exKo": "여기엔 엄청난 위선이 있어요."
+  },
+  {
+   "es": "astronomically",
+   "ko": "천문학적으로",
+   "ex": "The stakes become astronomically high.",
+   "exKo": "걸린 게 천문학적으로 커져요."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "According to the hosts, when does aging actually start?",
+   "options": [
+    "At 30",
+    "At birth",
+    "In the womb",
+    "At puberty"
+   ],
+   "answer": 2,
+   "explain": "You actually started aging in the womb."
+  },
+  {
+   "q": "What is the bread analogy about?",
+   "options": [
+    "Bread starts aging in the oven, like humans in utero",
+    "Bread never gets stale",
+    "Eating bread slows aging",
+    "Bread is good for cells"
+   ],
+   "answer": 0,
+   "explain": "For humans, we actually start aging inside the oven, in utero."
+  },
+  {
+   "q": "Why do the cells between our fingers die?",
+   "options": [
+    "Because of disease",
+    "Programmed cell death to form separate fingers",
+    "Lack of oxygen",
+    "Free radicals"
+   ],
+   "answer": 1,
+   "explain": "The webbing cells have to undergo programmed cell death."
+  },
+  {
+   "q": "How has the definition of death changed?",
+   "options": [
+    "It has never changed",
+    "Breathing → heart stoppage → brain death",
+    "Brain death → heart → breathing",
+    "Only courts define it"
+   ],
+   "answer": 1,
+   "explain": "From fogging a mirror, to heart stoppage, to brain death."
+  },
+  {
+   "q": "What does epigenetics do, according to the analogy?",
+   "options": [
+    "Erases letters in the book",
+    "Makes notes in the margins without changing the letters",
+    "Adds new chapters",
+    "Burns the book"
+   ],
+   "answer": 1,
+   "explain": "Think of epigenetics as making notes in the margins of the instruction manual."
+  },
+  {
+   "q": "Why are mitochondria a \"double-edged sword\"?",
+   "options": [
+    "They give energy but create free radicals",
+    "They cause Alzheimer's directly",
+    "They have no DNA",
+    "They only work in bananas"
+   ],
+   "answer": 0,
+   "explain": "They make ATP, but using oxygen creates free radicals."
+  },
+  {
+   "q": "What is the fire alarm analogy describing?",
+   "options": [
+    "Free radicals",
+    "Senescent (zombie) cells",
+    "Rapamycin",
+    "Stem cells"
+   ],
+   "answer": 1,
+   "explain": "Senescent cells are like a fire alarm that gets stuck in the on position later in life."
+  },
+  {
+   "q": "What does evolution \"care about\", according to the hosts?",
+   "options": [
+    "Long life",
+    "Comfort in old age",
+    "Fitness: passing on genes",
+    "Intelligence"
+   ],
+   "answer": 2,
+   "explain": "It only cares about fitness — your ability to pass on your genes."
+  },
+  {
+   "q": "Why do bats live much longer than mice?",
+   "options": [
+    "They eat more",
+    "Flight makes them safer from predators",
+    "They sleep more",
+    "They are bigger"
+   ],
+   "answer": 1,
+   "explain": "Because they can fly, they easily escape predators, so repair is worth investing in."
+  },
+  {
+   "q": "According to recent studies, how does young blood help old rats?",
+   "options": [
+    "A magic youth protein",
+    "Diluting toxic age-accelerating factors",
+    "Adding more oxygen",
+    "Killing all old cells"
+   ],
+   "answer": 1,
+   "explain": "The mechanism is largely about dilution."
+  },
+  {
+   "q": "What is the main danger of applying Yamanaka factors to the whole body?",
+   "options": [
+    "It's too expensive",
+    "Cells forget what they are and can form tumors",
+    "It makes people sleepy",
+    "It has no effect"
+   ],
+   "answer": 1,
+   "explain": "The result is often a teratoma, a massive chaotic tumor."
+  },
+  {
+   "q": "What is the final provocative thought of the episode?",
+   "options": [
+    "Immortality would make us braver",
+    "Immortality might make us too terrified to truly live",
+    "Everyone should take rapamycin",
+    "Aging can be stopped by exercise"
+   ],
+   "answer": 1,
+   "explain": "Achieving immortality might actually make us too terrified to ever truly live."
+  }
+ ],
+ "sections": [
+  {
+   "title": "도입 — 노화는 자궁 속에서 시작된다",
+   "lines": [
+    {
+     "t": 0.0,
+     "s": "A",
+     "es": "You know, when you think about aging, you probably picture a very specific milestone.",
+     "ko": "노화를 생각하면 아마 아주 구체적인 어떤 시점을 떠올리실 거예요."
+    },
+    {
+     "t": 6.0,
+     "s": "B",
+     "es": "Right, like finding your first gray hair.",
+     "ko": "맞아요, 첫 흰머리를 발견하는 순간 같은 거요."
+    },
+    {
+     "t": 7.8,
+     "s": "A",
+     "es": "Exactly. Or like turning 30, or that dreaded moment your knees start making actual sound effects when you stand up.",
+     "ko": "그렇죠. 아니면 서른이 되는 거나, 일어날 때 무릎에서 진짜 효과음이 나기 시작하는 그 끔찍한 순간이요."
+    },
+    {
+     "t": 13.9,
+     "s": "B",
+     "es": "Oh yeah, the joint popping. It happens to all of us.",
+     "ko": "아, 관절에서 뚝뚝 소리 나는 거요. 누구나 겪죠."
+    },
+    {
+     "t": 17.3,
+     "s": "A",
+     "es": "It really does. But what if I told you that you didn't start aging when you turned 30?",
+     "ko": "정말 그래요. 그런데 서른 살에 늙기 시작한 게 아니라고 하면 어떨까요?"
+    },
+    {
+     "t": 22.5,
+     "s": "A",
+     "es": "You didn't even start aging, you know, the day you were born.",
+     "ko": "태어난 날 늙기 시작한 것도 아니에요."
+    },
+    {
+     "t": 24.9,
+     "s": "A",
+     "es": "You actually started aging in the womb.",
+     "ko": "사실은 엄마 배 속에서 이미 늙기 시작했어요."
+    },
+    {
+     "t": 27.6,
+     "s": "B",
+     "es": "It is a completely jarring paradox to wrap your head around, honestly.",
+     "ko": "솔직히 머리로 받아들이기엔 정말 당혹스러운 역설이에요."
+    },
+    {
+     "t": 32.2,
+     "s": "B",
+     "es": "I mean, the biological clock doesn't wait for your first breath, right? It starts ticking at conception.",
+     "ko": "생체 시계는 첫 숨을 기다려 주지 않잖아요. 수정되는 순간부터 째깍거리기 시작해요."
+    },
+    {
+     "t": 38.2,
+     "s": "A",
+     "es": "And that completely blew my mind. So welcome to the deep dive.",
+     "ko": "그게 정말 충격이었어요. 자, 딥 다이브에 오신 걸 환영해요."
+    },
+    {
+     "t": 42.1,
+     "s": "A",
+     "es": "Today we're looking at some incredibly fascinating source material, an interview featuring Venki Ramakrishnan.",
+     "ko": "오늘은 정말 흥미로운 자료를 살펴볼 거예요. 벤키 라마크리슈난이 나온 인터뷰예요."
+    },
+    {
+     "t": 47.8,
+     "s": "B",
+     "es": "Yeah, he's a Nobel laureate in chemistry, former head of the MRC Laboratory of Molecular Biology.",
+     "ko": "네, 노벨 화학상 수상자이고, MRC 분자생물학 연구소 소장을 지낸 분이죠."
+    },
+    {
+     "t": 53.8,
+     "s": "A",
+     "es": "And he wrote this book, Why We Die, The New Science of Aging and the Quest for Immortality. It's just a brilliant read.",
+     "ko": "그리고 『우리는 왜 죽는가 — 노화의 새로운 과학과 불멸의 탐구』라는 책을 썼어요. 정말 훌륭한 책이에요."
+    },
+    {
+     "t": 61.3,
+     "s": "A",
+     "es": "And our mission today is to unpack all of this.",
+     "ko": "오늘 우리의 임무는 이걸 다 풀어 보는 거예요."
+    },
+    {
+     "t": 64.0,
+     "s": "A",
+     "es": "We're going to explore what is actually breaking down inside you, how science is trying to stop it, and ultimately what it actually means to die.",
+     "ko": "몸속에서 실제로 무엇이 망가지는지, 과학이 그걸 어떻게 막으려 하는지, 그리고 결국 죽는다는 게 무슨 뜻인지 살펴볼 거예요."
+    },
+    {
+     "t": 72.8,
+     "s": "B",
+     "es": "It's a big topic.",
+     "ko": "큰 주제네요."
+    }
+   ]
+  },
+  {
+   "title": "생명과 죽음은 어떻게 정의할까",
+   "lines": [
+    {
+     "t": 73.9,
+     "s": "A",
+     "es": "Huge. So okay, let's unpack this.",
+     "ko": "엄청나죠. 자, 풀어 봅시다."
+    },
+    {
+     "t": 77.1,
+     "s": "A",
+     "es": "Before we can figure out how to stop aging, we have to define what life and death actually are, right?",
+     "ko": "노화를 어떻게 멈출지 알아내기 전에, 생명과 죽음이 실제로 무엇인지부터 정의해야 하잖아요."
+    },
+    {
+     "t": 82.8,
+     "s": "A",
+     "es": "And in the sources Ramakrishnan points out that defining life is notoriously fuzzy.",
+     "ko": "자료에서 라마크리슈난은 생명을 정의하는 게 악명 높을 만큼 모호하다고 지적해요."
+    },
+    {
+     "t": 89.0,
+     "s": "B",
+     "es": "It is. Biologists generally agree that life is a system that can self-replicate and evolve, but it remains a really slippery concept.",
+     "ko": "맞아요. 생물학자들은 대체로 생명을 스스로 복제하고 진화할 수 있는 시스템이라고 보지만, 여전히 정말 잡기 어려운 개념이에요."
+    },
+    {
+     "t": 97.3,
+     "s": "A",
+     "es": "Yeah, the interview actually brings up that famous Supreme Court quote.",
+     "ko": "네, 인터뷰에서 그 유명한 대법원 발언을 꺼내요."
+    },
+    {
+     "t": 100.5,
+     "s": "B",
+     "es": "Oh, right. From Justice Potter Stewart about pornography?",
+     "ko": "아, 맞아요. 포터 스튜어트 대법관이 음란물에 대해 한 말이요?"
+    },
+    {
+     "t": 103.1,
+     "s": "A",
+     "es": "Yes. The I know it when I see it quote.",
+     "ko": "네. '보면 안다'는 그 말이요."
+    },
+    {
+     "t": 106.3,
+     "s": "B",
+     "es": "Exactly. Life is a bit like that.",
+     "ko": "그렇죠. 생명이 좀 그래요."
+    },
+    {
+     "t": 108.8,
+     "s": "B",
+     "es": "I mean, we intuitively know it when we see a dog running or a tree growing,",
+     "ko": "개가 뛰거나 나무가 자라는 걸 보면 직관적으로 알죠."
+    },
+    {
+     "t": 112.6,
+     "s": "B",
+     "es": "but scientifically pinning down the exact boundary where chemistry becomes biology, that's tough.",
+     "ko": "하지만 화학이 생물학이 되는 정확한 경계를 과학적으로 딱 짚어 내는 건 어려워요."
+    },
+    {
+     "t": 119.1,
+     "s": "A",
+     "es": "And defining death seems just as messy.",
+     "ko": "죽음을 정의하는 것도 똑같이 복잡해 보여요."
+    },
+    {
+     "t": 122.5,
+     "s": "A",
+     "es": "Like, Ramakrishnan defines the death of an individual as the irreversible loss of the ability to function as a coherent whole.",
+     "ko": "라마크리슈난은 개체의 죽음을 '하나의 통합된 전체로 기능하는 능력을 되돌릴 수 없이 잃는 것'으로 정의해요."
+    },
+    {
+     "t": 129.1,
+     "s": "B",
+     "es": "Which makes sense on paper.",
+     "ko": "서류상으로는 말이 되네요."
+    }
+   ]
+  },
+  {
+   "title": "우리 세포는 지금도 죽고 있다 — 계획된 세포 죽음",
+   "lines": [
+    {
+     "t": 130.5,
+     "s": "A",
+     "es": "Right. But here is the paradox that stopped me in my tracks.",
+     "ko": "맞아요. 그런데 저를 멈춰 서게 만든 역설이 있어요."
+    },
+    {
+     "t": 135.1,
+     "s": "A",
+     "es": "Right now, as you are listening to this, millions of your cells are actively dying, and it's completely by design.",
+     "ko": "지금 이걸 듣는 순간에도 여러분의 세포 수백만 개가 죽고 있어요. 그리고 그건 완전히 설계된 일이에요."
+    },
+    {
+     "t": 142.1,
+     "s": "B",
+     "es": "Yeah, we tend to view cell death as a failure of the body, but in reality, it's the engine of our development.",
+     "ko": "네, 우리는 세포 죽음을 몸의 실패로 보기 쉽지만, 실제로는 우리가 발달하는 원동력이에요."
+    },
+    {
+     "t": 149.4,
+     "s": "A",
+     "es": "Wait, really? Like, to grow, we have to die?",
+     "ko": "잠깐, 정말요? 자라려면 죽어야 한다고요?"
+    },
+    {
+     "t": 152.9,
+     "s": "B",
+     "es": "Pretty much. During embryonic development, cells have to die at very precise moments just to make room for new ones.",
+     "ko": "거의 그래요. 배아가 발달하는 동안 새 세포에게 자리를 내주려고 세포들이 아주 정확한 순간에 죽어야 해요."
+    },
+    {
+     "t": 159.2,
+     "s": "A",
+     "es": "Oh, wow.",
+     "ko": "와."
+    },
+    {
+     "t": 160.3,
+     "s": "B",
+     "es": "Think about the way a human hand forms. It starts basically like a paddle.",
+     "ko": "사람 손이 만들어지는 걸 생각해 보세요. 처음엔 기본적으로 노처럼 생겼어요."
+    },
+    {
+     "t": 164.6,
+     "s": "A",
+     "es": "Like a flipper.",
+     "ko": "오리발처럼요."
+    },
+    {
+     "t": 165.5,
+     "s": "B",
+     "es": "Exactly. And for you to get individual fingers, all the cells forming the webbing between those fingers, they have to undergo programmed cell death.",
+     "ko": "그렇죠. 손가락이 하나하나 생기려면 손가락 사이 물갈퀴를 이루는 세포들이 모두 계획된 세포 죽음을 거쳐야 해요."
+    },
+    {
+     "t": 173.5,
+     "s": "B",
+     "es": "If they didn't politely get out of the way and die, you wouldn't form properly.",
+     "ko": "그 세포들이 얌전히 비켜서 죽어 주지 않으면 몸이 제대로 만들어지지 않아요."
+    },
+    {
+     "t": 177.5,
+     "s": "A",
+     "es": "It makes me think of this analogy from the source material that I absolutely love.",
+     "ko": "자료에 나온, 제가 정말 좋아하는 비유가 떠오르네요."
+    },
+    {
+     "t": 182.3,
+     "s": "A",
+     "es": "Usually, we think of aging like a loaf of bread, right?",
+     "ko": "보통 노화를 빵 한 덩이처럼 생각하잖아요."
+    },
+    {
+     "t": 184.4,
+     "s": "B",
+     "es": "Right. It starts getting stale on the counter.",
+     "ko": "맞아요. 조리대 위에서 점점 굳어 가죠."
+    },
+    {
+     "t": 186.7,
+     "s": "A",
+     "es": "Exactly. The bread starts getting old the second you take it out of the oven.",
+     "ko": "그렇죠. 빵은 오븐에서 꺼내는 순간부터 오래되기 시작해요."
+    },
+    {
+     "t": 190.0,
+     "s": "A",
+     "es": "But for humans, we actually start aging inside the oven, in utero.",
+     "ko": "그런데 사람은 사실 오븐 안에서, 즉 자궁 속에서부터 늙기 시작해요."
+    },
+    {
+     "t": 194.2,
+     "s": "B",
+     "es": "That's a great way to put it.",
+     "ko": "정말 좋은 표현이네요."
+    }
+   ]
+  },
+  {
+   "title": "죽음의 정의는 의학 기술에 따라 바뀐다",
+   "lines": [
+    {
+     "t": 196.2,
+     "s": "A",
+     "es": "So, okay, if parts of us are always dying, and aging starts before we even take our first breath,",
+     "ko": "자, 우리 몸의 일부가 늘 죽고 있고 노화가 첫 숨을 쉬기도 전에 시작된다면,"
+    },
+    {
+     "t": 201.4,
+     "s": "A",
+     "es": "how does this relate to the exact moment a doctor looks at a monitor and says, you know, this person is legally dead?",
+     "ko": "의사가 모니터를 보고 '이 사람은 법적으로 사망했다'고 말하는 바로 그 순간과는 어떻게 연결될까요?"
+    },
+    {
+     "t": 207.6,
+     "s": "B",
+     "es": "Well, our definition of death is really just a reflection of the current limits of medical technology.",
+     "ko": "음, 죽음의 정의는 사실 현재 의료 기술의 한계를 반영할 뿐이에요."
+    },
+    {
+     "t": 212.7,
+     "s": "A",
+     "es": "Meaning it changes.",
+     "ko": "그러니까 바뀐다는 거네요."
+    },
+    {
+     "t": 213.7,
+     "s": "B",
+     "es": "Oh, constantly. It's not some fixed biological absolute.",
+     "ko": "그럼요, 계속 바뀌어요. 고정된 생물학적 절대 기준이 아니에요."
+    },
+    {
+     "t": 217.9,
+     "s": "B",
+     "es": "Think about how the definition has shifted over centuries.",
+     "ko": "수 세기에 걸쳐 그 정의가 어떻게 바뀌어 왔는지 생각해 보세요."
+    },
+    {
+     "t": 220.4,
+     "s": "B",
+     "es": "I mean, hundreds of years ago, if you didn't fog a mirror held up to your mouth, you were declared dead.",
+     "ko": "수백 년 전에는 입에 댄 거울에 김이 서리지 않으면 사망 선고를 받았어요."
+    },
+    {
+     "t": 225.3,
+     "s": "A",
+     "es": "Because the standard was entirely respiratory.",
+     "ko": "기준이 전적으로 호흡이었으니까요."
+    },
+    {
+     "t": 227.4,
+     "s": "B",
+     "es": "Right. Then we realized breath could stop, but the heart might still be going, or we could manually restart the heart.",
+     "ko": "맞아요. 그러다 숨이 멎어도 심장은 뛰고 있을 수 있고, 심장을 직접 다시 뛰게 할 수도 있다는 걸 알게 됐죠."
+    },
+    {
+     "t": 233.6,
+     "s": "A",
+     "es": "So heart stoppage became the new standard.",
+     "ko": "그래서 심장 정지가 새 기준이 됐고요."
+    },
+    {
+     "t": 236.2,
+     "s": "B",
+     "es": "Until medicine advanced again, and we invented things like defibrillators and CPR to resuscitate people whose hearts had stopped.",
+     "ko": "의학이 다시 발전해서 심장이 멈춘 사람을 살려 내는 제세동기나 심폐소생술 같은 걸 발명하기 전까지는요."
+    },
+    {
+     "t": 242.4,
+     "s": "A",
+     "es": "Exactly. Which forced the medical community to move the goalposts again.",
+     "ko": "그렇죠. 그래서 의학계는 또 기준을 옮길 수밖에 없었죠."
+    },
+    {
+     "t": 247.4,
+     "s": "B",
+     "es": "So the definition moved to brain death, the irreversible cessation of brain waves.",
+     "ko": "그래서 정의가 뇌사, 즉 뇌파가 되돌릴 수 없이 멈추는 것으로 옮겨 갔어요."
+    },
+    {
+     "t": 252.5,
+     "s": "A",
+     "es": "So even if machines are pumping your blood.",
+     "ko": "기계가 피를 돌리고 있어도요."
+    },
+    {
+     "t": 254.6,
+     "s": "B",
+     "es": "Right. If you are kept alive on a respirator despite brain death, your organs might still be pumping and processing,",
+     "ko": "맞아요. 뇌사인데도 인공호흡기로 살아 있다면 장기는 여전히 움직이고 일할 수 있지만,"
+    },
+    {
+     "t": 261.1,
+     "s": "B",
+     "es": "but you have lost the ability to function as that coherent whole we mentioned earlier.",
+     "ko": "앞에서 말한 '통합된 전체'로 기능하는 능력은 잃은 거예요."
+    },
+    {
+     "t": 267.6,
+     "s": "A",
+     "es": "That is wild. The boundary lines of death depend entirely on whatever era of medicine you happen to be dying in.",
+     "ko": "놀랍네요. 죽음의 경계선이 전적으로 어느 시대 의학에서 죽느냐에 달린 거네요."
+    },
+    {
+     "t": 274.8,
+     "s": "B",
+     "es": "Pretty much.",
+     "ko": "거의 그래요."
+    },
+    {
+     "t": 275.6,
+     "s": "A",
+     "es": "Which means aging is really just the murky space between a fuzzy beginning and a fuzzy end.",
+     "ko": "그러니까 노화는 흐릿한 시작과 흐릿한 끝 사이의 뿌연 공간일 뿐이네요."
+    },
+    {
+     "t": 280.9,
+     "s": "B",
+     "es": "It's a lifelong ongoing process of wear and tear.",
+     "ko": "평생 계속되는 마모 과정이에요."
+    },
+    {
+     "t": 284.6,
+     "s": "A",
+     "es": "Precisely.",
+     "ko": "바로 그거예요."
+    }
+   ]
+  },
+  {
+   "title": "손상의 축적 ① — DNA와 후성유전학",
+   "lines": [
+    {
+     "t": 286.3,
+     "s": "A",
+     "es": "So if our definition of death is essentially just \"we don't know how to fix this system failure yet,\"",
+     "ko": "그러니까 죽음의 정의가 결국 '이 시스템 고장을 아직 고칠 줄 모른다'는 거라면,"
+    },
+    {
+     "t": 292.6,
+     "s": "A",
+     "es": "what is actually breaking down at the microscopic level that we can't fix?",
+     "ko": "우리가 고치지 못하는, 현미경 수준에서 실제로 망가지는 건 뭘까요?"
+    },
+    {
+     "t": 296.5,
+     "s": "B",
+     "es": "Well, aging is fundamentally the accumulation of damage at every single level of your body. Molecules, cells, tissues, organs.",
+     "ko": "음, 노화는 근본적으로 몸의 모든 수준에서 손상이 쌓이는 거예요. 분자, 세포, 조직, 장기까지요."
+    },
+    {
+     "t": 305.1,
+     "s": "B",
+     "es": "And it starts with the instruction manual, your DNA.",
+     "ko": "그리고 그건 사용 설명서, 즉 DNA에서 시작해요."
+    },
+    {
+     "t": 308.2,
+     "s": "A",
+     "es": "Okay, but it's not just the DNA strand gets physically broken, right? It gets modified.",
+     "ko": "그런데 DNA 가닥이 물리적으로 끊어지기만 하는 게 아니잖아요? 변형되기도 하죠."
+    },
+    {
+     "t": 313.3,
+     "s": "B",
+     "es": "Yes, this is where the sources get into epigenetics.",
+     "ko": "네, 여기서 자료가 후성유전학 이야기로 들어가요."
+    },
+    {
+     "t": 318.0,
+     "s": "A",
+     "es": "And I want to make sure we clarify this because I used to confuse epigenetics with gene editing.",
+     "ko": "이건 꼭 짚고 넘어가고 싶어요. 저는 후성유전학을 유전자 편집이랑 헷갈렸거든요."
+    },
+    {
+     "t": 323.0,
+     "s": "B",
+     "es": "Oh, that's a common mix up.",
+     "ko": "아, 흔히 헷갈리죠."
+    },
+    {
+     "t": 324.8,
+     "s": "A",
+     "es": "Yeah, because gene editing is like going into a book, physically erasing letters and typing new ones.",
+     "ko": "네, 유전자 편집은 책에 들어가서 글자를 실제로 지우고 새로 타이핑하는 거잖아요."
+    },
+    {
+     "t": 330.4,
+     "s": "A",
+     "es": "But epigenetics doesn't change the letters at all, does it?",
+     "ko": "그런데 후성유전학은 글자를 전혀 바꾸지 않죠?"
+    },
+    {
+     "t": 333.4,
+     "s": "B",
+     "es": "Not at all. Think of epigenetics as taking a highlighter or a pen and making notes in the margins of that instruction manual.",
+     "ko": "전혀요. 후성유전학은 형광펜이나 펜으로 그 설명서 여백에 메모를 하는 거라고 생각하세요."
+    },
+    {
+     "t": 339.7,
+     "s": "A",
+     "es": "Oh, I like that.",
+     "ko": "아, 그거 좋네요."
+    },
+    {
+     "t": 340.4,
+     "s": "B",
+     "es": "Yeah, you aren't changing the underlying genetic code, but you are adding chemical markers, often called methyl groups, that change how the genetic program is expressed.",
+     "ko": "네, 바탕이 되는 유전 암호는 바꾸지 않지만, 흔히 메틸기라고 부르는 화학 표지를 붙여서 유전 프로그램이 발현되는 방식을 바꾸는 거예요."
+    },
+    {
+     "t": 349.4,
+     "s": "A",
+     "es": "So they turn things on and off.",
+     "ko": "그러니까 켜고 끄는 거네요."
+    },
+    {
+     "t": 351.0,
+     "s": "B",
+     "es": "Exactly. These little chemical tags dictate which genes get turned on or off.",
+     "ko": "그렇죠. 이 작은 화학 꼬리표들이 어떤 유전자를 켜고 끌지 정해요."
+    },
+    {
+     "t": 355.5,
+     "s": "B",
+     "es": "I mean, a liver cell and a brain cell have the exact same DNA.",
+     "ko": "간세포와 뇌세포는 DNA가 완전히 똑같아요."
+    },
+    {
+     "t": 358.6,
+     "s": "A",
+     "es": "Wait, they do?",
+     "ko": "잠깐, 그래요?"
+    },
+    {
+     "t": 359.1,
+     "s": "B",
+     "es": "Oh yeah, identical. It's the epigenetic tags that tell them to act differently.",
+     "ko": "네, 똑같아요. 후성유전 꼬리표가 둘을 다르게 행동하게 하는 거예요."
+    },
+    {
+     "t": 364.1,
+     "s": "B",
+     "es": "But as we age, those epigenetic instructions get incredibly messy.",
+     "ko": "그런데 나이가 들면 그 후성유전 지시가 엄청나게 엉망이 돼요."
+    },
+    {
+     "t": 368.5,
+     "s": "B",
+     "es": "Tags fall off, new ones get added in the wrong places, and the cell just sort of forgets how to do its specific job.",
+     "ko": "꼬리표가 떨어지고, 엉뚱한 곳에 새 꼬리표가 붙고, 세포는 자기 일을 하는 법을 잊어버리는 거죠."
+    }
+   ]
+  },
+  {
+   "title": "손상의 축적 ② — 단백질이 잘못 접히고 엉겨 붙는다",
+   "lines": [
+    {
+     "t": 375.3,
+     "s": "A",
+     "es": "Wow. So when the instructions get messy, the workers get confused.",
+     "ko": "와. 지시가 엉망이 되면 일꾼들이 헷갈리는 거네요."
+    },
+    {
+     "t": 379.9,
+     "s": "A",
+     "es": "And the sources call proteins the workhorses of the cell, right?",
+     "ko": "자료에서는 단백질을 세포의 일꾼이라고 부르죠?"
+    },
+    {
+     "t": 383.0,
+     "s": "B",
+     "es": "Yes, they do everything. They give cell structure, they handle vision, touch, fighting off viruses, you name it.",
+     "ko": "네, 모든 걸 해요. 세포에 구조를 주고, 시각, 촉각, 바이러스와 싸우는 것까지, 뭐든지요."
+    },
+    {
+     "t": 390.1,
+     "s": "B",
+     "es": "But as we get older, the quality of these proteins deteriorates because the epigenetic instructions are glitching.",
+     "ko": "그런데 나이가 들면 후성유전 지시에 오류가 생겨서 이 단백질들의 품질이 떨어져요."
+    },
+    {
+     "t": 396.4,
+     "s": "B",
+     "es": "They get made at the wrong times, in the wrong amounts, and most dangerously, they start to misfold and clump together.",
+     "ko": "엉뚱한 때에, 엉뚱한 양으로 만들어지고, 가장 위험하게는 잘못 접히고 서로 엉겨 붙기 시작해요."
+    },
+    {
+     "t": 402.9,
+     "s": "A",
+     "es": "And that clumping is devastating mechanically.",
+     "ko": "그 엉겨 붙는 게 기계적으로 치명적이죠."
+    },
+    {
+     "t": 405.4,
+     "s": "B",
+     "es": "I mean, a protein's function is entirely dependent on its 3D shape.",
+     "ko": "단백질의 기능은 전적으로 3차원 모양에 달려 있어요."
+    },
+    {
+     "t": 408.9,
+     "s": "B",
+     "es": "When they misfold, they expose sticky parts of their structure that should be hidden.",
+     "ko": "잘못 접히면 숨겨져 있어야 할 끈적한 부분이 드러나요."
+    },
+    {
+     "t": 413.7,
+     "s": "A",
+     "es": "So they just sort of glob together?",
+     "ko": "그래서 덩어리로 뭉치는 거예요?"
+    },
+    {
+     "t": 415.4,
+     "s": "B",
+     "es": "Exactly. They start sticking to other misfolded proteins, creating these massive tangled aggregates.",
+     "ko": "그렇죠. 잘못 접힌 다른 단백질에 달라붙어서 거대하게 엉킨 덩어리를 만들어요."
+    },
+    {
+     "t": 421.3,
+     "s": "B",
+     "es": "When those proteins tangle up in the brain, it physically jams the cellular machinery.",
+     "ko": "그런 단백질이 뇌에서 엉키면 세포 기계를 물리적으로 막아 버려요."
+    },
+    {
+     "t": 425.5,
+     "s": "A",
+     "es": "And that's Alzheimer's.",
+     "ko": "그게 알츠하이머죠."
+    },
+    {
+     "t": 426.6,
+     "s": "B",
+     "es": "Yes, that is the foundational mechanism behind neurodegenerative diseases like Alzheimer's.",
+     "ko": "네, 그게 알츠하이머 같은 신경퇴행성 질환의 기본 메커니즘이에요."
+    },
+    {
+     "t": 431.3,
+     "s": "B",
+     "es": "It's just a cellular traffic jam that never clears.",
+     "ko": "영영 풀리지 않는 세포 속 교통 체증인 거죠."
+    },
+    {
+     "t": 434.3,
+     "s": "A",
+     "es": "That's terrifying.",
+     "ko": "무섭네요."
+    }
+   ]
+  },
+  {
+   "title": "손상의 축적 ③ — 미토콘드리아, 양날의 검",
+   "lines": [
+    {
+     "t": 436.1,
+     "s": "A",
+     "es": "And then there's the power plant of the cell, the mitochondria, which has the craziest backstory ever.",
+     "ko": "그리고 세포의 발전소인 미토콘드리아가 있는데, 이게 정말 기막힌 뒷이야기가 있어요."
+    },
+    {
+     "t": 441.7,
+     "s": "B",
+     "es": "Oh, it really does.",
+     "ko": "아, 정말 그래요."
+    },
+    {
+     "t": 442.9,
+     "s": "A",
+     "es": "Like two billion years ago, cyanobacteria filled the Earth's atmosphere with oxygen.",
+     "ko": "한 20억 년 전에 남세균이 지구 대기를 산소로 채웠어요."
+    },
+    {
+     "t": 448.7,
+     "s": "A",
+     "es": "Larger single-celled organisms basically swallowed these independent little bacteria, and instead of digesting them, they formed a symbiotic relationship.",
+     "ko": "더 큰 단세포 생물이 이 독립된 작은 세균을 삼켰는데, 소화하는 대신 공생 관계를 맺었죠."
+    },
+    {
+     "t": 457.7,
+     "s": "B",
+     "es": "Right, they just moved in and never left.",
+     "ko": "맞아요, 들어와 살더니 떠나지 않은 거죠."
+    },
+    {
+     "t": 460.1,
+     "s": "A",
+     "es": "Which leads to this hilarious detail from the source.",
+     "ko": "그래서 자료에 이런 웃긴 이야기가 나와요."
+    },
+    {
+     "t": 463.4,
+     "s": "A",
+     "es": "This ancient shared cellular history is the reason humans share 25% of our genes with a banana.",
+     "ko": "이 오래된 공통 세포 역사 때문에 사람은 바나나와 유전자의 25%를 공유한대요."
+    },
+    {
+     "t": 470.6,
+     "s": "A",
+     "es": "I know it sounds like a joke, but it's true.",
+     "ko": "농담 같지만 사실이에요."
+    },
+    {
+     "t": 473.3,
+     "s": "B",
+     "es": "What's fascinating here is that we share a deep evolutionary origin with almost all eukaryotic life.",
+     "ko": "흥미로운 건 우리가 거의 모든 진핵생물과 깊은 진화적 뿌리를 공유한다는 거예요."
+    },
+    {
+     "t": 478.8,
+     "s": "B",
+     "es": "But if we look closely at mitochondria, they are the ultimate biological double-edged sword.",
+     "ko": "그런데 미토콘드리아를 자세히 보면, 궁극의 생물학적 양날의 검이에요."
+    },
+    {
+     "t": 484.8,
+     "s": "A",
+     "es": "How so?",
+     "ko": "어째서요?"
+    },
+    {
+     "t": 485.6,
+     "s": "B",
+     "es": "Well, they are our centers for energy metabolism.",
+     "ko": "음, 미토콘드리아는 에너지 대사의 중심이에요."
+    },
+    {
+     "t": 488.8,
+     "s": "B",
+     "es": "They take oxygen and burn sugar to give us the ATP, the cellular energy we need to live.",
+     "ko": "산소를 받아 당을 태워서 우리가 살아가는 데 필요한 세포 에너지인 ATP를 만들어요."
+    },
+    {
+     "t": 494.4,
+     "s": "B",
+     "es": "But that chemistry is really sloppy.",
+     "ko": "그런데 그 화학 반응이 정말 엉성해요."
+    },
+    {
+     "t": 497.1,
+     "s": "A",
+     "es": "Sloppy?",
+     "ko": "엉성하다고요?"
+    },
+    {
+     "t": 497.6,
+     "s": "B",
+     "es": "Yeah. Using oxygen creates what are called free radicals, or reactive oxygen species.",
+     "ko": "네. 산소를 쓰면 자유 라디칼, 즉 활성산소라는 게 생겨요."
+    },
+    {
+     "t": 502.9,
+     "s": "A",
+     "es": "Wait, if they are our power plants, why are they designed so terribly?",
+     "ko": "잠깐, 발전소라면서 왜 그렇게 형편없이 설계됐어요?"
+    },
+    {
+     "t": 508.0,
+     "s": "A",
+     "es": "Producing toxic byproducts inside our own cells feels like a massive evolutionary design flaw.",
+     "ko": "우리 세포 안에서 독성 부산물을 만든다니, 엄청난 진화적 설계 결함 같은데요."
+    },
+    {
+     "t": 514.0,
+     "s": "B",
+     "es": "It is a massive flaw, but it's the cost of doing business with oxygen.",
+     "ko": "엄청난 결함이 맞아요. 하지만 산소와 거래하는 대가예요."
+    },
+    {
+     "t": 518.2,
+     "s": "B",
+     "es": "These free radicals are molecules that are missing an electron.",
+     "ko": "자유 라디칼은 전자 하나가 빠진 분자예요."
+    },
+    {
+     "t": 521.3,
+     "s": "B",
+     "es": "They are unstable and desperate to balance themselves out, so they violently rip electrons away from whatever is nearby.",
+     "ko": "불안정해서 균형을 맞추려고 필사적이라, 근처에 있는 건 뭐든 전자를 거칠게 빼앗아요."
+    },
+    {
+     "t": 528.8,
+     "s": "A",
+     "es": "Like other proteins?",
+     "ko": "다른 단백질 같은 거요?"
+    },
+    {
+     "t": 531.0,
+     "s": "B",
+     "es": "Proteins, cell membranes, even your DNA. They cause massive internal damage over time.",
+     "ko": "단백질, 세포막, 심지어 DNA까지요. 시간이 지나면서 엄청난 내부 손상을 일으켜요."
+    },
+    {
+     "t": 536.5,
+     "s": "B",
+     "es": "And on top of that, mitochondria have their own tiny genome, completely separate from our main DNA.",
+     "ko": "게다가 미토콘드리아는 우리 주 DNA와 완전히 별개인 자기만의 작은 유전체가 있어요."
+    },
+    {
+     "t": 542.4,
+     "s": "B",
+     "es": "And their replication process lacks the strict proofreading mechanisms our main DNA has.",
+     "ko": "그리고 복제할 때 주 DNA가 가진 엄격한 교정 장치가 없어요."
+    },
+    {
+     "t": 547.1,
+     "s": "A",
+     "es": "So they're just making mistakes all the time.",
+     "ko": "그래서 늘 실수를 하는 거네요."
+    },
+    {
+     "t": 548.7,
+     "s": "B",
+     "es": "Errors creep in constantly, yeah.",
+     "ko": "네, 오류가 계속 슬금슬금 생겨요."
+    },
+    {
+     "t": 550.8,
+     "s": "A",
+     "es": "So the exact thing keeping us alive, giving us the energy to process this information right now, is actively rusting us from the inside out.",
+     "ko": "그러니까 우리를 살게 하고, 지금 이 이야기를 이해할 에너지를 주는 바로 그것이 우리를 안에서부터 녹슬게 하는 거네요."
+    },
+    {
+     "t": 559.1,
+     "s": "B",
+     "es": "That's exactly what it is. It's passive wear and tear, like a car engine slowly degrading because of the heat and friction of its own combustion.",
+     "ko": "바로 그거예요. 자동차 엔진이 자기 연소의 열과 마찰 때문에 서서히 닳는 것 같은 수동적인 마모예요."
+    }
+   ]
+  },
+  {
+   "title": "좀비 세포 — 꺼지지 않는 화재경보기",
+   "lines": [
+    {
+     "t": 566.5,
+     "s": "A",
+     "es": "But if these free radicals are causing so much damage, why doesn't the body just scrap those damaged cells and build new ones?",
+     "ko": "그런데 자유 라디칼이 그렇게 손상을 많이 준다면, 몸은 왜 망가진 세포를 그냥 버리고 새로 만들지 않아요?"
+    },
+    {
+     "t": 572.8,
+     "s": "B",
+     "es": "Well, the body absolutely tries to.",
+     "ko": "음, 몸은 분명히 그러려고 해요."
+    },
+    {
+     "t": 575.3,
+     "s": "B",
+     "es": "Normally, if a cell detects it has taken too much damage, it triggers a pathway to commit suicide, a process called apoptosis.",
+     "ko": "보통 세포는 손상을 너무 많이 입었다고 감지하면 스스로 죽는 경로를 작동시켜요. 세포자멸사라는 과정이에요."
+    },
+    {
+     "t": 582.3,
+     "s": "A",
+     "es": "Okay, so it falls on its sword for the greater good.",
+     "ko": "그러니까 더 큰 선을 위해 스스로 칼에 엎드리는 거네요."
+    },
+    {
+     "t": 584.9,
+     "s": "B",
+     "es": "Right. But the system isn't perfect. Sometimes damaged cells refuse to die.",
+     "ko": "맞아요. 그런데 시스템이 완벽하지 않아요. 가끔 손상된 세포가 죽기를 거부해요."
+    },
+    {
+     "t": 589.9,
+     "s": "B",
+     "es": "They enter a state called senescence. They stop dividing, they just sit there, and they begin secreting a toxic cocktail of inflammatory compounds.",
+     "ko": "노화(세포 노쇠)라는 상태에 들어가요. 분열을 멈추고 그냥 버티면서 염증 물질로 된 독성 칵테일을 내뿜기 시작해요."
+    },
+    {
+     "t": 598.8,
+     "s": "A",
+     "es": "The sources refer to them as zombie cells, which is such a great visual.",
+     "ko": "자료에서는 이걸 좀비 세포라고 부르는데, 그림이 딱 그려져요."
+    },
+    {
+     "t": 602.9,
+     "s": "A",
+     "es": "I was trying to wrap my head around why the body would tolerate this, and I came up with an analogy. Tell me if this holds up.",
+     "ko": "몸이 왜 이걸 참아 주는지 이해해 보려다가 비유를 하나 생각해 냈어요. 말이 되는지 봐 주세요."
+    },
+    {
+     "t": 608.9,
+     "s": "B",
+     "es": "Sure, let's hear it.",
+     "ko": "좋아요, 들어 봐요."
+    },
+    {
+     "t": 610.3,
+     "s": "A",
+     "es": "Senescent cells are like a fire alarm in a crowded building.",
+     "ko": "노쇠 세포는 사람이 붐비는 건물의 화재경보기 같아요."
+    },
+    {
+     "t": 613.6,
+     "s": "A",
+     "es": "Early in life, pulling that alarm is great. It saves you from a fire, which in this case is a damaged cell turning into cancer.",
+     "ko": "젊을 때는 경보를 울리는 게 아주 좋아요. 불에서 구해 주니까요. 여기서 불은 손상된 세포가 암이 되는 거고요."
+    },
+    {
+     "t": 619.1,
+     "s": "B",
+     "es": "Right.",
+     "ko": "맞아요."
+    },
+    {
+     "t": 620.0,
+     "s": "A",
+     "es": "By stopping cell division and secreting those compounds, it calls the immune system to rush in, like the fire department, and fix a wound or clear an infection.",
+     "ko": "세포 분열을 멈추고 그 물질을 내보내서 소방서처럼 면역계를 불러 상처를 고치거나 감염을 없애게 하죠."
+    },
+    {
+     "t": 628.2,
+     "s": "B",
+     "es": "That is a brilliant way to look at it.",
+     "ko": "정말 멋진 시각이에요."
+    },
+    {
+     "t": 629.8,
+     "s": "A",
+     "es": "The problem is what happens later in life.",
+     "ko": "문제는 나중에 일어나는 일이에요."
+    },
+    {
+     "t": 631.8,
+     "s": "B",
+     "es": "Right. Later in life, the alarm gets stuck in the on position.",
+     "ko": "맞아요. 나이가 들면 경보가 켜진 채로 고장 나요."
+    },
+    {
+     "t": 635.4,
+     "s": "A",
+     "es": "You just have these zombie cells blaring alarms everywhere all the time.",
+     "ko": "좀비 세포들이 여기저기서 늘 경보를 울려 대는 거죠."
+    },
+    {
+     "t": 640.0,
+     "s": "A",
+     "es": "It deafens everyone, the fire department gets exhausted, there's mass panic, and that panic manifests as systemic inflammation.",
+     "ko": "모두의 귀가 먹먹해지고, 소방서는 지치고, 대혼란이 일어나요. 그 혼란이 전신 염증으로 나타나는 거고요."
+    },
+    {
+     "t": 648.2,
+     "s": "B",
+     "es": "If we connect this to the bigger picture, we know how destructive systemic inflammation is.",
+     "ko": "이걸 큰 그림과 연결하면, 전신 염증이 얼마나 파괴적인지 알 수 있어요."
+    },
+    {
+     "t": 652.9,
+     "s": "B",
+     "es": "When the immune system is constantly triggered by these senescent cells, it doesn't just attack pathogens.",
+     "ko": "면역계가 노쇠 세포 때문에 계속 자극받으면 병원체만 공격하는 게 아니에요."
+    },
+    {
+     "t": 659.3,
+     "s": "A",
+     "es": "It attacks us.",
+     "ko": "우리를 공격하죠."
+    },
+    {
+     "t": 660.5,
+     "s": "B",
+     "es": "Exactly. Immune cells release aggressive enzymes and chemicals meant to destroy invaders,",
+     "ko": "그렇죠. 면역 세포는 침입자를 없애려고 공격적인 효소와 화학 물질을 내보내는데,"
+    },
+    {
+     "t": 665.3,
+     "s": "B",
+     "es": "but when there's no actual infection, those chemicals dissolve healthy tissue as collateral damage.",
+     "ko": "실제 감염이 없으면 그 물질이 부수적 피해로 건강한 조직을 녹여요."
+    },
+    {
+     "t": 671.7,
+     "s": "A",
+     "es": "The sources point out that even during the COVID pandemic, it was often this massive inflammatory response, the cytokine storm that caused death rather than the virus itself.",
+     "ko": "자료에 따르면 코로나 팬데믹 때도 바이러스 자체보다 이 거대한 염증 반응, 사이토카인 폭풍이 사망 원인인 경우가 많았대요."
+    },
+    {
+     "t": 681.6,
+     "s": "B",
+     "es": "The body's defense mechanism becomes the weapon that destroys the lungs.",
+     "ko": "몸의 방어 장치가 폐를 망가뜨리는 무기가 되는 거죠."
+    }
+   ]
+  },
+  {
+   "title": "진화는 왜 우리를 고장 나게 설계했나",
+   "lines": [
+    {
+     "t": 685.5,
+     "s": "A",
+     "es": "Hang on though. If our bodies are actively destroying themselves in old age with things like senescent cells and flawed mitochondria, why hasn't evolution fixed this?",
+     "ko": "그런데 잠깐만요. 늙으면 노쇠 세포나 결함 있는 미토콘드리아 때문에 몸이 스스로를 망가뜨린다면, 진화는 왜 이걸 고치지 않았을까요?"
+    },
+    {
+     "t": 696.1,
+     "s": "A",
+     "es": "We've had millions of years to iterate. Why did evolution design us to break down?",
+     "ko": "수백만 년 동안 고쳐 볼 시간이 있었잖아요. 진화는 왜 우리를 고장 나게 설계했을까요?"
+    },
+    {
+     "t": 701.6,
+     "s": "B",
+     "es": "That's the million dollar question. Evolution operates under a very specific mandate.",
+     "ko": "그게 백만 달러짜리 질문이에요. 진화는 아주 특정한 임무에 따라 움직여요."
+    },
+    {
+     "t": 705.9,
+     "s": "B",
+     "es": "It does not care how long you live or how comfortable your twilight years are.",
+     "ko": "얼마나 오래 사는지, 노년이 얼마나 편안한지는 신경 쓰지 않아요."
+    },
+    {
+     "t": 710.9,
+     "s": "A",
+     "es": "No?",
+     "ko": "안 써요?"
+    },
+    {
+     "t": 711.4,
+     "s": "B",
+     "es": "Not at all. It only cares about fitness.",
+     "ko": "전혀요. 오직 적합도만 신경 써요."
+    },
+    {
+     "t": 714.2,
+     "s": "B",
+     "es": "And in evolutionary biology, fitness doesn't mean doing cardio, you know?",
+     "ko": "진화생물학에서 피트니스는 유산소 운동을 하는 게 아니에요."
+    },
+    {
+     "t": 718.6,
+     "s": "B",
+     "es": "It means your ability to successfully pass on your genes to the next generation.",
+     "ko": "다음 세대에 유전자를 성공적으로 물려주는 능력을 뜻해요."
+    },
+    {
+     "t": 722.4,
+     "s": "A",
+     "es": "Right. Making babies.",
+     "ko": "맞아요. 아기를 낳는 거죠."
+    },
+    {
+     "t": 723.7,
+     "s": "B",
+     "es": "Exactly. Evolution operates in a world of limited resources.",
+     "ko": "그렇죠. 진화는 자원이 한정된 세상에서 작동해요."
+    },
+    {
+     "t": 728.2,
+     "s": "B",
+     "es": "An organism has to constantly balance how much energy it puts into maintaining its own body versus how much it puts into growing and reproducing.",
+     "ko": "생물은 자기 몸을 유지하는 데 에너지를 얼마나 쓸지, 자라고 번식하는 데 얼마나 쓸지 계속 균형을 맞춰야 해요."
+    },
+    {
+     "t": 736.2,
+     "s": "A",
+     "es": "So it prioritizes the early years?",
+     "ko": "그래서 젊은 시절을 우선하는 거예요?"
+    },
+    {
+     "t": 738.1,
+     "s": "B",
+     "es": "Yes. It actively selects for traits that help you survive early in life so you can reproduce.",
+     "ko": "네. 번식할 수 있도록 어릴 때 살아남게 돕는 특성을 적극적으로 골라요."
+    },
+    {
+     "t": 743.6,
+     "s": "B",
+     "es": "It completely ignores whether those same traits will destroy you decades later.",
+     "ko": "그 특성이 수십 년 뒤에 우리를 망가뜨릴지는 완전히 무시하고요."
+    },
+    {
+     "t": 747.7,
+     "s": "A",
+     "es": "But humans live decades after having kids. Grandparents play a huge role in raising children, providing food, passing on knowledge.",
+     "ko": "하지만 사람은 아이를 낳고도 수십 년을 살잖아요. 조부모는 아이를 키우고 먹을 걸 주고 지식을 전하는 데 큰 역할을 해요."
+    },
+    {
+     "t": 755.8,
+     "s": "A",
+     "es": "Wouldn't evolution care about maintaining us for that?",
+     "ko": "진화가 그걸 위해 우리를 유지하는 데 신경 쓰지 않을까요?"
+    },
+    {
+     "t": 758.5,
+     "s": "B",
+     "es": "You're hitting on what biologists call the grandmother hypothesis.",
+     "ko": "생물학자들이 말하는 '할머니 가설'을 짚으셨네요."
+    },
+    {
+     "t": 761.6,
+     "s": "B",
+     "es": "And there is evidence that humans live slightly longer than our closest primate relatives",
+     "ko": "사람이 가장 가까운 영장류 친척보다 조금 더 오래 산다는 증거가 있는데,"
+    },
+    {
+     "t": 766.2,
+     "s": "B",
+     "es": "precisely because having elders around to assist with child rearing increased the survival rate of the offspring.",
+     "ko": "바로 아이 키우는 걸 도와줄 어른이 곁에 있어서 자손의 생존율이 높아졌기 때문이에요."
+    },
+    {
+     "t": 772.6,
+     "s": "A",
+     "es": "Okay, so it does care a little bit.",
+     "ko": "그러니까 조금은 신경 쓰는 거네요."
+    },
+    {
+     "t": 773.7,
+     "s": "B",
+     "es": "A little bit, yes. But that only extends the evolutionary safety net so far.",
+     "ko": "네, 조금은요. 하지만 그건 진화의 안전망을 어느 정도까지만 늘려 줘요."
+    },
+    {
+     "t": 779.1,
+     "s": "B",
+     "es": "Once your grandchildren are self-sufficient, the evolutionary transaction is officially over.",
+     "ko": "손주가 자립하고 나면 진화의 거래는 공식적으로 끝나요."
+    },
+    {
+     "t": 784.3,
+     "s": "A",
+     "es": "Oh, wow. It just washes its hands of you.",
+     "ko": "와. 그냥 손을 떼 버리는 거네요."
+    },
+    {
+     "t": 786.8,
+     "s": "B",
+     "es": "Pretty much. What keeps you alive as an infant, like a hypervigilant immune system,",
+     "ko": "거의 그래요. 아기 때 우리를 살려 주는 것, 예를 들어 지나치게 경계심 강한 면역계가"
+    },
+    {
+     "t": 791.6,
+     "s": "B",
+     "es": "is exactly what causes your eventual demise through runaway inflammation.",
+     "ko": "결국 걷잡을 수 없는 염증으로 우리를 죽음에 이르게 하는 바로 그거예요."
+    },
+    {
+     "t": 795.6,
+     "s": "B",
+     "es": "It's a brutal, unforgiving trade-off.",
+     "ko": "잔인하고 냉혹한 맞교환이죠."
+    },
+    {
+     "t": 798.0,
+     "s": "A",
+     "es": "It is brutal.",
+     "ko": "정말 잔인하네요."
+    }
+   ]
+  },
+  {
+   "title": "동물들의 수명 — 쥐, 박쥐, 700살 그린란드상어",
+   "lines": [
+    {
+     "t": 799.1,
+     "s": "A",
+     "es": "But if evolution sets the clock strictly based on reproduction and survival, it makes you wonder about the animals that have somehow hacked this system.",
+     "ko": "그런데 진화가 번식과 생존만으로 시계를 맞춘다면, 어떻게든 이 시스템을 해킹한 동물들이 궁금해지네요."
+    },
+    {
+     "t": 806.6,
+     "s": "B",
+     "es": "Oh, the animal kingdom is wild when it comes to this.",
+     "ko": "아, 이 부분에서 동물의 세계는 정말 놀라워요."
+    },
+    {
+     "t": 809.2,
+     "s": "A",
+     "es": "Right. The source material dives into this concept, noting that most mammals actually live for roughly the same number of heartbeats.",
+     "ko": "맞아요. 자료는 이 개념을 파고드는데, 대부분의 포유류가 사실 거의 같은 횟수의 심장 박동만큼 산다고 해요."
+    },
+    {
+     "t": 816.3,
+     "s": "A",
+     "es": "Like, if you're listening to this right now, put your hand on your chest. Feel that rhythm.",
+     "ko": "지금 이걸 듣고 계시다면 가슴에 손을 얹어 보세요. 그 리듬을 느껴 보세요."
+    },
+    {
+     "t": 821.2,
+     "s": "A",
+     "es": "It's a weird thing to think about.",
+     "ko": "생각하면 묘하죠."
+    },
+    {
+     "t": 822.4,
+     "s": "B",
+     "es": "It is.",
+     "ko": "그래요."
+    },
+    {
+     "t": 823.0,
+     "s": "A",
+     "es": "Because every one of those beats is part of a biological quota that almost all mammals share, roughly a billion heartbeats in a lifetime.",
+     "ko": "그 한 번 한 번의 박동이 거의 모든 포유류가 공유하는 생물학적 할당량, 평생 약 10억 번의 일부니까요."
+    },
+    {
+     "t": 831.7,
+     "s": "B",
+     "es": "And smaller animals, like mice, burn through that quota incredibly fast.",
+     "ko": "그리고 쥐 같은 작은 동물은 그 할당량을 엄청나게 빨리 써 버려요."
+    },
+    {
+     "t": 835.8,
+     "s": "B",
+     "es": "Because they have a high surface-to-volume ratio, they lose body heat constantly.",
+     "ko": "부피에 비해 표면적이 커서 체온을 계속 잃거든요."
+    },
+    {
+     "t": 839.7,
+     "s": "A",
+     "es": "So they have to work harder to stay warm.",
+     "ko": "그래서 따뜻하게 지내려면 더 애써야 하고요."
+    },
+    {
+     "t": 841.6,
+     "s": "B",
+     "es": "Exactly. To survive, they need a blazing fast metabolism, which requires a rapid heart rate.",
+     "ko": "그렇죠. 살아남으려면 엄청 빠른 대사가 필요하고, 그러려면 심장이 빨리 뛰어야 해요."
+    },
+    {
+     "t": 847.0,
+     "s": "A",
+     "es": "But out in the wild, a mouse is going to get eaten by an owl, or freeze or starve within a couple of years anyway.",
+     "ko": "그런데 야생에서 쥐는 어차피 2~3년 안에 올빼미에게 잡아먹히거나 얼어 죽거나 굶어 죽죠."
+    },
+    {
+     "t": 852.9,
+     "s": "A",
+     "es": "So it doesn't matter if their body could theoretically last longer.",
+     "ko": "그러니 몸이 이론상 더 오래 버틸 수 있어도 상관없는 거죠."
+    },
+    {
+     "t": 855.5,
+     "s": "B",
+     "es": "Right. There is zero evolutionary reason to invest energy into building a mouse body that can last 40 years.",
+     "ko": "맞아요. 40년을 버티는 쥐의 몸을 만드는 데 에너지를 쏟을 진화적 이유가 전혀 없어요."
+    },
+    {
+     "t": 862.4,
+     "s": "B",
+     "es": "So evolution built them to grow fast, burn bright, reproduce prolifically, and die quickly.",
+     "ko": "그래서 진화는 쥐를 빨리 자라고, 화려하게 타오르고, 왕성하게 번식하고, 빨리 죽게 만들었어요."
+    },
+    {
+     "t": 867.7,
+     "s": "A",
+     "es": "But then you have bats. A bat is basically the same size as a mouse. But they can live 10 to 20 times longer.",
+     "ko": "그런데 박쥐가 있어요. 박쥐는 크기가 쥐랑 거의 같은데 10~20배 더 오래 살 수 있어요."
+    },
+    {
+     "t": 875.0,
+     "s": "A",
+     "es": "Why do they get the VIP evolutionary treatment while the mouse gets a two-year expiration date?",
+     "ko": "쥐는 유통기한이 2년인데 왜 박쥐는 진화의 VIP 대우를 받는 거예요?"
+    },
+    {
+     "t": 880.1,
+     "s": "B",
+     "es": "Flight. Flight changes the entire mathematical equation for a bat.",
+     "ko": "비행이요. 날 수 있다는 게 박쥐의 셈법 전체를 바꿔요."
+    },
+    {
+     "t": 884.5,
+     "s": "B",
+     "es": "Because they can fly, they can easily escape the predators that would eat a mouse.",
+     "ko": "날 수 있으니까 쥐를 잡아먹을 포식자에게서 쉽게 도망칠 수 있어요."
+    },
+    {
+     "t": 888.6,
+     "s": "A",
+     "es": "Oh, that makes sense.",
+     "ko": "아, 말이 되네요."
+    },
+    {
+     "t": 889.6,
+     "s": "B",
+     "es": "Yeah. They can forage over massive geographical areas for food when resources get scarce.",
+     "ko": "네. 먹이가 부족해지면 아주 넓은 지역을 돌아다니며 먹이를 찾을 수 있어요."
+    },
+    {
+     "t": 894.6,
+     "s": "B",
+     "es": "They roost upside down on cave ceilings where terrestrial predators can't reach them.",
+     "ko": "땅 위 포식자가 닿지 못하는 동굴 천장에 거꾸로 매달려 쉬고요."
+    },
+    {
+     "t": 898.8,
+     "s": "A",
+     "es": "So they just don't die as often from external causes.",
+     "ko": "그래서 외부 원인으로 죽는 일이 훨씬 적은 거네요."
+    },
+    {
+     "t": 901.3,
+     "s": "B",
+     "es": "Exactly. Because their environment is inherently safer, they are statistically much more likely to survive year after year.",
+     "ko": "그렇죠. 환경이 본래 더 안전하니까 해마다 살아남을 확률이 통계적으로 훨씬 높아요."
+    },
+    {
+     "t": 908.6,
+     "s": "B",
+     "es": "Therefore, it becomes highly advantageous for evolution to invest energy into cellular repair and maintenance because a bat can keep producing babies for decades.",
+     "ko": "그래서 진화 입장에서는 세포 수리와 유지에 에너지를 쏟는 게 아주 유리해져요. 박쥐는 수십 년 동안 새끼를 계속 낳을 수 있으니까요."
+    },
+    {
+     "t": 917.2,
+     "s": "A",
+     "es": "The upper limits of this biological flexibility are just staggering.",
+     "ko": "이 생물학적 유연성의 상한선은 정말 놀라워요."
+    },
+    {
+     "t": 920.7,
+     "s": "A",
+     "es": "The sources mention the Greenland shark, a massive vertebrate with an incredibly slow metabolism living in freezing deep ocean waters.",
+     "ko": "자료에 그린란드상어가 나와요. 얼어붙을 듯한 깊은 바다에 사는, 대사가 엄청나게 느린 거대한 척추동물이에요."
+    },
+    {
+     "t": 928.6,
+     "s": "B",
+     "es": "The sharks are fascinating.",
+     "ko": "그 상어들 정말 흥미로워요."
+    },
+    {
+     "t": 929.8,
+     "s": "B",
+     "es": "The scientists were able to carbon-date the proteins in their eye lenses, which form before birth and remain unchanged, to prove these sharks can live for 700 years.",
+     "ko": "과학자들이 태어나기 전에 만들어져 변하지 않는 눈 수정체의 단백질을 탄소 연대 측정해서, 이 상어가 700년을 살 수 있다는 걸 증명했어요."
+    },
+    {
+     "t": 940.9,
+     "s": "A",
+     "es": "700 years. Just floating around out there in the dark.",
+     "ko": "700년이라니. 저 어둠 속을 그냥 떠다니면서요."
+    },
+    {
+     "t": 945.0,
+     "s": "B",
+     "es": "This is what biologist Steven Austad calls the Methuselah Zoo.",
+     "ko": "생물학자 스티븐 오스태드는 이걸 '므두셀라 동물원'이라고 불러요."
+    },
+    {
+     "t": 949.2,
+     "s": "B",
+     "es": "When you look at the animal kingdom, bats, 700-year-old sharks, or even tiny hydra that constantly regenerate their stem cells and seemingly never age,",
+     "ko": "동물의 세계를 보면, 박쥐, 700살 상어, 줄기세포를 끊임없이 재생해서 늙지 않는 것처럼 보이는 작은 히드라까지,"
+    },
+    {
+     "t": 957.7,
+     "s": "B",
+     "es": "you realize there is no strict rule of physics or chemistry capping lifespan.",
+     "ko": "수명에 상한을 두는 엄격한 물리·화학 법칙은 없다는 걸 깨닫게 돼요."
+    },
+    {
+     "t": 963.2,
+     "s": "A",
+     "es": "And humans are proof of that too. If you look at our body mass, we are total outliers.",
+     "ko": "사람도 그 증거예요. 몸무게로 보면 우리는 완전히 예외예요."
+    },
+    {
+     "t": 967.7,
+     "s": "A",
+     "es": "We live about twice as long as we biologically should based on our size.",
+     "ko": "몸 크기로 보면 생물학적으로 살아야 할 것보다 두 배쯤 오래 살아요."
+    },
+    {
+     "t": 971.2,
+     "s": "B",
+     "es": "We do. And it's largely because about 40,000 years ago, we stepped out of the food chain.",
+     "ko": "그래요. 대체로 약 4만 년 전에 우리가 먹이사슬에서 벗어났기 때문이에요."
+    },
+    {
+     "t": 977.0,
+     "s": "B",
+     "es": "We became apex predators. We built shelters. We mastered fire.",
+     "ko": "최상위 포식자가 됐고, 집을 지었고, 불을 다뤘죠."
+    },
+    {
+     "t": 981.3,
+     "s": "B",
+     "es": "We didn't have to worry about getting eaten by a tiger every day.",
+     "ko": "매일 호랑이에게 잡아먹힐 걱정을 할 필요가 없었어요."
+    },
+    {
+     "t": 984.3,
+     "s": "B",
+     "es": "Evolution allowed us a longer lifespan because we engineered a safer environment.",
+     "ko": "우리가 더 안전한 환경을 만들어 냈기 때문에 진화가 더 긴 수명을 허락한 거예요."
+    }
+   ]
+  },
+  {
+   "title": "노화를 되돌리는 과학 ① — 젊은 피, 단식, 라파마이신",
+   "lines": [
+    {
+     "t": 988.8,
+     "s": "A",
+     "es": "Which brings up the ultimate frontier.",
+     "ko": "그러면 궁극의 개척지로 넘어가게 되네요."
+    },
+    {
+     "t": 991.1,
+     "s": "A",
+     "es": "If biological immortality isn't forbidden by the laws of physics, and if we've already extended our lifespans through environmental safety,",
+     "ko": "생물학적 불멸이 물리 법칙으로 금지된 게 아니고, 우리가 이미 환경의 안전으로 수명을 늘렸다면,"
+    },
+    {
+     "t": 998.5,
+     "s": "A",
+     "es": "what is human science currently doing to artificially rewrite our own cellular code?",
+     "ko": "인류의 과학은 지금 우리 세포 코드를 인위적으로 다시 쓰려고 무엇을 하고 있을까요?"
+    },
+    {
+     "t": 1003.1,
+     "s": "B",
+     "es": "Okay, here's where it gets really interesting.",
+     "ko": "자, 여기서부터 정말 흥미로워져요."
+    },
+    {
+     "t": 1006.1,
+     "s": "B",
+     "es": "Because the sources talk about some wild stuff, starting with young blood transfusions. Parabiosis.",
+     "ko": "자료에 꽤 놀라운 이야기들이 나오거든요. 젊은 피 수혈, 즉 병체결합부터요."
+    },
+    {
+     "t": 1013.3,
+     "s": "A",
+     "es": "Yes, the vampire experiments. They literally connected the circulatory systems of old rats and young rats.",
+     "ko": "네, 뱀파이어 실험이요. 말 그대로 늙은 쥐와 젊은 쥐의 혈관계를 연결했죠."
+    },
+    {
+     "t": 1019.2,
+     "s": "A",
+     "es": "I need to know the mechanism here. How on earth does sharing blood reverse aging?",
+     "ko": "원리가 꼭 알고 싶어요. 대체 피를 나누는 게 어떻게 노화를 되돌려요?"
+    },
+    {
+     "t": 1024.1,
+     "s": "B",
+     "es": "Well, the results were undeniable.",
+     "ko": "음, 결과는 부정할 수 없었어요."
+    },
+    {
+     "t": 1025.8,
+     "s": "B",
+     "es": "The old rats physiologically benefited from the young blood, and the young rats actually suffered from the old blood.",
+     "ko": "늙은 쥐는 젊은 피 덕분에 생리적으로 좋아졌고, 젊은 쥐는 오히려 늙은 피 때문에 나빠졌어요."
+    },
+    {
+     "t": 1031.5,
+     "s": "B",
+     "es": "For a long time, scientists thought there was some magic youth protein in the young blood. But that's not it.",
+     "ko": "오랫동안 과학자들은 젊은 피에 마법 같은 젊음의 단백질이 있다고 생각했어요. 그런데 그게 아니었어요."
+    },
+    {
+     "t": 1036.5,
+     "s": "A",
+     "es": "No.",
+     "ko": "아니군요."
+    },
+    {
+     "t": 1037.1,
+     "s": "B",
+     "es": "Recent studies suggest the mechanism is largely about dilution.",
+     "ko": "최근 연구에 따르면 원리는 주로 희석이에요."
+    },
+    {
+     "t": 1041.0,
+     "s": "A",
+     "es": "Dilution? Like watering down a toxic drink?",
+     "ko": "희석이요? 독한 음료에 물을 타는 것처럼요?"
+    },
+    {
+     "t": 1044.3,
+     "s": "B",
+     "es": "Precisely. Remember those zombie senescent cells we talked about pumping out inflammatory compounds?",
+     "ko": "바로 그거예요. 앞에서 말한, 염증 물질을 뿜어 대는 좀비 노쇠 세포 기억하세요?"
+    },
+    {
+     "t": 1049.5,
+     "s": "A",
+     "es": "The stuck fire alarms.",
+     "ko": "고장 난 화재경보기요."
+    },
+    {
+     "t": 1051.1,
+     "s": "B",
+     "es": "In an old rat, the blood is thick with these damaging signals.",
+     "ko": "늙은 쥐의 피에는 이런 해로운 신호가 가득해요."
+    },
+    {
+     "t": 1054.2,
+     "s": "B",
+     "es": "When you hook them up to a young rat, you are flushing out and diluting those toxic age-accelerating factors in the old blood,",
+     "ko": "젊은 쥐와 연결하면 늙은 피 속 노화를 앞당기는 독성 인자를 씻어 내고 희석하면서,"
+    },
+    {
+     "t": 1060.8,
+     "s": "B",
+     "es": "while simultaneously introducing a fresh supply of healthy proteins that haven't been damaged by decades of free radicals.",
+     "ko": "동시에 수십 년 동안 자유 라디칼에 손상되지 않은 건강한 단백질을 새로 공급하는 거예요."
+    },
+    {
+     "t": 1067.4,
+     "s": "A",
+     "es": "Which naturally spawned all these creepy unregulated Wild West clinics,",
+     "ko": "그러니 당연히 규제 없는 무법지대 같은 으스스한 클리닉들이 생겨났죠."
+    },
+    {
+     "t": 1071.8,
+     "s": "A",
+     "es": "where rich people were paying massive sums for young donor plasma, literally acting like vampires.",
+     "ko": "부자들이 젊은 사람의 혈장에 거액을 내면서 말 그대로 뱀파이어처럼 굴었어요."
+    },
+    {
+     "t": 1077.3,
+     "s": "B",
+     "es": "Yeah, that got out of hand quickly.",
+     "ko": "네, 금방 통제 불능이 됐죠."
+    },
+    {
+     "t": 1079.4,
+     "s": "B",
+     "es": "But beyond the creepy clinics, there is hard science happening with caloric restriction.",
+     "ko": "하지만 으스스한 클리닉 말고, 칼로리 제한에서는 탄탄한 과학이 진행 중이에요."
+    },
+    {
+     "t": 1083.7,
+     "s": "B",
+     "es": "Simply fasting or significantly reducing calorie intake is one of the most proven ways to extend life and improve biomarkers in everything from yeast to mice.",
+     "ko": "단식하거나 칼로리 섭취를 크게 줄이는 것만으로도, 효모부터 쥐까지 모든 생물에서 수명을 늘리고 생체 지표를 개선하는 가장 검증된 방법 중 하나예요."
+    },
+    {
+     "t": 1092.0,
+     "s": "A",
+     "es": "But, you know, nobody actually wants to starve themselves.",
+     "ko": "그런데 실제로 굶고 싶은 사람은 아무도 없잖아요."
+    },
+    {
+     "t": 1095.2,
+     "s": "B",
+     "es": "Which is why scientists are trying to mimic the effects of fasting chemically.",
+     "ko": "그래서 과학자들이 단식의 효과를 화학적으로 흉내 내려는 거예요."
+    },
+    {
+     "t": 1098.9,
+     "s": "B",
+     "es": "They found this compound called rapamycin, originally discovered in a soil sample from Easter Island of all places.",
+     "ko": "라파마이신이라는 화합물을 찾았는데, 하필이면 이스터섬의 흙 샘플에서 처음 발견됐어요."
+    },
+    {
+     "t": 1105.6,
+     "s": "A",
+     "es": "Seriously? Easter Island?",
+     "ko": "정말요? 이스터섬이요?"
+    },
+    {
+     "t": 1107.0,
+     "s": "B",
+     "es": "Yeah. It's used as an immunosuppressant for organ transplants, but researchers discovered it does something incredible to the aging process.",
+     "ko": "네. 장기 이식할 때 면역억제제로 쓰는데, 연구자들이 이게 노화 과정에 놀라운 작용을 한다는 걸 발견했어요."
+    },
+    {
+     "t": 1114.8,
+     "s": "A",
+     "es": "I read this part closely, and it sounds like a biological trick.",
+     "ko": "이 부분을 꼼꼼히 읽어 봤는데, 생물학적 속임수 같아요."
+    },
+    {
+     "t": 1118.5,
+     "s": "A",
+     "es": "Rapamycin shuts down a specific cellular pathway called mTOR, which acts as the cell's nutrient sensor.",
+     "ko": "라파마이신은 세포의 영양 센서 역할을 하는 mTOR라는 특정 경로를 꺼 버려요."
+    },
+    {
+     "t": 1125.3,
+     "s": "A",
+     "es": "So when you take rapamycin, it basically blinds the sensor.",
+     "ko": "그러니까 라파마이신을 먹으면 센서의 눈을 가리는 셈이에요."
+    },
+    {
+     "t": 1128.9,
+     "s": "B",
+     "es": "That's the mechanism, yeah. It tricks the body into thinking it's starving, even if it's not.",
+     "ko": "네, 그게 원리예요. 굶고 있지 않아도 몸이 굶고 있다고 착각하게 만들죠."
+    },
+    {
+     "t": 1135.0,
+     "s": "A",
+     "es": "And what does that do?",
+     "ko": "그러면 어떻게 되는데요?"
+    },
+    {
+     "t": 1136.2,
+     "s": "B",
+     "es": "Well, when cells think nutrients are scarce, they stop trying to grow and multiply.",
+     "ko": "음, 세포는 영양이 부족하다고 생각하면 자라고 늘어나려는 걸 멈춰요."
+    },
+    {
+     "t": 1141.4,
+     "s": "B",
+     "es": "Instead, they hunker down and enter a defensive, repair-focused state called autophagy.",
+     "ko": "대신 몸을 웅크리고, 자가포식이라는 방어적이고 수리에 집중하는 상태에 들어가요."
+    },
+    {
+     "t": 1147.1,
+     "s": "A",
+     "es": "Okay.",
+     "ko": "그렇군요."
+    },
+    {
+     "t": 1147.9,
+     "s": "B",
+     "es": "Autophagy is literally Greek for self-eating.",
+     "ko": "자가포식은 말 그대로 그리스어로 '자기를 먹는다'는 뜻이에요."
+    },
+    {
+     "t": 1150.4,
+     "s": "B",
+     "es": "The cell starts roaming its own internal cytoplasm, finding all those misfolded, clumped-up proteins and damaged mitochondria we talked about.",
+     "ko": "세포가 자기 세포질 속을 돌아다니며, 앞에서 말한 잘못 접히고 뭉친 단백질과 손상된 미토콘드리아를 찾아내요."
+    },
+    {
+     "t": 1158.9,
+     "s": "A",
+     "es": "And digests them for raw materials.",
+     "ko": "그리고 원료로 쓰려고 소화하는 거죠."
+    },
+    {
+     "t": 1161.0,
+     "s": "B",
+     "es": "It cleans house.",
+     "ko": "집 청소를 하는 거예요."
+    },
+    {
+     "t": 1161.8,
+     "s": "A",
+     "es": "So you could theoretically get the cellular house-cleaning benefits of fasting while still eating a cheeseburger.",
+     "ko": "그러니까 이론상 치즈버거를 먹으면서도 단식의 세포 청소 효과를 볼 수 있다는 거네요."
+    },
+    {
+     "t": 1168.3,
+     "s": "A",
+     "es": "That sounds amazing.",
+     "ko": "정말 멋지게 들려요."
+    },
+    {
+     "t": 1170.6,
+     "s": "A",
+     "es": "But I have to ask, is this push for a longer health span, the idea that we just want to stay healthier for a few more years, secretly a Trojan horse for lifespan?",
+     "ko": "그런데 꼭 묻고 싶어요. 그저 몇 년 더 건강하게 지내고 싶다는, 건강 수명을 늘리려는 이 움직임이 사실은 수명 연장을 위한 트로이 목마일까요?"
+    },
+    {
+     "t": 1180.4,
+     "s": "A",
+     "es": "Or scientists just trying to help us live forever?",
+     "ko": "아니면 과학자들이 그냥 우리를 영원히 살게 하려는 걸까요?"
+    },
+    {
+     "t": 1183.1,
+     "s": "B",
+     "es": "That tension defines the entire field right now.",
+     "ko": "그 긴장이 지금 이 분야 전체를 규정해요."
+    }
+   ]
+  },
+  {
+   "title": "노화를 되돌리는 과학 ② — 야마나카 인자와 그 위험",
+   "lines": [
+    {
+     "t": 1186.0,
+     "s": "B",
+     "es": "But we have to temper the excitement, especially when we look at the most famous breakthrough in the sources, the Yamanaka factors.",
+     "ko": "하지만 흥분은 좀 가라앉혀야 해요. 특히 자료에 나온 가장 유명한 돌파구, 야마나카 인자를 볼 때는요."
+    },
+    {
+     "t": 1193.4,
+     "s": "B",
+     "es": "Shinya Yamanaka won the Nobel Prize for discovering that by introducing just four specific genes into an adult cell, you can reprogram it.",
+     "ko": "야마나카 신야는 성체 세포에 특정 유전자 네 개만 넣으면 세포를 다시 프로그래밍할 수 있다는 걸 발견해서 노벨상을 받았어요."
+    },
+    {
+     "t": 1201.0,
+     "s": "A",
+     "es": "This goes back to epigenetics, right? Taking that pen and erasing the notes in the margins.",
+     "ko": "이건 후성유전학으로 돌아가는 거죠? 그 펜으로 쓴 여백의 메모를 지우는 거요."
+    },
+    {
+     "t": 1205.7,
+     "s": "B",
+     "es": "Exactly that. The Yamanaka factors act like a chemical eraser.",
+     "ko": "바로 그거예요. 야마나카 인자는 화학 지우개 같은 역할을 해요."
+    },
+    {
+     "t": 1209.6,
+     "s": "B",
+     "es": "They strip away those epigenetic methyl groups that have accumulated over time.",
+     "ko": "시간이 지나며 쌓인 후성유전 메틸기를 벗겨 내요."
+    },
+    {
+     "t": 1214.2,
+     "s": "A",
+     "es": "So they wipe the slate clean.",
+     "ko": "그러니까 백지로 되돌리는 거네요."
+    },
+    {
+     "t": 1215.2,
+     "s": "B",
+     "es": "They literally erase the specialized instructions and the age-related damage,",
+     "ko": "특화된 지시와 노화로 생긴 손상을 말 그대로 지워서,"
+    },
+    {
+     "t": 1220.4,
+     "s": "B",
+     "es": "reverting a fully adult specialized cell, like a skin cell, all the way back into a pluripotent stem cell,",
+     "ko": "피부 세포 같은 완전히 성숙한 특화 세포를 만능 줄기세포로까지 되돌려요."
+    },
+    {
+     "t": 1226.7,
+     "s": "B",
+     "es": "a completely blank slate that can become any tissue in the body.",
+     "ko": "몸의 어떤 조직도 될 수 있는 완전한 백지 상태죠."
+    },
+    {
+     "t": 1230.2,
+     "s": "A",
+     "es": "It's phenomenal for regenerative medicine.",
+     "ko": "재생 의학에는 엄청난 일이네요."
+    },
+    {
+     "t": 1232.3,
+     "s": "A",
+     "es": "Like, if you have damaged heart muscle from a heart attack or destroyed cartilage from arthritis,",
+     "ko": "심장마비로 심장 근육이 손상됐거나 관절염으로 연골이 망가졌다면,"
+    },
+    {
+     "t": 1237.1,
+     "s": "A",
+     "es": "you could theoretically erase some of your own skin cells, turn them into heart cells and patch the damage.",
+     "ko": "이론상 자기 피부 세포 일부를 지워서 심장 세포로 바꾸고 손상된 곳을 메울 수 있겠죠."
+    },
+    {
+     "t": 1242.6,
+     "s": "B",
+     "es": "Yes, that's the dream for localized repair.",
+     "ko": "네, 그게 국소 수리의 꿈이에요."
+    },
+    {
+     "t": 1245.2,
+     "s": "A",
+     "es": "But trying to apply that to an entire living human body to rejuvenate them? That seems incredibly dangerous.",
+     "ko": "그런데 살아 있는 사람 몸 전체에 적용해서 젊게 만든다? 그건 엄청 위험해 보여요."
+    },
+    {
+     "t": 1251.5,
+     "s": "B",
+     "es": "It is playing with fire. I mean, pluripotent means the cell has the potential to become anything.",
+     "ko": "불장난이에요. 만능이라는 건 세포가 무엇이든 될 수 있다는 뜻이거든요."
+    },
+    {
+     "t": 1256.3,
+     "s": "B",
+     "es": "If you start wiping the epigenetic programming of cells across a whole body, you risk uncontrolled cellular growth.",
+     "ko": "온몸의 세포에서 후성유전 프로그램을 지우기 시작하면 세포가 통제 없이 자랄 위험이 있어요."
+    },
+    {
+     "t": 1262.7,
+     "s": "A",
+     "es": "Because the cells forget what they are.",
+     "ko": "세포가 자기가 뭔지 잊어버리니까요."
+    },
+    {
+     "t": 1264.8,
+     "s": "B",
+     "es": "Exactly. The cell forgets it's supposed to be a functioning part of a liver or a lung and just starts dividing rapidly.",
+     "ko": "그렇죠. 세포가 간이나 폐의 일부로 일해야 한다는 걸 잊고 그냥 빠르게 분열하기 시작해요."
+    },
+    {
+     "t": 1271.1,
+     "s": "B",
+     "es": "The result is often a teratoma, a massive chaotic tumor.",
+     "ko": "그 결과 흔히 기형종, 즉 거대하고 혼란스러운 종양이 생겨요."
+    },
+    {
+     "t": 1276.3,
+     "s": "A",
+     "es": "The field of anti-aging is full of hype.",
+     "ko": "노화 방지 분야는 과장이 넘쳐나죠."
+    },
+    {
+     "t": 1278.3,
+     "s": "B",
+     "es": "And while the Yamanaka factors are a massive leap in understanding how flexible our biology is,",
+     "ko": "야마나카 인자는 우리 생물학이 얼마나 유연한지 이해하는 데 엄청난 도약이지만,"
+    },
+    {
+     "t": 1283.0,
+     "s": "B",
+     "es": "applying them as a whole body anti-aging cure is nowhere near ready for prime time.",
+     "ko": "전신 노화 치료제로 쓰기에는 아직 한참 멀었어요."
+    }
+   ]
+  },
+  {
+   "title": "노화를 정복한다면 — 엔트로피와 사회의 정체",
+   "lines": [
+    {
+     "t": 1288.7,
+     "s": "A",
+     "es": "So let's play devil's advocate. Let's say we figure it out.",
+     "ko": "그럼 일부러 반대편에 서 볼게요. 우리가 답을 알아냈다고 쳐요."
+    },
+    {
+     "t": 1292.2,
+     "s": "A",
+     "es": "We solve the cancer risks of reprogramming. We perfect rapamycin.",
+     "ko": "재프로그래밍의 암 위험을 해결하고, 라파마이신을 완성하고,"
+    },
+    {
+     "t": 1296.8,
+     "s": "A",
+     "es": "We reach what futurists call escape velocity, where for every year you survive, medical science adds more than one year to your life expectancy.",
+     "ko": "미래학자들이 말하는 '탈출 속도', 즉 1년을 살 때마다 의학이 기대 수명을 1년 넘게 늘려 주는 단계에 도달해요."
+    },
+    {
+     "t": 1305.1,
+     "s": "A",
+     "es": "We effectively cure aging. What actually happens to the human experience?",
+     "ko": "사실상 노화를 치료하는 거죠. 그러면 인간의 삶은 실제로 어떻게 될까요?"
+    },
+    {
+     "t": 1310.0,
+     "s": "B",
+     "es": "Well, before we get to the human experience, we have to acknowledge the fundamental laws of physics,",
+     "ko": "음, 인간의 삶으로 가기 전에 근본적인 물리 법칙을 인정해야 해요."
+    },
+    {
+     "t": 1314.7,
+     "s": "B",
+     "es": "specifically the second law of thermodynamics, entropy.",
+     "ko": "특히 열역학 제2법칙, 엔트로피요."
+    },
+    {
+     "t": 1318.1,
+     "s": "A",
+     "es": "The idea that everything in the universe naturally moves from order to disorder.",
+     "ko": "우주의 모든 것은 자연스럽게 질서에서 무질서로 움직인다는 생각이죠."
+    },
+    {
+     "t": 1321.9,
+     "s": "B",
+     "es": "Yes. Every single time you convert energy, there is a loss.",
+     "ko": "네. 에너지를 변환할 때마다 손실이 생겨요."
+    },
+    {
+     "t": 1325.7,
+     "s": "B",
+     "es": "When your body converts chemical energy from food into ATP and then uses that ATP to maintain body heat or move your muscles,",
+     "ko": "몸이 음식의 화학 에너지를 ATP로 바꾸고, 그 ATP로 체온을 유지하거나 근육을 움직일 때,"
+    },
+    {
+     "t": 1333.1,
+     "s": "B",
+     "es": "the conversion is never 100% efficient.",
+     "ko": "그 변환은 절대 100% 효율적이지 않아요."
+    },
+    {
+     "t": 1335.5,
+     "s": "A",
+     "es": "Right. You always lose a little bit.",
+     "ko": "맞아요. 늘 조금씩 잃죠."
+    },
+    {
+     "t": 1337.1,
+     "s": "B",
+     "es": "Some energy is always lost as heat.",
+     "ko": "에너지 일부는 늘 열로 빠져나가요."
+    },
+    {
+     "t": 1339.4,
+     "s": "B",
+     "es": "Maintaining and repairing a complex biological body takes an enormous amount of energy.",
+     "ko": "복잡한 생물의 몸을 유지하고 수리하는 데는 엄청난 에너지가 들어요."
+    },
+    {
+     "t": 1344.0,
+     "s": "B",
+     "es": "And because the system is inherently leaky, wear and tear is mathematically inevitable.",
+     "ko": "그리고 시스템이 본래 새는 구조라서 마모는 수학적으로 피할 수 없어요."
+    },
+    {
+     "t": 1349.9,
+     "s": "B",
+     "es": "The system will eventually decay no matter how good our medicines get.",
+     "ko": "약이 아무리 좋아져도 시스템은 결국 쇠퇴해요."
+    },
+    {
+     "t": 1353.2,
+     "s": "A",
+     "es": "Let's say we stretch that decay out to hundreds of years. The societal impact would be jarring.",
+     "ko": "그 쇠퇴를 수백 년으로 늘린다고 쳐 봐요. 사회적 영향은 충격적일 거예요."
+    },
+    {
+     "t": 1358.7,
+     "s": "A",
+     "es": "The sources point out that if people live indefinitely, fertility rates will crash to near zero because an environment can only support so many people.",
+     "ko": "자료에 따르면 사람들이 무한히 살면 출산율은 거의 0으로 떨어질 거래요. 환경이 감당할 수 있는 사람 수에는 한계가 있으니까요."
+    },
+    {
+     "t": 1367.4,
+     "s": "A",
+     "es": "We'd end up with a top-heavy demographic pyramid with incredibly slow turnover.",
+     "ko": "위가 무거운 인구 피라미드에, 세대 교체는 엄청 느려지겠죠."
+    },
+    {
+     "t": 1372.3,
+     "s": "B",
+     "es": "Yeah, it would fundamentally alter the vibrancy and progress of human society.",
+     "ko": "네, 인간 사회의 활력과 진보를 근본적으로 바꿔 놓을 거예요."
+    },
+    {
+     "t": 1376.7,
+     "s": "B",
+     "es": "Think about how much innovation comes from the young people who aren't yet dogmatic and look at old problems with fresh eyes.",
+     "ko": "아직 독단에 빠지지 않고 오래된 문제를 새로운 눈으로 보는 젊은이들에게서 얼마나 많은 혁신이 나오는지 생각해 보세요."
+    },
+    {
+     "t": 1383.7,
+     "s": "A",
+     "es": "In science, there's a morbid saying that progress happens one funeral at a time.",
+     "ko": "과학계에는 '과학은 장례식 하나마다 한 걸음씩 나아간다'는 섬뜩한 말이 있죠."
+    },
+    {
+     "t": 1387.6,
+     "s": "B",
+     "es": "It's grim, but historically accurate.",
+     "ko": "암울하지만 역사적으로 정확해요."
+    },
+    {
+     "t": 1390.8,
+     "s": "A",
+     "es": "Right. If people live for centuries, you end up with a stagnant society where the old relentlessly hoard wealth, power, housing, and influence.",
+     "ko": "맞아요. 사람들이 수 세기를 살면, 노인들이 부와 권력과 집과 영향력을 끈질기게 움켜쥐는 정체된 사회가 되겠죠."
+    },
+    {
+     "t": 1399.4,
+     "s": "A",
+     "es": "They never step aside, which blocks the youth from ever gaining a foothold or driving cultural change.",
+     "ko": "절대 물러나지 않으니 젊은이들은 발판을 얻지도, 문화적 변화를 이끌지도 못하고요."
+    }
+   ]
+  },
+  {
+   "title": "10년 더 사는 알약, 당신은 먹겠습니까",
+   "lines": [
+    {
+     "t": 1404.6,
+     "s": "B",
+     "es": "This raises an important question, though. There is a massive hypocrisy here.",
+     "ko": "그런데 여기서 중요한 질문이 생겨요. 엄청난 위선이 있거든요."
+    },
+    {
+     "t": 1409.3,
+     "s": "A",
+     "es": "Oh, absolutely.",
+     "ko": "아, 정말 그래요."
+    },
+    {
+     "t": 1410.3,
+     "s": "B",
+     "es": "We can sit here in a studio and philosophize about how immortality would ruin society and destroy innovation.",
+     "ko": "우리는 스튜디오에 앉아서 불멸이 사회를 망치고 혁신을 파괴할 거라고 철학을 늘어놓을 수 있어요."
+    },
+    {
+     "t": 1416.2,
+     "s": "B",
+     "es": "But the source material asks a brilliant question.",
+     "ko": "그런데 자료가 아주 멋진 질문을 던져요."
+    },
+    {
+     "t": 1419.6,
+     "s": "B",
+     "es": "If someone offered you a pill right now that guaranteed 10 extra years of perfectly healthy, vibrant life, would you take it?",
+     "ko": "누군가 지금 완벽하게 건강하고 활기찬 삶을 10년 더 보장하는 알약을 준다면, 먹겠어요?"
+    },
+    {
+     "t": 1427.6,
+     "s": "A",
+     "es": "Almost everyone would say yes without hesitation.",
+     "ko": "거의 모두가 망설임 없이 먹겠다고 하겠죠."
+    },
+    {
+     "t": 1430.6,
+     "s": "B",
+     "es": "Every single person listening to this would take it.",
+     "ko": "이걸 듣는 모든 분이 먹을 거예요."
+    },
+    {
+     "t": 1433.1,
+     "s": "B",
+     "es": "And then 10 years from now, when the pill wears off, they'd ask for another one.",
+     "ko": "그리고 10년 뒤 약효가 떨어지면 하나 더 달라고 하겠죠."
+    },
+    {
+     "t": 1437.8,
+     "s": "A",
+     "es": "It reminds me of the story of Jeanne Calment, who holds the record for the longest confirmed human lifespan at 122 years.",
+     "ko": "잔 칼망 이야기가 떠오르네요. 확인된 사람 최장 수명인 122세 기록을 가진 분이에요."
+    },
+    {
+     "t": 1444.5,
+     "s": "B",
+     "es": "Oh, the French woman who kept smoking.",
+     "ko": "아, 계속 담배를 피운 프랑스 할머니요."
+    },
+    {
+     "t": 1446.0,
+     "s": "A",
+     "es": "Yes, she kept smoking and drinking port wine into her hundreds.",
+     "ko": "네, 100살이 넘어서도 담배를 피우고 포트와인을 마셨죠."
+    },
+    {
+     "t": 1450.6,
+     "s": "A",
+     "es": "There's an old joke that rings perfectly true here.",
+     "ko": "여기 딱 들어맞는 오래된 농담이 있어요."
+    },
+    {
+     "t": 1452.7,
+     "s": "A",
+     "es": "The only person who actually wants to live to be 100 is a 99-year-old.",
+     "ko": "정말로 100살까지 살고 싶어 하는 사람은 99살뿐이라는 거요."
+    },
+    {
+     "t": 1456.9,
+     "s": "B",
+     "es": "It exposes a profound conflict between our individual desires and the health of the collective society.",
+     "ko": "그건 개인의 욕망과 사회 전체의 건강 사이의 깊은 갈등을 드러내요."
+    },
+    {
+     "t": 1464.1,
+     "s": "B",
+     "es": "As individuals, our strongest, most primal biological drive is survival.",
+     "ko": "개인으로서 우리의 가장 강하고 원초적인 생물학적 욕구는 생존이에요."
+    },
+    {
+     "t": 1468.6,
+     "s": "B",
+     "es": "We fear the loss of our own existence above all else.",
+     "ko": "우리는 무엇보다 자기 존재를 잃는 걸 두려워하죠."
+    },
+    {
+     "t": 1471.4,
+     "s": "A",
+     "es": "Of course we do.",
+     "ko": "당연하죠."
+    },
+    {
+     "t": 1472.1,
+     "s": "B",
+     "es": "But historically, we accepted the end as part of a larger cycle.",
+     "ko": "하지만 역사적으로 우리는 끝을 더 큰 순환의 일부로 받아들였어요."
+    },
+    {
+     "t": 1476.8,
+     "s": "B",
+     "es": "When Albert Einstein was on his deathbed, his doctors offered him a surgical operation that might prolong his life.",
+     "ko": "알베르트 아인슈타인이 임종을 앞뒀을 때, 의사들이 생명을 늘릴 수도 있는 수술을 권했어요."
+    },
+    {
+     "t": 1482.4,
+     "s": "B",
+     "es": "He refused it.",
+     "ko": "그는 거절했어요."
+    },
+    {
+     "t": 1483.3,
+     "s": "A",
+     "es": "He just said no.",
+     "ko": "그냥 싫다고 했군요."
+    },
+    {
+     "t": 1484.3,
+     "s": "B",
+     "es": "He did. He said, \"I have done my share. It is time to go. I will do it elegantly.\"",
+     "ko": "네. 그는 말했어요. \"나는 내 몫을 다했다. 이제 갈 때다. 우아하게 가겠다.\""
+    },
+    {
+     "t": 1489.9,
+     "s": "B",
+     "es": "That graceful acceptance of making room for the next generation is something modern society, with its obsession with infinite prolongation, deeply struggles to grasp.",
+     "ko": "다음 세대에게 자리를 내주는 그 우아한 받아들임은, 끝없는 연장에 집착하는 현대 사회가 정말 이해하기 어려워하는 거예요."
+    },
+    {
+     "t": 1500.0,
+     "s": "A",
+     "es": "It's a fundamental shift in how we view our place in the world.",
+     "ko": "세상 속 우리의 자리를 바라보는 방식이 근본적으로 바뀐 거죠."
+    }
+   ]
+  },
+  {
+   "title": "정리 — 한정된 시간이 삶에 용기를 준다",
+   "lines": [
+    {
+     "t": 1504.1,
+     "s": "A",
+     "es": "Today we've gone on an incredibly wild journey.",
+     "ko": "오늘 정말 놀라운 여행을 했어요."
+    },
+    {
+     "t": 1507.2,
+     "s": "A",
+     "es": "We started with the realization that your cells begin dying in utero, that the loaf of bread starts aging in the oven.",
+     "ko": "세포가 자궁 속에서부터 죽기 시작한다는 것, 빵이 오븐 안에서부터 늙는다는 깨달음으로 시작했죠."
+    },
+    {
+     "t": 1514.8,
+     "s": "B",
+     "es": "Yeah.",
+     "ko": "네."
+    },
+    {
+     "t": 1515.3,
+     "s": "A",
+     "es": "And we looked at the messy internal engines of our mitochondria, the evolutionary fire alarms of senescent cells,",
+     "ko": "그리고 엉성한 내부 엔진인 미토콘드리아, 진화가 만든 화재경보기인 노쇠 세포,"
+    },
+    {
+     "t": 1522.3,
+     "s": "A",
+     "es": "and how animals like the 700-year-old Greenland shark prove that biology's rules are actually just suggestions.",
+     "ko": "그리고 700살 그린란드상어 같은 동물이 생물학의 규칙이 사실 권고 사항일 뿐이라는 걸 보여 주는 것도 봤어요."
+    },
+    {
+     "t": 1529.0,
+     "s": "B",
+     "es": "And we explored the mechanisms of parabiosis, rapamycin, the cellular memory wiping of Yamanaka factors,",
+     "ko": "병체결합, 라파마이신, 야마나카 인자의 세포 기억 지우기의 원리도 살펴봤고,"
+    },
+    {
+     "t": 1537.0,
+     "s": "B",
+     "es": "and the societal bottlenecks of nobody ever leaving the stage.",
+     "ko": "아무도 무대에서 내려오지 않을 때 생기는 사회의 병목도 살펴봤어요."
+    },
+    {
+     "t": 1541.0,
+     "s": "A",
+     "es": "I'd love for you, listening right now, to reflect on how you view your own biological clock after hearing all of this.",
+     "ko": "지금 듣고 계신 여러분이 이 모든 걸 듣고 나서 자신의 생체 시계를 어떻게 보게 됐는지 생각해 보셨으면 좋겠어요."
+    },
+    {
+     "t": 1547.4,
+     "s": "B",
+     "es": "It definitely reframes the daily experience of being alive.",
+     "ko": "살아 있다는 일상의 경험을 분명히 새롭게 보게 해 줘요."
+    },
+    {
+     "t": 1550.4,
+     "s": "B",
+     "es": "When you think about your own cells constantly balancing this intricate dance of repair, decay, and programmed death,",
+     "ko": "내 세포들이 수리, 쇠퇴, 계획된 죽음이라는 복잡한 춤 속에서 끊임없이 균형을 잡고 있다는 걸 생각하면,"
+    },
+    {
+     "t": 1556.3,
+     "s": "B",
+     "es": "you realize how miraculous a functioning body actually is.",
+     "ko": "제대로 움직이는 몸이 얼마나 기적 같은지 깨닫게 되죠."
+    },
+    {
+     "t": 1560.1,
+     "s": "A",
+     "es": "It truly is.",
+     "ko": "정말 그래요."
+    },
+    {
+     "t": 1561.1,
+     "s": "A",
+     "es": "And I want to leave you with one final provocative thought that builds on everything we've discussed today.",
+     "ko": "그리고 오늘 이야기한 모든 것을 바탕으로 마지막으로 도발적인 생각 하나를 남기고 싶어요."
+    },
+    {
+     "t": 1566.0,
+     "s": "A",
+     "es": "Let's say science actually delivers on this. We achieve biological immortality.",
+     "ko": "과학이 정말 이걸 이뤄 낸다고 해 봐요. 생물학적 불멸에 도달하는 거죠."
+    },
+    {
+     "t": 1570.6,
+     "s": "A",
+     "es": "How would that alter the very concept of human bravery and risk-taking?",
+     "ko": "그러면 인간의 용기와 위험 감수라는 개념 자체가 어떻게 바뀔까요?"
+    },
+    {
+     "t": 1574.6,
+     "s": "B",
+     "es": "That's a fascinating angle.",
+     "ko": "흥미로운 관점이네요."
+    },
+    {
+     "t": 1576.2,
+     "s": "A",
+     "es": "Right? Think about it. If you have an infinite amount of time left to live, would you ever dare to get in a car?",
+     "ko": "그렇죠? 생각해 보세요. 살 시간이 무한히 남아 있다면, 감히 차를 탈 수 있을까요?"
+    },
+    {
+     "t": 1582.1,
+     "s": "A",
+     "es": "Would you ever go skiing? Or travel to space? Or even cross a busy street?",
+     "ko": "스키를 타러 갈까요? 우주여행은요? 아니, 붐비는 길을 건너기라도 할까요?"
+    },
+    {
+     "t": 1585.8,
+     "s": "B",
+     "es": "The math on risk changes completely.",
+     "ko": "위험의 셈법이 완전히 달라지죠."
+    },
+    {
+     "t": 1588.6,
+     "s": "A",
+     "es": "Entirely. Right now, a fatal accident costs you maybe a few decades.",
+     "ko": "완전히요. 지금은 치명적인 사고가 나면 몇십 년을 잃을 뿐이에요."
+    },
+    {
+     "t": 1592.9,
+     "s": "A",
+     "es": "But if you are biologically immortal, a fatal accident means losing millions of years of potential life.",
+     "ko": "하지만 생물학적으로 불멸이라면, 치명적인 사고는 앞으로 살 수 있었던 수백만 년을 잃는다는 뜻이에요."
+    },
+    {
+     "t": 1598.6,
+     "s": "B",
+     "es": "The stakes become astronomically high.",
+     "ko": "걸린 게 천문학적으로 커지네요."
+    },
+    {
+     "t": 1601.4,
+     "s": "A",
+     "es": "Achieving immortality might actually make us too terrified to ever truly live.",
+     "ko": "불멸을 이루면 오히려 너무 무서워서 진짜로 살아 보지 못하게 될지도 몰라요."
+    },
+    {
+     "t": 1605.3,
+     "s": "B",
+     "es": "Wow.",
+     "ko": "와."
+    },
+    {
+     "t": 1606.0,
+     "s": "A",
+     "es": "So the next time you stress about getting older, remember that limited time might be the exact thing that gives your life its value and its courage.",
+     "ko": "그러니 다음에 나이 드는 게 걱정될 때는, 한정된 시간이야말로 삶에 가치와 용기를 주는 바로 그것일지 모른다는 걸 기억하세요."
+    },
+    {
+     "t": 1613.7,
+     "s": "A",
+     "es": "Keep questioning. Keep exploring. And we'll see you next time on The Deep Dive.",
+     "ko": "계속 질문하고, 계속 탐구하세요. 다음 딥 다이브에서 만나요."
+    }
+   ]
+  }
+ ]
+}
