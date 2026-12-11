@@ -1,0 +1,2381 @@
+{
+ "id": "es-2026-12-11",
+ "translation": "en",
+ "lang": "es",
+ "date": "2026-12-11",
+ "title": "AI: 위협일까 기회일까? — 인공지능과 우리의 일상",
+ "es": "La tecnología debe ayudarnos, no sustituirnos.",
+ "emoji": "🤖",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "AI : Threat or Opportunity (B1) | Learn español with Podcast | episode 56 | Easy Spanish",
+ "youtube": "lTCI7Oero9U",
+ "duration": "13:01",
+ "speakers": {
+  "S": "Sofía",
+  "M": "Mateo"
+ },
+ "hideCast": true,
+ "summary": "소피아와 마테오가 21세기의 큰 질문, '인공지능은 위협일까 기회일까'를 쉬운 스페인어로 이야기해요. 휴대폰과 연결된 커피 메이커, 잠을 평가해 주는 스마트워치, 종이 지도와 GPS, 주머니 속의 '외부 두뇌'에서 시작해 일자리와 자동화, AI가 그린 그림은 예술인가, 언어 선생님을 대신할 수 있나, 사생활과 알고리즘, 기후 변화와 질병 치료까지 동전의 양면을 살펴봐요. 결론은 '두려워하지 말고 호기심을 갖자'. 불완료과거(antes), 현재완료, 접속법(espero que / aunque / siempre que), 단순미래, 가정문(si fuéramos)과 nosotros·vosotros 명령형을 익히기 좋은 B1 회화예요.",
+ "topics": [
+  "아침의 기술: la cafetera con conexión al móvil · el reloj inteligente · hacer caso",
+  "예전과 지금: los mapas de papel · el GPS · un cerebro externo en el bolsillo",
+  "일과 자동화: los informes · el toque humano · cerrar un trato · sustituir a personas",
+  "예술과 정직: un pincel muy avanzado · engañar · no tiene alma",
+  "언어 학습: un apoyo, no un sustituto · tío / guay · las 12 uvas de Nochevieja",
+  "사생활: los anuncios · los algoritmos · una desconexión necesaria",
+  "긍정적인 면: el cambio climático · curas para enfermedades · un supercerebro",
+  "문법: 불완료과거 · 현재완료 · 접속법 · 단순미래 · si fuéramos · 명령형(pensemos / usad)"
+ ],
+ "grammar": [
+  {
+   "title": "① Antes + 불완료과거 — 예전에는 ~하곤 했다",
+   "lead": "예전의 습관·상태는 <b>불완료과거</b>(-aba / -ía)로 말하고, <b>ahora</b> + 현재와 대비해요.",
+   "examples": [
+    [
+     "Antes mi rutina era más mecánica.",
+     "My routine used to be more mechanical."
+    ],
+    [
+     "Ponía el agua, el café y esperaba.",
+     "I'd put in the water, the coffee, and wait."
+    ],
+    [
+     "Antes me levantaba, buscaba mis zapatos y no miraba ninguna pantalla.",
+     "I used to get up, look for my shoes, and not look at a single screen."
+    ],
+    [
+     "Siempre nos perdíamos en los viajes.",
+     "We always got lost on trips."
+    ],
+    [
+     "Antes sabíamos los nombres de las calles.",
+     "We used to know the names of the streets."
+    ],
+    [
+     "Ahora si el móvil muere estamos perdidos.",
+     "Now if the phone dies, we're lost."
+    ]
+   ],
+   "tip": "불규칙은 ser(era), ir(iba), ver(veía) 셋뿐이에요: Eran gigantes y muy difíciles de doblar."
+  },
+  {
+   "title": "② Pretérito perfecto — he / ha / hemos + 과거분사",
+   "lead": "오늘 있었던 일, 지금까지의 변화는 <b>haber 현재 + 과거분사</b>(-ado / -ido)로 말해요. 스페인에서는 '오늘 아침'에도 이 시제를 써요.",
+   "table": {
+    "head": [
+     "haber",
+     "participio",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "he",
+      "dormido",
+      "I have slept"
+     ],
+     [
+      "ha",
+      "sido",
+      "it has been"
+     ],
+     [
+      "ha",
+      "habido",
+      "there has/have been"
+     ],
+     [
+      "hemos",
+      "hablado",
+      "we have talked"
+     ],
+     [
+      "hemos",
+      "visto",
+      "we have seen"
+     ],
+     [
+      "habéis",
+      "hecho",
+      "you (pl.) have done"
+     ],
+     [
+      "han",
+      "hecho",
+      "they have done"
+     ]
+    ]
+   },
+   "tip": "¿Cómo ha sido tu mañana? · Nos hemos acostumbrado a tener un cerebro externo. — 불규칙 분사: visto(ver), hecho(hacer), dicho(decir)."
+  },
+  {
+   "title": "③ 접속법이 나오는 자리 — 바람·의심·양보·조건",
+   "lead": "<b>espero que</b>(바람), <b>no creo que</b>(의심), <b>aunque</b>(~하더라도), <b>siempre que</b>(~하기만 하면), <b>dejar que / hacer que</b> 뒤에는 접속법을 써요.",
+   "examples": [
+    [
+     "Espero que no lo hagan.",
+     "I hope they don't."
+    ],
+    [
+     "No creo que lleguemos a eso.",
+     "I don't think we'll get to that point."
+    ],
+    [
+     "Me pongo triste, aunque me sienta bien.",
+     "I get sad, even if I feel fine."
+    ],
+    [
+     "Siempre que nosotros tengamos el control.",
+     "As long as we're the ones in control."
+    ],
+    [
+     "Estamos dejando que las máquinas nos digan cómo nos sentimos.",
+     "We're letting machines tell us how we feel."
+    ],
+    [
+     "Un pequeño error es lo que hace que algo sea especial.",
+     "A small mistake is what makes something special."
+    ],
+    [
+     "¿Te imaginas a una IA que sea psicóloga, que te ayude con tus problemas?",
+     "Can you imagine an AI that's a psychologist, that helps you with your problems?"
+    ]
+   ],
+   "tip": "creo que + 직설법 / no creo que + 접속법: Creo que va a ser un apoyo ↔ No creo que lleguemos a eso."
+  },
+  {
+   "title": "④ 단순미래와 ir a + 동사원형 — 앞날 말하기",
+   "lead": "<b>단순미래</b>(동사원형 + -é, -ás, -á…)는 예측·궁금증에, <b>ir a + 동사원형</b>은 곧 일어날 일·예상에 써요.",
+   "examples": [
+    [
+     "¿Qué pasará en 5 años?",
+     "What will happen in 5 years?"
+    ],
+    [
+     "¿Será la IA tan buena como yo?",
+     "Will AI be as good as me?"
+    ],
+    [
+     "¿Crees que la IA va a sustituir a los profesores de idiomas?",
+     "Do you think AI is going to replace language teachers?"
+    ],
+    [
+     "Creo que va a ser un apoyo increíble.",
+     "I think it's going to be an incredible support."
+    ],
+    [
+     "Vamos a hablar de la inteligencia artificial.",
+     "We're going to talk about artificial intelligence."
+    ]
+   ],
+   "tip": "tan + 형용사 + como = '~만큼 …한': tan buena como yo."
+  },
+  {
+   "title": "⑤ Si fuéramos…, sería… — 현실과 반대되는 가정",
+   "lead": "사실이 아닌 일을 가정할 때는 <b>si + 접속법 과거</b>, 결과는 <b>조건법</b>(-ría)으로 말해요.",
+   "examples": [
+    [
+     "Si fuéramos robots, todo sería demasiado perfecto y nadie nos escucharía.",
+     "If we were robots, everything would be too perfect and nobody would listen to us."
+    ],
+    [
+     "Eso sería increíble.",
+     "That would be incredible."
+    ],
+    [
+     "¿Tú dirías que la IA es como un nuevo colega de trabajo?",
+     "Would you say AI is like a new coworker?"
+    ],
+    [
+     "Nos encantaría saber su opinión.",
+     "We'd love to know your opinion."
+    ]
+   ],
+   "tip": "현실적인 조건은 si + 현재: Si el reloj dice que he dormido mal, me pongo triste. · Si pierdo el móvil no puedo llamar ni a mi madre."
+  },
+  {
+   "title": "⑥ 명령형 — pensemos / usad / repitan",
+   "lead": "'우리 ~하자'는 <b>접속법 nosotros 꼴</b>(hablemos, pensemos, pasemos), 스페인의 '너희'는 <b>vosotros 명령형</b>(동사원형의 -r → -d), 'ustedes'는 접속법 꼴(repitan)을 써요.",
+   "table": {
+    "head": [
+     "form",
+     "example",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "nosotros",
+      "Pensemos en positivo.",
+      "Let's think positive."
+     ],
+     [
+      "nosotros",
+      "Hablemos de algo más divertido.",
+      "Let's talk about something more fun."
+     ],
+     [
+      "nosotros",
+      "Pasemos a un tema más serio.",
+      "Let's move on to a more serious topic."
+     ],
+     [
+      "vosotros",
+      "Usad la IA para practicar.",
+      "Use AI to practice. (you all)"
+     ],
+     [
+      "vosotros",
+      "Hablad con humanos para vivir.",
+      "Talk with humans to live. (you all)"
+     ],
+     [
+      "ustedes",
+      "Repitan con nosotros.",
+      "Repeat with us."
+     ],
+     [
+      "tú",
+      "Pinta un árbol. / Imagina…",
+      "Paint a tree. / Imagine…"
+     ]
+    ]
+   },
+   "tip": "이 에피소드는 vosotros(habéis hecho, usad)와 ustedes(¿qué piensan ustedes?, repitan)를 섞어 써요. 스페인은 vosotros, 중남미는 ustedes가 기본이에요."
+  },
+  {
+   "title": "⑦ estar + 현재분사 / 수동 — 지금 벌어지는 변화",
+   "lead": "진행 중인 변화는 <b>estar + -ando / -iendo</b>, '~당하고 있다'는 <b>estar siendo + 과거분사</b>로 말해요.",
+   "examples": [
+    [
+     "Estamos perdiendo nuestra propia intuición.",
+     "We're losing our own intuition."
+    ],
+    [
+     "Estamos cambiando el tipo de cosas que guardamos.",
+     "We're changing the kind of things we store."
+    ],
+    [
+     "Muchos robots están sustituyendo a personas.",
+     "Many robots are replacing people."
+    ],
+    [
+     "Nuestro cerebro se está haciendo más pequeño.",
+     "Our brain is getting smaller."
+    ],
+    [
+     "Estamos siendo manipulados por algoritmos.",
+     "We're being manipulated by algorithms."
+    ]
+   ],
+   "tip": "se + 3인칭도 수동·일반 주어로 써요: También se crean trabajos nuevos. · Se nota cuando un texto no tiene alma."
+  },
+  {
+   "title": "⑧ 나에게 ~하다 — me preocupa / me gusta / me encanta / da miedo",
+   "lead": "gustar처럼 <b>간접목적대명사 + 3인칭 동사</b>로 감정을 말해요. 뒤에 동사원형이 올 수도 있어요.",
+   "examples": [
+    [
+     "La verdad es que me preocupa un poco.",
+     "Honestly, it worries me a little."
+    ],
+    [
+     "Me preocupa perder mi privacidad.",
+     "I'm worried about losing my privacy."
+    ],
+    [
+     "Me gusta esa expresión.",
+     "I like that expression."
+    ],
+    [
+     "Me encanta ese consejo.",
+     "I love that advice."
+    ],
+    [
+     "Me recomendó una música que no me gustaba nada.",
+     "It recommended some music I didn't like at all."
+    ],
+    [
+     "Al principio da miedo, pero luego es maravilloso.",
+     "At first it's scary, but then it's wonderful."
+    ]
+   ],
+   "tip": "dar miedo = 무섭다, dar confianza = 자신감을 주다: Hablar con una persona real te da confianza."
+  }
+ ],
+ "phrases": [
+  [
+   "¿Es una amenaza o una oportunidad?",
+   "Is it a threat or an opportunity?"
+  ],
+  [
+   "¿Y le haces caso?",
+   "And do you listen to it?"
+  ],
+  [
+   "Ayer me quedé sin batería.",
+   "Yesterday my battery died."
+  ],
+  [
+   "Antes me sabía de memoria el número de todos mis amigos.",
+   "I used to know all my friends' numbers by heart."
+  ],
+  [
+   "No tiene el toque humano que yo le doy.",
+   "It doesn't have the human touch that I give it."
+  ],
+  [
+   "Se nota cuando un texto no tiene alma.",
+   "You can tell when a text has no soul."
+  ],
+  [
+   "Prefiero a un profesional de carne y hueso.",
+   "I prefer a flesh-and-blood professional."
+  ],
+  [
+   "La moneda tiene dos caras.",
+   "The coin has two sides."
+  ],
+  [
+   "No hay que tener miedo, hay que tener curiosidad.",
+   "We shouldn't be afraid; we should be curious."
+  ],
+  [
+   "La tecnología debe ayudarnos, no sustituirnos.",
+   "Technology should help us, not replace us."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "la inteligencia artificial (IA)",
+   "ko": "artificial intelligence (AI)",
+   "ex": "Vamos a hablar de la inteligencia artificial.",
+   "exKo": "We're going to talk about artificial intelligence."
+  },
+  {
+   "es": "la amenaza",
+   "ko": "threat",
+   "ex": "Eso es una amenaza.",
+   "exKo": "That is a threat."
+  },
+  {
+   "es": "la oportunidad",
+   "ko": "opportunity",
+   "ex": "Eso suena a oportunidad.",
+   "exKo": "That sounds like an opportunity."
+  },
+  {
+   "es": "el enemigo / la enemiga",
+   "ko": "enemy",
+   "ex": "¿Es nuestra amiga o nuestra enemiga?",
+   "exKo": "Is it our friend or our enemy?"
+  },
+  {
+   "es": "el siglo",
+   "ko": "century",
+   "ex": "Es la gran pregunta del siglo XXI.",
+   "exKo": "It's the big question of the 21st century."
+  },
+  {
+   "es": "con calma",
+   "ko": "calmly, without rushing",
+   "ex": "Queremos analizar esto con calma.",
+   "exKo": "We want to look at this calmly."
+  },
+  {
+   "es": "la cafetera",
+   "ko": "coffee maker",
+   "ex": "Mi cafetera nueva tiene una conexión con el móvil.",
+   "exKo": "My new coffee maker connects to my phone."
+  },
+  {
+   "es": "el móvil",
+   "ko": "mobile phone (Spain)",
+   "ex": "Ahora si el móvil muere estamos perdidos.",
+   "exKo": "Now if the phone dies, we're lost."
+  },
+  {
+   "es": "cómodo/a",
+   "ko": "convenient, comfortable",
+   "ex": "La verdad es que es muy cómodo.",
+   "exKo": "Honestly it's very convenient."
+  },
+  {
+   "es": "programar",
+   "ko": "to schedule, to program",
+   "ex": "Programo el café desde la cama.",
+   "exKo": "I schedule the coffee from bed."
+  },
+  {
+   "es": "la aplicación",
+   "ko": "app",
+   "ex": "Programo el café con una aplicación.",
+   "exKo": "I schedule the coffee with an app."
+  },
+  {
+   "es": "actualizarse",
+   "ko": "to update",
+   "ex": "A veces la aplicación se actualiza.",
+   "exKo": "Sometimes the app updates."
+  },
+  {
+   "es": "depender de",
+   "ko": "to depend on",
+   "ex": "Muchas familias dependen de esos trabajos.",
+   "exKo": "Many families depend on those jobs."
+  },
+  {
+   "es": "la pantalla",
+   "ko": "screen",
+   "ex": "No miraba ninguna pantalla hasta llegar al trabajo.",
+   "exKo": "I didn't look at a single screen until I got to work."
+  },
+  {
+   "es": "el reloj inteligente",
+   "ko": "smartwatch",
+   "ex": "Miro mi reloj inteligente.",
+   "exKo": "I look at my smartwatch."
+  },
+  {
+   "es": "hacer caso (a)",
+   "ko": "to listen to, to pay attention to",
+   "ex": "¿Y le haces caso?",
+   "exKo": "And do you listen to it?"
+  },
+  {
+   "es": "ponerse triste",
+   "ko": "to get sad",
+   "ex": "Me pongo triste, aunque me sienta bien.",
+   "exKo": "I get sad, even if I feel fine."
+  },
+  {
+   "es": "la intuición",
+   "ko": "intuition",
+   "ex": "Estamos perdiendo nuestra propia intuición.",
+   "exKo": "We're losing our own intuition."
+  },
+  {
+   "es": "el mapa",
+   "ko": "map",
+   "ex": "¿Recuerdas los mapas de papel?",
+   "exKo": "Do you remember paper maps?"
+  },
+  {
+   "es": "doblar",
+   "ko": "to fold",
+   "ex": "Eran muy difíciles de doblar.",
+   "exKo": "They were very hard to fold."
+  },
+  {
+   "es": "perderse",
+   "ko": "to get lost",
+   "ex": "Siempre nos perdíamos en los viajes.",
+   "exKo": "We always got lost on trips."
+  },
+  {
+   "es": "en tiempo real",
+   "ko": "in real time",
+   "ex": "El GPS te dice dónde hay tráfico en tiempo real.",
+   "exKo": "GPS tells you where there's traffic in real time."
+  },
+  {
+   "es": "ahorrar",
+   "ko": "to save",
+   "ex": "Nos ahorra mucho estrés y mucha gasolina.",
+   "exKo": "It saves us a lot of stress and a lot of gas."
+  },
+  {
+   "es": "quedarse sin batería",
+   "ko": "to run out of battery",
+   "ex": "Ayer me quedé sin batería.",
+   "exKo": "Yesterday my battery died."
+  },
+  {
+   "es": "acostumbrarse a",
+   "ko": "to get used to",
+   "ex": "Nos hemos acostumbrado a tener un cerebro externo.",
+   "exKo": "We've gotten used to having an external brain."
+  },
+  {
+   "es": "el bolsillo",
+   "ko": "pocket",
+   "ex": "Tenemos un cerebro externo en el bolsillo.",
+   "exKo": "We have an external brain in our pocket."
+  },
+  {
+   "es": "por culpa de",
+   "ko": "because of (blame)",
+   "ex": "¿Se está haciendo más pequeño por culpa de la tecnología?",
+   "exKo": "Is it getting smaller because of technology?"
+  },
+  {
+   "es": "la contraseña",
+   "ko": "password",
+   "ex": "Ahora guardamos contraseñas.",
+   "exKo": "Now we store passwords."
+  },
+  {
+   "es": "saberse de memoria",
+   "ko": "to know by heart",
+   "ex": "Me sabía de memoria el número de todos mis amigos.",
+   "exKo": "I knew all my friends' numbers by heart."
+  },
+  {
+   "es": "la automatización",
+   "ko": "automation",
+   "ex": "¿Qué piensas de la automatización?",
+   "exKo": "What do you think about automation?"
+  },
+  {
+   "es": "el informe",
+   "ko": "report",
+   "ex": "Usan un programa para escribir informes.",
+   "exKo": "They use a program to write reports."
+  },
+  {
+   "es": "cometer errores",
+   "ko": "to make mistakes",
+   "ex": "¿Lo hace bien o comete errores?",
+   "exKo": "Does it do it well, or does it make mistakes?"
+  },
+  {
+   "es": "el toque humano",
+   "ko": "the human touch",
+   "ex": "No tiene el toque humano que yo le doy.",
+   "exKo": "It doesn't have the human touch that I give it."
+  },
+  {
+   "es": "el jefe / la jefa",
+   "ko": "boss",
+   "ex": "Tu jefe todavía te necesita.",
+   "exKo": "Your boss still needs you."
+  },
+  {
+   "es": "de momento",
+   "ko": "for now",
+   "ex": "Sí, de momento sí.",
+   "exKo": "Yes, for now."
+  },
+  {
+   "es": "cerrar un trato",
+   "ko": "to close a deal",
+   "ex": "Tomar una cerveza con un cliente para cerrar un trato.",
+   "exKo": "Having a beer with a client to close a deal."
+  },
+  {
+   "es": "la fábrica",
+   "ko": "factory",
+   "ex": "¿Como en las fábricas o en los almacenes?",
+   "exKo": "Like in factories or warehouses?"
+  },
+  {
+   "es": "el almacén",
+   "ko": "warehouse",
+   "ex": "Hay muchos robots en los almacenes.",
+   "exKo": "There are many robots in warehouses."
+  },
+  {
+   "es": "el empleo",
+   "ko": "employment, job",
+   "ex": "Es una amenaza para el empleo tradicional.",
+   "exKo": "It's a threat to traditional employment."
+  },
+  {
+   "es": "sustituir",
+   "ko": "to replace",
+   "ex": "Muchos robots están sustituyendo a personas.",
+   "exKo": "Many robots are replacing people."
+  },
+  {
+   "es": "arreglar",
+   "ko": "to fix",
+   "ex": "Alguien tiene que arreglar esos robots.",
+   "exKo": "Somebody has to fix those robots."
+  },
+  {
+   "es": "la herramienta",
+   "ko": "tool",
+   "ex": "La IA es una herramienta útil.",
+   "exKo": "AI is a useful tool."
+  },
+  {
+   "es": "en lugar de",
+   "ko": "instead of",
+   "ex": "En lugar de luchar contra la IA, debemos aprender a trabajar con ella.",
+   "exKo": "Instead of fighting against AI, we should learn to work with it."
+  },
+  {
+   "es": "el ordenador",
+   "ko": "computer (Spain)",
+   "ex": "Es como cuando aparecieron los ordenadores.",
+   "exKo": "It's like when computers appeared."
+  },
+  {
+   "es": "el/la colega",
+   "ko": "coworker, colleague",
+   "ex": "Es como un nuevo colega de trabajo.",
+   "exKo": "It's like a new coworker."
+  },
+  {
+   "es": "quejarse",
+   "ko": "to complain",
+   "ex": "Un colega que no se queja nunca.",
+   "exKo": "A coworker who never complains."
+  },
+  {
+   "es": "el cuadro",
+   "ko": "painting",
+   "ex": "He visto cuadros pintados por una IA.",
+   "exKo": "I've seen paintings made by an AI."
+  },
+  {
+   "es": "el pincel",
+   "ko": "paintbrush",
+   "ex": "La IA es solo un pincel muy avanzado.",
+   "exKo": "AI is just a very advanced paintbrush."
+  },
+  {
+   "es": "engañar",
+   "ko": "to cheat, to deceive",
+   "ex": "Hay gente que usa la IA para engañar.",
+   "exKo": "There are people who use AI to cheat."
+  },
+  {
+   "es": "el ensayo",
+   "ko": "essay",
+   "ex": "Usan la IA para escribir sus ensayos.",
+   "exKo": "They use AI to write their essays."
+  },
+  {
+   "es": "el alma",
+   "ko": "soul",
+   "ex": "Se nota cuando un texto no tiene alma.",
+   "exKo": "You can tell when a text has no soul."
+  },
+  {
+   "es": "trabarse",
+   "ko": "to stumble over one's words",
+   "ex": "A veces nos trabamos o nos reímos.",
+   "exKo": "Sometimes we stumble over our words or laugh."
+  },
+  {
+   "es": "el apoyo",
+   "ko": "support",
+   "ex": "Va a ser un apoyo increíble.",
+   "exKo": "It's going to be an incredible support."
+  },
+  {
+   "es": "la Nochevieja",
+   "ko": "New Year's Eve",
+   "ex": "Comemos 12 uvas en Nochevieja.",
+   "exKo": "We eat 12 grapes on New Year's Eve."
+  },
+  {
+   "es": "el anuncio",
+   "ko": "ad, advertisement",
+   "ex": "Mi móvil me enseñó anuncios de bicis.",
+   "exKo": "My phone showed me ads for bikes."
+  },
+  {
+   "es": "sospechoso/a",
+   "ko": "suspicious",
+   "ex": "Dicen que es coincidencia, pero es muy sospechoso.",
+   "exKo": "They say it's a coincidence, but it's very suspicious."
+  },
+  {
+   "es": "de vez en cuando",
+   "ko": "once in a while",
+   "ex": "Es importante apagar el móvil de vez en cuando.",
+   "exKo": "It's important to turn off the phone once in a while."
+  },
+  {
+   "es": "de carne y hueso",
+   "ko": "flesh-and-blood, real",
+   "ex": "Prefiero a un profesional de carne y hueso.",
+   "exKo": "I prefer a flesh-and-blood professional."
+  },
+  {
+   "es": "el cambio climático",
+   "ko": "climate change",
+   "ex": "La IA puede ayudar a resolver el cambio climático.",
+   "exKo": "AI can help solve climate change."
+  },
+  {
+   "es": "la enfermedad",
+   "ko": "disease, illness",
+   "ex": "Curas para enfermedades que hoy no tienen solución.",
+   "exKo": "Cures for diseases that have no solution today."
+  },
+  {
+   "es": "ir por su cuenta",
+   "ko": "to go one's own way",
+   "ex": "Si el supercerebro decide ir por su cuenta, ahí está el peligro.",
+   "exKo": "If the superbrain decides to go its own way, that's where the danger is."
+  },
+  {
+   "es": "la zona de confort",
+   "ko": "comfort zone",
+   "ex": "A veces salir de nuestra zona de confort es bueno.",
+   "exKo": "Sometimes getting out of our comfort zone is good."
+  },
+  {
+   "es": "la moneda",
+   "ko": "coin",
+   "ex": "La moneda tiene dos caras.",
+   "exKo": "The coin has two sides."
+  },
+  {
+   "es": "no hace falta",
+   "ko": "there's no need to",
+   "ex": "No hace falta ser un robot para hablar bien español.",
+   "exKo": "You don't need to be a robot to speak Spanish well."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Qué tiene de especial la cafetera nueva de Mateo?",
+   "options": [
+    "Hace café sin agua",
+    "Tiene una conexión con el móvil",
+    "Habla español",
+    "Es muy pequeña"
+   ],
+   "answer": 1,
+   "explain": "Mi cafetera nueva tiene una conexión con el móvil. 침대에서 앱으로 커피를 예약해요(Programo el café desde la cama)."
+  },
+  {
+   "q": "¿Qué es lo primero que hace Sofía cuando abre los ojos?",
+   "options": [
+    "Busca sus zapatos",
+    "Toma un café",
+    "Mira su reloj inteligente",
+    "Lee las noticias"
+   ],
+   "answer": 2,
+   "explain": "Miro mi reloj inteligente, me dice si he dormido bien o mal. 신발을 찾던 것은 '예전(antes)'의 습관이에요."
+  },
+  {
+   "q": "«Si el reloj dice que he dormido mal, me pongo triste, aunque me ___ bien.»",
+   "options": [
+    "siento",
+    "sienta",
+    "sentía",
+    "sentiré"
+   ],
+   "answer": 1,
+   "explain": "aunque + 접속법 = '~하더라도'. sentirse → me sienta."
+  },
+  {
+   "q": "¿Qué le pasó a Sofía ayer?",
+   "options": [
+    "Perdió su móvil",
+    "Se quedó sin batería y no sabía cómo llegar a casa de su tía",
+    "Olvidó su contraseña",
+    "Se perdió con un mapa de papel"
+   ],
+   "answer": 1,
+   "explain": "Ayer me quedé sin batería y no sabía cómo llegar a la casa de mi tía. quedarse sin batería = 배터리가 다 되다."
+  },
+  {
+   "q": "Según Sofía, ¿qué problema tiene el programa que escribe informes en su oficina?",
+   "options": [
+    "Es muy lento",
+    "Es muy caro",
+    "A veces suena muy frío, sin el toque humano",
+    "Comete muchos errores de ortografía"
+   ],
+   "answer": 2,
+   "explain": "Lo hace rápido, pero a veces suena muy frío. No tiene el toque humano que yo le doy."
+  },
+  {
+   "q": "«¿___ la IA tan buena como yo?» (dentro de 5 años)",
+   "options": [
+    "Era",
+    "Fue",
+    "Será",
+    "Sea"
+   ],
+   "answer": 2,
+   "explain": "앞날에 대한 궁금증은 단순미래: será. 바로 앞 문장도 ¿Qué pasará en 5 años?"
+  },
+  {
+   "q": "¿Con qué comparan la IA en el arte?",
+   "options": [
+    "Con un pincel muy avanzado",
+    "Con un artista enamorado",
+    "Con un museo",
+    "Con un profesor de historia"
+   ],
+   "answer": 0,
+   "explain": "La IA es solo un pincel muy avanzado. No es el artista, es la herramienta. 원래 아이디어는 여전히 사람의 것이에요."
+  },
+  {
+   "q": "«Si ___ robots, todo sería demasiado perfecto y nadie nos escucharía.»",
+   "options": [
+    "somos",
+    "éramos",
+    "fuéramos",
+    "seremos"
+   ],
+   "answer": 2,
+   "explain": "현실과 반대되는 가정: si + 접속법 과거(fuéramos) + 조건법(sería, escucharía)."
+  },
+  {
+   "q": "¿Qué piensa Mateo sobre la IA y los profesores de idiomas?",
+   "options": [
+    "Va a sustituirlos totalmente",
+    "Va a ser un apoyo increíble, pero no un sustituto total",
+    "No sirve para nada",
+    "Solo sirve para traducir"
+   ],
+   "answer": 1,
+   "explain": "Creo que va a ser un apoyo increíble, pero no un sustituto total. 언어를 배우는 것은 문화를 이해하는 일이기 때문이에요."
+  },
+  {
+   "q": "¿Qué pasó después de que Sofía habló con su madre sobre comprar una bicicleta?",
+   "options": [
+    "Su madre le compró una",
+    "Su móvil le enseñó anuncios de bicis",
+    "Se le apagó el móvil",
+    "La IA le recomendó canciones"
+   ],
+   "answer": 1,
+   "explain": "De repente mi móvil me enseñó anuncios de bicis. 마테오는 Eso es un clásico(흔한 일)라고 답해요."
+  },
+  {
+   "q": "«Espero que no lo ___. Pobre profesor.»",
+   "options": [
+    "hacen",
+    "harán",
+    "hagan",
+    "hicieron"
+   ],
+   "answer": 2,
+   "explain": "espero que + 접속법: hacer → hagan. 밤 11시에 선생님께 전화하지 않기를 바란다는 말이에요."
+  },
+  {
+   "q": "¿Cuál es el mensaje final del episodio?",
+   "options": [
+    "Hay que tener miedo de la IA",
+    "No hay que tener miedo, hay que tener curiosidad",
+    "Hay que dejar de usar el móvil",
+    "La IA va a sustituir a todos"
+   ],
+   "answer": 1,
+   "explain": "El mensaje final debe ser positivo. No hay que tener miedo, hay que tener curiosidad. 스페인어 배우기처럼 처음엔 무섭지만 나중엔 멋져요."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Greetings — today's giant topic",
+   "lines": [
+    {
+     "t": 0.4,
+     "s": "M",
+     "es": "Bienvenidos a Easy Spanish Podcast.",
+     "ko": "Welcome to Easy Spanish Podcast."
+    },
+    {
+     "t": 4.5,
+     "s": "M",
+     "es": "Hola, hola, muy bienvenidos a un nuevo episodio de Easy Spanish Podcast.",
+     "ko": "Hello, hello, a very warm welcome to a new episode of Easy Spanish Podcast."
+    },
+    {
+     "t": 12.8,
+     "s": "S",
+     "es": "Hola a todos, qué alegría estar aquí un día más con todos vosotros.",
+     "ko": "Hi everyone, what a joy to be here one more day with all of you."
+    },
+    {
+     "t": 19.1,
+     "s": "M",
+     "es": "Hoy tenemos un tema gigante, Sofía, un tema que está en las noticias cada hora.",
+     "ko": "Today we have a giant topic, Sofía, a topic that's in the news every hour."
+    },
+    {
+     "t": 26.2,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 27.1,
+     "s": "S",
+     "es": "Vamos a hablar de la inteligencia artificial.",
+     "ko": "We're going to talk about artificial intelligence."
+    },
+    {
+     "t": 31.0,
+     "s": "M",
+     "es": "¿Es nuestra amiga o nuestra enemiga?",
+     "ko": "Is it our friend or our enemy?"
+    },
+    {
+     "t": 33.9,
+     "s": "S",
+     "es": "Es la gran pregunta del siglo XXI.",
+     "ko": "It's the big question of the 21st century."
+    },
+    {
+     "t": 36.5,
+     "s": "S",
+     "es": "¿Es una amenaza o una oportunidad?",
+     "ko": "Is it a threat or an opportunity?"
+    },
+    {
+     "t": 39.5,
+     "s": "M",
+     "es": "Queremos analizar esto con calma, usando un español claro para nuestro nivel.",
+     "ko": "We want to look at this calmly, using clear Spanish for our level."
+    },
+    {
+     "t": 46.9,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 47.5,
+     "s": "S",
+     "es": "Nada de palabras científicas imposibles, solo español real para gente real.",
+     "ko": "No impossible scientific words, just real Spanish for real people."
+    }
+   ]
+  },
+  {
+   "title": "The morning — a coffee maker with internet",
+   "lines": [
+    {
+     "t": 54.6,
+     "s": "S",
+     "es": "Bueno, Mateo, para empezar, ¿cómo ha sido tu mañana?",
+     "ko": "Well, Mateo, to start, how has your morning been?"
+    },
+    {
+     "t": 59.4,
+     "s": "S",
+     "es": "¿Ha habido robots en tu desayuno?",
+     "ko": "Were there any robots at your breakfast?"
+    },
+    {
+     "t": 62.6,
+     "s": "M",
+     "es": "Casi.",
+     "ko": "Almost."
+    },
+    {
+     "t": 63.1,
+     "s": "M",
+     "es": "Mi cafetera nueva tiene una conexión con el móvil.",
+     "ko": "My new coffee maker connects to my phone."
+    },
+    {
+     "t": 67.7,
+     "s": "M",
+     "es": "Es increíble.",
+     "ko": "It's incredible."
+    },
+    {
+     "t": 69.0,
+     "s": "S",
+     "es": "¿En serio?",
+     "ko": "Seriously?"
+    },
+    {
+     "t": 69.8,
+     "s": "S",
+     "es": "¿Tu cafetera tiene internet?",
+     "ko": "Your coffee maker has internet?"
+    },
+    {
+     "t": 72.3,
+     "s": "S",
+     "es": "Qué locura.",
+     "ko": "That's crazy."
+    },
+    {
+     "t": 73.3,
+     "s": "M",
+     "es": "Sí, la verdad es que es muy cómodo.",
+     "ko": "Yes, honestly it's very convenient."
+    },
+    {
+     "t": 76.1,
+     "s": "M",
+     "es": "Programo el café desde la cama con una aplicación.",
+     "ko": "I schedule the coffee from bed with an app."
+    },
+    {
+     "t": 80.6,
+     "s": "S",
+     "es": "Eso suena a oportunidad.",
+     "ko": "That sounds like an opportunity."
+    },
+    {
+     "t": 82.7,
+     "s": "S",
+     "es": "Ganas 5 minutos de sueño mientras el café se hace solo.",
+     "ko": "You gain 5 minutes of sleep while the coffee makes itself."
+    },
+    {
+     "t": 87.3,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 88.0,
+     "s": "M",
+     "es": "Pero a veces la aplicación se actualiza y no puedo tomar café.",
+     "ko": "But sometimes the app updates and I can't have coffee."
+    },
+    {
+     "t": 93.8,
+     "s": "S",
+     "es": "Eso es una amenaza.",
+     "ko": "That is a threat."
+    },
+    {
+     "t": 95.5,
+     "s": "S",
+     "es": "Qué desastre.",
+     "ko": "What a disaster."
+    },
+    {
+     "t": 96.7,
+     "s": "S",
+     "es": "Depender de internet para tomar un café, no sé si me gusta.",
+     "ko": "Depending on the internet to have a coffee, I don't know if I like that."
+    },
+    {
+     "t": 101.9,
+     "s": "M",
+     "es": "Tienes razón.",
+     "ko": "You're right."
+    },
+    {
+     "t": 103.1,
+     "s": "M",
+     "es": "Antes mi rutina era más mecánica.",
+     "ko": "My routine used to be more mechanical."
+    },
+    {
+     "t": 106.3,
+     "s": "M",
+     "es": "Ponía el agua, el café y esperaba.",
+     "ko": "I'd put in the water, the coffee, and wait."
+    },
+    {
+     "t": 109.5,
+     "s": "S",
+     "es": "Yo también.",
+     "ko": "Me too."
+    },
+    {
+     "t": 110.6,
+     "s": "S",
+     "es": "Antes me levantaba, buscaba mis zapatos y no miraba ninguna pantalla hasta llegar al trabajo.",
+     "ko": "I used to get up, look for my shoes, and not look at a single screen until I got to work."
+    }
+   ]
+  },
+  {
+   "title": "The smartwatch — letting machines tell us how we feel",
+   "lines": [
+    {
+     "t": 118.3,
+     "s": "M",
+     "es": "¿Y ahora qué es lo primero que haces cuando abres los ojos?",
+     "ko": "And now, what's the first thing you do when you open your eyes?"
+    },
+    {
+     "t": 122.4,
+     "s": "S",
+     "es": "La verdad es que miro mi reloj inteligente, me dice si he dormido bien o mal.",
+     "ko": "Honestly, I look at my smartwatch; it tells me whether I slept well or badly."
+    },
+    {
+     "t": 128.0,
+     "s": "M",
+     "es": "¿Y le haces caso?",
+     "ko": "And do you listen to it?"
+    },
+    {
+     "t": 129.4,
+     "s": "M",
+     "es": "Si el reloj dice que estás cansada, ¿te sientes cansada?",
+     "ko": "If the watch says you're tired, do you feel tired?"
+    },
+    {
+     "t": 134.5,
+     "s": "S",
+     "es": "Ese es el problema.",
+     "ko": "That's the problem."
+    },
+    {
+     "t": 136.1,
+     "s": "S",
+     "es": "Si el reloj dice que he dormido mal, me pongo triste, aunque me sienta bien.",
+     "ko": "If the watch says I slept badly, I get sad, even if I feel fine."
+    },
+    {
+     "t": 142.2,
+     "s": "M",
+     "es": "¿Ves?",
+     "ko": "See?"
+    },
+    {
+     "t": 142.5,
+     "s": "M",
+     "es": "Esa es una pequeña amenaza.",
+     "ko": "That's a small threat."
+    },
+    {
+     "t": 144.5,
+     "s": "M",
+     "es": "Estamos dejando que las máquinas nos digan cómo nos sentimos.",
+     "ko": "We're letting machines tell us how we feel."
+    },
+    {
+     "t": 149.3,
+     "s": "S",
+     "es": "Tienes toda la razón.",
+     "ko": "You're absolutely right."
+    },
+    {
+     "t": 150.8,
+     "s": "S",
+     "es": "Estamos perdiendo nuestra propia intuición.",
+     "ko": "We're losing our own intuition."
+    }
+   ]
+  },
+  {
+   "title": "Paper maps, GPS and an external brain",
+   "lines": [
+    {
+     "t": 154.3,
+     "s": "M",
+     "es": "Pensemos en cómo era todo hace 10 o 15 años.",
+     "ko": "Let's think about what everything was like 10 or 15 years ago."
+    },
+    {
+     "t": 157.4,
+     "s": "M",
+     "es": "¿Recuerdas los mapas de papel?",
+     "ko": "Do you remember paper maps?"
+    },
+    {
+     "t": 159.9,
+     "s": "S",
+     "es": "Claro.",
+     "ko": "Of course."
+    },
+    {
+     "t": 160.5,
+     "s": "S",
+     "es": "Eran gigantes y muy difíciles de doblar.",
+     "ko": "They were huge and very hard to fold."
+    },
+    {
+     "t": 163.9,
+     "s": "S",
+     "es": "Siempre nos perdíamos en los viajes.",
+     "ko": "We always got lost on trips."
+    },
+    {
+     "t": 166.8,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 167.0,
+     "s": "M",
+     "es": "Y ahora el GPS usa IA para decirte dónde hay tráfico en tiempo real.",
+     "ko": "And now GPS uses AI to tell you where there's traffic in real time."
+    },
+    {
+     "t": 171.8,
+     "s": "S",
+     "es": "Eso es una oportunidad maravillosa.",
+     "ko": "That's a wonderful opportunity."
+    },
+    {
+     "t": 174.0,
+     "s": "S",
+     "es": "Nos ahorra mucho estrés y mucha gasolina.",
+     "ko": "It saves us a lot of stress and a lot of gas."
+    },
+    {
+     "t": 176.7,
+     "s": "M",
+     "es": "Pero antes sabíamos los nombres de las calles.",
+     "ko": "But we used to know the names of the streets."
+    },
+    {
+     "t": 180.0,
+     "s": "M",
+     "es": "Ahora si el móvil muere estamos perdidos.",
+     "ko": "Now if the phone dies, we're lost."
+    },
+    {
+     "t": 183.0,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 183.6,
+     "s": "S",
+     "es": "Ayer me quedé sin batería y no sabía cómo llegar a la casa de mi tía.",
+     "ko": "Yesterday my battery died and I didn't know how to get to my aunt's house."
+    },
+    {
+     "t": 188.0,
+     "s": "M",
+     "es": "No pasa nada, es normal.",
+     "ko": "It's okay, that's normal."
+    },
+    {
+     "t": 189.4,
+     "s": "M",
+     "es": "Nos hemos acostumbrado a tener un cerebro externo en el bolsillo.",
+     "ko": "We've gotten used to having an external brain in our pocket."
+    },
+    {
+     "t": 193.4,
+     "s": "S",
+     "es": "¿Tú crees que nuestro cerebro se está haciendo más pequeño por culpa de la tecnología?",
+     "ko": "Do you think our brain is getting smaller because of technology?"
+    },
+    {
+     "t": 198.9,
+     "s": "M",
+     "es": "Espero que no.",
+     "ko": "I hope not."
+    },
+    {
+     "t": 199.8,
+     "s": "M",
+     "es": "Creo que simplemente estamos cambiando el tipo de cosas que guardamos.",
+     "ko": "I think we're simply changing the kind of things we store."
+    },
+    {
+     "t": 204.2,
+     "s": "S",
+     "es": "Claro, ya no guardamos números de teléfono, ahora guardamos contraseñas.",
+     "ko": "Right, we no longer store phone numbers; now we store passwords."
+    },
+    {
+     "t": 208.9,
+     "s": "M",
+     "es": "Eso es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 209.8,
+     "s": "M",
+     "es": "Antes me sabía de memoria el número de todos mis amigos de la escuela.",
+     "ko": "I used to know the numbers of all my school friends by heart."
+    },
+    {
+     "t": 214.2,
+     "s": "M",
+     "es": "Ahora si pierdo el móvil no puedo llamar ni a mi madre.",
+     "ko": "Now if I lose my phone I can't even call my mother."
+    },
+    {
+     "t": 217.6,
+     "s": "S",
+     "es": "Eso da miedo.",
+     "ko": "That's scary."
+    }
+   ]
+  },
+  {
+   "title": "Work — automation and the human touch",
+   "lines": [
+    {
+     "t": 218.4,
+     "s": "M",
+     "es": "Pasemos a un tema más serio, el trabajo.",
+     "ko": "Let's move on to a more serious topic: work."
+    },
+    {
+     "t": 221.3,
+     "s": "M",
+     "es": "¿Qué piensas de la automatización?",
+     "ko": "What do you think about automation?"
+    },
+    {
+     "t": 224.1,
+     "s": "S",
+     "es": "La verdad es que me preocupa un poco.",
+     "ko": "Honestly, it worries me a little."
+    },
+    {
+     "t": 226.3,
+     "s": "S",
+     "es": "En mi oficina ya usan un programa para escribir informes.",
+     "ko": "In my office they already use a program to write reports."
+    },
+    {
+     "t": 230.0,
+     "s": "M",
+     "es": "¿Y el programa lo hace bien o comete errores?",
+     "ko": "And does the program do it well, or does it make mistakes?"
+    },
+    {
+     "t": 232.9,
+     "s": "S",
+     "es": "Lo hace rápido, pero a veces suena muy frío.",
+     "ko": "It does it fast, but sometimes it sounds very cold."
+    },
+    {
+     "t": 235.8,
+     "s": "S",
+     "es": "No tiene el toque humano que yo le doy.",
+     "ko": "It doesn't have the human touch that I give it."
+    },
+    {
+     "t": 238.2,
+     "s": "M",
+     "es": "Entonces, tu jefe todavía te necesita para revisar y dar estilo, ¿verdad?",
+     "ko": "So your boss still needs you to review it and give it style, right?"
+    },
+    {
+     "t": 242.7,
+     "s": "S",
+     "es": "Sí, de momento sí.",
+     "ko": "Yes, for now he does."
+    },
+    {
+     "t": 244.1,
+     "s": "S",
+     "es": "Pero, ¿qué pasará en 5 años?",
+     "ko": "But what will happen in 5 years?"
+    },
+    {
+     "t": 246.3,
+     "s": "S",
+     "es": "¿Será la IA tan buena como yo?",
+     "ko": "Will AI be as good as me?"
+    },
+    {
+     "t": 248.7,
+     "s": "M",
+     "es": "No lo creo, Sofía.",
+     "ko": "I don't think so, Sofía."
+    },
+    {
+     "t": 250.1,
+     "s": "M",
+     "es": "Tú tienes creatividad y conoces a los clientes personalmente.",
+     "ko": "You have creativity and you know the clients personally."
+    },
+    {
+     "t": 255.1,
+     "s": "M",
+     "es": "La IA no tiene amigos.",
+     "ko": "AI doesn't have friends."
+    },
+    {
+     "t": 256.8,
+     "s": "S",
+     "es": "Eso es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 257.8,
+     "s": "S",
+     "es": "La IA no puede ir a tomar una cerveza con un cliente para cerrar un trato.",
+     "ko": "AI can't go have a beer with a client to close a deal."
+    },
+    {
+     "t": 262.7,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 263.2,
+     "s": "M",
+     "es": "Las relaciones humanas son la mayor oportunidad frente a las máquinas.",
+     "ko": "Human relationships are our biggest advantage over machines."
+    },
+    {
+     "t": 267.6,
+     "s": "S",
+     "es": "Pero, ¿y los trabajos más físicos?",
+     "ko": "But what about more physical jobs?"
+    },
+    {
+     "t": 269.5,
+     "s": "S",
+     "es": "¿Como en las fábricas o en los almacenes?",
+     "ko": "Like in factories or warehouses?"
+    },
+    {
+     "t": 272.0,
+     "s": "M",
+     "es": "Ahí sí que es una amenaza para el empleo tradicional.",
+     "ko": "There it really is a threat to traditional employment."
+    },
+    {
+     "t": 275.4,
+     "s": "M",
+     "es": "Muchos robots están sustituyendo a personas.",
+     "ko": "Many robots are replacing people."
+    },
+    {
+     "t": 278.2,
+     "s": "S",
+     "es": "Eso es triste.",
+     "ko": "That's sad."
+    },
+    {
+     "t": 279.1,
+     "s": "S",
+     "es": "Muchas familias dependen de esos trabajos manuales.",
+     "ko": "Many families depend on those manual jobs."
+    },
+    {
+     "t": 282.4,
+     "s": "M",
+     "es": "Es verdad, pero también se crean trabajos nuevos.",
+     "ko": "That's true, but new jobs are created too."
+    },
+    {
+     "t": 285.4,
+     "s": "M",
+     "es": "Alguien tiene que arreglar esos robots.",
+     "ko": "Somebody has to fix those robots."
+    },
+    {
+     "t": 287.9,
+     "s": "S",
+     "es": "Sí, pero para arreglar un robot necesitas estudiar mucho.",
+     "ko": "Yes, but to fix a robot you need to study a lot."
+    },
+    {
+     "t": 291.6,
+     "s": "S",
+     "es": "No todo el mundo puede hacerlo fácilmente.",
+     "ko": "Not everyone can do that easily."
+    },
+    {
+     "t": 294.2,
+     "s": "M",
+     "es": "Por eso la educación es tan importante ahora.",
+     "ko": "That's why education is so important now."
+    },
+    {
+     "t": 296.9,
+     "s": "M",
+     "es": "Tenemos que aprender a usar las herramientas.",
+     "ko": "We have to learn to use the tools."
+    },
+    {
+     "t": 299.7,
+     "s": "S",
+     "es": "Tienes razón.",
+     "ko": "You're right."
+    },
+    {
+     "t": 300.7,
+     "s": "S",
+     "es": "En lugar de luchar contra la IA, debemos aprender a trabajar con ella.",
+     "ko": "Instead of fighting against AI, we should learn to work with it."
+    },
+    {
+     "t": 305.4,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 305.9,
+     "s": "M",
+     "es": "Es como cuando aparecieron los ordenadores.",
+     "ko": "It's like when computers appeared."
+    },
+    {
+     "t": 309.0,
+     "s": "M",
+     "es": "Mucha gente tenía miedo, pero ahora todos los usamos.",
+     "ko": "A lot of people were afraid, but now we all use them."
+    },
+    {
+     "t": 312.9,
+     "s": "S",
+     "es": "Entonces, ¿tú dirías que la IA es como un nuevo colega de trabajo?",
+     "ko": "So would you say AI is like a new coworker?"
+    },
+    {
+     "t": 317.7,
+     "s": "M",
+     "es": "Sí, un colega que nunca duerme, que no come y que no se queja nunca.",
+     "ko": "Yes, a coworker who never sleeps, doesn't eat, and never complains."
+    },
+    {
+     "t": 323.4,
+     "s": "S",
+     "es": "Eso es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 324.6,
+     "s": "S",
+     "es": "La IA no puede ir a tomar una cerveza con un cliente para cerrar un trato.",
+     "ko": "AI can't go have a beer with a client to close a deal."
+    }
+   ]
+  },
+  {
+   "title": "Art — a very advanced paintbrush",
+   "lines": [
+    {
+     "t": 329.4,
+     "s": "M",
+     "es": "Hablemos de algo más divertido, el arte.",
+     "ko": "Let's talk about something more fun: art."
+    },
+    {
+     "t": 332.0,
+     "s": "M",
+     "es": "He visto cuadros pintados por una IA que son preciosos.",
+     "ko": "I've seen paintings made by an AI that are beautiful."
+    },
+    {
+     "t": 337.0,
+     "s": "S",
+     "es": "Sí, son bonitos, pero ¿es arte de verdad?",
+     "ko": "Yes, they're pretty, but is it real art?"
+    },
+    {
+     "t": 339.9,
+     "s": "S",
+     "es": "El arte debe expresar un sentimiento.",
+     "ko": "Art should express a feeling."
+    },
+    {
+     "t": 342.9,
+     "s": "M",
+     "es": "¿Qué quieres decir con sentimiento?",
+     "ko": "What do you mean by feeling?"
+    },
+    {
+     "t": 345.4,
+     "s": "M",
+     "es": "Una máquina puede combinar colores de forma perfecta.",
+     "ko": "A machine can combine colors perfectly."
+    },
+    {
+     "t": 349.2,
+     "s": "S",
+     "es": "Sí, pero el artista pinta porque está enamorado o porque está triste o porque quiere protestar.",
+     "ko": "Yes, but the artist paints because they're in love, or because they're sad, or because they want to protest."
+    },
+    {
+     "t": 356.3,
+     "s": "M",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 357.0,
+     "s": "M",
+     "es": "La IA pinta porque un humano le ha dicho: «Pinta un árbol al estilo de Van Gogh».",
+     "ko": "AI paints because a human told it, \"Paint a tree in the style of Van Gogh.\""
+    },
+    {
+     "t": 363.4,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 364.0,
+     "s": "S",
+     "es": "La idea original sigue siendo del humano.",
+     "ko": "The original idea still belongs to the human."
+    },
+    {
+     "t": 367.5,
+     "s": "S",
+     "es": "La IA es solo un pincel muy avanzado.",
+     "ko": "AI is just a very advanced paintbrush."
+    },
+    {
+     "t": 370.5,
+     "s": "M",
+     "es": "Me gusta esa idea.",
+     "ko": "I like that idea."
+    },
+    {
+     "t": 371.9,
+     "s": "M",
+     "es": "Un pincel inteligente.",
+     "ko": "A smart paintbrush."
+    },
+    {
+     "t": 374.0,
+     "s": "M",
+     "es": "No es el artista, es la herramienta.",
+     "ko": "It's not the artist, it's the tool."
+    },
+    {
+     "t": 376.9,
+     "s": "S",
+     "es": "Pero hay gente que usa la IA para engañar.",
+     "ko": "But there are people who use AI to cheat."
+    },
+    {
+     "t": 380.3,
+     "s": "S",
+     "es": "Dicen que han hecho ellos el trabajo y no es verdad.",
+     "ko": "They say they did the work themselves, and it's not true."
+    },
+    {
+     "t": 384.2,
+     "s": "M",
+     "es": "Eso es una amenaza a la honestidad.",
+     "ko": "That's a threat to honesty."
+    },
+    {
+     "t": 386.8,
+     "s": "M",
+     "es": "En las escuelas los profesores están muy preocupados por esto.",
+     "ko": "In schools, teachers are very worried about this."
+    },
+    {
+     "t": 391.2,
+     "s": "S",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 391.4,
+     "s": "S",
+     "es": "Muchos estudiantes usan la IA para escribir sus ensayos de historia o de literatura.",
+     "ko": "Many students use AI to write their history or literature essays."
+    },
+    {
+     "t": 397.2,
+     "s": "M",
+     "es": "Pero los profesores no son tontos.",
+     "ko": "But teachers aren't stupid."
+    },
+    {
+     "t": 399.5,
+     "s": "M",
+     "es": "Se nota cuando un texto no tiene alma o personalidad.",
+     "ko": "You can tell when a text has no soul or personality."
+    },
+    {
+     "t": 401.2,
+     "s": "S",
+     "es": "No tiene alma.",
+     "ko": "It has no soul."
+    },
+    {
+     "t": 404.8,
+     "s": "S",
+     "es": "Me gusta esa expresión.",
+     "ko": "I like that expression."
+    },
+    {
+     "t": 406.8,
+     "s": "S",
+     "es": "Las máquinas son perfectas, pero aburridas.",
+     "ko": "Machines are perfect, but boring."
+    },
+    {
+     "t": 410.3,
+     "s": "M",
+     "es": "Totalmente.",
+     "ko": "Totally."
+    },
+    {
+     "t": 411.2,
+     "s": "M",
+     "es": "A veces un pequeño error es lo que hace que algo sea especial.",
+     "ko": "Sometimes a small mistake is what makes something special."
+    },
+    {
+     "t": 415.8,
+     "s": "S",
+     "es": "Como en este podcast, a veces nos trabamos o nos reímos y eso nos hace humanos.",
+     "ko": "Like in this podcast: sometimes we stumble over our words or laugh, and that makes us human."
+    },
+    {
+     "t": 422.2,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 422.7,
+     "s": "M",
+     "es": "Si fuéramos robots, todo sería demasiado perfecto y nadie nos escucharía.",
+     "ko": "If we were robots, everything would be too perfect and nobody would listen to us."
+    }
+   ]
+  },
+  {
+   "title": "Language learning — AI for practice, humans for living",
+   "lines": [
+    {
+     "t": 428.4,
+     "s": "S",
+     "es": "Curioso, Mateo, ¿crees que la IA va a sustituir a los profesores de idiomas?",
+     "ko": "I'm curious, Mateo: do you think AI is going to replace language teachers?"
+    },
+    {
+     "t": 433.5,
+     "s": "M",
+     "es": "Creo que va a ser un apoyo increíble, pero no un sustituto total.",
+     "ko": "I think it's going to be an incredible support, but not a total substitute."
+    },
+    {
+     "t": 437.8,
+     "s": "S",
+     "es": "¿Por qué piensas eso?",
+     "ko": "Why do you think that?"
+    },
+    {
+     "t": 439.1,
+     "s": "S",
+     "es": "Hay aplicaciones que traducen todo en tiempo real.",
+     "ko": "There are apps that translate everything in real time."
+    },
+    {
+     "t": 442.6,
+     "s": "M",
+     "es": "Sí, pero aprender un idioma no es solo traducir palabras, es entender una cultura.",
+     "ko": "Yes, but learning a language isn't just translating words; it's understanding a culture."
+    },
+    {
+     "t": 448.7,
+     "s": "S",
+     "es": "Qué gran verdad.",
+     "ko": "How true."
+    },
+    {
+     "t": 450.0,
+     "s": "S",
+     "es": "Un traductor no explica por qué los españoles decimos «tío» o «guay».",
+     "ko": "A translator doesn't explain why we Spaniards say \"tío\" or \"guay.\""
+    },
+    {
+     "t": 455.9,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 456.5,
+     "s": "M",
+     "es": "O por qué comemos 12 uvas en Nochevieja.",
+     "ko": "Or why we eat 12 grapes on New Year's Eve."
+    },
+    {
+     "t": 460.1,
+     "s": "M",
+     "es": "La IA sabe el dato, pero no siente la tradición.",
+     "ko": "AI knows the fact, but it doesn't feel the tradition."
+    },
+    {
+     "t": 463.9,
+     "s": "S",
+     "es": "Además, hablar con una persona real te da confianza.",
+     "ko": "Besides, talking with a real person gives you confidence."
+    },
+    {
+     "t": 468.1,
+     "s": "S",
+     "es": "Con una máquina es un poco frío.",
+     "ko": "With a machine it's a bit cold."
+    },
+    {
+     "t": 470.5,
+     "s": "M",
+     "es": "Sí, pero para practicar gramática o vocabulario a las 11 de la noche, la IA es genial.",
+     "ko": "Yes, but for practicing grammar or vocabulary at 11 at night, AI is great."
+    },
+    {
+     "t": 476.9,
+     "s": "S",
+     "es": "Eso sí, no puedes llamar a tu profesor a las 11 de la noche para preguntarle por el subjuntivo.",
+     "ko": "True, you can't call your teacher at 11 at night to ask about the subjunctive."
+    },
+    {
+     "t": 483.9,
+     "s": "M",
+     "es": "Espero que no lo hagan.",
+     "ko": "I hope they don't."
+    },
+    {
+     "t": 485.5,
+     "s": "M",
+     "es": "Pobre profesor.",
+     "ko": "Poor teacher."
+    },
+    {
+     "t": 486.6,
+     "s": "S",
+     "es": "Entonces, para nuestros oyentes, usad la IA para practicar, pero hablad con humanos para vivir.",
+     "ko": "So, for our listeners: use AI to practice, but talk with humans to live."
+    },
+    {
+     "t": 493.2,
+     "s": "M",
+     "es": "Me encanta ese consejo, usar la tecnología para la base y el corazón para la comunicación.",
+     "ko": "I love that advice: use technology for the basics and your heart for communication."
+    },
+    {
+     "t": 499.9,
+     "s": "S",
+     "es": "Curioso, Mateo, ¿tú usas algún chat para practicar inglés o algún otro idioma?",
+     "ko": "I'm curious, Mateo: do you use any chatbot to practice English or some other language?"
+    },
+    {
+     "t": 504.8,
+     "s": "M",
+     "es": "A veces lo uso para corregir mis correos en inglés.",
+     "ko": "Sometimes I use one to correct my emails in English."
+    },
+    {
+     "t": 508.1,
+     "s": "M",
+     "es": "Me ayuda a sonar más profesional.",
+     "ko": "It helps me sound more professional."
+    },
+    {
+     "t": 510.4,
+     "s": "S",
+     "es": "Yo también a veces dudo con las preposiciones y la IA me da opciones muy buenas.",
+     "ko": "Me too; sometimes I'm unsure about prepositions and AI gives me very good options."
+    },
+    {
+     "t": 515.8,
+     "s": "M",
+     "es": "Eso es una oportunidad de aprendizaje.",
+     "ko": "That's a learning opportunity."
+    },
+    {
+     "t": 518.5,
+     "s": "M",
+     "es": "Ves el error y aprendes para la próxima vez.",
+     "ko": "You see the mistake and you learn for next time."
+    }
+   ]
+  },
+  {
+   "title": "Privacy — algorithms and a necessary disconnection",
+   "lines": [
+    {
+     "t": 521.7,
+     "s": "S",
+     "es": "Ahora hablemos de lo que da un poco de miedo, la privacidad.",
+     "ko": "Now let's talk about what's a little scary: privacy."
+    },
+    {
+     "t": 527.2,
+     "s": "M",
+     "es": "¡Uf!",
+     "ko": "Ugh!"
+    },
+    {
+     "t": 527.4,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 527.7,
+     "s": "M",
+     "es": "Las cámaras, los micrófonos.",
+     "ko": "The cameras, the microphones."
+    },
+    {
+     "t": 530.0,
+     "s": "M",
+     "es": "Parece que siempre hay alguien mirando.",
+     "ko": "It feels like someone is always watching."
+    },
+    {
+     "t": 532.8,
+     "s": "S",
+     "es": "El otro día hablé con mi madre sobre comprar una bicicleta y de repente mi móvil me enseñó anuncios de bicis.",
+     "ko": "The other day I talked with my mother about buying a bicycle, and suddenly my phone showed me ads for bikes."
+    },
+    {
+     "t": 541.1,
+     "s": "M",
+     "es": "Eso es un clásico.",
+     "ko": "That's a classic."
+    },
+    {
+     "t": 542.6,
+     "s": "M",
+     "es": "Mucha gente dice que es coincidencia, pero es muy sospechoso.",
+     "ko": "A lot of people say it's a coincidence, but it's very suspicious."
+    },
+    {
+     "t": 546.7,
+     "s": "S",
+     "es": "Es la IA analizando nuestros gustos para vendernos cosas.",
+     "ko": "It's AI analyzing our tastes to sell us things."
+    },
+    {
+     "t": 551.0,
+     "s": "S",
+     "es": "¿Es eso una amenaza?",
+     "ko": "Is that a threat?"
+    },
+    {
+     "t": 552.4,
+     "s": "M",
+     "es": "Para nuestra libertad quizás sí.",
+     "ko": "To our freedom, maybe yes."
+    },
+    {
+     "t": 555.0,
+     "s": "M",
+     "es": "Estamos siendo manipulados por algoritmos.",
+     "ko": "We're being manipulated by algorithms."
+    },
+    {
+     "t": 558.3,
+     "s": "S",
+     "es": "Por eso es importante apagar el móvil de vez en cuando y pensar por nosotros mismos.",
+     "ko": "That's why it's important to turn off the phone once in a while and think for ourselves."
+    },
+    {
+     "t": 564.2,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 564.4,
+     "s": "M",
+     "es": "Ir al campo, respirar aire puro y olvidar que existe internet por unas horas.",
+     "ko": "Go to the countryside, breathe fresh air, and forget the internet exists for a few hours."
+    },
+    {
+     "t": 570.3,
+     "s": "S",
+     "es": "Eso es lo que yo llamo una desconexión necesaria.",
+     "ko": "That's what I call a necessary disconnection."
+    },
+    {
+     "t": 574.2,
+     "s": "S",
+     "es": "Mi salud mental lo agradece.",
+     "ko": "My mental health is grateful for it."
+    },
+    {
+     "t": 576.5,
+     "s": "M",
+     "es": "La IA no necesita salud mental, pero nosotros sí.",
+     "ko": "AI doesn't need mental health, but we do."
+    },
+    {
+     "t": 580.2,
+     "s": "M",
+     "es": "Somos seres frágiles y emocionales.",
+     "ko": "We are fragile, emotional beings."
+    },
+    {
+     "t": 583.0,
+     "s": "S",
+     "es": "¿Te imaginas a una IA que sea psicóloga, que te ayude con tus problemas?",
+     "ko": "Can you imagine an AI that's a psychologist, that helps you with your problems?"
+    },
+    {
+     "t": 588.0,
+     "s": "M",
+     "es": "Ya existen algunas aplicaciones así.",
+     "ko": "Some apps like that already exist."
+    },
+    {
+     "t": 590.7,
+     "s": "M",
+     "es": "Te escuchan y te dan consejos basados en libros de psicología.",
+     "ko": "They listen to you and give you advice based on psychology books."
+    },
+    {
+     "t": 595.1,
+     "s": "S",
+     "es": "No sé, creo que para eso prefiero a un amigo o a un profesional de carne y hueso.",
+     "ko": "I don't know, I think for that I prefer a friend or a flesh-and-blood professional."
+    },
+    {
+     "t": 600.5,
+     "s": "M",
+     "es": "Yo también.",
+     "ko": "Me too."
+    },
+    {
+     "t": 601.4,
+     "s": "M",
+     "es": "Hay cosas que solo un humano puede entender, como el dolor de una pérdida.",
+     "ko": "There are things only a human can understand, like the pain of a loss."
+    }
+   ]
+  },
+  {
+   "title": "Thinking positive — the supercomputer brain",
+   "lines": [
+    {
+     "t": 606.8,
+     "s": "S",
+     "es": "Pero pensemos en positivo.",
+     "ko": "But let's think positive."
+    },
+    {
+     "t": 608.8,
+     "s": "S",
+     "es": "Imagina la IA ayudando a resolver el cambio climático.",
+     "ko": "Imagine AI helping to solve climate change."
+    },
+    {
+     "t": 612.8,
+     "s": "M",
+     "es": "Eso sería increíble, analizar millones de datos para encontrar formas de limpiar el océano.",
+     "ko": "That would be incredible: analyzing millions of data points to find ways to clean the ocean."
+    },
+    {
+     "t": 619.1,
+     "s": "S",
+     "es": "O para encontrar curas para enfermedades que hoy no tienen solución.",
+     "ko": "Or to find cures for diseases that have no solution today."
+    },
+    {
+     "t": 624.0,
+     "s": "M",
+     "es": "En esos casos, la IA es la oportunidad más grande de la historia de la humanidad.",
+     "ko": "In those cases, AI is the greatest opportunity in the history of humanity."
+    },
+    {
+     "t": 629.3,
+     "s": "S",
+     "es": "Es como tener un supercerebro trabajando para nosotros gratis las 24 horas.",
+     "ko": "It's like having a superbrain working for us for free, 24 hours a day."
+    },
+    {
+     "t": 634.8,
+     "s": "M",
+     "es": "Siempre que nosotros tengamos el control.",
+     "ko": "As long as we're the ones in control."
+    },
+    {
+     "t": 638.2,
+     "s": "M",
+     "es": "Si el supercerebro decide ir por su cuenta, ahí está el peligro, como en las películas.",
+     "ko": "If the superbrain decides to go its own way, that's where the danger is, like in the movies."
+    },
+    {
+     "t": 643.8,
+     "s": "S",
+     "es": "Pero no creo que lleguemos a eso, Mateo.",
+     "ko": "But I don't think we'll get to that point, Mateo."
+    },
+    {
+     "t": 646.5,
+     "s": "S",
+     "es": "Somos más listos.",
+     "ko": "We're smarter."
+    },
+    {
+     "t": 647.8,
+     "s": "M",
+     "es": "Eso espero.",
+     "ko": "I hope so."
+    },
+    {
+     "t": 648.6,
+     "s": "M",
+     "es": "De momento, lo más peligroso que hace mi IA es recomendarme canciones malas.",
+     "ko": "For now, the most dangerous thing my AI does is recommend bad songs to me."
+    },
+    {
+     "t": 654.4,
+     "s": "S",
+     "es": "A mí también.",
+     "ko": "Mine too."
+    },
+    {
+     "t": 655.4,
+     "s": "S",
+     "es": "El otro día me recomendó una música que no me gustaba nada.",
+     "ko": "The other day it recommended some music I didn't like at all."
+    },
+    {
+     "t": 659.7,
+     "s": "M",
+     "es": "Quizás la IA estaba probando algo nuevo conmigo.",
+     "ko": "Maybe the AI was trying something new with me."
+    },
+    {
+     "t": 663.0,
+     "s": "M",
+     "es": "Quería ver si mis gustos cambiaban.",
+     "ko": "It wanted to see if my tastes were changing."
+    },
+    {
+     "t": 665.6,
+     "s": "S",
+     "es": "Eso es interesante.",
+     "ko": "That's interesting."
+    },
+    {
+     "t": 667.1,
+     "s": "S",
+     "es": "A veces salir de nuestra zona de confort es bueno, aunque sea gracias a una máquina.",
+     "ko": "Sometimes getting out of our comfort zone is good, even if it's thanks to a machine."
+    }
+   ]
+  },
+  {
+   "title": "Wrap-up — two sides of the coin",
+   "lines": [
+    {
+     "t": 673.4,
+     "s": "M",
+     "es": "Bueno, Sofía, hemos hablado de muchísimas cosas hoy.",
+     "ko": "Well, Sofía, we've talked about so many things today."
+    },
+    {
+     "t": 677.6,
+     "s": "M",
+     "es": "Vaya viaje.",
+     "ko": "What a journey."
+    },
+    {
+     "t": 678.5,
+     "s": "S",
+     "es": "Sí, ha sido muy interesante.",
+     "ko": "Yes, it's been very interesting."
+    },
+    {
+     "t": 680.6,
+     "s": "S",
+     "es": "Hemos visto que la moneda tiene dos caras.",
+     "ko": "We've seen that the coin has two sides."
+    },
+    {
+     "t": 683.8,
+     "s": "M",
+     "es": "Por un lado, la oportunidad: ahorro de tiempo, ayuda en medicina, mejora en el aprendizaje.",
+     "ko": "On one side, the opportunity: saving time, help in medicine, better learning."
+    },
+    {
+     "t": 690.4,
+     "s": "S",
+     "es": "Y por otro lado la amenaza: pérdida de empleos, falta de privacidad y menos contacto humano.",
+     "ko": "And on the other side, the threat: loss of jobs, lack of privacy, and less human contact."
+    },
+    {
+     "t": 696.9,
+     "s": "M",
+     "es": "Pero el mensaje final debe ser positivo.",
+     "ko": "But the final message should be positive."
+    },
+    {
+     "t": 699.8,
+     "s": "M",
+     "es": "No hay que tener miedo, hay que tener curiosidad.",
+     "ko": "We shouldn't be afraid; we should be curious."
+    },
+    {
+     "t": 703.2,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 703.8,
+     "s": "S",
+     "es": "Como cuando aprenden español.",
+     "ko": "Like when you learn Spanish."
+    },
+    {
+     "t": 706.0,
+     "s": "S",
+     "es": "Al principio da miedo, pero luego es maravilloso.",
+     "ko": "At first it's scary, but then it's wonderful."
+    },
+    {
+     "t": 709.6,
+     "s": "M",
+     "es": "Queridos oyentes, ¿qué piensan ustedes?",
+     "ko": "Dear listeners, what do you think?"
+    },
+    {
+     "t": 712.5,
+     "s": "M",
+     "es": "¿La IA los ayuda en su día a día?",
+     "ko": "Does AI help you in your daily life?"
+    },
+    {
+     "t": 714.4,
+     "s": "M",
+     "es": "Nos encantaría saber su opinión.",
+     "ko": "We'd love to know your opinion."
+    },
+    {
+     "t": 716.6,
+     "s": "S",
+     "es": "Pueden intentar escribir una frase en español sobre este tema.",
+     "ko": "You can try writing a sentence in Spanish about this topic."
+    },
+    {
+     "t": 720.9,
+     "s": "S",
+     "es": "Poco a poco, con calma.",
+     "ko": "Little by little, no rush."
+    },
+    {
+     "t": 722.3,
+     "s": "M",
+     "es": "No hace falta ser un robot para hablar bien español.",
+     "ko": "You don't need to be a robot to speak Spanish well."
+    },
+    {
+     "t": 725.9,
+     "s": "S",
+     "es": "Para nada.",
+     "ko": "Not at all."
+    },
+    {
+     "t": 726.6,
+     "s": "S",
+     "es": "Las pausas y los errores son parte de la belleza de aprender.",
+     "ko": "Pauses and mistakes are part of the beauty of learning."
+    }
+   ]
+  },
+  {
+   "title": "Key phrases — repeat with us",
+   "lines": [
+    {
+     "t": 731.0,
+     "s": "M",
+     "es": "Antes de irnos, vamos a repasar algunas frases clave.",
+     "ko": "Before we go, let's review some key phrases."
+    },
+    {
+     "t": 735.2,
+     "s": "M",
+     "es": "Repitan con nosotros.",
+     "ko": "Repeat with us."
+    },
+    {
+     "t": 736.9,
+     "s": "S",
+     "es": "¿Listos?",
+     "ko": "Ready?"
+    },
+    {
+     "t": 737.5,
+     "s": "S",
+     "es": "Allá vamos.",
+     "ko": "Here we go."
+    },
+    {
+     "t": 738.4,
+     "s": "M",
+     "es": "La IA es una herramienta útil.",
+     "ko": "AI is a useful tool."
+    },
+    {
+     "t": 740.7,
+     "s": "S",
+     "es": "La IA es una herramienta útil.",
+     "ko": "AI is a useful tool."
+    },
+    {
+     "t": 742.9,
+     "s": "M",
+     "es": "Me preocupa perder mi privacidad.",
+     "ko": "I'm worried about losing my privacy."
+    },
+    {
+     "t": 745.6,
+     "s": "S",
+     "es": "Me preocupa mi privacidad.",
+     "ko": "I'm worried about my privacy."
+    },
+    {
+     "t": 747.3,
+     "s": "M",
+     "es": "Prefiero hablar con personas reales.",
+     "ko": "I prefer talking with real people."
+    },
+    {
+     "t": 749.6,
+     "s": "S",
+     "es": "Prefiero hablar con personas reales.",
+     "ko": "I prefer talking with real people."
+    },
+    {
+     "t": 752.3,
+     "s": "M",
+     "es": "La tecnología debe ayudarnos, no sustituirnos.",
+     "ko": "Technology should help us, not replace us."
+    },
+    {
+     "t": 756.1,
+     "s": "S",
+     "es": "La tecnología debe ayudarnos, no sustituirnos.",
+     "ko": "Technology should help us, not replace us."
+    },
+    {
+     "t": 759.9,
+     "s": "M",
+     "es": "Muy bien, habéis hecho un trabajo fantástico hoy escuchando este episodio largo.",
+     "ko": "Very good, you've done a fantastic job today listening to this long episode."
+    },
+    {
+     "t": 766.2,
+     "s": "S",
+     "es": "Sí, gracias por su paciencia y por su interés.",
+     "ko": "Yes, thank you for your patience and your interest."
+    },
+    {
+     "t": 769.3,
+     "s": "S",
+     "es": "Son los mejores estudiantes del mundo.",
+     "ko": "You're the best students in the world."
+    },
+    {
+     "t": 772.0,
+     "s": "M",
+     "es": "Nos vemos en el próximo episodio de Easy Spanish Podcast.",
+     "ko": "See you in the next episode of Easy Spanish Podcast."
+    },
+    {
+     "t": 776.3,
+     "s": "S",
+     "es": "Hasta pronto.",
+     "ko": "See you soon."
+    },
+    {
+     "t": 777.3,
+     "s": "M",
+     "es": "Un abrazo muy grande para todos.",
+     "ko": "A big hug to everyone."
+    },
+    {
+     "t": 779.8,
+     "s": "S",
+     "es": "Adiós.",
+     "ko": "Goodbye."
+    }
+   ]
+  }
+ ]
+}

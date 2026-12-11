@@ -1,0 +1,516 @@
+# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 영어 번역
+# 화자: S = Sofía, M = Mateo (대화 맥락으로 나눔 — 서로 이름을 부르는 대목 기준).  END = 영상 끝 시각
+# 원본: 유튜브 스페인어 자막(es-ES). 붙어 버린 문장을 나누고 Bienvenida→Bienvenidos, "nuestro nivelulo"→"nuestro nivel", "Gana 5 minutos"→"Ganas 5 minutos", "se hace salo"→"se hace solo", "Eso daedo"→"Eso da miedo", "Bang Gog"→"Van Gogh", "Noche Vieja"→"Nochevieja", "anuncios de bis"→"anuncios de bicis", "un serebro"→"un supercerebro", "super cerebro"→"supercerebro", "embleos"→"empleos", "de vez en cuando pensar"→"de vez en cuando y pensar"를 바로잡고, 되묻는 말(¿En serio? ¿Tu cafetera tiene internet? ¿es arte de verdad? ¿La IA los ayuda…?)에 물음표를, 인용한 말에 «»를 넣었어요.
+# 추정으로 고친 곳(문맥 기준): "Un traductor explica por qué…"→"Un traductor no explica por qué…"(07:35 무렵), "Eso da miedo"(03:37 무렵), "supercerebro"(10:30 무렵). "Curioso, Mateo, …"(두 번)는 자막 그대로 두었어요.
+# "Eso es verdad. La IA no puede ir a tomar una cerveza con un cliente…"는 자막에 두 번 나와서(04:17, 05:25 무렵) 그대로 두 번 실었어요.
+# 시각은 자막 구간 시각을 글자 위치로 나눠 구한 문장별 시작 시각이에요.
+# 번역: 사용자 요청으로 한국어 대신 영어 번역을 달았어요 (2026-12-07).
+END 13:01
+
+## Greetings — today's giant topic
+[00:00.36]
+M | Bienvenidos a Easy Spanish Podcast. | Welcome to Easy Spanish Podcast.
+[00:04.55]
+M | Hola, hola, muy bienvenidos a un nuevo episodio de Easy Spanish Podcast. | Hello, hello, a very warm welcome to a new episode of Easy Spanish Podcast.
+[00:12.76]
+S | Hola a todos, qué alegría estar aquí un día más con todos vosotros. | Hi everyone, what a joy to be here one more day with all of you.
+[00:19.09]
+M | Hoy tenemos un tema gigante, Sofía, un tema que está en las noticias cada hora. | Today we have a giant topic, Sofía, a topic that's in the news every hour.
+[00:26.21]
+S | Es verdad. | That's true.
+[00:27.12]
+S | Vamos a hablar de la inteligencia artificial. | We're going to talk about artificial intelligence.
+[00:31.02]
+M | ¿Es nuestra amiga o nuestra enemiga? | Is it our friend or our enemy?
+[00:33.85]
+S | Es la gran pregunta del siglo XXI. | It's the big question of the 21st century.
+[00:36.53]
+S | ¿Es una amenaza o una oportunidad? | Is it a threat or an opportunity?
+[00:39.49]
+M | Queremos analizar esto con calma, usando un español claro para nuestro nivel. | We want to look at this calmly, using clear Spanish for our level.
+[00:46.87]
+S | Exacto. | Exactly.
+[00:47.53]
+S | Nada de palabras científicas imposibles, solo español real para gente real. | No impossible scientific words, just real Spanish for real people.
+
+## The morning — a coffee maker with internet
+[00:54.63]
+S | Bueno, Mateo, para empezar, ¿cómo ha sido tu mañana? | Well, Mateo, to start, how has your morning been?
+[00:59.44]
+S | ¿Ha habido robots en tu desayuno? | Were there any robots at your breakfast?
+[01:02.64]
+M | Casi. | Almost.
+[01:03.09]
+M | Mi cafetera nueva tiene una conexión con el móvil. | My new coffee maker connects to my phone.
+[01:07.72]
+M | Es increíble. | It's incredible.
+[01:08.96]
+S | ¿En serio? | Seriously?
+[01:09.75]
+S | ¿Tu cafetera tiene internet? | Your coffee maker has internet?
+[01:12.30]
+S | Qué locura. | That's crazy.
+[01:13.28]
+M | Sí, la verdad es que es muy cómodo. | Yes, honestly it's very convenient.
+[01:16.11]
+M | Programo el café desde la cama con una aplicación. | I schedule the coffee from bed with an app.
+[01:20.56]
+S | Eso suena a oportunidad. | That sounds like an opportunity.
+[01:22.70]
+S | Ganas 5 minutos de sueño mientras el café se hace solo. | You gain 5 minutes of sleep while the coffee makes itself.
+[01:27.32]
+M | Exacto. | Exactly.
+[01:28.01]
+M | Pero a veces la aplicación se actualiza y no puedo tomar café. | But sometimes the app updates and I can't have coffee.
+[01:33.77]
+S | Eso es una amenaza. | That is a threat.
+[01:35.49]
+S | Qué desastre. | What a disaster.
+[01:36.74]
+S | Depender de internet para tomar un café, no sé si me gusta. | Depending on the internet to have a coffee, I don't know if I like that.
+[01:41.89]
+M | Tienes razón. | You're right.
+[01:43.12]
+M | Antes mi rutina era más mecánica. | My routine used to be more mechanical.
+[01:46.34]
+M | Ponía el agua, el café y esperaba. | I'd put in the water, the coffee, and wait.
+[01:49.49]
+S | Yo también. | Me too.
+[01:50.58]
+S | Antes me levantaba, buscaba mis zapatos y no miraba ninguna pantalla hasta llegar al trabajo. | I used to get up, look for my shoes, and not look at a single screen until I got to work.
+
+## The smartwatch — letting machines tell us how we feel
+[01:58.32]
+M | ¿Y ahora qué es lo primero que haces cuando abres los ojos? | And now, what's the first thing you do when you open your eyes?
+[02:02.39]
+S | La verdad es que miro mi reloj inteligente, me dice si he dormido bien o mal. | Honestly, I look at my smartwatch; it tells me whether I slept well or badly.
+[02:07.99]
+M | ¿Y le haces caso? | And do you listen to it?
+[02:09.39]
+M | Si el reloj dice que estás cansada, ¿te sientes cansada? | If the watch says you're tired, do you feel tired?
+[02:14.53]
+S | Ese es el problema. | That's the problem.
+[02:16.11]
+S | Si el reloj dice que he dormido mal, me pongo triste, aunque me sienta bien. | If the watch says I slept badly, I get sad, even if I feel fine.
+[02:22.17]
+M | ¿Ves? | See?
+[02:22.48]
+M | Esa es una pequeña amenaza. | That's a small threat.
+[02:24.54]
+M | Estamos dejando que las máquinas nos digan cómo nos sentimos. | We're letting machines tell us how we feel.
+[02:29.32]
+S | Tienes toda la razón. | You're absolutely right.
+[02:30.85]
+S | Estamos perdiendo nuestra propia intuición. | We're losing our own intuition.
+
+## Paper maps, GPS and an external brain
+[02:34.27]
+M | Pensemos en cómo era todo hace 10 o 15 años. | Let's think about what everything was like 10 or 15 years ago.
+[02:37.45]
+M | ¿Recuerdas los mapas de papel? | Do you remember paper maps?
+[02:39.94]
+S | Claro. | Of course.
+[02:40.46]
+S | Eran gigantes y muy difíciles de doblar. | They were huge and very hard to fold.
+[02:43.88]
+S | Siempre nos perdíamos en los viajes. | We always got lost on trips.
+[02:46.80]
+M | Sí. | Yes.
+[02:46.99]
+M | Y ahora el GPS usa IA para decirte dónde hay tráfico en tiempo real. | And now GPS uses AI to tell you where there's traffic in real time.
+[02:51.81]
+S | Eso es una oportunidad maravillosa. | That's a wonderful opportunity.
+[02:54.03]
+S | Nos ahorra mucho estrés y mucha gasolina. | It saves us a lot of stress and a lot of gas.
+[02:56.66]
+M | Pero antes sabíamos los nombres de las calles. | But we used to know the names of the streets.
+[02:59.99]
+M | Ahora si el móvil muere estamos perdidos. | Now if the phone dies, we're lost.
+[03:02.96]
+S | Es verdad. | That's true.
+[03:03.62]
+S | Ayer me quedé sin batería y no sabía cómo llegar a la casa de mi tía. | Yesterday my battery died and I didn't know how to get to my aunt's house.
+[03:07.98]
+M | No pasa nada, es normal. | It's okay, that's normal.
+[03:09.40]
+M | Nos hemos acostumbrado a tener un cerebro externo en el bolsillo. | We've gotten used to having an external brain in our pocket.
+[03:13.45]
+S | ¿Tú crees que nuestro cerebro se está haciendo más pequeño por culpa de la tecnología? | Do you think our brain is getting smaller because of technology?
+[03:18.91]
+M | Espero que no. | I hope not.
+[03:19.77]
+M | Creo que simplemente estamos cambiando el tipo de cosas que guardamos. | I think we're simply changing the kind of things we store.
+[03:24.21]
+S | Claro, ya no guardamos números de teléfono, ahora guardamos contraseñas. | Right, we no longer store phone numbers; now we store passwords.
+[03:28.88]
+M | Eso es verdad. | That's true.
+[03:29.76]
+M | Antes me sabía de memoria el número de todos mis amigos de la escuela. | I used to know the numbers of all my school friends by heart.
+[03:34.21]
+M | Ahora si pierdo el móvil no puedo llamar ni a mi madre. | Now if I lose my phone I can't even call my mother.
+[03:37.60]
+S | Eso da miedo. | That's scary.
+
+## Work — automation and the human touch
+[03:38.37]
+M | Pasemos a un tema más serio, el trabajo. | Let's move on to a more serious topic: work.
+[03:41.35]
+M | ¿Qué piensas de la automatización? | What do you think about automation?
+[03:44.05]
+S | La verdad es que me preocupa un poco. | Honestly, it worries me a little.
+[03:46.33]
+S | En mi oficina ya usan un programa para escribir informes. | In my office they already use a program to write reports.
+[03:49.97]
+M | ¿Y el programa lo hace bien o comete errores? | And does the program do it well, or does it make mistakes?
+[03:52.93]
+S | Lo hace rápido, pero a veces suena muy frío. | It does it fast, but sometimes it sounds very cold.
+[03:55.83]
+S | No tiene el toque humano que yo le doy. | It doesn't have the human touch that I give it.
+[03:58.15]
+M | Entonces, tu jefe todavía te necesita para revisar y dar estilo, ¿verdad? | So your boss still needs you to review it and give it style, right?
+[04:02.66]
+S | Sí, de momento sí. | Yes, for now he does.
+[04:04.08]
+S | Pero, ¿qué pasará en 5 años? | But what will happen in 5 years?
+[04:06.27]
+S | ¿Será la IA tan buena como yo? | Will AI be as good as me?
+[04:08.68]
+M | No lo creo, Sofía. | I don't think so, Sofía.
+[04:10.05]
+M | Tú tienes creatividad y conoces a los clientes personalmente. | You have creativity and you know the clients personally.
+[04:15.13]
+M | La IA no tiene amigos. | AI doesn't have friends.
+[04:16.79]
+S | Eso es verdad. | That's true.
+[04:17.76]
+S | La IA no puede ir a tomar una cerveza con un cliente para cerrar un trato. | AI can't go have a beer with a client to close a deal.
+[04:22.68]
+M | Exacto. | Exactly.
+[04:23.19]
+M | Las relaciones humanas son la mayor oportunidad frente a las máquinas. | Human relationships are our biggest advantage over machines.
+[04:27.59]
+S | Pero, ¿y los trabajos más físicos? | But what about more physical jobs?
+[04:29.52]
+S | ¿Como en las fábricas o en los almacenes? | Like in factories or warehouses?
+[04:32.01]
+M | Ahí sí que es una amenaza para el empleo tradicional. | There it really is a threat to traditional employment.
+[04:35.36]
+M | Muchos robots están sustituyendo a personas. | Many robots are replacing people.
+[04:38.25]
+S | Eso es triste. | That's sad.
+[04:39.09]
+S | Muchas familias dependen de esos trabajos manuales. | Many families depend on those manual jobs.
+[04:42.40]
+M | Es verdad, pero también se crean trabajos nuevos. | That's true, but new jobs are created too.
+[04:45.37]
+M | Alguien tiene que arreglar esos robots. | Somebody has to fix those robots.
+[04:47.87]
+S | Sí, pero para arreglar un robot necesitas estudiar mucho. | Yes, but to fix a robot you need to study a lot.
+[04:51.61]
+S | No todo el mundo puede hacerlo fácilmente. | Not everyone can do that easily.
+[04:54.25]
+M | Por eso la educación es tan importante ahora. | That's why education is so important now.
+[04:56.87]
+M | Tenemos que aprender a usar las herramientas. | We have to learn to use the tools.
+[04:59.74]
+S | Tienes razón. | You're right.
+[05:00.67]
+S | En lugar de luchar contra la IA, debemos aprender a trabajar con ella. | Instead of fighting against AI, we should learn to work with it.
+[05:05.42]
+M | Exacto. | Exactly.
+[05:05.92]
+M | Es como cuando aparecieron los ordenadores. | It's like when computers appeared.
+[05:09.04]
+M | Mucha gente tenía miedo, pero ahora todos los usamos. | A lot of people were afraid, but now we all use them.
+[05:12.90]
+S | Entonces, ¿tú dirías que la IA es como un nuevo colega de trabajo? | So would you say AI is like a new coworker?
+[05:17.73]
+M | Sí, un colega que nunca duerme, que no come y que no se queja nunca. | Yes, a coworker who never sleeps, doesn't eat, and never complains.
+[05:23.41]
+S | Eso es verdad. | That's true.
+[05:24.65]
+S | La IA no puede ir a tomar una cerveza con un cliente para cerrar un trato. | AI can't go have a beer with a client to close a deal.
+
+## Art — a very advanced paintbrush
+[05:29.35]
+M | Hablemos de algo más divertido, el arte. | Let's talk about something more fun: art.
+[05:32.02]
+M | He visto cuadros pintados por una IA que son preciosos. | I've seen paintings made by an AI that are beautiful.
+[05:36.98]
+S | Sí, son bonitos, pero ¿es arte de verdad? | Yes, they're pretty, but is it real art?
+[05:39.93]
+S | El arte debe expresar un sentimiento. | Art should express a feeling.
+[05:42.95]
+M | ¿Qué quieres decir con sentimiento? | What do you mean by feeling?
+[05:45.42]
+M | Una máquina puede combinar colores de forma perfecta. | A machine can combine colors perfectly.
+[05:49.20]
+S | Sí, pero el artista pinta porque está enamorado o porque está triste o porque quiere protestar. | Yes, but the artist paints because they're in love, or because they're sad, or because they want to protest.
+[05:56.28]
+M | Es verdad. | That's true.
+[05:56.99]
+M | La IA pinta porque un humano le ha dicho: «Pinta un árbol al estilo de Van Gogh». | AI paints because a human told it, "Paint a tree in the style of Van Gogh."
+[06:03.36]
+S | Exacto. | Exactly.
+[06:03.98]
+S | La idea original sigue siendo del humano. | The original idea still belongs to the human.
+[06:07.49]
+S | La IA es solo un pincel muy avanzado. | AI is just a very advanced paintbrush.
+[06:10.49]
+M | Me gusta esa idea. | I like that idea.
+[06:11.94]
+M | Un pincel inteligente. | A smart paintbrush.
+[06:13.96]
+M | No es el artista, es la herramienta. | It's not the artist, it's the tool.
+[06:16.92]
+S | Pero hay gente que usa la IA para engañar. | But there are people who use AI to cheat.
+[06:20.34]
+S | Dicen que han hecho ellos el trabajo y no es verdad. | They say they did the work themselves, and it's not true.
+[06:24.18]
+M | Eso es una amenaza a la honestidad. | That's a threat to honesty.
+[06:26.81]
+M | En las escuelas los profesores están muy preocupados por esto. | In schools, teachers are very worried about this.
+[06:31.25]
+S | Sí. | Yes.
+[06:31.42]
+S | Muchos estudiantes usan la IA para escribir sus ensayos de historia o de literatura. | Many students use AI to write their history or literature essays.
+[06:37.20]
+M | Pero los profesores no son tontos. | But teachers aren't stupid.
+[06:39.47]
+M | Se nota cuando un texto no tiene alma o personalidad. | You can tell when a text has no soul or personality.
+[06:41.17]
+S | No tiene alma. | It has no soul.
+[06:44.83]
+S | Me gusta esa expresión. | I like that expression.
+[06:46.82]
+S | Las máquinas son perfectas, pero aburridas. | Machines are perfect, but boring.
+[06:50.29]
+M | Totalmente. | Totally.
+[06:51.21]
+M | A veces un pequeño error es lo que hace que algo sea especial. | Sometimes a small mistake is what makes something special.
+[06:55.78]
+S | Como en este podcast, a veces nos trabamos o nos reímos y eso nos hace humanos. | Like in this podcast: sometimes we stumble over our words or laugh, and that makes us human.
+[07:02.16]
+M | Exacto. | Exactly.
+[07:02.72]
+M | Si fuéramos robots, todo sería demasiado perfecto y nadie nos escucharía. | If we were robots, everything would be too perfect and nobody would listen to us.
+
+## Language learning — AI for practice, humans for living
+[07:08.44]
+S | Curioso, Mateo, ¿crees que la IA va a sustituir a los profesores de idiomas? | I'm curious, Mateo: do you think AI is going to replace language teachers?
+[07:13.54]
+M | Creo que va a ser un apoyo increíble, pero no un sustituto total. | I think it's going to be an incredible support, but not a total substitute.
+[07:17.80]
+S | ¿Por qué piensas eso? | Why do you think that?
+[07:19.12]
+S | Hay aplicaciones que traducen todo en tiempo real. | There are apps that translate everything in real time.
+[07:22.56]
+M | Sí, pero aprender un idioma no es solo traducir palabras, es entender una cultura. | Yes, but learning a language isn't just translating words; it's understanding a culture.
+[07:28.71]
+S | Qué gran verdad. | How true.
+[07:30.04]
+S | Un traductor no explica por qué los españoles decimos «tío» o «guay». | A translator doesn't explain why we Spaniards say "tío" or "guay."
+[07:35.85]
+M | Exacto. | Exactly.
+[07:36.54]
+M | O por qué comemos 12 uvas en Nochevieja. | Or why we eat 12 grapes on New Year's Eve.
+[07:40.05]
+M | La IA sabe el dato, pero no siente la tradición. | AI knows the fact, but it doesn't feel the tradition.
+[07:43.94]
+S | Además, hablar con una persona real te da confianza. | Besides, talking with a real person gives you confidence.
+[07:48.12]
+S | Con una máquina es un poco frío. | With a machine it's a bit cold.
+[07:50.49]
+M | Sí, pero para practicar gramática o vocabulario a las 11 de la noche, la IA es genial. | Yes, but for practicing grammar or vocabulary at 11 at night, AI is great.
+[07:56.90]
+S | Eso sí, no puedes llamar a tu profesor a las 11 de la noche para preguntarle por el subjuntivo. | True, you can't call your teacher at 11 at night to ask about the subjunctive.
+[08:03.86]
+M | Espero que no lo hagan. | I hope they don't.
+[08:05.48]
+M | Pobre profesor. | Poor teacher.
+[08:06.64]
+S | Entonces, para nuestros oyentes, usad la IA para practicar, pero hablad con humanos para vivir. | So, for our listeners: use AI to practice, but talk with humans to live.
+[08:13.20]
+M | Me encanta ese consejo, usar la tecnología para la base y el corazón para la comunicación. | I love that advice: use technology for the basics and your heart for communication.
+[08:19.87]
+S | Curioso, Mateo, ¿tú usas algún chat para practicar inglés o algún otro idioma? | I'm curious, Mateo: do you use any chatbot to practice English or some other language?
+[08:24.83]
+M | A veces lo uso para corregir mis correos en inglés. | Sometimes I use one to correct my emails in English.
+[08:28.05]
+M | Me ayuda a sonar más profesional. | It helps me sound more professional.
+[08:30.38]
+S | Yo también a veces dudo con las preposiciones y la IA me da opciones muy buenas. | Me too; sometimes I'm unsure about prepositions and AI gives me very good options.
+[08:35.82]
+M | Eso es una oportunidad de aprendizaje. | That's a learning opportunity.
+[08:38.48]
+M | Ves el error y aprendes para la próxima vez. | You see the mistake and you learn for next time.
+
+## Privacy — algorithms and a necessary disconnection
+[08:41.73]
+S | Ahora hablemos de lo que da un poco de miedo, la privacidad. | Now let's talk about what's a little scary: privacy.
+[08:47.21]
+M | ¡Uf! | Ugh!
+[08:47.44]
+M | Sí. | Yes.
+[08:47.67]
+M | Las cámaras, los micrófonos. | The cameras, the microphones.
+[08:49.95]
+M | Parece que siempre hay alguien mirando. | It feels like someone is always watching.
+[08:52.77]
+S | El otro día hablé con mi madre sobre comprar una bicicleta y de repente mi móvil me enseñó anuncios de bicis. | The other day I talked with my mother about buying a bicycle, and suddenly my phone showed me ads for bikes.
+[09:01.12]
+M | Eso es un clásico. | That's a classic.
+[09:02.56]
+M | Mucha gente dice que es coincidencia, pero es muy sospechoso. | A lot of people say it's a coincidence, but it's very suspicious.
+[09:06.67]
+S | Es la IA analizando nuestros gustos para vendernos cosas. | It's AI analyzing our tastes to sell us things.
+[09:10.95]
+S | ¿Es eso una amenaza? | Is that a threat?
+[09:12.39]
+M | Para nuestra libertad quizás sí. | To our freedom, maybe yes.
+[09:14.99]
+M | Estamos siendo manipulados por algoritmos. | We're being manipulated by algorithms.
+[09:18.32]
+S | Por eso es importante apagar el móvil de vez en cuando y pensar por nosotros mismos. | That's why it's important to turn off the phone once in a while and think for ourselves.
+[09:24.24]
+M | Sí. | Yes.
+[09:24.43]
+M | Ir al campo, respirar aire puro y olvidar que existe internet por unas horas. | Go to the countryside, breathe fresh air, and forget the internet exists for a few hours.
+[09:30.28]
+S | Eso es lo que yo llamo una desconexión necesaria. | That's what I call a necessary disconnection.
+[09:34.23]
+S | Mi salud mental lo agradece. | My mental health is grateful for it.
+[09:36.50]
+M | La IA no necesita salud mental, pero nosotros sí. | AI doesn't need mental health, but we do.
+[09:40.23]
+M | Somos seres frágiles y emocionales. | We are fragile, emotional beings.
+[09:43.05]
+S | ¿Te imaginas a una IA que sea psicóloga, que te ayude con tus problemas? | Can you imagine an AI that's a psychologist, that helps you with your problems?
+[09:48.03]
+M | Ya existen algunas aplicaciones así. | Some apps like that already exist.
+[09:50.72]
+M | Te escuchan y te dan consejos basados en libros de psicología. | They listen to you and give you advice based on psychology books.
+[09:55.09]
+S | No sé, creo que para eso prefiero a un amigo o a un profesional de carne y hueso. | I don't know, I think for that I prefer a friend or a flesh-and-blood professional.
+[10:00.55]
+M | Yo también. | Me too.
+[10:01.37]
+M | Hay cosas que solo un humano puede entender, como el dolor de una pérdida. | There are things only a human can understand, like the pain of a loss.
+
+## Thinking positive — the supercomputer brain
+[10:06.78]
+S | Pero pensemos en positivo. | But let's think positive.
+[10:08.78]
+S | Imagina la IA ayudando a resolver el cambio climático. | Imagine AI helping to solve climate change.
+[10:12.77]
+M | Eso sería increíble, analizar millones de datos para encontrar formas de limpiar el océano. | That would be incredible: analyzing millions of data points to find ways to clean the ocean.
+[10:19.13]
+S | O para encontrar curas para enfermedades que hoy no tienen solución. | Or to find cures for diseases that have no solution today.
+[10:24.05]
+M | En esos casos, la IA es la oportunidad más grande de la historia de la humanidad. | In those cases, AI is the greatest opportunity in the history of humanity.
+[10:29.27]
+S | Es como tener un supercerebro trabajando para nosotros gratis las 24 horas. | It's like having a superbrain working for us for free, 24 hours a day.
+[10:34.77]
+M | Siempre que nosotros tengamos el control. | As long as we're the ones in control.
+[10:38.24]
+M | Si el supercerebro decide ir por su cuenta, ahí está el peligro, como en las películas. | If the superbrain decides to go its own way, that's where the danger is, like in the movies.
+[10:43.76]
+S | Pero no creo que lleguemos a eso, Mateo. | But I don't think we'll get to that point, Mateo.
+[10:46.52]
+S | Somos más listos. | We're smarter.
+[10:47.80]
+M | Eso espero. | I hope so.
+[10:48.62]
+M | De momento, lo más peligroso que hace mi IA es recomendarme canciones malas. | For now, the most dangerous thing my AI does is recommend bad songs to me.
+[10:54.42]
+S | A mí también. | Mine too.
+[10:55.38]
+S | El otro día me recomendó una música que no me gustaba nada. | The other day it recommended some music I didn't like at all.
+[10:59.66]
+M | Quizás la IA estaba probando algo nuevo conmigo. | Maybe the AI was trying something new with me.
+[11:03.00]
+M | Quería ver si mis gustos cambiaban. | It wanted to see if my tastes were changing.
+[11:05.59]
+S | Eso es interesante. | That's interesting.
+[11:07.07]
+S | A veces salir de nuestra zona de confort es bueno, aunque sea gracias a una máquina. | Sometimes getting out of our comfort zone is good, even if it's thanks to a machine.
+
+## Wrap-up — two sides of the coin
+[11:13.42]
+M | Bueno, Sofía, hemos hablado de muchísimas cosas hoy. | Well, Sofía, we've talked about so many things today.
+[11:17.62]
+M | Vaya viaje. | What a journey.
+[11:18.52]
+S | Sí, ha sido muy interesante. | Yes, it's been very interesting.
+[11:20.58]
+S | Hemos visto que la moneda tiene dos caras. | We've seen that the coin has two sides.
+[11:23.75]
+M | Por un lado, la oportunidad: ahorro de tiempo, ayuda en medicina, mejora en el aprendizaje. | On one side, the opportunity: saving time, help in medicine, better learning.
+[11:30.42]
+S | Y por otro lado la amenaza: pérdida de empleos, falta de privacidad y menos contacto humano. | And on the other side, the threat: loss of jobs, lack of privacy, and less human contact.
+[11:36.93]
+M | Pero el mensaje final debe ser positivo. | But the final message should be positive.
+[11:39.79]
+M | No hay que tener miedo, hay que tener curiosidad. | We shouldn't be afraid; we should be curious.
+[11:43.23]
+S | Exacto. | Exactly.
+[11:43.75]
+S | Como cuando aprenden español. | Like when you learn Spanish.
+[11:45.96]
+S | Al principio da miedo, pero luego es maravilloso. | At first it's scary, but then it's wonderful.
+[11:49.57]
+M | Queridos oyentes, ¿qué piensan ustedes? | Dear listeners, what do you think?
+[11:52.45]
+M | ¿La IA los ayuda en su día a día? | Does AI help you in your daily life?
+[11:54.38]
+M | Nos encantaría saber su opinión. | We'd love to know your opinion.
+[11:56.57]
+S | Pueden intentar escribir una frase en español sobre este tema. | You can try writing a sentence in Spanish about this topic.
+[12:00.86]
+S | Poco a poco, con calma. | Little by little, no rush.
+[12:02.30]
+M | No hace falta ser un robot para hablar bien español. | You don't need to be a robot to speak Spanish well.
+[12:05.91]
+S | Para nada. | Not at all.
+[12:06.63]
+S | Las pausas y los errores son parte de la belleza de aprender. | Pauses and mistakes are part of the beauty of learning.
+
+## Key phrases — repeat with us
+[12:11.04]
+M | Antes de irnos, vamos a repasar algunas frases clave. | Before we go, let's review some key phrases.
+[12:15.16]
+M | Repitan con nosotros. | Repeat with us.
+[12:16.93]
+S | ¿Listos? | Ready?
+[12:17.51]
+S | Allá vamos. | Here we go.
+[12:18.40]
+M | La IA es una herramienta útil. | AI is a useful tool.
+[12:20.69]
+S | La IA es una herramienta útil. | AI is a useful tool.
+[12:22.94]
+M | Me preocupa perder mi privacidad. | I'm worried about losing my privacy.
+[12:25.57]
+S | Me preocupa mi privacidad. | I'm worried about my privacy.
+[12:27.28]
+M | Prefiero hablar con personas reales. | I prefer talking with real people.
+[12:29.63]
+S | Prefiero hablar con personas reales. | I prefer talking with real people.
+[12:32.30]
+M | La tecnología debe ayudarnos, no sustituirnos. | Technology should help us, not replace us.
+[12:36.14]
+S | La tecnología debe ayudarnos, no sustituirnos. | Technology should help us, not replace us.
+[12:39.91]
+M | Muy bien, habéis hecho un trabajo fantástico hoy escuchando este episodio largo. | Very good, you've done a fantastic job today listening to this long episode.
+[12:46.17]
+S | Sí, gracias por su paciencia y por su interés. | Yes, thank you for your patience and your interest.
+[12:49.26]
+S | Son los mejores estudiantes del mundo. | You're the best students in the world.
+[12:51.99]
+M | Nos vemos en el próximo episodio de Easy Spanish Podcast. | See you in the next episode of Easy Spanish Podcast.
+[12:56.31]
+S | Hasta pronto. | See you soon.
+[12:57.34]
+M | Un abrazo muy grande para todos. | A big hug to everyone.
+[12:59.77]
+S | Adiós. | Goodbye.
