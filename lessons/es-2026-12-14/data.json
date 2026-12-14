@@ -1,0 +1,3522 @@
+{
+ "id": "es-2026-12-14",
+ "translation": "en",
+ "lang": "es",
+ "date": "2026-12-14",
+ "title": "멀티태스킹, 좋은 걸까 나쁜 걸까? — 탄 토스트, 소금 세 번, 그리고 포모도로",
+ "es": "Es mejor hacer una sola cosa a la vez.",
+ "emoji": "🍅",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "Multitasking vs Single-Tasking | Learn Español Podcast | episode 53",
+ "youtube": "xMojTCVbM6s",
+ "duration": "25:11",
+ "speakers": {
+  "M": "Mateo",
+  "S": "Sofía"
+ },
+ "hideCast": true,
+ "summary": "마테오와 소피아가 '여러 가지를 한꺼번에 하기(hacer muchas cosas a la vez)'가 정말 쓸모 있는지 하루 일과를 따라가며 쉬운 스페인어로 이야기해요. 이메일을 읽다 토스트를 태운 마테오의 아침과 커피 한 잔만 즐기는 소피아의 아침, 뇌는 두 가지를 동시에 하는 게 아니라 빠르게 과제를 바꿀 뿐이라는 이야기, TV를 켜 놓고 공부하던 대학 시절, 운전 중 음성 메시지와 아찔했던 사고 위기, 러닝머신 위의 휴대폰, 축구를 보며 스페인어를 공부하는 영국인 친구 존, 영상 통화를 하다 소금을 세 번 넣은 요리, 저녁 식사 중 스마트워치를 보던 친구, 드라마를 보며 SNS를 넘기는 밤, 잠들기 전 '끊기 루틴'까지 살펴봐요. 끝으로 25분 집중·5분 휴식의 포모도로 기법을 소개하고 세 가지 요점과 유용한 표현(hacer dos cosas a la vez · concentrarse · estar agobiado)으로 정리해요. 현재형 일과 표현과 재귀동사, 불완료과거와 단순과거의 대비, ir a + 동사원형, 조건법, mientras, por + 동사원형을 익히기 좋은 B1 회화예요.",
+ "topics": [
+  "멀티태스킹: hacer muchas cosas a la vez · al mismo tiempo · tener prisa · un hábito difícil de cambiar",
+  "아침 일과: lavarse los dientes · leer los correos · las tostadas se quemaron · quedarse sin desayuno",
+  "뇌와 주의력: dividir la atención · cambiar de tarea · gastar energía mental · un superpoder",
+  "출근길과 점심: conducir · las notas de voz · el manos libres · el volante · un susto · comer en el escritorio",
+  "헬스장과 요가: la cinta de correr · levantar pesas · perder el equilibrio · el aquí y ahora",
+  "언어 학습과 요리: la inmersión pasiva · perder el tiempo · una videollamada · un cuchillo afilado · en piloto automático",
+  "관계·밤·잠: el reloj inteligente · marcar límites · por inercia · la fuerza de voluntad · una rutina de desconexión",
+  "포모도로와 문법: la técnica Pomodoro · el modo avión / 불완료과거 vs 단순과거 · ir a + inf. · 조건법 · mientras · por + inf."
+ ],
+ "grammar": [
+  {
+   "title": "① 현재형과 재귀동사 — 하루 일과 말하기",
+   "lead": "매일 하는 일은 <b>현재형</b>으로 말해요. 자기 몸에 하는 동작은 <b>재귀동사</b>(levantarse, lavarse, ponerse, sentarse)를 써서 me / te / se를 동사 앞에 붙여요.",
+   "examples": [
+    [
+     "Me levanto, voy a la cocina y preparo el café rápidamente.",
+     "I get up, go to the kitchen and quickly make coffee."
+    ],
+    [
+     "Me lavo los dientes y leo mis correos electrónicos en el móvil.",
+     "I brush my teeth and read my emails on my phone."
+    ],
+    [
+     "Normalmente me pongo el pijama, me siento en el sofá y pongo una buena serie.",
+     "Normally I put on my pajamas, sit on the sofa and put on a good series."
+    ],
+    [
+     "Yo conduzco mi coche todos los días.",
+     "I drive my car every day."
+    ],
+    [
+     "Yo suelo revisar mis correos de trabajo una última vez.",
+     "I usually check my work emails one last time."
+    ]
+   ],
+   "table": {
+    "head": [
+     "infinitivo",
+     "yo (presente)",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "levantarse",
+      "me levanto",
+      "to get up"
+     ],
+     [
+      "lavarse los dientes",
+      "me lavo los dientes",
+      "to brush one's teeth"
+     ],
+     [
+      "ponerse el pijama",
+      "me pongo el pijama",
+      "to put on one's pajamas"
+     ],
+     [
+      "sentarse",
+      "me siento",
+      "to sit down"
+     ],
+     [
+      "soler + inf.",
+      "suelo revisar",
+      "to usually do"
+     ]
+    ]
+   },
+   "tip": "conducir는 1인칭만 불규칙이에요: conduzco. soler + 동사원형은 '보통 ~하다'라는 습관 표현이에요."
+  },
+  {
+   "title": "② 불완료과거 — 예전에 늘 하던 일 (antes…)",
+   "lead": "예전의 습관이나 반복되던 일은 <b>불완료과거</b>로 말해요. antes(예전에), cuando era más joven 같은 말과 잘 어울려요. -ar 동사는 -aba, -er/-ir 동사는 -ía 어미예요.",
+   "examples": [
+    [
+     "Antes, cuando era más joven, yo pensaba que el multitasking era como un superpoder.",
+     "Before, when I was younger, I thought multitasking was like a superpower."
+    ],
+    [
+     "Antes yo estudiaba con la televisión encendida en mi habitación.",
+     "I used to study with the TV on in my room."
+    ],
+    [
+     "Leía la misma página tres o cuatro veces y no recordaba nada.",
+     "I'd read the same page three or four times and remember nothing."
+    ],
+    [
+     "Enviaba notas de voz por WhatsApp a mis amigos.",
+     "I'd send voice notes to my friends on WhatsApp."
+    ],
+    [
+     "Yo antes escuchaba podcasts de negocios mientras levantaba pesas.",
+     "I used to listen to business podcasts while lifting weights."
+    ]
+   ],
+   "table": {
+    "head": [
+     "infinitivo",
+     "imperfecto",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "estudiar",
+      "estudiaba",
+      "I used to study"
+     ],
+     [
+      "pensar",
+      "pensaba",
+      "I used to think"
+     ],
+     [
+      "leer",
+      "leía",
+      "I used to read"
+     ],
+     [
+      "ser",
+      "era",
+      "I was / used to be"
+     ],
+     [
+      "tener",
+      "tenía",
+      "I had / used to have"
+     ]
+    ]
+   },
+   "tip": "불완료과거에서 불규칙은 ser(era), ir(iba), ver(veía) 세 개뿐이에요."
+  },
+  {
+   "title": "③ 불완료과거 + 단순과거 — 하던 중에 일어난 사건",
+   "lead": "진행 중이던 배경은 <b>불완료과거</b>(또는 estaba + 현재분사), 그때 일어난 한 번의 사건은 <b>단순과거</b>로 말해요. 마테오의 토스트와 소금 이야기가 좋은 본보기예요.",
+   "examples": [
+    [
+     "Estaba leyendo un correo muy importante de mi jefe y al mismo tiempo preparaba unas tostadas.",
+     "I was reading a very important email from my boss and at the same time making some toast."
+    ],
+    [
+     "Las tostadas se quemaron por completo.",
+     "The toast got completely burnt."
+    ],
+    [
+     "Estaba cortando cebollas y al mismo tiempo tenía una videollamada con mi mamá.",
+     "I was chopping onions and at the same time I was on a video call with my mom."
+    ],
+    [
+     "Le puse sal a la comida tres veces.",
+     "I put salt in the food three times."
+    ],
+    [
+     "Yo le estaba contando algo muy importante y ella de repente empezó a mirar su reloj inteligente.",
+     "I was telling her something very important and she suddenly started looking at her smartwatch."
+    ],
+    [
+     "Un día casi tuve un accidente porque estaba muy concentrado en una discusión por teléfono.",
+     "One day I almost had an accident because I was so focused on an argument over the phone."
+    ]
+   ],
+   "tip": "de repente(갑자기), un día, ayer, el fin de semana pasado 같은 말이 나오면 단순과거가 올 가능성이 커요. 불규칙 단순과거: tuve(tener), puse(poner), quise(querer), dije(decir), hice(hacer)."
+  },
+  {
+   "title": "④ ir a + 동사원형 — 계획과 다짐",
+   "lead": "앞으로 할 일이나 결심은 <b>ir a + 동사원형</b>으로 말해요. 마테오가 내일의 계획을 말할 때 계속 써요.",
+   "examples": [
+    [
+     "Mañana voy a intentar dejar el móvil en el dormitorio mientras desayuno.",
+     "Tomorrow I'm going to try leaving my phone in the bedroom while I have breakfast."
+    ],
+    [
+     "La próxima semana voy a intentar bajar a la cafetería.",
+     "Next week I'm going to try going down to the cafeteria."
+    ],
+    [
+     "Lo voy a intentar.",
+     "I'm going to try it."
+    ],
+    [
+     "Voy a desayunar en silencio, sin leer correos.",
+     "I'm going to have breakfast in silence, without reading emails."
+    ],
+    [
+     "Poco a poco van a entender mucho más.",
+     "Little by little you'll understand much more."
+    ]
+   ],
+   "tip": "목적격 대명사는 앞(Lo voy a intentar)이나 동사원형 뒤(Voy a intentarlo) 어디에 붙여도 돼요."
+  },
+  {
+   "title": "⑤ 조건법 — '~할 텐데', 부드러운 조언",
+   "lead": "<b>조건법</b>(동사원형 + -ía)은 가정('~할 텐데')이나 부드러운 조언·희망을 말할 때 써요. deberías(~하는 게 좋겠어), me gustaría(~하고 싶어)는 통째로 외워 두세요.",
+   "examples": [
+    [
+     "Yo me sentiría muy relajado con una mañana así de tranquila.",
+     "I'd feel very relaxed with a morning that peaceful."
+    ],
+    [
+     "Deberías intentarlo, Mateo.",
+     "You should try it, Mateo."
+    ],
+    [
+     "Eso me pasaría a mí en el primer minuto.",
+     "That would happen to me in the first minute."
+    ],
+    [
+     "Me gustaría cambiar eso.",
+     "I'd like to change that."
+    ],
+    [
+     "Creo que me ayudaría a evitar el estrés.",
+     "I think it would help me avoid the stress."
+    ],
+    [
+     "Nos encantaría saber sus opiniones.",
+     "We'd love to hear your opinions."
+    ]
+   ],
+   "table": {
+    "head": [
+     "infinitivo",
+     "condicional",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "sentirse",
+      "me sentiría",
+      "I would feel"
+     ],
+     [
+      "deber",
+      "deberías",
+      "you should"
+     ],
+     [
+      "gustar",
+      "me gustaría",
+      "I would like"
+     ],
+     [
+      "mejorar",
+      "mejoraría",
+      "it would improve"
+     ]
+    ]
+   },
+   "tip": "조건법 어미(-ía, -ías, -ía…)는 불완료과거의 -er/-ir 어미와 같지만, 동사원형 전체에 붙는다는 점이 달라요: comía(먹곤 했다) / comería(먹을 텐데)."
+  },
+  {
+   "title": "⑥ mientras · al mismo tiempo · a la vez — 동시에",
+   "lead": "이 에피소드의 핵심 표현이에요. <b>mientras</b> + 문장은 '~하는 동안', <b>al mismo tiempo</b>와 <b>a la vez</b>는 '동시에'예요. <b>una cosa cada vez / una sola cosa a la vez</b>는 '한 번에 하나씩'.",
+   "examples": [
+    [
+     "Mientras la cafetera hace el café, me lavo los dientes.",
+     "While the coffee maker makes the coffee, I brush my teeth."
+    ],
+    [
+     "¿Y qué haces mientras conduces?",
+     "And what do you do while you drive?"
+    ],
+    [
+     "¿Lees correos y te lavas los dientes al mismo tiempo?",
+     "You read emails and brush your teeth at the same time?"
+    ],
+    [
+     "Mi mente siempre está en 10 lugares a la vez.",
+     "My mind is always in 10 places at once."
+    ],
+    [
+     "Yo intento hacer solo una cosa cada vez.",
+     "I try to do just one thing at a time."
+    ]
+   ],
+   "tip": "mientras tanto는 '그동안에'라는 부사예요: Mientras tanto, piensen un poco en su propia rutina diaria."
+  },
+  {
+   "title": "⑦ por + 동사원형 — '~하느라, ~한 탓에'",
+   "lead": "<b>por + 동사원형</b>은 원인을 말해요. 주로 좋지 않은 결과의 이유를 댈 때 써요. 비슷하게 sin + 동사원형은 '~하지 않고', en lugar de + 동사원형은 '~하는 대신'이에요.",
+   "examples": [
+    [
+     "Por leer el móvil no presté atención al pan.",
+     "Because I was reading my phone, I didn't pay attention to the bread."
+    ],
+    [
+     "Tuve un problema bastante grande por hacer esto.",
+     "I had a pretty big problem because of doing this."
+    ],
+    [
+     "Casi se cae de la máquina por estar escribiendo un mensaje muy largo.",
+     "He almost fell off the machine because he was typing a very long message."
+    ],
+    [
+     "Casi me corto un dedo por mirar a mi mamá en la pantalla.",
+     "I almost cut my finger because I was looking at my mom on the screen."
+    ],
+    [
+     "Voy a intentar bajar a la cafetería en lugar de comer en mi escritorio.",
+     "I'm going to try going down to the cafeteria instead of eating at my desk."
+    ]
+   ],
+   "tip": "casi + 현재형(casi se cae, casi me corto)은 과거의 '하마터면 ~할 뻔했다'를 생생하게 말하는 회화 표현이에요."
+  }
+ ],
+ "phrases": [
+  [
+   "No pasa nada si no entienden cada palabra.",
+   "It's fine if you don't understand every word."
+  ],
+  [
+   "Ahí tienes razón.",
+   "You're right about that."
+  ],
+  [
+   "Hasta ahí todo suena muy normal.",
+   "So far it all sounds very normal."
+  ],
+  [
+   "¡Qué desastre!",
+   "What a disaster!"
+  ],
+  [
+   "Menos mal que no pasó nada grave.",
+   "Thank goodness nothing serious happened."
+  ],
+  [
+   "Madre mía.",
+   "My goodness."
+  ],
+  [
+   "Lección aprendida.",
+   "Lesson learned."
+  ],
+  [
+   "¡Te pillé!",
+   "Caught you!"
+  ],
+  [
+   "Totalmente de acuerdo.",
+   "I totally agree."
+  ],
+  [
+   "Poco a poco, es un proceso.",
+   "Little by little; it's a process."
+  ],
+  [
+   "Te animo a probarlo mañana.",
+   "I encourage you to try it tomorrow."
+  ],
+  [
+   "Cambiar de hábitos lleva su tiempo.",
+   "Changing habits takes time."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "a la vez",
+   "ko": "at once, at the same time",
+   "ex": "En español decimos «hacer muchas cosas a la vez».",
+   "exKo": "In Spanish we say \"doing many things at once.\""
+  },
+  {
+   "es": "al mismo tiempo",
+   "ko": "at the same time",
+   "ex": "Yo hago muchas cosas al mismo tiempo, todos los días.",
+   "exKo": "I do many things at the same time, every day."
+  },
+  {
+   "es": "el hábito",
+   "ko": "habit",
+   "ex": "Es un hábito muy difícil de cambiar.",
+   "exKo": "It's a very hard habit to change."
+  },
+  {
+   "es": "tener prisa",
+   "ko": "to be in a hurry",
+   "ex": "Parece que siempre tenemos prisa.",
+   "exKo": "It seems like we're always in a hurry."
+  },
+  {
+   "es": "la rutina",
+   "ko": "routine",
+   "ex": "Cuéntame cómo es tu rutina por la mañana.",
+   "exKo": "Tell me what your morning routine is like."
+  },
+  {
+   "es": "caótico / caótica",
+   "ko": "chaotic",
+   "ex": "Mis mañanas son siempre un poco caóticas.",
+   "exKo": "My mornings are always a bit chaotic."
+  },
+  {
+   "es": "llegar tarde",
+   "ko": "to be late",
+   "ex": "Siempre siento que llego tarde.",
+   "exKo": "I always feel like I'm running late."
+  },
+  {
+   "es": "la cafetera",
+   "ko": "coffee maker",
+   "ex": "Mientras la cafetera hace el café, me lavo los dientes.",
+   "exKo": "While the coffee maker makes the coffee, I brush my teeth."
+  },
+  {
+   "es": "el correo electrónico",
+   "ko": "email",
+   "ex": "Leo mis correos electrónicos en el móvil.",
+   "exKo": "I read my emails on my phone."
+  },
+  {
+   "es": "estresante",
+   "ko": "stressful",
+   "ex": "Eso suena un poco estresante, la verdad.",
+   "exKo": "That sounds a bit stressful, honestly."
+  },
+  {
+   "es": "el jefe / la jefa",
+   "ko": "boss",
+   "ex": "Estaba leyendo un correo muy importante de mi jefe.",
+   "exKo": "I was reading a very important email from my boss."
+  },
+  {
+   "es": "la tostada",
+   "ko": "piece of toast",
+   "ex": "Preparaba unas tostadas para desayunar.",
+   "exKo": "I was making some toast for breakfast."
+  },
+  {
+   "es": "quemarse",
+   "ko": "to burn, to get burnt",
+   "ex": "Las tostadas se quemaron por completo.",
+   "exKo": "The toast got completely burnt."
+  },
+  {
+   "es": "prestar atención",
+   "ko": "to pay attention",
+   "ex": "Por leer el móvil no presté atención al pan.",
+   "exKo": "Because I was reading my phone, I didn't pay attention to the bread."
+  },
+  {
+   "es": "el humo",
+   "ko": "smoke",
+   "ex": "La cocina estaba llena de humo.",
+   "exKo": "The kitchen was full of smoke."
+  },
+  {
+   "es": "quedarse sin",
+   "ko": "to end up without, to run out of",
+   "ex": "Tuve que limpiar la cocina y me quedé sin desayuno.",
+   "exKo": "I had to clean the kitchen and I went without breakfast."
+  },
+  {
+   "es": "la calma",
+   "ko": "calm",
+   "ex": "Yo prefiero la calma.",
+   "exKo": "I prefer calm."
+  },
+  {
+   "es": "el sabor",
+   "ko": "taste, flavor",
+   "ex": "Solo tomo el café y disfruto el sabor.",
+   "exKo": "I just have the coffee and enjoy the taste."
+  },
+  {
+   "es": "las redes sociales",
+   "ko": "social media",
+   "ex": "¿No escuchas las noticias o revisas las redes sociales?",
+   "exKo": "You don't listen to the news or check social media?"
+  },
+  {
+   "es": "la pantalla",
+   "ko": "screen",
+   "ex": "Mañana puedes intentar desayunar sin pantallas cerca de ti.",
+   "exKo": "Tomorrow you can try having breakfast with no screens near you."
+  },
+  {
+   "es": "la tarea",
+   "ko": "task",
+   "ex": "Para mí significa intentar terminar tres o cuatro tareas en el mismo minuto.",
+   "exKo": "For me it means trying to finish three or four tasks in the same minute."
+  },
+  {
+   "es": "el pedazo",
+   "ko": "piece",
+   "ex": "Es dividir tu atención en pedazos muy pequeños.",
+   "exKo": "It's splitting your attention into very small pieces."
+  },
+  {
+   "es": "el cerebro",
+   "ko": "brain",
+   "ex": "Tu cerebro salta de una cosa a otra muy rápido.",
+   "exKo": "Your brain jumps from one thing to another very fast."
+  },
+  {
+   "es": "gastar",
+   "ko": "to use up, to spend",
+   "ex": "Ese cambio constante gasta muchísima energía mental.",
+   "exKo": "That constant switching uses up a huge amount of mental energy."
+  },
+  {
+   "es": "el superpoder",
+   "ko": "superpower",
+   "ex": "Yo pensaba que el multitasking era como un superpoder.",
+   "exKo": "I thought multitasking was like a superpower."
+  },
+  {
+   "es": "la habilidad",
+   "ko": "ability, skill",
+   "ex": "Pensaba que era una habilidad especial que yo tenía.",
+   "exKo": "I thought it was a special ability that I had."
+  },
+  {
+   "es": "encendido / encendida",
+   "ko": "(switched) on",
+   "ex": "Antes yo estudiaba con la televisión encendida.",
+   "exKo": "I used to study with the TV on."
+  },
+  {
+   "es": "tardar",
+   "ko": "to take (time)",
+   "ex": "Tardo unos 40 minutos en llegar a la oficina.",
+   "exKo": "It takes me about 40 minutes to get to the office."
+  },
+  {
+   "es": "conducir",
+   "ko": "to drive",
+   "ex": "¿Y qué haces mientras conduces?",
+   "exKo": "And what do you do while you drive?"
+  },
+  {
+   "es": "aprovechar",
+   "ko": "to make the most of",
+   "ex": "Antes yo intentaba aprovechar ese tiempo al máximo.",
+   "exKo": "I used to try to make the most of that time."
+  },
+  {
+   "es": "la nota de voz",
+   "ko": "voice note",
+   "ex": "Enviaba notas de voz por WhatsApp a mis amigos.",
+   "exKo": "I'd send voice notes to my friends on WhatsApp."
+  },
+  {
+   "es": "el manos libres",
+   "ko": "hands-free (device)",
+   "ex": "Solo usaba el manos libres del coche.",
+   "exKo": "I only used the car's hands-free."
+  },
+  {
+   "es": "el volante",
+   "ko": "steering wheel",
+   "ex": "Aunque tus manos estén en el volante, tu atención está en otro lugar.",
+   "exKo": "Even if your hands are on the wheel, your attention is somewhere else."
+  },
+  {
+   "es": "el susto",
+   "ko": "scare, fright",
+   "ex": "¿Y cambiaste tu rutina después de ese susto?",
+   "exKo": "And did you change your routine after that scare?"
+  },
+  {
+   "es": "el escritorio",
+   "ko": "desk",
+   "ex": "Voy a intentar bajar a la cafetería en lugar de comer en mi escritorio.",
+   "exKo": "I'm going to try going down to the cafeteria instead of eating at my desk."
+  },
+  {
+   "es": "liberar el estrés",
+   "ko": "to release stress",
+   "ex": "Me ayuda mucho a liberar el estrés de la oficina.",
+   "exKo": "It really helps me release the stress from the office."
+  },
+  {
+   "es": "la cinta de correr",
+   "ko": "treadmill",
+   "ex": "Veo a mucha gente caminando en la cinta de correr.",
+   "exKo": "I see lots of people walking on the treadmill."
+  },
+  {
+   "es": "distraído / distraída",
+   "ko": "distracted",
+   "ex": "Si estás distraído con el móvil, no haces bien el ejercicio.",
+   "exKo": "If you're distracted by your phone, you don't do the exercise properly."
+  },
+  {
+   "es": "levantar pesas",
+   "ko": "to lift weights",
+   "ex": "Levantar pesas requiere mucha concentración en tu cuerpo.",
+   "exKo": "Lifting weights requires a lot of focus on your body."
+  },
+  {
+   "es": "el equilibrio",
+   "ko": "balance",
+   "ex": "Pierdes el equilibrio y te caes.",
+   "exKo": "You lose your balance and fall."
+  },
+  {
+   "es": "obligar a",
+   "ko": "to force to",
+   "ex": "El ejercicio te obliga a estar en el momento presente.",
+   "exKo": "Exercise forces you to be in the present moment."
+  },
+  {
+   "es": "el oyente / la oyente",
+   "ko": "listener",
+   "ex": "Eso es muy relevante para nuestros oyentes.",
+   "exKo": "That's very relevant for our listeners."
+  },
+  {
+   "es": "el partido",
+   "ko": "match, game",
+   "ex": "Estudia español mientras ve partidos de fútbol en la televisión.",
+   "exKo": "He studies Spanish while watching football matches on TV."
+  },
+  {
+   "es": "gritar",
+   "ko": "to shout",
+   "ex": "No puedes aprender los verbos irregulares si estás gritando por un gol.",
+   "exKo": "You can't learn irregular verbs if you're shouting about a goal."
+  },
+  {
+   "es": "perder el tiempo",
+   "ko": "to waste time",
+   "ex": "Yo creo que solo está perdiendo el tiempo con el libro.",
+   "exKo": "I think he's just wasting his time with the book."
+  },
+  {
+   "es": "de fondo",
+   "ko": "in the background",
+   "ex": "Escuchar un podcast de fondo mientras limpias.",
+   "exKo": "Listening to a podcast in the background while you clean."
+  },
+  {
+   "es": "la receta",
+   "ko": "recipe",
+   "ex": "Quise hacer una receta nueva muy complicada.",
+   "exKo": "I tried to make a very complicated new recipe."
+  },
+  {
+   "es": "la videollamada",
+   "ko": "video call",
+   "ex": "Tenía una videollamada con mi mamá.",
+   "exKo": "I was on a video call with my mom."
+  },
+  {
+   "es": "salado / salada",
+   "ko": "salty",
+   "ex": "Esa comida debía estar muy, muy salada.",
+   "exKo": "That food must have been very, very salty."
+  },
+  {
+   "es": "enfadarse",
+   "ko": "to get angry",
+   "ex": "Mi novia se enfadó un poco conmigo.",
+   "exKo": "My girlfriend got a bit angry with me."
+  },
+  {
+   "es": "el cuchillo afilado",
+   "ko": "sharp knife",
+   "ex": "Cortar con un cuchillo afilado no es automático.",
+   "exKo": "Cutting with a sharp knife isn't automatic."
+  },
+  {
+   "es": "el reloj inteligente",
+   "ko": "smartwatch",
+   "ex": "Ella de repente empezó a mirar su reloj inteligente.",
+   "exKo": "She suddenly started looking at her smartwatch."
+  },
+  {
+   "es": "marcar límites",
+   "ko": "to set boundaries",
+   "ex": "Es importante marcar límites.",
+   "exKo": "It's important to set boundaries."
+  },
+  {
+   "es": "darse cuenta (de)",
+   "ko": "to realize",
+   "ex": "Me di cuenta de que no disfrutaba de nada.",
+   "exKo": "I realized I wasn't enjoying anything."
+  },
+  {
+   "es": "agotado / agotada",
+   "ko": "exhausted",
+   "ex": "Llego a casa realmente agotado.",
+   "exKo": "I get home truly exhausted."
+  },
+  {
+   "es": "pillar",
+   "ko": "to catch (someone)",
+   "ex": "¡Te pillé, Mateo!",
+   "exKo": "Caught you, Mateo!"
+  },
+  {
+   "es": "la fuerza de voluntad",
+   "ko": "willpower",
+   "ex": "Yo tengo mucha menos fuerza de voluntad por las noches.",
+   "exKo": "I have much less willpower in the evenings."
+  },
+  {
+   "es": "aburrirse",
+   "ko": "to get bored",
+   "ex": "No me aburro para nada.",
+   "exKo": "I don't get bored at all."
+  },
+  {
+   "es": "la almohada",
+   "ko": "pillow",
+   "ex": "Estás llevando el estrés de la oficina directamente a tu almohada.",
+   "exKo": "You're bringing the stress of the office straight to your pillow."
+  },
+  {
+   "es": "dar vueltas en la cama",
+   "ko": "to toss and turn in bed",
+   "ex": "Me paso media hora dando vueltas en la cama sin poder dormir.",
+   "exKo": "I spend half an hour tossing and turning in bed, unable to sleep."
+  },
+  {
+   "es": "el despertador",
+   "ko": "alarm clock",
+   "ex": "Compra un reloj despertador normal.",
+   "exKo": "Buy a regular alarm clock."
+  },
+  {
+   "es": "el truco",
+   "ko": "trick, tip",
+   "ex": "Quiero compartir un pequeño truco para concentrarse mejor.",
+   "exKo": "I want to share a little trick for concentrating better."
+  },
+  {
+   "es": "el descanso",
+   "ko": "break, rest",
+   "ex": "Tomas un descanso corto de 5 minutos.",
+   "exKo": "You take a short 5-minute break."
+  },
+  {
+   "es": "premiar",
+   "ko": "to reward",
+   "ex": "Trabajas y luego premias a tu cerebro con un pequeño descanso.",
+   "exKo": "You work and then reward your brain with a little break."
+  },
+  {
+   "es": "el modo avión",
+   "ko": "airplane mode",
+   "ex": "Solo asegúrate de ponerlo en modo avión.",
+   "exKo": "Just make sure you put it in airplane mode."
+  },
+  {
+   "es": "cometer errores",
+   "ko": "to make mistakes",
+   "ex": "Eres mucho más rápido y cometes muchos menos errores.",
+   "exKo": "You're much faster and you make far fewer mistakes."
+  },
+  {
+   "es": "agobiado / agobiada",
+   "ko": "overwhelmed",
+   "ex": "Decimos que estamos agobiados o estresados.",
+   "exKo": "We say we're overwhelmed or stressed."
+  },
+  {
+   "es": "en voz alta",
+   "ko": "out loud",
+   "ex": "Los invitamos a repetir las frases útiles en voz alta.",
+   "exKo": "We invite you to repeat the useful phrases out loud."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Cómo se dice «multitasking» en español, según Mateo?",
+   "options": [
+    "Trabajar sin descanso",
+    "Hacer muchas cosas a la vez",
+    "Tener mucha prisa",
+    "Cambiar de hábitos"
+   ],
+   "answer": 1,
+   "explain": "En español decimos «hacer muchas cosas a la vez». a la vez = al mismo tiempo, '동시에'라는 뜻이에요."
+  },
+  {
+   "q": "¿Qué le pasó a Mateo ayer por la mañana?",
+   "options": [
+    "Llegó tarde a la oficina",
+    "Se le cayó el móvil al café",
+    "Se le quemaron las tostadas",
+    "Olvidó responder a su jefe"
+   ],
+   "answer": 2,
+   "explain": "Las tostadas se quemaron por completo. 상사의 이메일을 읽느라 빵에 신경을 못 썼고(no presté atención al pan), 결국 아침도 못 먹었어요(me quedé sin desayuno)."
+  },
+  {
+   "q": "¿Cómo son las mañanas de Sofía?",
+   "options": [
+    "Hace una sola cosa cada vez y deja el móvil en otra habitación",
+    "Lee las noticias mientras desayuna",
+    "Revisa las redes sociales en la cama",
+    "Hace yoga mientras escucha un podcast"
+   ],
+   "answer": 0,
+   "explain": "Yo intento hacer solo una cosa cada vez. 커피를 마실 땐 커피만 마시며 맛을 즐기고, 휴대폰은 다른 방에 둬요(el móvil está en otra habitación)."
+  },
+  {
+   "q": "Según el artículo que leyó Mateo, ¿qué hace realmente nuestro cerebro?",
+   "options": [
+    "Hace dos cosas a la vez sin problema",
+    "Descansa mientras trabajamos",
+    "Trabaja mejor con ruido",
+    "Solo cambia de tarea rápidamente"
+   ],
+   "answer": 3,
+   "explain": "Nuestro cerebro solo cambia de tarea rápidamente. 이 끊임없는 전환이 정신 에너지를 많이 써서(gasta muchísima energía mental) 피곤해져요."
+  },
+  {
+   "q": "¿Cómo estudiaba Sofía en la universidad?",
+   "options": [
+    "En la biblioteca, en silencio",
+    "Con la televisión encendida y respondiendo mensajes",
+    "Con un grupo de amigos en la cafetería",
+    "Con la técnica Pomodoro"
+   ],
+   "answer": 1,
+   "explain": "Antes yo estudiaba con la televisión encendida… y también respondía mensajes. 불완료과거(estudiaba, respondía)로 예전 습관을 말해요. 같은 쪽을 서너 번 읽어도 기억이 안 났대요."
+  },
+  {
+   "q": "¿Qué hace Mateo ahora en el coche, después del susto?",
+   "options": [
+    "Envía notas de voz por WhatsApp",
+    "Habla con el manos libres",
+    "Solo escucha música o la radio",
+    "Escucha podcasts de negocios"
+   ],
+   "answer": 2,
+   "explain": "Ahora ya no hablo por teléfono en el coche, solo escucho música o la radio. 전화로 말다툼하다 사고가 날 뻔한(casi tuve un accidente) 뒤로 바꿨어요. ya no = 더 이상 ~하지 않다."
+  },
+  {
+   "q": "¿Qué ve Mateo en el gimnasio?",
+   "options": [
+    "Gente que mira el móvil mientras camina en la cinta de correr",
+    "Gente que lee libros de español",
+    "Gente que hace yoga en silencio",
+    "Gente que come en las máquinas"
+   ],
+   "answer": 0,
+   "explain": "Veo a mucha gente caminando en la cinta de correr, pero están mirando videos en TikTok o escribiendo mensajes. 한 남자는 긴 메시지를 쓰다가 기계에서 떨어질 뻔했어요."
+  },
+  {
+   "q": "¿Cómo estudia español John, el amigo británico de Mateo?",
+   "options": [
+    "Escuchando podcasts mientras limpia",
+    "Con un profesor en una academia",
+    "Hablando con Mateo por teléfono",
+    "Mientras ve partidos de fútbol en la televisión"
+   ],
+   "answer": 3,
+   "explain": "Él dice que estudia español mientras ve partidos de fútbol en la televisión con el volumen alto. 존은 '수동 몰입(inmersión pasiva)'이라고 하지만 마테오는 시간 낭비(perder el tiempo)라고 생각해요."
+  },
+  {
+   "q": "¿Por qué tuvieron que pedir una pizza Mateo y su novia?",
+   "options": [
+    "Porque no había comida en casa",
+    "Porque Mateo le puso sal a la comida tres veces",
+    "Porque la carne se quemó",
+    "Porque Mateo se cortó un dedo"
+   ],
+   "answer": 1,
+   "explain": "Por mirar a la pantalla del móvil le puse sal a la comida tres veces. 엄마와 영상 통화를 하면서 새 요리를 하다 벌어진 일이에요. por + 동사원형 = ~하느라."
+  },
+  {
+   "q": "¿Cuál es el secreto del «multitasking inteligente», según Sofía?",
+   "options": [
+    "Hacer todo muy rápido",
+    "Usar siempre el modo avión",
+    "Combinar una tarea automática con una tarea que requiere pensar",
+    "Trabajar solo por las noches"
+   ],
+   "answer": 2,
+   "explain": "Combinar una tarea automática con una tarea que requiere pensar. 걸으면서 통화하기, 먼지를 닦으면서 팟캐스트 듣기처럼요. 반대로 새 요리와 깊은 대화는 둘 다 집중이 필요해요."
+  },
+  {
+   "q": "¿Qué hizo Sofía cuando su amiga empezó a mirar el reloj inteligente?",
+   "options": [
+    "Dejó de hablar e hizo silencio",
+    "Se enfadó y se fue del restaurante",
+    "También miró su móvil",
+    "Le quitó el reloj"
+   ],
+   "answer": 0,
+   "explain": "Yo dejé de hablar. Hice silencio hasta que ella levantó la mirada. 친구는 바로 알아차리고 사과한 뒤 시계를 가방에 넣었어요. dejar de + 동사원형 = ~하기를 그만두다."
+  },
+  {
+   "q": "¿Cómo funciona la técnica Pomodoro?",
+   "options": [
+    "Trabajas dos horas sin parar y luego descansas 5 minutos",
+    "Haces cuatro tareas diferentes al mismo tiempo",
+    "Trabajas 5 minutos y descansas 25",
+    "Trabajas 25 minutos en una sola cosa y luego descansas 5 minutos"
+   ],
+   "answer": 3,
+   "explain": "Trabajas intensamente en una sola cosa durante 25 minutos… Tomas un descanso corto de 5 minutos. 포모도로 네 번(거의 2시간) 뒤에는 20~30분 길게 쉬어요. pomodoro는 이탈리아어로 '토마토'예요."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Greetings — today's topic: multitasking",
+   "lines": [
+    {
+     "t": 0.4,
+     "s": "M",
+     "es": "Bienvenidos a Easy Spanish Podcast.",
+     "ko": "Welcome to Easy Spanish Podcast."
+    },
+    {
+     "t": 4.0,
+     "s": "M",
+     "es": "Hola a todos, bienvenidos a un nuevo episodio de Easy Spanish Podcast.",
+     "ko": "Hi everyone, welcome to a new episode of Easy Spanish Podcast."
+    },
+    {
+     "t": 11.4,
+     "s": "S",
+     "es": "Hola, hola, ¿cómo están?",
+     "ko": "Hello, hello, how are you all?"
+    },
+    {
+     "t": 13.7,
+     "s": "M",
+     "es": "Hoy yo soy Mateo.",
+     "ko": "Today, I'm Mateo."
+    },
+    {
+     "t": 15.2,
+     "s": "S",
+     "es": "Y yo soy Sofía.",
+     "ko": "And I'm Sofía."
+    },
+    {
+     "t": 16.6,
+     "s": "S",
+     "es": "Estamos muy felices de estar aquí con ustedes una vez más.",
+     "ko": "We're very happy to be here with you once again."
+    },
+    {
+     "t": 21.2,
+     "s": "M",
+     "es": "Hoy vamos a hablar de un tema muy interesante, un tema muy real para todos nosotros.",
+     "ko": "Today we're going to talk about a very interesting topic, one that's very real for all of us."
+    },
+    {
+     "t": 27.3,
+     "s": "S",
+     "es": "Sí, un tema de nuestra vida diaria.",
+     "ko": "Yes, a topic from our daily lives."
+    },
+    {
+     "t": 30.0,
+     "s": "S",
+     "es": "¿De qué hablamos hoy, Mateo?",
+     "ko": "What are we talking about today, Mateo?"
+    },
+    {
+     "t": 32.3,
+     "s": "M",
+     "es": "Hoy hablamos del famoso multitasking.",
+     "ko": "Today we're talking about the famous multitasking."
+    },
+    {
+     "t": 35.9,
+     "s": "M",
+     "es": "En español decimos «hacer muchas cosas a la vez».",
+     "ko": "In Spanish we say \"hacer muchas cosas a la vez\" — doing many things at once."
+    },
+    {
+     "t": 40.6,
+     "s": "S",
+     "es": "Ah, ¿el multitasking es bueno o es malo?",
+     "ko": "Ah, is multitasking good or bad?"
+    },
+    {
+     "t": 44.1,
+     "s": "S",
+     "es": "Esa es la gran pregunta que tenemos hoy.",
+     "ko": "That's the big question we have today."
+    },
+    {
+     "t": 47.6,
+     "s": "M",
+     "es": "La verdad, yo hago muchas cosas al mismo tiempo, todos los días.",
+     "ko": "Honestly, I do many things at the same time, every day."
+    },
+    {
+     "t": 52.6,
+     "s": "M",
+     "es": "Es un hábito muy difícil de cambiar.",
+     "ko": "It's a very hard habit to change."
+    },
+    {
+     "t": 55.2,
+     "s": "S",
+     "es": "Es normal, Mateo, todos lo hacemos.",
+     "ko": "That's normal, Mateo, we all do it."
+    },
+    {
+     "t": 58.0,
+     "s": "S",
+     "es": "La vida moderna es muy rápida.",
+     "ko": "Modern life is very fast."
+    },
+    {
+     "t": 60.3,
+     "s": "M",
+     "es": "Ahí tienes razón.",
+     "ko": "You're right about that."
+    },
+    {
+     "t": 61.9,
+     "s": "M",
+     "es": "Parece que siempre tenemos prisa.",
+     "ko": "It seems like we're always in a hurry."
+    },
+    {
+     "t": 64.4,
+     "s": "S",
+     "es": "Por eso hoy vamos a explorar nuestras rutinas diarias.",
+     "ko": "That's why today we're going to explore our daily routines."
+    },
+    {
+     "t": 68.3,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 68.8,
+     "s": "M",
+     "es": "Vamos a ver si hacer tantas cosas es realmente útil.",
+     "ko": "We're going to see whether doing so many things is really useful."
+    },
+    {
+     "t": 73.0,
+     "s": "S",
+     "es": "Y recuerden, no pasa nada si no entienden cada palabra.",
+     "ko": "And remember, it's fine if you don't understand every word."
+    },
+    {
+     "t": 77.6,
+     "s": "S",
+     "es": "Lo importante es escuchar el contexto general.",
+     "ko": "The important thing is to listen for the general context."
+    },
+    {
+     "t": 81.2,
+     "s": "S",
+     "es": "Poco a poco van a entender mucho más.",
+     "ko": "Little by little you'll understand much more."
+    },
+    {
+     "t": 84.0,
+     "s": "M",
+     "es": "¿Empezamos?",
+     "ko": "Shall we start?"
+    }
+   ]
+  },
+  {
+   "title": "Mateo's chaotic mornings and the burnt toast",
+   "lines": [
+    {
+     "t": 84.8,
+     "s": "S",
+     "es": "Mateo, cuéntame cómo es tu rutina por la mañana.",
+     "ko": "Mateo, tell me what your morning routine is like."
+    },
+    {
+     "t": 88.4,
+     "s": "S",
+     "es": "Quiero saber cómo empiezas el día.",
+     "ko": "I want to know how you start the day."
+    },
+    {
+     "t": 91.0,
+     "s": "M",
+     "es": "Bueno, mis mañanas son siempre un poco caóticas.",
+     "ko": "Well, my mornings are always a bit chaotic."
+    },
+    {
+     "t": 95.0,
+     "s": "M",
+     "es": "Siempre siento que llego tarde.",
+     "ko": "I always feel like I'm running late."
+    },
+    {
+     "t": 97.9,
+     "s": "S",
+     "es": "¿Llegas tarde?",
+     "ko": "You're running late?"
+    },
+    {
+     "t": 99.0,
+     "s": "S",
+     "es": "¿Y qué haces exactamente?",
+     "ko": "And what exactly do you do?"
+    },
+    {
+     "t": 101.2,
+     "s": "S",
+     "es": "¿Muchas cosas al mismo tiempo desde que te levantas?",
+     "ko": "Lots of things at the same time from the moment you get up?"
+    },
+    {
+     "t": 104.9,
+     "s": "M",
+     "es": "Sí, claro.",
+     "ko": "Yes, of course."
+    },
+    {
+     "t": 105.7,
+     "s": "M",
+     "es": "La alarma suena.",
+     "ko": "The alarm goes off."
+    },
+    {
+     "t": 106.9,
+     "s": "M",
+     "es": "Me levanto, voy a la cocina y preparo el café rápidamente.",
+     "ko": "I get up, go to the kitchen and quickly make coffee."
+    },
+    {
+     "t": 111.5,
+     "s": "S",
+     "es": "Ajá.",
+     "ko": "Uh-huh."
+    },
+    {
+     "t": 111.8,
+     "s": "S",
+     "es": "Hasta ahí todo suena muy normal.",
+     "ko": "So far it all sounds very normal."
+    },
+    {
+     "t": 114.3,
+     "s": "S",
+     "es": "¿Y luego qué pasa?",
+     "ko": "And then what happens?"
+    },
+    {
+     "t": 115.8,
+     "s": "M",
+     "es": "Mientras la cafetera hace el café, me lavo los dientes y leo mis correos electrónicos en el móvil.",
+     "ko": "While the coffee maker makes the coffee, I brush my teeth and read my emails on my phone."
+    },
+    {
+     "t": 122.5,
+     "s": "S",
+     "es": "¿Lees correos y te lavas los dientes al mismo tiempo?",
+     "ko": "You read emails and brush your teeth at the same time?"
+    },
+    {
+     "t": 126.2,
+     "s": "S",
+     "es": "Eso suena un poco estresante, la verdad.",
+     "ko": "That sounds a bit stressful, honestly."
+    },
+    {
+     "t": 129.0,
+     "s": "M",
+     "es": "Es verdad, da un poco de ansiedad, pero siento que gano tiempo para el resto del día.",
+     "ko": "It's true, it makes me a bit anxious, but I feel like I gain time for the rest of the day."
+    },
+    {
+     "t": 135.4,
+     "s": "S",
+     "es": "Entiendo.",
+     "ko": "I see."
+    },
+    {
+     "t": 136.2,
+     "s": "S",
+     "es": "Piensas que eres más productivo, pero ¿realmente lo eres, Mateo?",
+     "ko": "You think you're more productive, but are you really, Mateo?"
+    },
+    {
+     "t": 141.5,
+     "s": "M",
+     "es": "A veces sí, pero ayer, por ejemplo, tuve un problema bastante grande por hacer esto.",
+     "ko": "Sometimes yes, but yesterday, for example, I had a pretty big problem because of doing this."
+    },
+    {
+     "t": 147.4,
+     "s": "S",
+     "es": "¿Qué pasó ayer?",
+     "ko": "What happened yesterday?"
+    },
+    {
+     "t": 148.5,
+     "s": "S",
+     "es": "Cuéntanos, por favor.",
+     "ko": "Tell us, please."
+    },
+    {
+     "t": 150.1,
+     "s": "M",
+     "es": "Estaba leyendo un correo muy importante de mi jefe y al mismo tiempo preparaba unas tostadas para desayunar.",
+     "ko": "I was reading a very important email from my boss and at the same time making some toast for breakfast."
+    },
+    {
+     "t": 158.6,
+     "s": "S",
+     "es": "Ay, no.",
+     "ko": "Oh, no."
+    },
+    {
+     "t": 159.2,
+     "s": "S",
+     "es": "Ya sé cómo termina esta historia.",
+     "ko": "I already know how this story ends."
+    },
+    {
+     "t": 161.7,
+     "s": "S",
+     "es": "Me imagino el final.",
+     "ko": "I can imagine the ending."
+    },
+    {
+     "t": 163.8,
+     "s": "M",
+     "es": "Sí, exacto.",
+     "ko": "Yes, exactly."
+    },
+    {
+     "t": 164.7,
+     "s": "M",
+     "es": "Las tostadas se quemaron por completo.",
+     "ko": "The toast got completely burnt."
+    },
+    {
+     "t": 167.6,
+     "s": "M",
+     "es": "Por leer el móvil no presté atención al pan.",
+     "ko": "Because I was reading my phone, I didn't pay attention to the bread."
+    },
+    {
+     "t": 170.8,
+     "s": "S",
+     "es": "¡Qué desastre!",
+     "ko": "What a disaster!"
+    },
+    {
+     "t": 171.9,
+     "s": "S",
+     "es": "La cocina estaba llena de humo, me imagino.",
+     "ko": "The kitchen was full of smoke, I imagine."
+    },
+    {
+     "t": 174.9,
+     "s": "S",
+     "es": "Ese es un buen ejemplo de los problemas del multitasking.",
+     "ko": "That's a good example of the problems with multitasking."
+    },
+    {
+     "t": 179.1,
+     "s": "M",
+     "es": "Totalmente.",
+     "ko": "Totally."
+    },
+    {
+     "t": 180.0,
+     "s": "M",
+     "es": "Al final no leí bien el correo, tuve que limpiar la cocina y me quedé sin desayuno.",
+     "ko": "In the end I didn't read the email properly, I had to clean the kitchen, and I went without breakfast."
+    }
+   ]
+  },
+  {
+   "title": "Sofía's calm mornings — one thing at a time",
+   "lines": [
+    {
+     "t": 186.6,
+     "s": "S",
+     "es": "Por cosas como esa, mi rutina de mañana es muy diferente ahora.",
+     "ko": "Because of things like that, my morning routine is very different now."
+    },
+    {
+     "t": 191.4,
+     "s": "S",
+     "es": "Yo prefiero la calma.",
+     "ko": "I prefer calm."
+    },
+    {
+     "t": 193.1,
+     "s": "M",
+     "es": "¿En serio?",
+     "ko": "Really?"
+    },
+    {
+     "t": 193.9,
+     "s": "M",
+     "es": "¿Qué haces tú por las mañanas, Sofía?",
+     "ko": "What do you do in the mornings, Sofía?"
+    },
+    {
+     "t": 196.7,
+     "s": "M",
+     "es": "¿Cómo es tu primera hora del día?",
+     "ko": "What's your first hour of the day like?"
+    },
+    {
+     "t": 199.3,
+     "s": "S",
+     "es": "Yo intento hacer solo una cosa cada vez.",
+     "ko": "I try to do just one thing at a time."
+    },
+    {
+     "t": 202.5,
+     "s": "S",
+     "es": "Si tomo un café, solo tomo el café y disfruto el sabor.",
+     "ko": "If I have a coffee, I just have the coffee and enjoy the taste."
+    },
+    {
+     "t": 207.1,
+     "s": "M",
+     "es": "¿No miras el móvil?",
+     "ko": "You don't look at your phone?"
+    },
+    {
+     "t": 208.6,
+     "s": "M",
+     "es": "¿No escuchas las noticias o revisas las redes sociales?",
+     "ko": "You don't listen to the news or check social media?"
+    },
+    {
+     "t": 212.8,
+     "s": "S",
+     "es": "No, para nada.",
+     "ko": "No, not at all."
+    },
+    {
+     "t": 213.9,
+     "s": "S",
+     "es": "Bueno, a veces escucho música suave, pero el móvil está en otra habitación.",
+     "ko": "Well, sometimes I listen to soft music, but the phone is in another room."
+    },
+    {
+     "t": 219.7,
+     "s": "M",
+     "es": "¡Qué bien suena eso!",
+     "ko": "That sounds so nice!"
+    },
+    {
+     "t": 221.3,
+     "s": "M",
+     "es": "Yo me sentiría muy relajado con una mañana así de tranquila.",
+     "ko": "I'd feel very relaxed with a morning that peaceful."
+    },
+    {
+     "t": 225.3,
+     "s": "S",
+     "es": "Deberías intentarlo, Mateo.",
+     "ko": "You should try it, Mateo."
+    },
+    {
+     "t": 227.2,
+     "s": "S",
+     "es": "Mañana puedes intentar desayunar sin pantallas cerca de ti.",
+     "ko": "Tomorrow you can try having breakfast with no screens near you."
+    },
+    {
+     "t": 231.1,
+     "s": "M",
+     "es": "Es una buena idea.",
+     "ko": "That's a good idea."
+    },
+    {
+     "t": 232.3,
+     "s": "M",
+     "es": "Mañana voy a intentar dejar el móvil en el dormitorio mientras desayuno.",
+     "ko": "Tomorrow I'm going to try leaving my phone in the bedroom while I have breakfast."
+    }
+   ]
+  },
+  {
+   "title": "What multitasking really is — the brain just switches tasks",
+   "lines": [
+    {
+     "t": 237.5,
+     "s": "S",
+     "es": "¿Sabes, Mateo?",
+     "ko": "You know, Mateo?"
+    },
+    {
+     "t": 238.6,
+     "s": "S",
+     "es": "La palabra «multitasking» es muy interesante.",
+     "ko": "The word \"multitasking\" is very interesting."
+    },
+    {
+     "t": 241.8,
+     "s": "S",
+     "es": "¿Qué significa realmente para ti?",
+     "ko": "What does it really mean to you?"
+    },
+    {
+     "t": 244.3,
+     "s": "M",
+     "es": "Para mí significa intentar terminar tres o cuatro tareas en el mismo minuto.",
+     "ko": "For me it means trying to finish three or four tasks in the same minute."
+    },
+    {
+     "t": 249.9,
+     "s": "S",
+     "es": "Claro, es dividir tu atención en pedazos muy pequeños.",
+     "ko": "Right, it's splitting your attention into very small pieces."
+    },
+    {
+     "t": 254.1,
+     "s": "S",
+     "es": "Tu cerebro salta de una cosa a otra muy rápido.",
+     "ko": "Your brain jumps from one thing to another very fast."
+    },
+    {
+     "t": 257.8,
+     "s": "M",
+     "es": "Sí, exacto.",
+     "ko": "Yes, exactly."
+    },
+    {
+     "t": 258.7,
+     "s": "M",
+     "es": "Leí un artículo que decía que no estamos haciendo dos cosas a la vez, en realidad.",
+     "ko": "I read an article that said we're not actually doing two things at once."
+    },
+    {
+     "t": 264.7,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 265.5,
+     "s": "S",
+     "es": "Nuestro cerebro solo cambia de tarea rápidamente, y hacer ese cambio constante cansa mucho la mente.",
+     "ko": "Our brain just switches tasks quickly, and that constant switching really tires the mind."
+    },
+    {
+     "t": 272.5,
+     "s": "M",
+     "es": "Sí, yo tengo muy poca energía al final del día.",
+     "ko": "Yes, I have very little energy at the end of the day."
+    },
+    {
+     "t": 276.0,
+     "s": "M",
+     "es": "Estoy muy cansado siempre, incluso si no hago ejercicio físico.",
+     "ko": "I'm always very tired, even if I don't do any physical exercise."
+    },
+    {
+     "t": 280.7,
+     "s": "S",
+     "es": "Es normal.",
+     "ko": "That's normal."
+    },
+    {
+     "t": 281.5,
+     "s": "S",
+     "es": "Ese cambio constante gasta muchísima energía mental.",
+     "ko": "That constant switching uses up a huge amount of mental energy."
+    },
+    {
+     "t": 285.3,
+     "s": "S",
+     "es": "Tu cerebro necesita descansar.",
+     "ko": "Your brain needs to rest."
+    }
+   ]
+  },
+  {
+   "title": "\"A superpower\"? Studying with the TV on",
+   "lines": [
+    {
+     "t": 287.6,
+     "s": "M",
+     "es": "Antes, cuando era más joven, yo pensaba que el multitasking era como un superpoder.",
+     "ko": "Before, when I was younger, I thought multitasking was like a superpower."
+    },
+    {
+     "t": 293.4,
+     "s": "S",
+     "es": "¿Qué quieres decir con un superpoder?",
+     "ko": "What do you mean by a superpower?"
+    },
+    {
+     "t": 295.9,
+     "s": "S",
+     "es": "¿Por qué pensabas eso?",
+     "ko": "Why did you think that?"
+    },
+    {
+     "t": 297.5,
+     "s": "M",
+     "es": "Pensaba que era una habilidad especial que yo tenía.",
+     "ko": "I thought it was a special ability that I had."
+    },
+    {
+     "t": 301.2,
+     "s": "M",
+     "es": "Creía que era más inteligente por hacer más cosas al mismo tiempo.",
+     "ko": "I believed I was smarter for doing more things at the same time."
+    },
+    {
+     "t": 306.0,
+     "s": "S",
+     "es": "Ah, claro, entiendo perfectamente.",
+     "ko": "Ah, of course, I understand perfectly."
+    },
+    {
+     "t": 308.6,
+     "s": "S",
+     "es": "Yo pensaba exactamente lo mismo cuando estaba en la universidad.",
+     "ko": "I thought exactly the same when I was at university."
+    },
+    {
+     "t": 313.1,
+     "s": "M",
+     "es": "¿Sí?",
+     "ko": "Really?"
+    },
+    {
+     "t": 313.4,
+     "s": "M",
+     "es": "¿Cómo estudiabas antes en la universidad?",
+     "ko": "How did you use to study at university?"
+    },
+    {
+     "t": 316.2,
+     "s": "M",
+     "es": "¿Hacías muchas cosas a la vez?",
+     "ko": "Did you do many things at once?"
+    },
+    {
+     "t": 318.2,
+     "s": "S",
+     "es": "Antes yo estudiaba con la televisión encendida en mi habitación y también respondía mensajes de mis amigos en el teléfono.",
+     "ko": "I used to study with the TV on in my room, and I'd also answer messages from my friends on my phone."
+    },
+    {
+     "t": 326.5,
+     "s": "M",
+     "es": "¡Guau!",
+     "ko": "Wow!"
+    },
+    {
+     "t": 327.1,
+     "s": "M",
+     "es": "¿Y podías concentrarte en los libros de la universidad con tanto ruido?",
+     "ko": "And could you concentrate on your university books with so much noise?"
+    },
+    {
+     "t": 331.9,
+     "s": "S",
+     "es": "La verdad es que no.",
+     "ko": "Honestly, no."
+    },
+    {
+     "t": 333.3,
+     "s": "S",
+     "es": "Ayer pensaba en eso.",
+     "ko": "I was thinking about that yesterday."
+    },
+    {
+     "t": 334.7,
+     "s": "S",
+     "es": "Leía la misma página tres o cuatro veces y no recordaba nada.",
+     "ko": "I'd read the same page three or four times and remember nothing."
+    },
+    {
+     "t": 339.9,
+     "s": "M",
+     "es": "Sí, eso me pasa a mí también.",
+     "ko": "Yes, that happens to me too."
+    },
+    {
+     "t": 342.5,
+     "s": "M",
+     "es": "Lees las palabras, pero tu cerebro no entiende el significado.",
+     "ko": "You read the words, but your brain doesn't understand the meaning."
+    },
+    {
+     "t": 346.7,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 347.3,
+     "s": "S",
+     "es": "Porque mi atención real no estaba en el texto, estaba en la historia de la televisión o en el mensaje del móvil.",
+     "ko": "Because my real attention wasn't on the text; it was on the TV story or the message on my phone."
+    },
+    {
+     "t": 354.9,
+     "s": "M",
+     "es": "Entonces, al final tardabas mucho más tiempo en estudiar, no era nada eficiente.",
+     "ko": "So in the end it took you much longer to study; it wasn't efficient at all."
+    },
+    {
+     "t": 360.8,
+     "s": "S",
+     "es": "Por eso cambié mis hábitos de estudio.",
+     "ko": "That's why I changed my study habits."
+    },
+    {
+     "t": 363.5,
+     "s": "S",
+     "es": "Ahora sé que el multitasking no funciona para aprender cosas nuevas.",
+     "ko": "Now I know multitasking doesn't work for learning new things."
+    }
+   ]
+  },
+  {
+   "title": "The commute — voice notes at the wheel",
+   "lines": [
+    {
+     "t": 368.5,
+     "s": "M",
+     "es": "Pero Sofía, después de la mañana viene el viaje al trabajo.",
+     "ko": "But Sofía, after the morning comes the trip to work."
+    },
+    {
+     "t": 372.9,
+     "s": "M",
+     "es": "Ahí también hacemos multitasking, ¿verdad?",
+     "ko": "We multitask there too, don't we?"
+    },
+    {
+     "t": 376.0,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 376.8,
+     "s": "S",
+     "es": "¿Cómo vas tú al trabajo, Mateo?",
+     "ko": "How do you get to work, Mateo?"
+    },
+    {
+     "t": 379.2,
+     "s": "S",
+     "es": "¿Conduces tu coche o tomas el autobús?",
+     "ko": "Do you drive your car or take the bus?"
+    },
+    {
+     "t": 382.0,
+     "s": "M",
+     "es": "Yo conduzco mi coche todos los días.",
+     "ko": "I drive my car every day."
+    },
+    {
+     "t": 384.7,
+     "s": "M",
+     "es": "Tardo unos 40 minutos en llegar a la oficina.",
+     "ko": "It takes me about 40 minutes to get to the office."
+    },
+    {
+     "t": 388.1,
+     "s": "S",
+     "es": "40 minutos es bastante tiempo.",
+     "ko": "40 minutes is quite a long time."
+    },
+    {
+     "t": 390.4,
+     "s": "S",
+     "es": "¿Y qué haces mientras conduces?",
+     "ko": "And what do you do while you drive?"
+    },
+    {
+     "t": 392.7,
+     "s": "M",
+     "es": "Bueno, antes yo intentaba aprovechar ese tiempo al máximo.",
+     "ko": "Well, I used to try to make the most of that time."
+    },
+    {
+     "t": 396.9,
+     "s": "M",
+     "es": "Enviaba notas de voz por WhatsApp a mis amigos.",
+     "ko": "I'd send voice notes to my friends on WhatsApp."
+    },
+    {
+     "t": 400.3,
+     "s": "S",
+     "es": "¿Enviabas notas de voz mientras conducías?",
+     "ko": "You sent voice notes while you were driving?"
+    },
+    {
+     "t": 403.2,
+     "s": "S",
+     "es": "Mateo, eso suena un poco peligroso.",
+     "ko": "Mateo, that sounds a bit dangerous."
+    },
+    {
+     "t": 406.1,
+     "s": "M",
+     "es": "Sí, lo sé.",
+     "ko": "Yes, I know."
+    },
+    {
+     "t": 407.0,
+     "s": "M",
+     "es": "Solo usaba el manos libres del coche, pero mi cabeza estaba pensando en la conversación, no en la carretera.",
+     "ko": "I only used the car's hands-free, but my head was thinking about the conversation, not the road."
+    },
+    {
+     "t": 414.5,
+     "s": "S",
+     "es": "Ese es el problema.",
+     "ko": "That's the problem."
+    },
+    {
+     "t": 415.7,
+     "s": "S",
+     "es": "Aunque tus manos estén en el volante, tu atención está en otro lugar diferente.",
+     "ko": "Even if your hands are on the wheel, your attention is somewhere else entirely."
+    },
+    {
+     "t": 421.3,
+     "s": "M",
+     "es": "Totalmente.",
+     "ko": "Totally."
+    },
+    {
+     "t": 422.1,
+     "s": "M",
+     "es": "Un día casi tuve un accidente porque estaba muy concentrado en una discusión por teléfono.",
+     "ko": "One day I almost had an accident because I was so focused on an argument over the phone."
+    },
+    {
+     "t": 427.9,
+     "s": "S",
+     "es": "Menos mal que no pasó nada grave.",
+     "ko": "Thank goodness nothing serious happened."
+    },
+    {
+     "t": 430.1,
+     "s": "S",
+     "es": "¿Y cambiaste tu rutina después de ese susto?",
+     "ko": "And did you change your routine after that scare?"
+    },
+    {
+     "t": 433.4,
+     "s": "M",
+     "es": "Sí, mucho.",
+     "ko": "Yes, a lot."
+    },
+    {
+     "t": 434.2,
+     "s": "M",
+     "es": "Ahora ya no hablo por teléfono en el coche, solo escucho música o la radio.",
+     "ko": "Now I don't talk on the phone in the car anymore; I just listen to music or the radio."
+    }
+   ]
+  },
+  {
+   "title": "Lunch away from the desk",
+   "lines": [
+    {
+     "t": 439.9,
+     "s": "M",
+     "es": "Comer prestando atención a la comida, sin pantallas, suena como un sueño imposible para mí ahora mismo.",
+     "ko": "Eating while paying attention to the food, with no screens, sounds like an impossible dream for me right now."
+    },
+    {
+     "t": 447.5,
+     "s": "S",
+     "es": "No es imposible, Mateo.",
+     "ko": "It's not impossible, Mateo."
+    },
+    {
+     "t": 449.2,
+     "s": "S",
+     "es": "Puedes empezar con solo 15 minutos.",
+     "ko": "You can start with just 15 minutes."
+    },
+    {
+     "t": 451.9,
+     "s": "S",
+     "es": "15 minutos lejos de tu mesa.",
+     "ko": "15 minutes away from your desk."
+    },
+    {
+     "t": 454.1,
+     "s": "M",
+     "es": "Tienes razón.",
+     "ko": "You're right."
+    },
+    {
+     "t": 455.3,
+     "s": "M",
+     "es": "La próxima semana voy a intentar bajar a la cafetería en lugar de comer en mi escritorio.",
+     "ko": "Next week I'm going to try going down to the cafeteria instead of eating at my desk."
+    }
+   ]
+  },
+  {
+   "title": "At the gym — phones on the treadmill, podcasts under the barbell",
+   "lines": [
+    {
+     "t": 461.6,
+     "s": "M",
+     "es": "Bueno, terminamos de trabajar, ahora toca hacer ejercicio.",
+     "ko": "Well, we've finished work; now it's time to exercise."
+    },
+    {
+     "t": 465.6,
+     "s": "M",
+     "es": "¿Tú vas al gimnasio, Sofía?",
+     "ko": "Do you go to the gym, Sofía?"
+    },
+    {
+     "t": 467.6,
+     "s": "S",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 467.9,
+     "s": "S",
+     "es": "Intento ir tres veces por semana.",
+     "ko": "I try to go three times a week."
+    },
+    {
+     "t": 470.6,
+     "s": "S",
+     "es": "Me ayuda mucho a liberar el estrés de la oficina.",
+     "ko": "It really helps me release the stress from the office."
+    },
+    {
+     "t": 474.0,
+     "s": "M",
+     "es": "Yo también voy al gimnasio, pero he notado algo muy curioso allí sobre el multitasking.",
+     "ko": "I go to the gym too, but I've noticed something very curious there about multitasking."
+    },
+    {
+     "t": 479.8,
+     "s": "S",
+     "es": "Ah, ¿sí?",
+     "ko": "Oh, really?"
+    },
+    {
+     "t": 480.4,
+     "s": "S",
+     "es": "¿Qué has notado en el gimnasio?",
+     "ko": "What have you noticed at the gym?"
+    },
+    {
+     "t": 482.8,
+     "s": "S",
+     "es": "Cuéntame.",
+     "ko": "Tell me."
+    },
+    {
+     "t": 483.5,
+     "s": "M",
+     "es": "Veo a mucha gente caminando en la cinta de correr, pero están mirando videos en TikTok o escribiendo mensajes.",
+     "ko": "I see lots of people walking on the treadmill, but they're watching TikTok videos or typing messages."
+    },
+    {
+     "t": 491.9,
+     "s": "S",
+     "es": "Sí, es muy común.",
+     "ko": "Yes, it's very common."
+    },
+    {
+     "t": 493.3,
+     "s": "S",
+     "es": "Yo también veo eso todo el tiempo.",
+     "ko": "I see that all the time too."
+    },
+    {
+     "t": 496.0,
+     "s": "S",
+     "es": "La gente no puede dejar el teléfono.",
+     "ko": "People can't put their phones down."
+    },
+    {
+     "t": 498.8,
+     "s": "M",
+     "es": "El otro día había un chico que casi se cae de la máquina por estar escribiendo un mensaje muy largo.",
+     "ko": "The other day there was a guy who almost fell off the machine because he was typing a very long message."
+    },
+    {
+     "t": 505.1,
+     "s": "S",
+     "es": "Es muy peligroso.",
+     "ko": "It's very dangerous."
+    },
+    {
+     "t": 506.4,
+     "s": "S",
+     "es": "Y además, si estás distraído con el móvil, no haces bien el ejercicio.",
+     "ko": "And besides, if you're distracted by your phone, you don't do the exercise properly."
+    },
+    {
+     "t": 511.7,
+     "s": "S",
+     "es": "Tu cuerpo no trabaja igual.",
+     "ko": "Your body doesn't work the same way."
+    },
+    {
+     "t": 513.9,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 514.5,
+     "s": "M",
+     "es": "Yo antes escuchaba podcasts de negocios mientras levantaba pesas.",
+     "ko": "I used to listen to business podcasts while lifting weights."
+    },
+    {
+     "t": 519.9,
+     "s": "M",
+     "es": "Quería aprender y hacer músculo al mismo tiempo.",
+     "ko": "I wanted to learn and build muscle at the same time."
+    },
+    {
+     "t": 523.7,
+     "s": "S",
+     "es": "¿Y funcionaba?",
+     "ko": "And did it work?"
+    },
+    {
+     "t": 524.8,
+     "s": "S",
+     "es": "¿Aprendías mucho de negocios?",
+     "ko": "Did you learn a lot about business?"
+    },
+    {
+     "t": 527.1,
+     "s": "M",
+     "es": "No, la verdad es que no.",
+     "ko": "No, honestly, I didn't."
+    },
+    {
+     "t": 528.8,
+     "s": "M",
+     "es": "No prestaba atención al podcast porque pesaba mucho la barra, y mi técnica no era buena.",
+     "ko": "I wasn't paying attention to the podcast because the bar was so heavy, and my technique wasn't good."
+    },
+    {
+     "t": 534.8,
+     "s": "S",
+     "es": "Porque levantar pesas requiere mucha concentración en tu cuerpo, en tu respiración y en tus músculos.",
+     "ko": "Because lifting weights requires a lot of focus on your body, your breathing and your muscles."
+    },
+    {
+     "t": 542.5,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 543.5,
+     "s": "M",
+     "es": "Ahora cuando hago pesas solo escucho música con mucha energía y me concentro en el movimiento.",
+     "ko": "Now when I lift weights I just listen to high-energy music and focus on the movement."
+    },
+    {
+     "t": 550.9,
+     "s": "S",
+     "es": "Ese es un cambio fantástico, Mateo.",
+     "ko": "That's a fantastic change, Mateo."
+    },
+    {
+     "t": 553.8,
+     "s": "S",
+     "es": "Yo hago yoga, y en el yoga el multitasking está totalmente prohibido.",
+     "ko": "I do yoga, and in yoga multitasking is totally forbidden."
+    },
+    {
+     "t": 559.0,
+     "s": "M",
+     "es": "Claro, el yoga es todo sobre la concentración, ¿verdad?",
+     "ko": "Of course, yoga is all about concentration, right?"
+    },
+    {
+     "t": 563.2,
+     "s": "S",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 563.4,
+     "s": "S",
+     "es": "Si piensas en la lista de la compra mientras haces una postura difícil, pierdes el equilibrio y te caes.",
+     "ko": "If you think about your shopping list while doing a difficult pose, you lose your balance and fall."
+    },
+    {
+     "t": 570.7,
+     "s": "M",
+     "es": "Eso me pasaría a mí en el primer minuto.",
+     "ko": "That would happen to me in the first minute."
+    },
+    {
+     "t": 573.7,
+     "s": "M",
+     "es": "Mi mente siempre está en 10 lugares a la vez.",
+     "ko": "My mind is always in 10 places at once."
+    },
+    {
+     "t": 577.1,
+     "s": "S",
+     "es": "Por eso el ejercicio es tan bueno: te obliga a estar en el momento presente, en el aquí y ahora.",
+     "ko": "That's why exercise is so good: it forces you to be in the present moment, in the here and now."
+    }
+   ]
+  },
+  {
+   "title": "Learning languages — John, the football fan",
+   "lines": [
+    {
+     "t": 585.3,
+     "s": "M",
+     "es": "Oye, Sofía, hay otro lugar donde la gente intenta hacer multitasking: cuando aprenden idiomas.",
+     "ko": "Hey, Sofía, there's another place where people try to multitask: when they're learning languages."
+    },
+    {
+     "t": 591.9,
+     "s": "S",
+     "es": "¿Aprender idiomas?",
+     "ko": "Learning languages?"
+    },
+    {
+     "t": 593.2,
+     "s": "S",
+     "es": "Eso es muy relevante para nuestros oyentes.",
+     "ko": "That's very relevant for our listeners."
+    },
+    {
+     "t": 596.4,
+     "s": "S",
+     "es": "¿Qué quieres decir?",
+     "ko": "What do you mean?"
+    },
+    {
+     "t": 597.8,
+     "s": "M",
+     "es": "Bueno, tengo un amigo británico que está aprendiendo español, igual que nuestros estudiantes.",
+     "ko": "Well, I have a British friend who's learning Spanish, just like our students."
+    },
+    {
+     "t": 604.0,
+     "s": "S",
+     "es": "¡Qué bien!",
+     "ko": "How nice!"
+    },
+    {
+     "t": 604.7,
+     "s": "S",
+     "es": "¿Y cuál es su método de estudio?",
+     "ko": "And what's his study method?"
+    },
+    {
+     "t": 606.7,
+     "s": "M",
+     "es": "Él dice que estudia español mientras ve partidos de fútbol en la televisión con el volumen alto.",
+     "ko": "He says he studies Spanish while watching football matches on TV with the volume up."
+    },
+    {
+     "t": 612.8,
+     "s": "S",
+     "es": "¿Cómo?",
+     "ko": "What?"
+    },
+    {
+     "t": 613.2,
+     "s": "S",
+     "es": "¿Estudia gramática o vocabulario mientras mira un partido importante?",
+     "ko": "He studies grammar or vocabulary while watching an important match?"
+    },
+    {
+     "t": 618.5,
+     "s": "M",
+     "es": "Sí, él tiene su libro de español en las manos, pero sus ojos están en la televisión casi todo el tiempo.",
+     "ko": "Yes, he has his Spanish book in his hands, but his eyes are on the TV almost the whole time."
+    },
+    {
+     "t": 625.2,
+     "s": "S",
+     "es": "Eso es imposible.",
+     "ko": "That's impossible."
+    },
+    {
+     "t": 626.6,
+     "s": "S",
+     "es": "Aprender un idioma nuevo requiere muchísima energía mental y mucha atención a los detalles.",
+     "ko": "Learning a new language requires a huge amount of mental energy and a lot of attention to detail."
+    },
+    {
+     "t": 634.0,
+     "s": "M",
+     "es": "Yo le dije lo mismo.",
+     "ko": "I told him the same thing."
+    },
+    {
+     "t": 635.3,
+     "s": "M",
+     "es": "Le dije: «John, no puedes aprender los verbos irregulares si estás gritando por un gol».",
+     "ko": "I said to him, \"John, you can't learn irregular verbs if you're shouting about a goal.\""
+    },
+    {
+     "t": 641.3,
+     "s": "S",
+     "es": "Por supuesto que no.",
+     "ko": "Of course not."
+    },
+    {
+     "t": 642.8,
+     "s": "S",
+     "es": "Su cerebro está emocionado por el deporte, no está procesando el idioma.",
+     "ko": "His brain is excited about the sport; it isn't processing the language."
+    },
+    {
+     "t": 647.7,
+     "s": "M",
+     "es": "Él dice que está haciendo inmersión pasiva, pero yo creo que solo está perdiendo el tiempo con el libro.",
+     "ko": "He says he's doing passive immersion, but I think he's just wasting his time with the book."
+    },
+    {
+     "t": 654.9,
+     "s": "S",
+     "es": "Totalmente de acuerdo.",
+     "ko": "I totally agree."
+    },
+    {
+     "t": 656.5,
+     "s": "S",
+     "es": "La inmersión pasiva existe, por ejemplo, escuchar un podcast de fondo mientras limpias, pero estudiar gramática activa es diferente.",
+     "ko": "Passive immersion exists — for example, listening to a podcast in the background while you clean — but actively studying grammar is different."
+    },
+    {
+     "t": 666.2,
+     "s": "M",
+     "es": "¿Tú crees que nuestros oyentes pueden hacer otras cosas mientras escuchan este podcast?",
+     "ko": "Do you think our listeners can do other things while they listen to this podcast?"
+    },
+    {
+     "t": 672.2,
+     "s": "S",
+     "es": "Depende.",
+     "ko": "It depends."
+    },
+    {
+     "t": 672.8,
+     "s": "S",
+     "es": "Si están cocinando algo fácil o caminando por la calle, sí, es un buen uso del tiempo.",
+     "ko": "If they're cooking something easy or walking down the street, yes, it's a good use of time."
+    },
+    {
+     "t": 679.7,
+     "s": "S",
+     "es": "Pero si están escribiendo un correo muy importante para su jefe, probablemente no van a entender lo que decimos.",
+     "ko": "But if they're writing a very important email to their boss, they probably won't understand what we're saying."
+    },
+    {
+     "t": 686.6,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 687.6,
+     "s": "M",
+     "es": "Si necesitan traducir en su cabeza, necesitan más concentración.",
+     "ko": "If they need to translate in their heads, they need more concentration."
+    },
+    {
+     "t": 692.8,
+     "s": "M",
+     "es": "Todo depende del nivel de dificultad.",
+     "ko": "It all depends on the level of difficulty."
+    }
+   ]
+  },
+  {
+   "title": "In the kitchen — a video call and three rounds of salt",
+   "lines": [
+    {
+     "t": 695.6,
+     "s": "M",
+     "es": "Hablando de cocinar, ese es otro momento crítico en mi casa.",
+     "ko": "Speaking of cooking, that's another critical moment at my house."
+    },
+    {
+     "t": 699.8,
+     "s": "S",
+     "es": "¿Por qué?",
+     "ko": "Why?"
+    },
+    {
+     "t": 700.6,
+     "s": "S",
+     "es": "Eres un buen cocinero, Mateo.",
+     "ko": "You're a good cook, Mateo."
+    },
+    {
+     "t": 702.8,
+     "s": "M",
+     "es": "Bueno, intento serlo, pero el fin de semana pasado quise hacer una receta nueva muy complicada.",
+     "ko": "Well, I try to be, but last weekend I tried to make a very complicated new recipe."
+    },
+    {
+     "t": 709.9,
+     "s": "S",
+     "es": "Una receta nueva requiere seguir instrucciones.",
+     "ko": "A new recipe requires following instructions."
+    },
+    {
+     "t": 713.5,
+     "s": "S",
+     "es": "¿Qué pasó?",
+     "ko": "What happened?"
+    },
+    {
+     "t": 714.3,
+     "s": "M",
+     "es": "Estaba cortando cebollas, cocinando la carne y al mismo tiempo tenía una videollamada con mi mamá.",
+     "ko": "I was chopping onions, cooking the meat, and at the same time I was on a video call with my mom."
+    },
+    {
+     "t": 721.7,
+     "s": "S",
+     "es": "Oh, no.",
+     "ko": "Oh, no."
+    },
+    {
+     "t": 722.3,
+     "s": "S",
+     "es": "Otra historia de desastres en la cocina.",
+     "ko": "Another kitchen disaster story."
+    },
+    {
+     "t": 725.1,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 725.4,
+     "s": "M",
+     "es": "Mi mamá me estaba contando un problema con su vecina.",
+     "ko": "My mom was telling me about a problem with her neighbor."
+    },
+    {
+     "t": 729.2,
+     "s": "M",
+     "es": "Yo quería escucharla bien.",
+     "ko": "I wanted to listen to her properly."
+    },
+    {
+     "t": 731.2,
+     "s": "S",
+     "es": "Claro.",
+     "ko": "Of course."
+    },
+    {
+     "t": 731.8,
+     "s": "S",
+     "es": "Querías prestarle atención a tu mamá, es normal.",
+     "ko": "You wanted to pay attention to your mom; that's normal."
+    },
+    {
+     "t": 735.5,
+     "s": "M",
+     "es": "Sí, pero por mirar a la pantalla del móvil le puse sal a la comida tres veces.",
+     "ko": "Yes, but because I was looking at the phone screen, I put salt in the food three times."
+    },
+    {
+     "t": 742.8,
+     "s": "S",
+     "es": "¿Tres veces?",
+     "ko": "Three times?"
+    },
+    {
+     "t": 743.9,
+     "s": "S",
+     "es": "Madre mía, esa comida debía estar muy, muy salada, imposible de comer.",
+     "ko": "My goodness, that food must have been very, very salty — impossible to eat."
+    },
+    {
+     "t": 749.4,
+     "s": "M",
+     "es": "Tuvimos que pedir una pizza.",
+     "ko": "We had to order a pizza."
+    },
+    {
+     "t": 751.6,
+     "s": "M",
+     "es": "Al final no se podía comer.",
+     "ko": "In the end it was inedible."
+    },
+    {
+     "t": 753.6,
+     "s": "M",
+     "es": "Mi novia se enfadó un poco conmigo.",
+     "ko": "My girlfriend got a bit angry with me."
+    },
+    {
+     "t": 756.1,
+     "s": "S",
+     "es": "Es que cocinar algo nuevo y tener una conversación emocional profunda son dos tareas que necesitan mucha atención.",
+     "ko": "The thing is, cooking something new and having a deep emotional conversation are two tasks that need a lot of attention."
+    },
+    {
+     "t": 764.6,
+     "s": "M",
+     "es": "Tienes toda la razón.",
+     "ko": "You're absolutely right."
+    },
+    {
+     "t": 766.2,
+     "s": "M",
+     "es": "Si cocino algo automático, como pasta básica, puedo hablar por teléfono sin problema.",
+     "ko": "If I cook something automatic, like basic pasta, I can talk on the phone with no problem."
+    },
+    {
+     "t": 772.4,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 773.0,
+     "s": "S",
+     "es": "Ese es el secreto del multitasking inteligente: combinar una tarea automática con una tarea que requiere pensar.",
+     "ko": "That's the secret of smart multitasking: combining an automatic task with a task that requires thinking."
+    },
+    {
+     "t": 780.6,
+     "s": "M",
+     "es": "Como caminar y hablar.",
+     "ko": "Like walking and talking."
+    },
+    {
+     "t": 782.0,
+     "s": "M",
+     "es": "Mi cuerpo camina en piloto automático.",
+     "ko": "My body walks on autopilot."
+    },
+    {
+     "t": 784.4,
+     "s": "M",
+     "es": "No necesito pensar cómo dar un paso.",
+     "ko": "I don't need to think about how to take a step."
+    },
+    {
+     "t": 786.8,
+     "s": "S",
+     "es": "Eso es.",
+     "ko": "That's it."
+    },
+    {
+     "t": 787.4,
+     "s": "S",
+     "es": "Pero cortar con un cuchillo afilado no es automático.",
+     "ko": "But cutting with a sharp knife isn't automatic."
+    },
+    {
+     "t": 791.7,
+     "s": "S",
+     "es": "Necesitas mirar dónde pones los dedos.",
+     "ko": "You need to watch where you put your fingers."
+    },
+    {
+     "t": 794.7,
+     "s": "M",
+     "es": "Sí, casi me corto un dedo por mirar a mi mamá en la pantalla.",
+     "ko": "Yes, I almost cut my finger because I was looking at my mom on the screen."
+    },
+    {
+     "t": 799.2,
+     "s": "M",
+     "es": "Lección aprendida.",
+     "ko": "Lesson learned."
+    },
+    {
+     "t": 800.7,
+     "s": "M",
+     "es": "No más videollamadas en la cocina.",
+     "ko": "No more video calls in the kitchen."
+    }
+   ]
+  },
+  {
+   "title": "Relationships — the smartwatch at dinner",
+   "lines": [
+    {
+     "t": 802.9,
+     "s": "S",
+     "es": "¿Sabes, Mateo?",
+     "ko": "You know, Mateo?"
+    },
+    {
+     "t": 804.0,
+     "s": "S",
+     "es": "Hablar de videollamadas me hace pensar en nuestras relaciones personales.",
+     "ko": "Talking about video calls makes me think about our personal relationships."
+    },
+    {
+     "t": 808.7,
+     "s": "M",
+     "es": "¿Por qué?",
+     "ko": "Why?"
+    },
+    {
+     "t": 809.3,
+     "s": "M",
+     "es": "¿Crees que el multitasking afecta a nuestra relación con amigos y familia?",
+     "ko": "Do you think multitasking affects our relationships with friends and family?"
+    },
+    {
+     "t": 814.1,
+     "s": "S",
+     "es": "Creo que sí, y mucho, especialmente cuando estamos juntos físicamente en el mismo lugar.",
+     "ko": "I think so, and a lot, especially when we're physically together in the same place."
+    },
+    {
+     "t": 820.7,
+     "s": "M",
+     "es": "Ah, ya sé de qué vas a hablar.",
+     "ko": "Ah, I know what you're going to talk about."
+    },
+    {
+     "t": 822.7,
+     "s": "M",
+     "es": "El famoso problema del teléfono móvil en la mesa, ¿verdad?",
+     "ko": "The famous problem of the phone on the table, right?"
+    },
+    {
+     "t": 826.8,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 827.3,
+     "s": "S",
+     "es": "Hace unos días estaba cenando con una amiga que no veía hacía mucho tiempo.",
+     "ko": "A few days ago I was having dinner with a friend I hadn't seen in a long time."
+    },
+    {
+     "t": 832.9,
+     "s": "M",
+     "es": "¿Y qué pasó?",
+     "ko": "And what happened?"
+    },
+    {
+     "t": 833.8,
+     "s": "M",
+     "es": "¿No fue una buena cena?",
+     "ko": "Wasn't it a good dinner?"
+    },
+    {
+     "t": 835.4,
+     "s": "S",
+     "es": "Yo le estaba contando algo muy importante sobre mi vida y ella de repente empezó a mirar su reloj inteligente.",
+     "ko": "I was telling her something very important about my life and she suddenly started looking at her smartwatch."
+    },
+    {
+     "t": 843.5,
+     "s": "M",
+     "es": "¡Uf!",
+     "ko": "Ugh!"
+    },
+    {
+     "t": 843.9,
+     "s": "M",
+     "es": "Eso es horrible.",
+     "ko": "That's awful."
+    },
+    {
+     "t": 845.0,
+     "s": "M",
+     "es": "¿Leía mensajes en el reloj mientras tú hablabas de tus sentimientos?",
+     "ko": "She was reading messages on her watch while you were talking about your feelings?"
+    },
+    {
+     "t": 850.3,
+     "s": "S",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 850.6,
+     "s": "S",
+     "es": "Ella intentaba hacer multitasking: escucharme y leer los mensajes de su grupo de amigos.",
+     "ko": "She was trying to multitask: listen to me and read the messages from her group of friends."
+    },
+    {
+     "t": 856.9,
+     "s": "S",
+     "es": "Pero la conexión humana no funciona así.",
+     "ko": "But human connection doesn't work like that."
+    },
+    {
+     "t": 859.6,
+     "s": "S",
+     "es": "No podemos conectar emocionalmente si nuestra mente está dividida.",
+     "ko": "We can't connect emotionally if our mind is divided."
+    },
+    {
+     "t": 864.2,
+     "s": "S",
+     "es": "Yo dejé de hablar.",
+     "ko": "I stopped talking."
+    },
+    {
+     "t": 865.5,
+     "s": "S",
+     "es": "Hice silencio hasta que ella levantó la mirada.",
+     "ko": "I stayed silent until she looked up."
+    },
+    {
+     "t": 868.7,
+     "s": "M",
+     "es": "Muy bien, Sofía.",
+     "ko": "Good for you, Sofía."
+    },
+    {
+     "t": 869.8,
+     "s": "M",
+     "es": "Es importante marcar límites.",
+     "ko": "It's important to set boundaries."
+    },
+    {
+     "t": 871.9,
+     "s": "M",
+     "es": "¿Qué dijo ella cuando hiciste silencio?",
+     "ko": "What did she say when you went quiet?"
+    },
+    {
+     "t": 874.7,
+     "s": "S",
+     "es": "Se dio cuenta inmediatamente, pidió perdón, se quitó el reloj y lo guardó en su bolso.",
+     "ko": "She realized immediately, apologized, took off the watch and put it away in her bag."
+    },
+    {
+     "t": 881.2,
+     "s": "S",
+     "es": "Después tuvimos una charla maravillosa.",
+     "ko": "After that we had a wonderful chat."
+    },
+    {
+     "t": 884.1,
+     "s": "M",
+     "es": "¡Qué bueno que lo entendió!",
+     "ko": "I'm glad she understood!"
+    },
+    {
+     "t": 885.8,
+     "s": "M",
+     "es": "Estar realmente presente con las personas que queremos es fundamental para la felicidad.",
+     "ko": "Being truly present with the people we love is essential for happiness."
+    },
+    {
+     "t": 892.4,
+     "s": "S",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 892.7,
+     "s": "S",
+     "es": "El peor tipo de multitasking es cuando ignoramos a la gente que está a nuestro lado buscando algo mejor en internet.",
+     "ko": "The worst kind of multitasking is when we ignore the people next to us while looking for something better on the internet."
+    },
+    {
+     "t": 900.3,
+     "s": "M",
+     "es": "Totalmente de acuerdo.",
+     "ko": "I totally agree."
+    },
+    {
+     "t": 901.9,
+     "s": "M",
+     "es": "Las relaciones humanas necesitan y merecen toda nuestra atención exclusiva.",
+     "ko": "Human relationships need and deserve our full, exclusive attention."
+    }
+   ]
+  },
+  {
+   "title": "Evenings — a series on TV and a phone in hand",
+   "lines": [
+    {
+     "t": 907.4,
+     "s": "S",
+     "es": "Bueno, después de un día tan largo de trabajo, gimnasio y cenas, llega la noche.",
+     "ko": "Well, after such a long day of work, gym and dinners, night comes."
+    },
+    {
+     "t": 913.5,
+     "s": "S",
+     "es": "Hablemos de la noche, Mateo, antes de dormir.",
+     "ko": "Let's talk about the evening, Mateo, before going to sleep."
+    },
+    {
+     "t": 916.9,
+     "s": "S",
+     "es": "¿Cómo es tu rutina por la noche en casa?",
+     "ko": "What's your evening routine like at home?"
+    },
+    {
+     "t": 919.8,
+     "s": "M",
+     "es": "Por la noche solo quiero apagar mi cerebro y relajarme completamente.",
+     "ko": "In the evening I just want to switch off my brain and relax completely."
+    },
+    {
+     "t": 925.1,
+     "s": "M",
+     "es": "Llego a casa realmente agotado.",
+     "ko": "I get home truly exhausted."
+    },
+    {
+     "t": 927.5,
+     "s": "S",
+     "es": "¿Y cómo te relajas exactamente?",
+     "ko": "And how exactly do you relax?"
+    },
+    {
+     "t": 929.9,
+     "s": "S",
+     "es": "¿Qué te gusta hacer en tu sala de estar?",
+     "ko": "What do you like to do in your living room?"
+    },
+    {
+     "t": 932.6,
+     "s": "M",
+     "es": "Normalmente me pongo el pijama, me siento en el sofá y pongo una buena serie en la televisión.",
+     "ko": "Normally I put on my pajamas, sit on the sofa and put a good series on TV."
+    },
+    {
+     "t": 939.1,
+     "s": "S",
+     "es": "Y dime la verdad, ¿solo miras la televisión o haces algo más al mismo tiempo?",
+     "ko": "And tell me the truth: do you only watch TV, or do you do something else at the same time?"
+    },
+    {
+     "t": 944.5,
+     "s": "M",
+     "es": "Bueno, la verdad es que también abro Instagram o TikTok en mi móvil y veo videos cortos.",
+     "ko": "Well, the truth is I also open Instagram or TikTok on my phone and watch short videos."
+    },
+    {
+     "t": 951.3,
+     "s": "S",
+     "es": "¡Te pillé, Mateo!",
+     "ko": "Caught you, Mateo!"
+    },
+    {
+     "t": 952.9,
+     "s": "S",
+     "es": "Sigues haciendo multitasking, incluso en tu tiempo libre y de descanso.",
+     "ko": "You keep multitasking, even in your free time and downtime."
+    },
+    {
+     "t": 958.2,
+     "s": "M",
+     "es": "Pero es para descansar.",
+     "ko": "But it's to rest."
+    },
+    {
+     "t": 959.8,
+     "s": "M",
+     "es": "No estoy trabajando, no estoy pensando en problemas, solo estoy viendo fotos divertidas.",
+     "ko": "I'm not working, I'm not thinking about problems, I'm just looking at funny photos."
+    },
+    {
+     "t": 965.9,
+     "s": "S",
+     "es": "Pero piénsalo bien, tu cerebro sigue recibiendo mucha información nueva.",
+     "ko": "But think about it: your brain keeps receiving lots of new information."
+    },
+    {
+     "t": 971.6,
+     "s": "S",
+     "es": "Luces, sonidos, textos.",
+     "ko": "Lights, sounds, text."
+    },
+    {
+     "t": 973.8,
+     "s": "S",
+     "es": "Tu mente no descansa de verdad.",
+     "ko": "Your mind doesn't truly rest."
+    },
+    {
+     "t": 976.6,
+     "s": "M",
+     "es": "Eso es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 977.5,
+     "s": "M",
+     "es": "A veces el episodio de la serie termina y mi novia me pregunta sobre la historia y yo no sé qué pasó.",
+     "ko": "Sometimes the episode ends and my girlfriend asks me about the story, and I don't know what happened."
+    },
+    {
+     "t": 983.4,
+     "s": "S",
+     "es": "Claro, porque estabas mirando el móvil y tu atención estaba en las redes sociales, no en la serie.",
+     "ko": "Of course, because you were looking at your phone and your attention was on social media, not on the series."
+    },
+    {
+     "t": 989.5,
+     "s": "S",
+     "es": "A mí me pasaba lo mismo.",
+     "ko": "The same thing used to happen to me."
+    },
+    {
+     "t": 991.2,
+     "s": "M",
+     "es": "¿A ti te pasaba?",
+     "ko": "It happened to you?"
+    },
+    {
+     "t": 992.4,
+     "s": "M",
+     "es": "¿Y por qué decidiste cambiar esa costumbre?",
+     "ko": "And why did you decide to change that habit?"
+    },
+    {
+     "t": 995.2,
+     "s": "S",
+     "es": "Porque me di cuenta de que no disfrutaba de nada.",
+     "ko": "Because I realized I wasn't enjoying anything."
+    },
+    {
+     "t": 998.2,
+     "s": "S",
+     "es": "Ni disfrutaba bien la serie de televisión, ni disfrutaba realmente las redes sociales.",
+     "ko": "I wasn't properly enjoying the TV series, nor was I really enjoying social media."
+    },
+    {
+     "t": 1004.0,
+     "s": "M",
+     "es": "Entiendo.",
+     "ko": "I see."
+    },
+    {
+     "t": 1004.7,
+     "s": "M",
+     "es": "Estabas haciendo dos cosas por inercia, por aburrimiento, pero sin disfrutar ninguna de las dos de verdad.",
+     "ko": "You were doing two things out of inertia, out of boredom, but without truly enjoying either one."
+    },
+    {
+     "t": 1012.4,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 1013.0,
+     "s": "S",
+     "es": "Era un consumo de información vacío.",
+     "ko": "It was empty information consumption."
+    },
+    {
+     "t": 1015.2,
+     "s": "S",
+     "es": "Ahora, si quiero ver una buena película, dejo el móvil en la mesa de la cocina, lejos del sofá.",
+     "ko": "Now, if I want to watch a good movie, I leave my phone on the kitchen table, far from the sofa."
+    },
+    {
+     "t": 1021.3,
+     "s": "M",
+     "es": "Eres muy estricta y disciplinada contigo misma, Sofía.",
+     "ko": "You're very strict and disciplined with yourself, Sofía."
+    },
+    {
+     "t": 1025.1,
+     "s": "M",
+     "es": "Yo tengo mucha menos fuerza de voluntad por las noches.",
+     "ko": "I have much less willpower in the evenings."
+    },
+    {
+     "t": 1028.3,
+     "s": "S",
+     "es": "No es ser estricta, Mateo, es aprender a disfrutar el momento presente y darle valor a tu tiempo libre.",
+     "ko": "It's not about being strict, Mateo; it's about learning to enjoy the present moment and to value your free time."
+    },
+    {
+     "t": 1034.6,
+     "s": "M",
+     "es": "Tienes mucha razón.",
+     "ko": "You're so right."
+    },
+    {
+     "t": 1035.8,
+     "s": "M",
+     "es": "Me gustaría cambiar eso.",
+     "ko": "I'd like to change that."
+    },
+    {
+     "t": 1037.4,
+     "s": "M",
+     "es": "Quiero disfrutar mis noches de forma más tranquila y con más paz mental.",
+     "ko": "I want to enjoy my evenings more calmly and with more peace of mind."
+    },
+    {
+     "t": 1042.2,
+     "s": "S",
+     "es": "Poco a poco, Mateo, es un proceso.",
+     "ko": "Little by little, Mateo; it's a process."
+    },
+    {
+     "t": 1044.6,
+     "s": "S",
+     "es": "Puedes empezar dejándolo lejos solo 15 minutos y luego ir aumentando el tiempo.",
+     "ko": "You can start by leaving it far away for just 15 minutes and then gradually increase the time."
+    }
+   ]
+  },
+  {
+   "title": "Sleep — a switch-off routine before bed",
+   "lines": [
+    {
+     "t": 1050.3,
+     "s": "M",
+     "es": "¿Sabes?",
+     "ko": "You know what?"
+    },
+    {
+     "t": 1050.9,
+     "s": "M",
+     "es": "Todo esto me hace pensar en cómo dormimos.",
+     "ko": "All this makes me think about how we sleep."
+    },
+    {
+     "t": 1054.0,
+     "s": "M",
+     "es": "¿Crees que esto afecta al sueño?",
+     "ko": "Do you think this affects sleep?"
+    },
+    {
+     "t": 1056.4,
+     "s": "S",
+     "es": "Definitivamente.",
+     "ko": "Definitely."
+    },
+    {
+     "t": 1057.5,
+     "s": "S",
+     "es": "Si estás haciendo tres cosas a la vez hasta el minuto antes de dormir, tu cerebro está demasiado activo.",
+     "ko": "If you're doing three things at once right up to the minute before you sleep, your brain is too active."
+    },
+    {
+     "t": 1064.0,
+     "s": "M",
+     "es": "Sí, a veces cierro los ojos en la cama y mi mente sigue yendo muy rápido.",
+     "ko": "Yes, sometimes I close my eyes in bed and my mind keeps racing."
+    },
+    {
+     "t": 1068.9,
+     "s": "M",
+     "es": "Pienso en mil cosas.",
+     "ko": "I think about a thousand things."
+    },
+    {
+     "t": 1070.5,
+     "s": "S",
+     "es": "Los médicos dicen que necesitamos una rutina de desconexión antes de ir a la cama, bajar el ritmo.",
+     "ko": "Doctors say we need a switch-off routine before going to bed — to slow down."
+    },
+    {
+     "t": 1077.4,
+     "s": "M",
+     "es": "¿Qué significa exactamente una rutina de desconexión?",
+     "ko": "What exactly does a switch-off routine mean?"
+    },
+    {
+     "t": 1080.9,
+     "s": "M",
+     "es": "¿Qué haces tú una hora antes de dormir?",
+     "ko": "What do you do an hour before going to sleep?"
+    },
+    {
+     "t": 1083.9,
+     "s": "S",
+     "es": "Apago todas las pantallas.",
+     "ko": "I turn off all the screens."
+    },
+    {
+     "t": 1086.0,
+     "s": "S",
+     "es": "Ni televisión, ni ordenador, ni móvil.",
+     "ko": "No TV, no computer, no phone."
+    },
+    {
+     "t": 1089.1,
+     "s": "M",
+     "es": "¿Una hora entera sin pantallas?",
+     "ko": "A whole hour without screens?"
+    },
+    {
+     "t": 1091.2,
+     "s": "M",
+     "es": "¿Y qué haces en esa hora?",
+     "ko": "And what do you do in that hour?"
+    },
+    {
+     "t": 1093.0,
+     "s": "M",
+     "es": "¿No te aburres?",
+     "ko": "Don't you get bored?"
+    },
+    {
+     "t": 1094.1,
+     "s": "S",
+     "es": "No me aburro para nada.",
+     "ko": "I don't get bored at all."
+    },
+    {
+     "t": 1095.8,
+     "s": "S",
+     "es": "Leo un libro de papel, me preparo un té caliente o simplemente hablo con mi familia tranquilamente.",
+     "ko": "I read a paper book, make myself a hot tea, or simply talk quietly with my family."
+    },
+    {
+     "t": 1102.4,
+     "s": "M",
+     "es": "Suena muy pacífico.",
+     "ko": "It sounds very peaceful."
+    },
+    {
+     "t": 1103.6,
+     "s": "M",
+     "es": "Yo suelo revisar mis correos de trabajo una última vez mientras estoy en la cama.",
+     "ko": "I usually check my work emails one last time while I'm in bed."
+    },
+    {
+     "t": 1108.5,
+     "s": "S",
+     "es": "Eso es terrible para dormir, Mateo.",
+     "ko": "That's terrible for sleeping, Mateo."
+    },
+    {
+     "t": 1110.8,
+     "s": "S",
+     "es": "Estás llevando el estrés de la oficina directamente a tu almohada.",
+     "ko": "You're bringing the stress of the office straight to your pillow."
+    },
+    {
+     "t": 1115.1,
+     "s": "M",
+     "es": "Tienes razón.",
+     "ko": "You're right."
+    },
+    {
+     "t": 1116.0,
+     "s": "M",
+     "es": "A veces leo un correo complicado y luego me paso media hora dando vueltas en la cama sin poder dormir.",
+     "ko": "Sometimes I read a complicated email and then spend half an hour tossing and turning in bed, unable to sleep."
+    },
+    {
+     "t": 1122.6,
+     "s": "S",
+     "es": "Intenta cambiar eso esta misma noche.",
+     "ko": "Try to change that this very night."
+    },
+    {
+     "t": 1125.1,
+     "s": "S",
+     "es": "Deja el móvil cargando fuera de la habitación y compra un reloj despertador normal.",
+     "ko": "Leave your phone charging outside the bedroom and buy a regular alarm clock."
+    },
+    {
+     "t": 1130.3,
+     "s": "M",
+     "es": "Lo voy a intentar.",
+     "ko": "I'm going to try it."
+    },
+    {
+     "t": 1131.5,
+     "s": "M",
+     "es": "Creo que mi calidad de sueño mejoraría muchísimo si dejo de hacer multitasking en la cama.",
+     "ko": "I think my sleep quality would improve enormously if I stop multitasking in bed."
+    }
+   ]
+  },
+  {
+   "title": "The Pomodoro technique",
+   "lines": [
+    {
+     "t": 1136.8,
+     "s": "S",
+     "es": "Antes de terminar, Mateo, quiero compartir un pequeño truco para concentrarse mejor.",
+     "ko": "Before we finish, Mateo, I want to share a little trick for concentrating better."
+    },
+    {
+     "t": 1142.3,
+     "s": "S",
+     "es": "¿Conoces la técnica Pomodoro?",
+     "ko": "Do you know the Pomodoro technique?"
+    },
+    {
+     "t": 1144.4,
+     "s": "M",
+     "es": "«Pomodoro» significa «tomate» en italiano, ¿verdad?",
+     "ko": "\"Pomodoro\" means \"tomato\" in Italian, right?"
+    },
+    {
+     "t": 1147.6,
+     "s": "M",
+     "es": "¿Qué tiene que ver un tomate con el trabajo?",
+     "ko": "What does a tomato have to do with work?"
+    },
+    {
+     "t": 1150.6,
+     "s": "S",
+     "es": "Sí, significa «tomate».",
+     "ko": "Yes, it means \"tomato.\""
+    },
+    {
+     "t": 1152.1,
+     "s": "S",
+     "es": "El creador de la técnica usaba un reloj de cocina con forma de tomate, por eso se llama así.",
+     "ko": "The creator of the technique used a tomato-shaped kitchen timer; that's why it's called that."
+    },
+    {
+     "t": 1158.3,
+     "s": "M",
+     "es": "Ah, ¡qué curioso!",
+     "ko": "Ah, how curious!"
+    },
+    {
+     "t": 1159.5,
+     "s": "M",
+     "es": "¿Y cómo funciona exactamente esta famosa técnica del tomate?",
+     "ko": "And how exactly does this famous tomato technique work?"
+    },
+    {
+     "t": 1164.0,
+     "s": "S",
+     "es": "Es muy sencillo.",
+     "ko": "It's very simple."
+    },
+    {
+     "t": 1165.3,
+     "s": "S",
+     "es": "Trabajas intensamente en una sola cosa durante 25 minutos, sin distracciones, sin mirar el móvil.",
+     "ko": "You work intensely on a single thing for 25 minutes, with no distractions, without looking at your phone."
+    },
+    {
+     "t": 1173.1,
+     "s": "M",
+     "es": "25 minutos suena a poco tiempo, pero si estás totalmente concentrado, seguro que puedes hacer mucho.",
+     "ko": "25 minutes sounds like a short time, but if you're totally focused, I'm sure you can get a lot done."
+    },
+    {
+     "t": 1180.8,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 1181.4,
+     "s": "S",
+     "es": "Avanzas muchísimo en esos 25 minutos, y cuando suena la alarma tienes que parar obligatoriamente.",
+     "ko": "You make a lot of progress in those 25 minutes, and when the alarm goes off you have to stop, no exceptions."
+    },
+    {
+     "t": 1188.5,
+     "s": "M",
+     "es": "¿Y qué haces cuando suena la alarma?",
+     "ko": "And what do you do when the alarm goes off?"
+    },
+    {
+     "t": 1191.0,
+     "s": "M",
+     "es": "¿Empiezas otro tomate inmediatamente?",
+     "ko": "Do you start another tomato right away?"
+    },
+    {
+     "t": 1193.8,
+     "s": "S",
+     "es": "No.",
+     "ko": "No."
+    },
+    {
+     "t": 1194.1,
+     "s": "S",
+     "es": "Tomas un descanso corto de 5 minutos: te levantas, bebes agua, miras por la ventana, descansas la vista.",
+     "ko": "You take a short 5-minute break: you get up, drink water, look out the window, rest your eyes."
+    },
+    {
+     "t": 1202.0,
+     "s": "M",
+     "es": "Entiendo.",
+     "ko": "I see."
+    },
+    {
+     "t": 1202.6,
+     "s": "M",
+     "es": "Es como pequeños bloques de tiempo, pero muy estructurados.",
+     "ko": "It's like small blocks of time, but very structured."
+    },
+    {
+     "t": 1206.7,
+     "s": "M",
+     "es": "Trabajas y luego premias a tu cerebro con un pequeño descanso.",
+     "ko": "You work and then reward your brain with a little break."
+    },
+    {
+     "t": 1210.9,
+     "s": "S",
+     "es": "Así es.",
+     "ko": "That's right."
+    },
+    {
+     "t": 1211.5,
+     "s": "S",
+     "es": "Y después de cuatro pomodoros, o sea, casi 2 horas, tomas un descanso más largo de 20 o 30 minutos.",
+     "ko": "And after four pomodoros — that is, almost 2 hours — you take a longer break of 20 or 30 minutes."
+    },
+    {
+     "t": 1219.8,
+     "s": "M",
+     "es": "Me gusta mucho esta idea.",
+     "ko": "I really like this idea."
+    },
+    {
+     "t": 1221.2,
+     "s": "M",
+     "es": "Creo que me ayudaría a evitar el estrés que siento cuando hago muchas cosas a la vez en la oficina.",
+     "ko": "I think it would help me avoid the stress I feel when I do many things at once at the office."
+    },
+    {
+     "t": 1226.8,
+     "s": "S",
+     "es": "Te animo a probarlo mañana.",
+     "ko": "I encourage you to try it tomorrow."
+    },
+    {
+     "t": 1228.6,
+     "s": "S",
+     "es": "Existen muchas aplicaciones gratuitas para el móvil que hacen de reloj pomodoro.",
+     "ko": "There are lots of free phone apps that work as a pomodoro timer."
+    },
+    {
+     "t": 1234.0,
+     "s": "S",
+     "es": "Solo asegúrate de ponerlo en modo avión.",
+     "ko": "Just make sure you put it in airplane mode."
+    },
+    {
+     "t": 1236.9,
+     "s": "M",
+     "es": "¿Modo avión?",
+     "ko": "Airplane mode?"
+    },
+    {
+     "t": 1237.8,
+     "s": "M",
+     "es": "Ese es el verdadero superpoder hoy en día: apagar las notificaciones.",
+     "ko": "That's the real superpower these days: turning off notifications."
+    }
+   ]
+  },
+  {
+   "title": "Recap — three key points and plans for tomorrow",
+   "lines": [
+    {
+     "t": 1242.5,
+     "s": "M",
+     "es": "Bueno, Sofía, hemos hablado muchísimo hoy.",
+     "ko": "Well, Sofía, we've talked a great deal today."
+    },
+    {
+     "t": 1245.4,
+     "s": "M",
+     "es": "Ha sido un episodio muy largo y muy completo.",
+     "ko": "It's been a very long and very thorough episode."
+    },
+    {
+     "t": 1248.8,
+     "s": "M",
+     "es": "Necesitamos un pequeño resumen.",
+     "ko": "We need a little summary."
+    },
+    {
+     "t": 1251.1,
+     "s": "S",
+     "es": "Me parece perfecto, Mateo.",
+     "ko": "Sounds perfect to me, Mateo."
+    },
+    {
+     "t": 1252.7,
+     "s": "S",
+     "es": "Vamos a repasar las ideas más importantes para que nuestros oyentes las recuerden bien.",
+     "ko": "Let's go over the most important ideas so that our listeners remember them well."
+    },
+    {
+     "t": 1258.1,
+     "s": "M",
+     "es": "Punto número uno: hacer muchas tareas mentales complejas a la vez simplemente no funciona.",
+     "ko": "Point number one: doing many complex mental tasks at once simply doesn't work."
+    },
+    {
+     "t": 1264.3,
+     "s": "M",
+     "es": "Nuestro cerebro no está diseñado para eso.",
+     "ko": "Our brain isn't designed for that."
+    },
+    {
+     "t": 1267.4,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 1268.0,
+     "s": "S",
+     "es": "Es una ilusión de productividad.",
+     "ko": "It's an illusion of productivity."
+    },
+    {
+     "t": 1270.3,
+     "s": "S",
+     "es": "Es mejor hacer una sola cosa a la vez.",
+     "ko": "It's better to do just one thing at a time."
+    },
+    {
+     "t": 1273.0,
+     "s": "S",
+     "es": "Eres mucho más rápido y cometes muchos menos errores.",
+     "ko": "You're much faster and you make far fewer mistakes."
+    },
+    {
+     "t": 1276.7,
+     "s": "M",
+     "es": "Punto número dos: el multitasking bueno sí existe, pero solo si combinas una tarea física automática con algo relajante o mental.",
+     "ko": "Point number two: good multitasking does exist, but only if you combine an automatic physical task with something relaxing or mental."
+    },
+    {
+     "t": 1285.7,
+     "s": "S",
+     "es": "Sí, como limpiar el polvo de la casa y escuchar este podcast, o caminar por el parque y hablar con tu madre por teléfono.",
+     "ko": "Yes, like dusting the house and listening to this podcast, or walking through the park and talking to your mother on the phone."
+    },
+    {
+     "t": 1294.3,
+     "s": "S",
+     "es": "Esas son excelentes combinaciones.",
+     "ko": "Those are excellent combinations."
+    },
+    {
+     "t": 1296.8,
+     "s": "M",
+     "es": "Punto número tres: necesitamos proteger nuestro tiempo de descanso y nuestras relaciones.",
+     "ko": "Point number three: we need to protect our rest time and our relationships."
+    },
+    {
+     "t": 1302.7,
+     "s": "M",
+     "es": "Ver la tele y mirar el móvil no es descansar de verdad.",
+     "ko": "Watching TV and looking at your phone isn't really resting."
+    },
+    {
+     "t": 1306.0,
+     "s": "S",
+     "es": "Hay que intentar estar en el momento presente, mirar a los ojos a las personas, disfrutar la comida y darle un descanso real a nuestra mente por las noches.",
+     "ko": "We have to try to be in the present moment, look people in the eye, enjoy our food and give our mind a real rest in the evenings."
+    },
+    {
+     "t": 1316.0,
+     "s": "M",
+     "es": "Mi plan personal para mañana es muy claro.",
+     "ko": "My personal plan for tomorrow is very clear."
+    },
+    {
+     "t": 1318.6,
+     "s": "M",
+     "es": "Voy a desayunar en silencio, sin leer correos, y voy a probar la técnica Pomodoro en la oficina.",
+     "ko": "I'm going to have breakfast in silence, without reading emails, and I'm going to try the Pomodoro technique at the office."
+    },
+    {
+     "t": 1324.8,
+     "s": "S",
+     "es": "Ese es un plan fantástico y un gran objetivo.",
+     "ko": "That's a fantastic plan and a great goal."
+    },
+    {
+     "t": 1327.9,
+     "s": "S",
+     "es": "Yo voy a seguir intentando dejar mi móvil lejos cuando estoy cenando o viendo una película.",
+     "ko": "I'm going to keep trying to leave my phone far away when I'm having dinner or watching a movie."
+    },
+    {
+     "t": 1333.6,
+     "s": "M",
+     "es": "Y a ustedes, los que nos escuchan desde sus casas, trabajos o coches, ¿qué les parece todo esto?",
+     "ko": "And you, those listening to us from your homes, workplaces or cars — what do you think of all this?"
+    },
+    {
+     "t": 1339.5,
+     "s": "M",
+     "es": "¿Hacen mucho multitasking en su día a día?",
+     "ko": "Do you multitask a lot in your day-to-day life?"
+    },
+    {
+     "t": 1342.2,
+     "s": "S",
+     "es": "Nos encantaría saber sus opiniones.",
+     "ko": "We'd love to hear your opinions."
+    },
+    {
+     "t": 1344.5,
+     "s": "S",
+     "es": "Siempre pueden escribirnos y contarnos si tienen rutinas parecidas a las de Mateo o las que yo tengo.",
+     "ko": "You can always write to us and tell us whether your routines are similar to Mateo's or to mine."
+    }
+   ]
+  },
+  {
+   "title": "Useful expressions and goodbye",
+   "lines": [
+    {
+     "t": 1351.5,
+     "s": "M",
+     "es": "Antes de decir adiós, queremos recordarles algunas expresiones útiles que hemos usado mucho hoy.",
+     "ko": "Before saying goodbye, we want to remind you of some useful expressions we've used a lot today."
+    },
+    {
+     "t": 1360.0,
+     "s": "S",
+     "es": "Sí, claro.",
+     "ko": "Yes, of course."
+    },
+    {
+     "t": 1361.0,
+     "s": "S",
+     "es": "Recuerden la frase principal: «hacer dos cosas a la vez».",
+     "ko": "Remember the main phrase: \"hacer dos cosas a la vez\" — to do two things at once."
+    },
+    {
+     "t": 1366.5,
+     "s": "S",
+     "es": "En España y Latinoamérica usamos mucho esta frase para hablar de multitasking: «hacer dos cosas a la vez».",
+     "ko": "In Spain and Latin America we use this phrase a lot to talk about multitasking: \"hacer dos cosas a la vez.\""
+    },
+    {
+     "t": 1377.1,
+     "s": "M",
+     "es": "También usamos mucho el verbo «concentrarse».",
+     "ko": "We also use the verb \"concentrarse\" a lot."
+    },
+    {
+     "t": 1381.6,
+     "s": "M",
+     "es": "Es una palabra clave hoy.",
+     "ko": "It's a key word today."
+    },
+    {
+     "t": 1383.9,
+     "s": "S",
+     "es": "«Concentrarse» significa poner toda tu atención mental y física en una sola actividad, no pensar en nada más.",
+     "ko": "\"Concentrarse\" means putting all your mental and physical attention on a single activity, not thinking about anything else."
+    },
+    {
+     "t": 1394.0,
+     "s": "M",
+     "es": "Y cuando tenemos demasiadas cosas urgentes que hacer, decimos que estamos agobiados o estresados.",
+     "ko": "And when we have too many urgent things to do, we say we're overwhelmed or stressed."
+    },
+    {
+     "t": 1404.0,
+     "s": "S",
+     "es": "Estar agobiado es un sentimiento muy normal y humano en estos tiempos de tanta información.",
+     "ko": "Feeling overwhelmed is a very normal, human feeling in these times of so much information."
+    },
+    {
+     "t": 1412.8,
+     "s": "S",
+     "es": "No pasa absolutamente nada por sentirse así.",
+     "ko": "There's absolutely nothing wrong with feeling that way."
+    },
+    {
+     "t": 1417.0,
+     "s": "M",
+     "es": "Lo más importante es aprender a respirar profundo, parar un momento, organizar nuestras prioridades y hacer una cosa cada vez.",
+     "ko": "The most important thing is to learn to breathe deeply, stop for a moment, organize our priorities and do one thing at a time."
+    },
+    {
+     "t": 1428.1,
+     "s": "S",
+     "es": "Exacto, Mateo.",
+     "ko": "Exactly, Mateo."
+    },
+    {
+     "t": 1429.6,
+     "s": "S",
+     "es": "Se trata de ir poco a poco.",
+     "ko": "It's about going little by little."
+    },
+    {
+     "t": 1432.4,
+     "s": "S",
+     "es": "Cambiar de hábitos lleva su tiempo.",
+     "ko": "Changing habits takes time."
+    },
+    {
+     "t": 1435.9,
+     "s": "S",
+     "es": "No es magia, es un proceso de aprendizaje sobre nosotros mismos.",
+     "ko": "It's not magic; it's a process of learning about ourselves."
+    },
+    {
+     "t": 1441.8,
+     "s": "M",
+     "es": "Ha sido una conversación verdaderamente fantástica, Sofía.",
+     "ko": "It's been a truly fantastic conversation, Sofía."
+    },
+    {
+     "t": 1446.7,
+     "s": "M",
+     "es": "Siento que he aprendido mucho sobre mí mismo hoy.",
+     "ko": "I feel I've learned a lot about myself today."
+    },
+    {
+     "t": 1450.5,
+     "s": "S",
+     "es": "Yo también, Mateo.",
+     "ko": "Me too, Mateo."
+    },
+    {
+     "t": 1452.0,
+     "s": "S",
+     "es": "Siempre es un placer enorme hablar contigo de estos temas y compartirlo con todos nuestros estudiantes de español.",
+     "ko": "It's always a huge pleasure to talk with you about these topics and share it with all our Spanish students."
+    },
+    {
+     "t": 1460.9,
+     "s": "M",
+     "es": "Si les gustó este episodio especial y extendido, los invitamos a repetir las frases útiles en voz alta.",
+     "ko": "If you liked this special extended episode, we invite you to repeat the useful phrases out loud."
+    },
+    {
+     "t": 1469.7,
+     "s": "M",
+     "es": "Es el mejor ejercicio para su boca y su cerebro.",
+     "ko": "It's the best exercise for your mouth and your brain."
+    },
+    {
+     "t": 1474.0,
+     "s": "S",
+     "es": "Sí, por favor, repitan con nosotros en casa y, mientras tanto, piensen un poco en su propia rutina diaria.",
+     "ko": "Yes, please, repeat along with us at home and, in the meantime, think a little about your own daily routine."
+    },
+    {
+     "t": 1483.4,
+     "s": "S",
+     "es": "¿Qué pueden simplificar hoy?",
+     "ko": "What can you simplify today?"
+    },
+    {
+     "t": 1485.8,
+     "s": "M",
+     "es": "Muchísimas gracias por escuchar Easy Spanish Podcast.",
+     "ko": "Thank you so much for listening to Easy Spanish Podcast."
+    },
+    {
+     "t": 1490.2,
+     "s": "M",
+     "es": "Su apoyo nos ayuda mucho y nos motiva para seguir creando contenido para que sigan practicando.",
+     "ko": "Your support helps us a lot and motivates us to keep creating content so you can keep practicing."
+    },
+    {
+     "t": 1497.4,
+     "s": "S",
+     "es": "Esperamos que tengan un día maravilloso y muy tranquilo.",
+     "ko": "We hope you have a wonderful and very peaceful day."
+    },
+    {
+     "t": 1501.5,
+     "s": "M",
+     "es": "Nos vemos en el próximo episodio de Easy Spanish Podcast.",
+     "ko": "See you in the next episode of Easy Spanish Podcast."
+    },
+    {
+     "t": 1505.8,
+     "s": "S",
+     "es": "Hasta pronto a todos.",
+     "ko": "See you soon, everyone."
+    },
+    {
+     "t": 1507.5,
+     "s": "M",
+     "es": "Un abrazo muy fuerte y hasta la próxima semana.",
+     "ko": "A big hug, and see you next week."
+    }
+   ]
+  }
+ ]
+}
