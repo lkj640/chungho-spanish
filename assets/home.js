@@ -13,6 +13,7 @@
   // 언어별로 함께 보는 다른 공부 사이트
   const SITES = {
     es: [{ emoji: "🥕", title: "당근 스페인어 스터디", desc: "매주 일요일 오전 10시 · 팟캐스트 듣기와 학습 교재", url: "https://lkj640.github.io/carrot_spanish/" }],
+    ja: [{ emoji: "🥕", title: "일어수다방 · 당근 일본어 모임", desc: "일본어 회화 모임의 이번 주 공지와 지난 모임 기록", url: "https://lkj640.github.io/carrot_japanese_meetup/" }],
     zh: [{ emoji: "🥕", title: "당근 중국어 스터디", desc: "매주 목요일 저녁 · 중국어 회화 듣기와 학습 교재", url: "https://lkj640.github.io/carrot_chinese/" }],
   };
   // 통합 단어장 카드: 오늘 복습할 단어 수(이 기기 기록)를 함께 보여줘요
