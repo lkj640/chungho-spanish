@@ -1,0 +1,332 @@
+{
+  "translation": "en",
+  "lang": "es",
+  "date": "2026-12-15",
+  "title": "성공의 심리학 — 동기보다 규율, 완벽보다 진전",
+  "es": "El fracaso no es lo contrario del éxito; es una parte del éxito.",
+  "emoji": "🧗",
+  "level": "B1",
+  "channel": "Easy Spanish Podcast",
+  "videoTitle": "The psychology of success (B1) | Learn español with Podcast | episode 52 | Easy Spanish",
+  "youtube": "n6Z7V0P38EQ",
+  "duration": "14:17",
+  "speakers": {
+    "M": "Mateo",
+    "S": "Sofía"
+  },
+  "hideCast": true,
+  "summary": "마테오와 소피아가 '성공의 심리학(la psicología del éxito)'을 쉬운 스페인어로 이야기해요. 성공은 돈이나 명성만이 아니라 마음에서 시작한다는 이야기로 출발해, 하루 열두 시간 일하는 게 성공이라고 믿던 소피아의 예전 생각, 과정을 즐기기(disfrutar el proceso), 실패를 배움의 일부로 보는 성장 마인드셋(la mentalidad de crecimiento), 이상적인 아침 루틴과 기차·버스를 놓치는 현실, 운이냐 노력이냐, 사라지기 쉬운 동기 대신 규율과 작은 습관(저녁 먹고 10분 공부), 실패에 대한 두려움과 넘어지며 걷기를 배우는 아이, 가면 증후군과 성취 적어 보기, 함께 시간을 보내는 다섯 사람, 잠과 밤 루틴, 자기 자신에게 다정하기(la compasión hacia uno mismo)까지 차례로 살펴보고 끝에 요점을 정리해요. 불완료과거(antes…)와 단순과거, 조건법(sería), 접속법이 들어간 aunque / cuando / que 구문, 재귀동사와 '우리 자신에게' 표현, 동사원형 주어, 명령형(No comparen)을 익히기 좋은 B1 회화예요.",
+  "topics": [
+    "성공이란: tener éxito · el dinero y la fama · un logro · el equilibrio · la paz mental",
+    "과정 즐기기: disfrutar el proceso · la meta final · a largo plazo · una actitud diaria",
+    "성장 마인드셋: la mentalidad de crecimiento · fallar · el aprendizaje · las habilidades · paciencia y constancia",
+    "루틴과 현실: levantarse temprano · meditar · perder el tren · el tráfico · la inteligencia emocional",
+    "동기와 규율: la suerte · el trabajo duro · la motivación · la disciplina · crear un hábito",
+    "두려움: el miedo al fracaso · equivocarse · la perfección · el síndrome del impostor · un fraude · anotar los logros",
+    "주변 사람과 쉼: rodearse de · quejarse · apoyar · el descanso · la falta de sueño · las pantallas",
+    "자기 연민과 문법: la compasión hacia uno mismo · rendirse / 불완료과거 vs 단순과거 · 조건법 · 접속법(aunque, cuando, que) · 재귀 nos · 명령형"
+  ],
+  "grammar": [
+    {
+      "title": "① 불완료과거 — 예전의 생각과 습관 (antes…)",
+      "lead": "예전에 늘 그랬던 상태·습관·생각은 <b>불완료과거</b>로 말해요. 소피아가 '예전의 나'를 이야기할 때 antes와 함께 계속 써요. -ar 동사는 -aba, -er/-ir 동사는 -ía 어미예요.",
+      "table": {
+        "head": ["infinitivo", "imperfecto", "meaning"],
+        "rows": [
+          ["sentirse", "me sentía", "I used to feel"],
+          ["pensar", "pensaba", "I used to think"],
+          ["ser", "era", "it was / used to be"],
+          ["tener", "tenías", "you used to have"],
+          ["estudiar", "estudiaba", "I used to study"],
+          ["querer", "no quería", "I didn't want to"]
+        ]
+      },
+      "examples": [
+        ["Antes yo me sentía muy mal y culpable si no empezaba mi día de forma perfecta.", "I used to feel really bad and guilty if I didn't start my day perfectly."],
+        ["Antes pensaba que el éxito era trabajar doce horas al día sin parar.", "I used to think success meant working twelve hours a day without stopping."],
+        ["¿Cómo era tu mentalidad antes, cuando eras más joven?", "What was your mindset like before, when you were younger?"],
+        ["Estudiaba diez minutos todos los días después de cenar.", "I studied for ten minutes every day after dinner."],
+        ["Antes yo no quería hablar en otros idiomas porque tenía mucho miedo de parecer tonta.", "I used to not want to speak other languages because I was so afraid of looking silly."]
+      ],
+      "tip": "antes(예전에) ↔ ahora(지금)의 대비를 눈여겨보세요: Antes pensaba que… / Pero ahora entiendo que…"
+    },
+    {
+      "title": "② 단순과거 — 어제 한 번 일어난 일",
+      "lead": "ayer, el mes pasado, esta mañana처럼 끝난 시점에 한 번 일어난 일은 <b>단순과거</b>로 말해요. 배경(피곤했다, 추웠다)은 불완료과거, 사건(갔다, 껐다)은 단순과거예요.",
+      "table": {
+        "head": ["infinitivo", "pretérito (yo)", "meaning"],
+        "rows": [
+          ["tener", "tuve", "I had"],
+          ["ir / ser", "fui", "I went / I was"],
+          ["decir", "dije", "I said"],
+          ["apagar", "apagué", "I turned off"],
+          ["crear", "creé", "I created"],
+          ["entender", "entendí", "I understood"]
+        ]
+      },
+      "examples": [
+        ["Hoy apagué el despertador cuatro veces.", "Today I turned off the alarm clock four times."],
+        ["Ayer tuve un día muy difícil en el trabajo y me sentí frustrado.", "Yesterday I had a very hard day at work and I felt frustrated."],
+        ["Estaba muy cansado y hacía frío. — Fui al gimnasio.", "I was very tired and it was cold. — I went to the gym."],
+        ["Primero, respiré profundo. Después me dije a mí misma que fallar es una parte natural del aprendizaje.", "First, I took a deep breath. Then I told myself that failing is a natural part of learning."],
+        ["Cuando empecé a estudiar inglés estaba muy motivada, pero después de un mes la motivación bajó.", "When I started studying English I was very motivated, but after a month the motivation dropped."]
+      ],
+      "tip": "-gar 동사는 yo에서 철자가 바뀌어요: apagar → apagué. empezar → empecé도 같은 원리예요. creé(만들었다)와 creo(생각한다, creer)를 헷갈리지 마세요."
+    },
+    {
+      "title": "③ 조건법 — 이상적인 상황 상상하기 (sería)",
+      "lead": "'~일 텐데, ~할 거야'처럼 상상·가정을 말할 때 <b>조건법</b>(동사원형 + -ía)을 써요. 소피아가 '이상적인 루틴은 어떨까?' 하고 묻고 마테오가 같은 형태로 답해요.",
+      "examples": [
+        ["¿Cómo sería tu rutina ideal cuando te sientes realmente exitoso?", "What would your ideal routine be when you feel truly successful?"],
+        ["Mi rutina ideal sería levantarme temprano, hacer media hora de ejercicio, meditar y luego leer un buen libro.", "My ideal routine would be to get up early, do half an hour of exercise, meditate and then read a good book."]
+      ],
+      "tip": "sería 뒤에 동사원형을 죽 늘어놓으면 '~하고, ~하고, ~하는 것일 거야'가 돼요. 현실과 다를 때는 Ojalá(그랬으면 좋겠다)로 받으면 자연스러워요: —¿Y logras hacerlo todos los días? —Ojalá."
+    },
+    {
+      "title": "④ 접속법 — aunque · cuando · que + 접속법",
+      "lead": "아직 일어나지 않았거나 가정하는 일, 바라는 일에는 <b>접속법</b>을 써요. 이 에피소드에는 aunque(설령 ~해도), cuando(앞으로 ~할 때), no significa que, personas que…(그런 사람이라면), queremos que 구문이 나와요.",
+      "table": {
+        "head": ["infinitivo", "subjuntivo", "pattern"],
+        "rows": [
+          ["cometer", "cometas", "aunque cometas errores"],
+          ["querer", "quieras", "aunque no quieras"],
+          ["llegar", "llegue", "cuando llegue la oportunidad"],
+          ["ser", "sea", "no significa que… sea"],
+          ["apoyar", "apoyen", "personas que nos apoyen"],
+          ["pensar", "piensen", "queremos que piensen"]
+        ]
+      },
+      "examples": [
+        ["Ya tienes éxito, aunque a veces cometas errores.", "You're already successful, even if you sometimes make mistakes."],
+        ["La disciplina es hacer las cosas aunque no quieras hacerlas.", "Discipline is doing things even when you don't want to do them."],
+        ["Estarás listo cuando llegue la oportunidad perfecta.", "You'll be ready when the perfect opportunity comes."],
+        ["Perder el autobús no significa que todo el día sea un fracaso.", "Missing the bus doesn't mean the whole day is a failure."],
+        ["Es importante rodearnos de personas que nos apoyen y que celebren nuestro crecimiento personal.", "It's important to surround ourselves with people who support us and celebrate our personal growth."],
+        ["Queridos oyentes, queremos que piensen en esto.", "Dear listeners, we want you to think about this."]
+      ],
+      "tip": "cuando + 접속법은 미래의 일(cuando llegue), cuando + 직설법은 습관이나 과거(cuando estás cansado, cuando empecé)예요."
+    },
+    {
+      "title": "⑤ 재귀·상호 nos와 '자기 자신' — nosotros mismos, uno mismo",
+      "lead": "'우리 자신을 / 자신에게'는 <b>nos + 동사</b>로 말하고, 강조할 때 <b>con / en nosotros mismos</b>를 덧붙여요. 일반적인 '자기 자신'은 <b>uno mismo</b>, 여성 1인칭은 <b>a mí misma</b>예요.",
+      "examples": [
+        ["Me dije a mí misma que fallar es una parte natural del aprendizaje.", "I told myself that failing is a natural part of learning."],
+        ["¿Por qué somos tan duros con nosotros mismos cuando somos adultos?", "Why are we so hard on ourselves when we're adults?"],
+        ["Nos hablamos muy mal en nuestra propia cabeza.", "We talk to ourselves very harshly in our own heads."],
+        ["¿Te refieres a perdonarnos cuando nos equivocamos en algo?", "Do you mean forgiving ourselves when we get something wrong?"],
+        ["La compasión hacia uno mismo también es fundamental.", "Self-compassion is also essential."],
+        ["Si trabajas mucho en ti mismo, estarás listo.", "If you work hard on yourself, you'll be ready."]
+      ],
+      "tip": "동사원형 뒤에는 대명사를 붙여 써요: perdonarnos, rodearnos, hablarnos, rendirnos, quejarte. 재귀동사 equivocarse(틀리다), quejarse(불평하다), rendirse(포기하다), caerse(넘어지다)도 함께 외워 두세요."
+    },
+    {
+      "title": "⑥ 동사원형을 주어로 — '~하는 것은'",
+      "lead": "스페인어에서는 <b>동사원형</b>이 그대로 명사처럼 주어가 돼요. 영어의 -ing 주어에 해당해요. '성공이란 ~하는 것'을 정의할 때도 ser + 동사원형을 써요.",
+      "examples": [
+        ["Disfrutar el proceso es fundamental para tener éxito a largo plazo.", "Enjoying the process is essential for long-term success."],
+        ["Fallar es una parte natural del aprendizaje.", "Failing is a natural part of learning."],
+        ["Buscar la perfección solo trae ansiedad y estrés.", "Seeking perfection only brings anxiety and stress."],
+        ["Dormir bien es una excelente estrategia de éxito.", "Sleeping well is an excellent strategy for success."],
+        ["Anotar nuestros pequeños éxitos diarios nos ayuda a ganar mucha confianza.", "Noting down our small daily successes helps us gain a lot of confidence."],
+        ["El éxito también es tener equilibrio, salud y paz mental.", "Success is also having balance, health and peace of mind."]
+      ],
+      "tip": "현재분사(-ando / -iendo)는 주어로 쓰지 않아요. ✗ Durmiendo bien es… → ✓ Dormir bien es…"
+    },
+    {
+      "title": "⑦ ustedes 명령형과 권유 — No comparen, Creen, Hablemos",
+      "lead": "청취자 여러분(ustedes)에게 하는 명령·부탁은 <b>접속법 3인칭 복수</b> 형태예요. 부정 명령도 같은 형태에 no만 붙여요. '우리 ~합시다'는 nosotros 접속법(Hablemos)을 써요.",
+      "table": {
+        "head": ["infinitivo", "imperativo", "meaning"],
+        "rows": [
+          ["comparar", "no comparen", "don't compare (you all)"],
+          ["crear", "creen", "create (you all)"],
+          ["cuidarse", "cuídense", "take care (you all)"],
+          ["hablar", "hablemos", "let's talk"],
+          ["preocuparse", "no te preocupes", "don't worry (tú)"]
+        ]
+      },
+      "examples": [
+        ["No comparen su capítulo número uno con el capítulo veinte de otra persona.", "Don't compare your chapter one with someone else's chapter twenty."],
+        ["Creen el hábito de escuchar un poco cada día.", "Build the habit of listening a little every day."],
+        ["Hablemos de las rutinas, Mateo.", "Let's talk about routines, Mateo."],
+        ["Si un amigo falla, le decimos: «No te preocupes».", "If a friend fails, we tell them, \"Don't worry.\""],
+        ["Adiós a todos. Cuídense mucho.", "Goodbye, everyone. Take good care of yourselves."]
+      ],
+      "tip": "여기서 Creen은 crear(만들다)의 명령형이에요. creer(믿다)의 직설법 creen(그들은 믿는다)과 철자가 같으니 문맥으로 구별하세요."
+    }
+  ],
+  "phrases": [
+    ["No pasa nada.", "It's fine. / No big deal."],
+    ["Ah, ya entiendo.", "Ah, now I get it."],
+    ["Eso mismo.", "Exactly that."],
+    ["¿Qué quieres decir exactamente?", "What exactly do you mean?"],
+    ["Te entiendo perfectamente.", "I understand you perfectly."],
+    ["Poco a poco se llega muy lejos.", "Little by little, you can go very far."],
+    ["Ojalá.", "I wish. / If only."],
+    ["A mí me pasa lo mismo.", "The same thing happens to me."],
+    ["Yo estoy totalmente de acuerdo.", "I totally agree."],
+    ["La suerte favorece a las mentes preparadas.", "Luck favors prepared minds."],
+    ["A todos nos pasa.", "It happens to all of us."],
+    ["Tiene mucho sentido.", "That makes a lot of sense."],
+    ["Sin duda.", "No doubt."],
+    ["Me parece perfecto.", "Sounds perfect to me."]
+  ],
+  "vocab": [
+    {"es": "el éxito", "ko": "success", "ex": "Yo creo que el éxito empieza en la mente.", "exKo": "I think success starts in the mind."},
+    {"es": "tener éxito", "ko": "to be successful, to succeed", "ex": "¿Qué significa realmente tener éxito en la vida diaria?", "exKo": "What does it really mean to be successful in daily life?"},
+    {"es": "la fama", "ko": "fame", "ex": "Pensamos que el éxito es solo tener mucho dinero o fama.", "exKo": "We think success is just having lots of money or fame."},
+    {"es": "el logro", "ko": "achievement", "ex": "Eso es un gran logro.", "exKo": "That's a great achievement."},
+    {"es": "el despertador", "ko": "alarm clock", "ex": "Hoy apagué el despertador cuatro veces.", "exKo": "Today I turned off the alarm clock four times."},
+    {"es": "apagar", "ko": "to turn off", "ex": "Hoy apagué el despertador cuatro veces.", "exKo": "Today I turned off the alarm clock four times."},
+    {"es": "culpable", "ko": "guilty", "ex": "Antes yo me sentía muy mal y culpable.", "exKo": "I used to feel really bad and guilty."},
+    {"es": "la mentalidad", "ko": "mindset", "ex": "¿Cómo era tu mentalidad antes, cuando eras más joven?", "exKo": "What was your mindset like before, when you were younger?"},
+    {"es": "estresado/a", "ko": "stressed", "ex": "Me sentía muy estresada todo el tiempo.", "exKo": "I felt very stressed all the time."},
+    {"es": "el esfuerzo", "ko": "effort", "ex": "Tenías una idea del éxito muy asociada al esfuerzo extremo.", "exKo": "Your idea of success was closely tied to extreme effort."},
+    {"es": "el cansancio", "ko": "tiredness, exhaustion", "ex": "Una idea del éxito muy asociada al esfuerzo extremo y al cansancio.", "exKo": "An idea of success closely tied to extreme effort and exhaustion."},
+    {"es": "el equilibrio", "ko": "balance", "ex": "El éxito también es tener equilibrio, salud y paz mental.", "exKo": "Success is also having balance, health and peace of mind."},
+    {"es": "la paz mental", "ko": "peace of mind", "ex": "Les deseamos mucho éxito y mucha paz mental esta semana.", "exKo": "We wish you lots of success and peace of mind this week."},
+    {"es": "disfrutar", "ko": "to enjoy", "ex": "Disfrutar el proceso es fundamental.", "exKo": "Enjoying the process is essential."},
+    {"es": "a largo plazo", "ko": "in the long term", "ex": "Los hábitos pequeños y diarios son el secreto del éxito a largo plazo.", "exKo": "Small, daily habits are the secret to long-term success."},
+    {"es": "la meta", "ko": "goal", "ex": "No debemos pensar solamente en la meta final.", "exKo": "We shouldn't think only about the final goal."},
+    {"es": "cometer errores", "ko": "to make mistakes", "ex": "Ya tienes éxito, aunque a veces cometas errores.", "exKo": "You're already successful, even if you sometimes make mistakes."},
+    {"es": "la actitud", "ko": "attitude", "ex": "El éxito es una actitud diaria, no solo un resultado final.", "exKo": "Success is a daily attitude, not just a final result."},
+    {"es": "frustrado/a", "ko": "frustrated", "ex": "Ayer tuve un día muy difícil en el trabajo y me sentí frustrado.", "exKo": "Yesterday I had a very hard day at work and I felt frustrated."},
+    {"es": "desmotivado/a", "ko": "unmotivated", "ex": "Estaba muy desmotivada.", "exKo": "I was really unmotivated."},
+    {"es": "respirar profundo", "ko": "to take a deep breath", "ex": "Primero, respiré profundo.", "exKo": "First, I took a deep breath."},
+    {"es": "fallar", "ko": "to fail", "ex": "Necesitamos fallar para aprender.", "exKo": "We need to fail in order to learn."},
+    {"es": "el aprendizaje", "ko": "learning", "ex": "Fallar es una parte natural del aprendizaje.", "exKo": "Failing is a natural part of learning."},
+    {"es": "la mentalidad de crecimiento", "ko": "growth mindset", "ex": "Esa es la famosa mentalidad de crecimiento.", "exKo": "That's the famous growth mindset."},
+    {"es": "la habilidad", "ko": "ability, skill", "ex": "Explica que nuestras habilidades no son fijas.", "exKo": "It explains that our abilities aren't fixed."},
+    {"es": "fijo/a", "ko": "fixed", "ex": "Nuestras habilidades no son fijas.", "exKo": "Our abilities aren't fixed."},
+    {"es": "triunfar", "ko": "to succeed, to triumph", "ex": "Tenemos muchas más posibilidades de triunfar en el futuro.", "exKo": "We have a much better chance of succeeding in the future."},
+    {"es": "la constancia", "ko": "perseverance, consistency", "ex": "Todo es cuestión de paciencia y constancia.", "exKo": "It's all a matter of patience and perseverance."},
+    {"es": "exitoso/a", "ko": "successful", "ex": "¿Cómo sería tu rutina ideal cuando te sientes realmente exitoso?", "exKo": "What would your ideal routine be when you feel truly successful?"},
+    {"es": "meditar", "ko": "to meditate", "ex": "Hacer media hora de ejercicio, meditar y luego leer un buen libro.", "exKo": "Do half an hour of exercise, meditate and then read a good book."},
+    {"es": "lograr", "ko": "to manage to, to achieve", "ex": "¿Y logras hacer toda esa rutina todos los días?", "exKo": "And do you manage to do that whole routine every day?"},
+    {"es": "perder el tren", "ko": "to miss the train", "ex": "Tengo que correr para no perder el tren.", "exKo": "I have to run so I don't miss the train."},
+    {"es": "el fracaso", "ko": "failure", "ex": "El fracaso no es lo contrario del éxito.", "exKo": "Failure isn't the opposite of success."},
+    {"es": "reaccionar ante", "ko": "to react to", "ex": "Podemos elegir cómo reaccionar ante los problemas diarios.", "exKo": "We can choose how to react to everyday problems."},
+    {"es": "la inteligencia emocional", "ko": "emotional intelligence", "ex": "Eso es tener inteligencia emocional.", "exKo": "That's what emotional intelligence is."},
+    {"es": "depender de", "ko": "to depend on", "ex": "¿Tú crees que el éxito depende de la suerte o del trabajo duro?", "exKo": "Do you think success depends on luck or on hard work?"},
+    {"es": "la suerte", "ko": "luck", "ex": "La suerte favorece a las mentes preparadas.", "exKo": "Luck favors prepared minds."},
+    {"es": "el trabajo duro", "ko": "hard work", "ex": "Hemos hablado del trabajo duro, de los miedos y de la disciplina.", "exKo": "We've talked about hard work, fears and discipline."},
+    {"es": "clave", "ko": "key, crucial", "ex": "La preparación es clave.", "exKo": "Preparation is key."},
+    {"es": "la oportunidad", "ko": "opportunity", "ex": "Estarás listo cuando llegue la oportunidad perfecta.", "exKo": "You'll be ready when the perfect opportunity comes."},
+    {"es": "desaparecer", "ko": "to disappear", "ex": "A veces la sientes y a veces desaparece por completo.", "exKo": "Sometimes you feel it and sometimes it disappears completely."},
+    {"es": "la disciplina", "ko": "discipline", "ex": "Ahí es donde entra la disciplina.", "exKo": "That's where discipline comes in."},
+    {"es": "el hábito", "ko": "habit", "ex": "Creé un hábito.", "exKo": "I created a habit."},
+    {"es": "convertirse en", "ko": "to become, to turn into", "ex": "Se convirtió en parte de mi rutina.", "exKo": "It became part of my routine."},
+    {"es": "el miedo", "ko": "fear", "ex": "Es un miedo muy normal.", "exKo": "It's a very normal fear."},
+    {"es": "equivocarse", "ko": "to be wrong, to make a mistake", "ex": "El miedo a equivocarnos nos paraliza muchas veces.", "exKo": "The fear of getting it wrong often paralyzes us."},
+    {"es": "paralizar", "ko": "to paralyze", "ex": "El miedo a hacer las cosas mal nos paraliza muchas veces.", "exKo": "The fear of doing things badly often paralyzes us."},
+    {"es": "tonto/a", "ko": "silly, foolish", "ex": "Tenía mucho miedo de parecer tonta o cometer errores.", "exKo": "I was so afraid of looking silly or making mistakes."},
+    {"es": "superar", "ko": "to overcome", "ex": "¿Cómo lograste superar ese miedo al fracaso?", "exKo": "How did you manage to overcome that fear of failure?"},
+    {"es": "caerse", "ko": "to fall down", "ex": "Un niño se cae muchas veces antes de aprender a caminar.", "exKo": "A child falls many times before learning to walk."},
+    {"es": "ser duro con", "ko": "to be hard on", "ex": "¿Por qué somos tan duros con nosotros mismos?", "exKo": "Why are we so hard on ourselves?"},
+    {"es": "la ansiedad", "ko": "anxiety", "ex": "Buscar la perfección solo trae ansiedad y estrés.", "exKo": "Seeking perfection only brings anxiety and stress."},
+    {"es": "el síndrome del impostor", "ko": "impostor syndrome", "ex": "Leí un artículo sobre algo llamado «el síndrome del impostor».", "exKo": "I read an article about something called \"impostor syndrome.\""},
+    {"es": "merecer", "ko": "to deserve", "ex": "Sientes que no lo mereces.", "exKo": "You feel you don't deserve it."},
+    {"es": "el fraude", "ko": "fraud", "ex": "Sientes que eres un fraude.", "exKo": "You feel like a fraud."},
+    {"es": "combatir", "ko": "to fight, to combat", "ex": "¿Cómo podemos combatir ese pensamiento negativo?", "exKo": "How can we fight that negative thought?"},
+    {"es": "anotar", "ko": "to note down", "ex": "Anotar nuestros pequeños éxitos diarios nos ayuda a ganar confianza.", "exKo": "Noting down our small daily successes helps us gain confidence."},
+    {"es": "la confianza", "ko": "confidence", "ex": "Nos ayuda a ganar mucha confianza en nosotros mismos.", "exKo": "It helps us gain a lot of confidence in ourselves."},
+    {"es": "el cuaderno", "ko": "notebook", "ex": "Nuestros oyentes pueden escribir en un cuaderno.", "exKo": "Our listeners can write in a notebook."},
+    {"es": "la victoria", "ko": "victory, win", "ex": "Hay que celebrar las pequeñas victorias.", "exKo": "We have to celebrate the small victories."},
+    {"es": "rodear / rodearse de", "ko": "to surround / to surround oneself with", "ex": "Es importante rodearnos de personas que nos apoyen.", "exKo": "It's important to surround ourselves with people who support us."},
+    {"es": "el promedio", "ko": "average", "ex": "Eres el promedio de las cinco personas con las que pasas más tiempo.", "exKo": "You are the average of the five people you spend the most time with."},
+    {"es": "quejarse", "ko": "to complain", "ex": "Si tus amigos se quejan siempre, tú también vas a quejarte más.", "exKo": "If your friends always complain, you're going to complain more too."},
+    {"es": "apoyar", "ko": "to support", "ex": "Personas que nos apoyen y que celebren nuestro crecimiento personal.", "exKo": "People who support us and celebrate our personal growth."},
+    {"es": "el descanso", "ko": "rest", "ex": "El descanso es vital.", "exKo": "Rest is vital."},
+    {"es": "la falta de sueño", "ko": "lack of sleep", "ex": "Muchas personas confunden el éxito con la falta de sueño.", "exKo": "Many people confuse success with lack of sleep."},
+    {"es": "premiar", "ko": "to reward", "ex": "La cultura moderna a veces premia a la gente que duerme solo cuatro horas.", "exKo": "Modern culture sometimes rewards people who sleep only four hours."},
+    {"es": "el cerebro", "ko": "brain", "ex": "El cerebro necesita dormir para procesar la información.", "exKo": "The brain needs sleep to process information."},
+    {"es": "la pantalla", "ko": "screen", "ex": "La luz de las pantallas es muy mala.", "exKo": "The light from screens is very bad."},
+    {"es": "la compasión", "ko": "compassion", "ex": "La compasión hacia uno mismo también es fundamental.", "exKo": "Self-compassion is also essential."},
+    {"es": "perdonar", "ko": "to forgive", "ex": "¿Te refieres a perdonarnos cuando nos equivocamos en algo?", "exKo": "Do you mean forgiving ourselves when we get something wrong?"},
+    {"es": "el cariño", "ko": "affection, care", "ex": "Hablarnos con cariño cuando estamos cansados o cuando fallamos.", "exKo": "To speak kindly to ourselves when we're tired or when we fail."},
+    {"es": "rendirse", "ko": "to give up", "ex": "Nos ayuda a mantener la energía positiva en lugar de rendirnos rápido.", "exKo": "It helps us keep our positive energy instead of giving up quickly."},
+    {"es": "valioso/a", "ko": "valuable", "ex": "Hemos compartido mucha información valiosa hoy.", "exKo": "We've shared a lot of valuable information today."},
+    {"es": "el resumen", "ko": "summary, recap", "ex": "Es un buen momento para un resumen suave.", "exKo": "It's a good moment for a gentle recap."},
+    {"es": "obsesionarse con", "ko": "to obsess over", "ex": "No debemos obsesionarnos solo con la meta final.", "exKo": "We shouldn't obsess only over the final goal."},
+    {"es": "tener ganas", "ko": "to feel like (doing something)", "ex": "La disciplina nos ayuda a seguir cuando no hay ganas.", "exKo": "Discipline helps us keep going when we don't feel like it."},
+    {"es": "amable", "ko": "kind", "ex": "Ser amables con nosotros mismos.", "exKo": "Being kind to ourselves."},
+    {"es": "el ritmo", "ko": "pace, rhythm", "ex": "Su propio ritmo es el correcto.", "exKo": "Your own pace is the right one."},
+    {"es": "en voz alta", "ko": "out loud", "ex": "Los invitamos a repetir las palabras nuevas en voz alta.", "exKo": "We invite you to repeat the new words out loud."},
+    {"es": "dominar", "ko": "to master", "ex": "Van a dominar el español y cualquier otra meta que tengan.", "exKo": "You're going to master Spanish and any other goal you have."},
+    {"es": "orgulloso/a", "ko": "proud", "ex": "Estamos muy orgullosos de su progreso.", "exKo": "We're very proud of your progress."}
+  ],
+  "quiz": [
+    {
+      "q": "Según Sofía, ¿dónde empieza el éxito?",
+      "options": ["En el dinero", "En la fama", "En la mente", "En el trabajo"],
+      "answer": 2,
+      "explain": "Yo creo que el éxito empieza en la mente. 성공은 세상을 어떻게 보고 문제에 어떻게 반응하느냐에 달려 있다고 했어요."
+    },
+    {
+      "q": "¿Cuántas veces apagó Sofía el despertador hoy?",
+      "options": ["Una vez", "Dos veces", "Tres veces", "Cuatro veces"],
+      "answer": 3,
+      "explain": "Hoy apagué el despertador cuatro veces. apagar(끄다)의 단순과거 1인칭은 철자가 바뀌어 apagué예요."
+    },
+    {
+      "q": "Antes, ¿qué pensaba Sofía que era el éxito?",
+      "options": ["Trabajar doce horas al día sin parar", "Dormir ocho horas cada noche", "Tener muchos amigos positivos", "Leer un libro cada semana"],
+      "answer": 0,
+      "explain": "Antes pensaba que el éxito era trabajar doce horas al día sin parar. 예전의 생각이라 불완료과거(pensaba, era)를 써요. 지금은 균형·건강·마음의 평화도 성공이라고 생각해요."
+    },
+    {
+      "q": "¿Qué significa «disfrutar el proceso», según Mateo?",
+      "options": ["Trabajar más rápido que los demás", "Pensar solamente en la meta final", "Estar felices mientras caminamos hacia la meta", "No cometer nunca errores"],
+      "answer": 2,
+      "explain": "No debemos pensar solamente en la meta final. Debemos estar felices mientras caminamos hacia ella. ella는 la meta를 가리켜요."
+    },
+    {
+      "q": "¿Qué dice la «mentalidad de crecimiento» sobre nuestras habilidades?",
+      "options": ["Que dependen solo de la suerte", "Que no son fijas y podemos mejorar siempre", "Que son iguales para todos", "Que se pierden con la edad"],
+      "answer": 1,
+      "explain": "Nuestras habilidades no son fijas. Podemos mejorar siempre. 소피아가 좋은 책에서 알게 된 개념이에요. fijo = 고정된."
+    },
+    {
+      "q": "¿Qué le pasa a Mateo a veces por la mañana en la vida real?",
+      "options": ["Se levanta tarde y tiene que correr para no perder el tren", "Medita durante una hora", "Pierde el autobús por cinco minutos", "Va al gimnasio antes de trabajar"],
+      "answer": 0,
+      "explain": "A veces me levanto tarde y tengo que correr para no perder el tren. 버스를 5분 차이로 놓치는 사람은 소피아예요(pierdo el autobús por cinco minutos)."
+    },
+    {
+      "q": "Ayer Mateo no tenía motivación, estaba cansado y hacía frío. ¿Qué hizo al final?",
+      "options": ["Se quedó en casa viendo la televisión", "Fue al gimnasio", "Se durmió muy temprano", "Estudió inglés diez minutos"],
+      "answer": 1,
+      "explain": "Fui al gimnasio, y ahí es donde entra la disciplina. 규율이란 하기 싫어도 하는 것(hacer las cosas aunque no quieras hacerlas)이라고 했어요."
+    },
+    {
+      "q": "¿Qué hábito creó Sofía para seguir estudiando inglés?",
+      "options": ["Escuchar podcasts en el autobús", "Escribir sus logros en un cuaderno", "Estudiar diez minutos todos los días después de cenar", "Hablar con amigos extranjeros los fines de semana"],
+      "answer": 2,
+      "explain": "Estudiaba diez minutos todos los días después de cenar. Se convirtió en parte de mi rutina. 반복하던 일이라 불완료과거 estudiaba를 썼어요."
+    },
+    {
+      "q": "¿Qué es el síndrome del impostor?",
+      "options": ["Tener miedo de hablar en público", "Tener éxito pero sentir que fue solo suerte y que no lo mereces", "No poder dormir por el estrés", "Copiar los hábitos de los amigos"],
+      "answer": 1,
+      "explain": "Es cuando tienes éxito, pero sientes que fue solo suerte. Sientes que no lo mereces. 자신이 사기꾼(un fraude)이라고 느끼는 거예요. merecer = ~할 자격이 있다."
+    },
+    {
+      "q": "¿Qué recomiendan los psicólogos para combatir ese pensamiento negativo?",
+      "options": ["Dormir solo cuatro horas", "Buscar la perfección", "Trabajar sin parar", "Escribir nuestros logros"],
+      "answer": 3,
+      "explain": "Los psicólogos recomiendan escribir nuestros logros. 지금까지 해 온 것을 눈으로 보면 마음이 가라앉는다(nuestra mente se calma)고 했어요."
+    },
+    {
+      "q": "Completa la frase: «Eres el promedio de las ___ personas con las que pasas más tiempo».",
+      "options": ["tres", "cinco", "diez", "veinte"],
+      "answer": 1,
+      "explain": "Eres el promedio de las cinco personas con las que pasas más tiempo. el promedio = 평균. 친구들이 늘 불평하면(se quejan) 나도 더 불평하게 된다는 뜻이에요."
+    },
+    {
+      "q": "¿Qué intenta hacer Mateo ahora antes de dormir?",
+      "options": ["No mirar el teléfono móvil una hora antes", "Hacer media hora de ejercicio", "Ver videos en internet", "Trabajar un poco más"],
+      "answer": 0,
+      "explain": "Ahora intento no mirar el teléfono móvil una hora antes de dormir. 화면의 빛(la luz de las pantallas)이 좋지 않기 때문이에요. 그래도 어제는 늦게까지 영상을 봤다고 털어놓아요."
+    }
+  ]
+}
