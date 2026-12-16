@@ -1,0 +1,295 @@
+{
+  "translation": "en",
+  "lang": "es",
+  "date": "2026-12-16",
+  "title": "프리랜서 vs 정규직 — 자유냐 안정이냐",
+  "es": "No hay una opción perfecta para todos.",
+  "emoji": "💼",
+  "level": "B1-B2",
+  "channel": "Easy Spanish Podcast",
+  "videoTitle": "Freelancing vs full time job | Learn español with Podcast | episode 51| Easy Spanish",
+  "youtube": "sYvmU0omIFA",
+  "duration": "16:40",
+  "speakers": {"M": "Mateo", "S": "Sofía"},
+  "hideCast": true,
+  "summary": "집에서 일하는 3년 차 프리랜서 마테오와, 월요일부터 금요일까지 사무실로 출근하는 정규직 소피아가 두 가지 일하는 방식을 하나하나 비교해요. 알람 없이 8시쯤 일어나 천천히 커피를 내리는 마테오의 아침과, 6시 정각에 일어나 40번 버스를 쫓아 뛰는 소피아의 아침으로 시작해, 마테오가 예전에 다니던 큰 사무실(엄격한 상사, 하루 두 시간의 교통 체증), 소피아가 그래픽 디자이너로 프리랜서를 해 보다가 외로워서 회사로 돌아온 이야기, 유일한 동료인 고양이 '세뇨르 비고테스', 스무 명이 한 방에서 일하는 시끄러운 사무실과 조용한 집, 고정 월급(un sueldo fijo)과 달마다 달라지는 수입, 잠옷 차림으로 일하기와 화상 회의용 셔츠, 일과 삶을 나누는 '저녁 6시에 컴퓨터 닫기' 규칙, 유급 휴가와 아플 때의 차이, 각자가 꿈꾸는 이상적인 루틴까지 이야기하고 끝에 장단점을 정리해요. 마지막에는 따라 말하기 문장 여섯 개가 나와요. 현재형 일상 루틴(재귀동사), 불완료과거(antes trabajaba…)와 단순과거(perdí el autobús), desde hace, 조건법(me gustaría, sería, tendrías), 동사원형 주어, ustedes 명령형을 익히기 좋은 회화예요.",
+  "topics": [
+    "일하는 방식: el trabajo a tiempo completo · ser freelance · trabajar por cuenta propia · la vida laboral",
+    "아침 루틴: levantarse · sonar la alarma · ducharse · desayunar algo ligero · perder el autobús",
+    "사무실 생활: el jefe estricto · el horario · el tráfico · los compañeros de trabajo · el ruido · los audífonos",
+    "외로움과 환경: sentirse solo · extrañar · charlar · la cafetería · cambiar de ambiente · el ruido de fondo",
+    "돈: un sueldo fijo · los ingresos · los clientes · ahorrar · una cuenta de ahorros · gastar",
+    "옷과 경계: trabajar en pijama · la videollamada · la ropa formal · descalzo · poner límites · desconectar",
+    "휴가와 건강: las vacaciones pagadas · por si acaso · la gripe · cuidarse · un contrato fijo · la seguridad social",
+    "이상적인 루틴과 문법: el equilibrio · lo mejor de ambos mundos / 재귀동사 · 불완료과거 vs 단순과거 · desde hace · 조건법 · 동사원형 주어 · ustedes 명령형"
+  ],
+  "grammar": [
+    {
+      "title": "① 재귀동사로 말하는 하루 루틴",
+      "lead": "일어나다·씻다·옷 입다처럼 자기 몸에 하는 동작은 <b>재귀동사</b>(me / te / se…)로 말해요. 루틴은 현재형으로, 동사원형 뒤에 붙일 때는 levantar<b>me</b>처럼 대명사를 뒤에 붙여요.",
+      "table": {
+        "head": ["infinitivo", "yo (presente)", "meaning"],
+        "rows": [
+          ["levantarse", "me levanto", "I get up"],
+          ["ducharse", "me ducho", "I shower"],
+          ["vestirse", "me visto", "I get dressed"],
+          ["ponerse", "me pongo", "I put on"],
+          ["quedarse", "me quedo", "I stay"],
+          ["sentirse", "me siento", "I feel"],
+          ["despertarse", "se despierta", "(it) wakes up"]
+        ]
+      },
+      "examples": [
+        ["Normalmente me levanto a las ocho o a las ocho y media.", "I usually get up at eight or eight thirty."],
+        ["Me levanto a las seis en punto, me ducho muy rápido, casi corriendo.", "I get up at six sharp and shower very quickly, almost on the run."],
+        ["Normalmente me visto con ropa cómoda.", "I normally dress in comfortable clothes."],
+        ["Mi cuerpo se despierta solo.", "My body wakes up on its own."],
+        ["Después de levantarme, preparo un café con mucha calma.", "After getting up, I make a coffee, taking my time."],
+        ["Si estoy enferma, llamo a la oficina y me quedo en casa.", "If I'm sick, I call the office and stay home."]
+      ],
+      "tip": "vestirse는 e→i로 바뀌어 me visto, sentirse는 e→ie로 바뀌어 me siento예요. me siento는 sentarse(앉다)의 1인칭과 모양이 같으니 문맥으로 구별해요."
+    },
+    {
+      "title": "② 불완료과거 — 예전의 직장 생활 (antes…)",
+      "lead": "예전에 반복되던 습관이나 계속되던 상태는 <b>불완료과거</b>로 말해요. 마테오가 사무실에 다니던 시절을 이야기할 때 antes와 함께 줄줄이 나와요.",
+      "table": {
+        "head": ["infinitivo", "imperfecto (yo)", "meaning"],
+        "rows": [
+          ["trabajar", "trabajaba", "I used to work"],
+          ["levantarse", "me levantaba", "I used to get up"],
+          ["tener", "tenía", "I had"],
+          ["pasar", "pasaba", "I used to spend"],
+          ["querer", "quería", "I wanted"],
+          ["sentirse", "me sentía", "I felt"],
+          ["ser", "era", "it was"]
+        ]
+      },
+      "examples": [
+        ["Antes trabajaba en una gran oficina, igual que tú.", "I used to work in a big office, just like you."],
+        ["Tenía un jefe bastante estricto y un horario que no podía cambiar.", "I had a rather strict boss and a schedule I couldn't change."],
+        ["Pasaba dos horas al día en el coche.", "I spent two hours a day in the car."],
+        ["Porque me sentía muy sola en mi apartamento.", "Because I felt very lonely in my apartment."],
+        ["¿Y cómo era tu vida en ese entonces? ¿Te gustaba?", "And what was your life like back then? Did you like it?"]
+      ],
+      "tip": "antes(예전에), en ese entonces(그 시절에), todos los días(매일) 같은 말이 보이면 불완료과거가 올 가능성이 커요."
+    },
+    {
+      "title": "③ 단순과거 — 한 번 일어나고 끝난 일",
+      "lead": "어제·오늘 아침·몇 년 전처럼 끝난 시점에 한 번 일어난 사건이나 결정은 <b>단순과거</b>로 말해요. ②의 배경(늘 그랬다)과 달리 '무슨 일이 일어났다'를 말해요.",
+      "table": {
+        "head": ["infinitivo", "pretérito", "meaning"],
+        "rows": [
+          ["levantarse", "me levanté", "I got up"],
+          ["perder", "perdí", "I missed / lost"],
+          ["llegar", "llegué", "I arrived"],
+          ["empezar", "empezó", "it started"],
+          ["decidir", "decidí", "I decided"],
+          ["intentar", "intenté", "I tried"],
+          ["volver", "volviste", "you went back"],
+          ["ser", "fue / fuiste", "it was / you were"]
+        ]
+      },
+      "examples": [
+        ["Me levanté muy temprano esta mañana.", "I got up very early this morning."],
+        ["Ayer perdí el autobús, empezó a llover y llegué tarde al trabajo.", "Yesterday I missed the bus, it started to rain, and I got to work late."],
+        ["Pasaba dos horas al día en el coche, por eso decidí cambiar mi vida.", "I spent two hours a day in the car, so I decided to change my life."],
+        ["Hace unos años intenté ser freelance.", "A few years ago I tried being a freelancer."],
+        ["¿Y por qué volviste a trabajar en la oficina?", "And why did you go back to working in an office?"]
+      ],
+      "tip": "llegar의 1인칭은 소리를 지키려고 llegué(gu)로 써요. 'Pasaba… por eso decidí…'처럼 배경은 불완료과거, 그 결과로 한 결정은 단순과거로 이어 말해요."
+    },
+    {
+      "title": "④ desde hace · hace · desde que — 기간과 시점",
+      "lead": "'~한 지 ~ 됐다'는 <b>현재형 + desde hace + 기간</b>, '~ 전에'는 <b>hace + 기간 + 단순과거</b>, '~한 뒤로'는 <b>desde que + 동사</b>로 말해요.",
+      "examples": [
+        ["Soy freelance desde hace tres años.", "I've been a freelancer for three years."],
+        ["Trabajas por tu cuenta desde hace tiempo.", "You've been working for yourself for a while."],
+        ["Bueno, hace unos años intenté ser freelance.", "Well, a few years ago I tried being a freelancer."],
+        ["Desde que hago eso, duermo mucho mejor por las noches.", "Since I started doing that, I sleep much better at night."]
+      ],
+      "tip": "영어는 현재완료(I've been…)를 쓰지만 스페인어는 지금도 계속되는 일에 현재형을 써요: Soy freelance desde hace tres años."
+    },
+    {
+      "title": "⑤ 조건법 — 바람과 가정 (me gustaría, sería, tendrías)",
+      "lead": "'~하고 싶다, ~일 텐데'처럼 바람이나 가정을 부드럽게 말할 때 <b>조건법</b>을 써요. 동사원형 전체에 -ía, -ías, -ía…를 붙이고, tener → tendr-, poder → podr-처럼 어간이 바뀌는 동사가 있어요.",
+      "table": {
+        "head": ["infinitivo", "condicional", "meaning"],
+        "rows": [
+          ["gustar", "me gustaría", "I would like"],
+          ["encantar", "me encantaría", "I would love"],
+          ["ser", "sería", "it would be"],
+          ["tener", "tendrías", "you would have"],
+          ["poder", "podría", "I could"],
+          ["sentir", "sentiría", "I would feel"]
+        ]
+      },
+      "examples": [
+        ["¿Cuál sería tu rutina de trabajo ideal? ¿Te gustaría cambiar algo?", "What would your ideal work routine be? Would you like to change anything?"],
+        ["Me gustaría mucho trabajar solo cuatro días a la semana en lugar de cinco.", "I'd really like to work only four days a week instead of five."],
+        ["Me encantaría trabajar un día desde casa.", "I'd love to work one day from home."],
+        ["Tendrías lo mejor de ambos mundos.", "You'd have the best of both worlds."],
+        ["Creo que yo no podría concentrarme si uso pijama. Sentiría que todavía estoy en la cama.", "I don't think I could concentrate if I wore pajamas. I'd feel like I was still in bed."]
+      ],
+      "tip": "미래형도 같은 어간을 써요: La próxima vez dejaré la computadora encerrada(다음에는 ~해 둘게요). 미래 -é / -ás / -á, 조건법 -ía / -ías / -ía."
+    },
+    {
+      "title": "⑥ 동사원형이 주어 — '~하는 것은'",
+      "lead": "스페인어에서는 <b>동사원형</b>을 그대로 주어로 써요(영어의 -ing). 두 생활 방식의 장단점을 말할 때 계속 나와요.",
+      "examples": [
+        ["Empezar el día corriendo es muy difícil para la mente.", "Starting the day in a rush is very hard on the mind."],
+        ["Trabajar por cuenta propia puede ser muy solitario algunos días.", "Working for yourself can be very lonely some days."],
+        ["No saber cuánto vas a ganar es complicado.", "Not knowing how much you're going to earn is tough."],
+        ["Estar todo el día sentado en casa no es bueno para el cuerpo.", "Sitting at home all day isn't good for the body."],
+        ["Correr detrás del autobús con mi bolso pesado es mi deporte extremo diario.", "Running after the bus with my heavy bag is my daily extreme sport."],
+        ["Irte de vacaciones significa perder dinero durante esos días.", "Going on vacation means losing money during those days."]
+      ],
+      "tip": "부정은 앞에 no만 붙여요(No saber…). 재귀동사는 주어에 맞춰 대명사를 붙여요: irte de vacaciones(네가 휴가 가는 것)."
+    },
+    {
+      "title": "⑦ 명령형 — ustedes에게, tú에게, '우리 ~하자'",
+      "lead": "청취자(ustedes)에게 하는 명령은 <b>접속법 3인칭 복수</b> 모양이에요(-ar → -en, -er/-ir → -an). 친구(tú)에게는 dime, cuéntame처럼 짧은 꼴을, '우리 ~하자'는 hablemos, imaginemos처럼 접속법 1인칭 복수를 써요.",
+      "table": {
+        "head": ["infinitivo", "imperativo", "meaning"],
+        "rows": [
+          ["olvidar", "no olviden", "don't forget (you all)"],
+          ["pensar", "piensen", "think (you all)"],
+          ["repetir", "repitan", "repeat (you all)"],
+          ["seguir", "sigan", "keep on (you all)"],
+          ["tener", "no tengan", "don't have (you all)"],
+          ["decir", "dime", "tell me"],
+          ["contar", "cuéntame", "tell me (about it)"],
+          ["hablar", "hablemos", "let's talk"]
+        ]
+      },
+      "examples": [
+        ["Chicos, no olviden practicar su español todos los días.", "Guys, don't forget to practice your Spanish every day."],
+        ["Repitan estas frases útiles en voz alta.", "Repeat these useful phrases out loud."],
+        ["No tengan miedo de hablar.", "Don't be afraid to speak."],
+        ["Pero cuéntame más sobre tu trabajo en casa.", "But tell me more about working from home."],
+        ["Hablemos de lo más importante en cualquier trabajo: el dinero.", "Let's talk about the most important thing in any job: money."],
+        ["Que tengan un día maravilloso y sin estrés.", "Have a wonderful, stress-free day."]
+      ],
+      "tip": "대명사는 긍정 명령 뒤에 붙여요: hágannos saber(우리에게 알려 주세요) = hagan + nos. Que tengan…은 'que + 접속법'으로 바람을 전하는 인사예요."
+    }
+  ],
+  "phrases": [
+    ["¿Cómo va tu día hasta ahora?", "How's your day going so far?"],
+    ["Sí, me imagino.", "Yes, I can imagine."],
+    ["¡Qué suerte tienes!", "How lucky you are!"],
+    ["No pasa nada, es normal.", "It's fine, that's normal."],
+    ["A todos nos pasan esas cosas a veces.", "Those things happen to all of us sometimes."],
+    ["No lo sabía para nada.", "I had no idea at all."],
+    ["¿En serio?", "Seriously?"],
+    ["Tenemos muchas cosas en común.", "We have a lot in common."],
+    ["No voy a mentir.", "I'm not going to lie."],
+    ["Cambiando de tema un poco…", "Changing the subject a little…"],
+    ["Dime la verdad.", "Tell me the truth."],
+    ["¡Lo sabía!", "I knew it!"],
+    ["Eso es trampa.", "That's cheating."],
+    ["¡Qué envidia me das!", "I'm so jealous!"],
+    ["Muy bien hecho.", "Well done."],
+    ["Tienes razón.", "You're right."],
+    ["Al menos le ves el lado positivo.", "At least you see the bright side."],
+    ["Hay que ser optimista.", "You have to be optimistic."]
+  ],
+  "vocab": [
+    {"es": "el trabajo a tiempo completo", "ko": "full-time job", "ex": "Hablaremos sobre el trabajo a tiempo completo y el trabajo freelance o independiente.", "exKo": "We'll talk about full-time work and freelance, or independent, work."},
+    {"es": "trabajar por cuenta propia", "ko": "to be self-employed, to work for yourself", "ex": "Trabajar por cuenta propia puede ser muy solitario algunos días.", "exKo": "Working for yourself can be very lonely some days."},
+    {"es": "la vida laboral", "ko": "working life", "ex": "Vamos a hablar de la vida laboral con mucho detalle.", "exKo": "We're going to talk about working life in great detail."},
+    {"es": "el estilo de vida", "ko": "lifestyle", "ex": "Vamos a comparar dos estilos de vida muy diferentes.", "exKo": "We're going to compare two very different lifestyles."},
+    {"es": "el oyente", "ko": "listener", "ex": "Estoy muy feliz de saludar a nuestros oyentes.", "exKo": "I'm very happy to say hello to our listeners."},
+    {"es": "sonar", "ko": "to ring, to go off (alarm, phone)", "ex": "¿A qué hora sonó tu alarma hoy?", "exKo": "What time did your alarm go off today?"},
+    {"es": "profundamente", "ko": "deeply, soundly", "ex": "Yo estaba durmiendo profundamente a esa hora.", "exKo": "I was sound asleep at that hour."},
+    {"es": "el viaje", "ko": "trip; commute", "ex": "Trabajo a tiempo completo y el viaje es largo.", "exKo": "I work full time, and the commute is long."},
+    {"es": "la sala", "ko": "living room; room", "ex": "Trabajo desde mi casa, en mi propia sala.", "exKo": "I work from home, in my own living room."},
+    {"es": "la rutina", "ko": "routine", "ex": "¿Cómo es tu rutina por la mañana?", "exKo": "What's your morning routine like?"},
+    {"es": "la ventaja", "ko": "advantage", "ex": "Sí, es una gran ventaja.", "exKo": "Yes, it's a big advantage."},
+    {"es": "el olor", "ko": "smell", "ex": "Me encanta el olor a café por la mañana.", "exKo": "I love the smell of coffee in the morning."},
+    {"es": "el horario", "ko": "schedule, working hours", "ex": "Tienes un horario muy flexible.", "exKo": "You have a very flexible schedule."},
+    {"es": "según", "ko": "according to, depending on", "ex": "Puedes decidir tus horas de trabajo según tu energía.", "exKo": "You can decide your working hours according to your energy."},
+    {"es": "en punto", "ko": "sharp, on the dot", "ex": "Como te dije, me levanto a las seis en punto.", "exKo": "As I told you, I get up at six sharp."},
+    {"es": "ducharse", "ko": "to take a shower", "ex": "Me ducho muy rápido, casi corriendo.", "exKo": "I shower very quickly, almost on the run."},
+    {"es": "ligero", "ko": "light", "ex": "Desayuno algo ligero, como pan con mantequilla.", "exKo": "I have something light for breakfast, like bread and butter."},
+    {"es": "la mantequilla", "ko": "butter", "ex": "Desayuno algo ligero, como pan con mantequilla, y salgo de casa a las siete.", "exKo": "I have something light for breakfast, like bread and butter, and I leave home at seven."},
+    {"es": "estresante", "ko": "stressful", "ex": "Suena muy estresante.", "exKo": "That sounds very stressful."},
+    {"es": "perder el autobús", "ko": "to miss the bus", "ex": "Ayer perdí el autobús, empezó a llover y llegué tarde al trabajo.", "exKo": "Yesterday I missed the bus, it started to rain, and I got to work late."},
+    {"es": "impredecible", "ko": "unpredictable", "ex": "El clima es impredecible.", "exKo": "The weather is unpredictable."},
+    {"es": "el escritorio", "ko": "desk", "ex": "Tenía un escritorio muy pequeño.", "exKo": "I had a very small desk."},
+    {"es": "en ese entonces", "ko": "back then, at that time", "ex": "¿Y cómo era tu vida en ese entonces?", "exKo": "And what was your life like back then?"},
+    {"es": "el jefe", "ko": "boss", "ex": "Tenía un jefe bastante estricto y un horario que no podía cambiar.", "exKo": "I had a rather strict boss and a schedule I couldn't change."},
+    {"es": "el tráfico", "ko": "traffic", "ex": "Sentía mucho estrés por el tráfico todos los días al volver a casa.", "exKo": "I felt a lot of stress from the traffic every day on the way home."},
+    {"es": "pesado", "ko": "heavy; tiresome", "ex": "Es muy pesado y hay mucho ruido.", "exKo": "It's really tiresome and there's a lot of noise."},
+    {"es": "la libertad", "ko": "freedom", "ex": "Quería tener más libertad en mi vida.", "exKo": "I wanted to have more freedom in my life."},
+    {"es": "la empresa", "ko": "company", "ex": "¿Siempre has tenido un trabajo a tiempo completo en una empresa?", "exKo": "Have you always had a full-time job at a company?"},
+    {"es": "la diseñadora gráfica", "ko": "graphic designer (female)", "ex": "Trabajé como diseñadora gráfica desde casa por un tiempo.", "exKo": "I worked as a graphic designer from home for a while."},
+    {"es": "extrañar", "ko": "to miss (someone / something)", "ex": "Extrañaba hablar con otras personas durante el día.", "exKo": "I missed talking to other people during the day."},
+    {"es": "el compañero de trabajo", "ko": "coworker, colleague", "ex": "En la oficina tengo compañeros de trabajo muy divertidos.", "exKo": "At the office I have very fun coworkers."},
+    {"es": "charlar", "ko": "to chat", "ex": "Tomamos café juntos en la cocina y charlamos un poco.", "exKo": "We have coffee together in the kitchen and chat a little."},
+    {"es": "los negocios", "ko": "business", "ex": "Mi único compañero de trabajo es mi gato, y él no habla mucho de negocios.", "exKo": "My only coworker is my cat, and he doesn't talk much about business."},
+    {"es": "el bigote", "ko": "mustache; whiskers", "ex": "Se llama Señor Bigotes.", "exKo": "His name is Señor Bigotes — Mr. Whiskers."},
+    {"es": "callado", "ko": "quiet (of a person)", "ex": "Es buen compañero, pero muy callado.", "exKo": "He's a good colleague, but very quiet."},
+    {"es": "solitario", "ko": "lonely, solitary", "ex": "Puede ser muy solitario en casa.", "exKo": "It can be very lonely at home."},
+    {"es": "cambiar de ambiente", "ko": "to get a change of scene", "ex": "Así ves a otras personas, tomas un buen café y cambias de ambiente.", "exKo": "That way you see other people, have a good coffee and get a change of scene."},
+    {"es": "el ruido de fondo", "ko": "background noise", "ex": "Escuchar el ruido de fondo de la cafetería me ayuda a concentrarme a veces.", "exKo": "Hearing the background noise of the café sometimes helps me concentrate."},
+    {"es": "ruidoso", "ko": "noisy", "ex": "¿Y tu oficina es muy ruidosa?", "exKo": "And is your office very noisy?"},
+    {"es": "los audífonos", "ko": "headphones, earphones", "ex": "A veces me pongo los audífonos con música para no escuchar el ruido de mis compañeros.", "exKo": "Sometimes I put on my headphones with music so I don't hear my coworkers' noise."},
+    {"es": "el dolor de cabeza", "ko": "headache", "ex": "El ruido constante puede causar dolor de cabeza.", "exKo": "Constant noise can give you a headache."},
+    {"es": "el sueldo fijo", "ko": "fixed salary", "ex": "Yo tengo un sueldo fijo mensual.", "exKo": "I have a fixed monthly salary."},
+    {"es": "la cantidad", "ko": "amount", "ex": "Recibo exactamente la misma cantidad de dinero cada mes en mi cuenta del banco.", "exKo": "I receive exactly the same amount of money every month in my bank account."},
+    {"es": "la tranquilidad", "ko": "peace of mind, calm", "ex": "Eso da muchísima tranquilidad mental.", "exKo": "That gives you a huge amount of peace of mind."},
+    {"es": "la estabilidad", "ko": "stability", "ex": "Tienes seguridad y estabilidad económica.", "exKo": "You have security and financial stability."},
+    {"es": "el alquiler", "ko": "rent", "ex": "Sé exactamente cuánto dinero tengo para pagar el alquiler, la luz y la comida.", "exKo": "I know exactly how much money I have to pay for rent, electricity and food."},
+    {"es": "los ingresos", "ko": "income", "ex": "Mis ingresos cambian todos los meses.", "exKo": "My income changes every month."},
+    {"es": "ganar", "ko": "to earn; to win", "ex": "Nunca sé cuánto voy a ganar.", "exKo": "I never know how much I'm going to earn."},
+    {"es": "el cliente", "ko": "client, customer", "ex": "Tengo que buscar nuevos clientes constantemente por internet.", "exKo": "I constantly have to look for new clients online."},
+    {"es": "la inseguridad", "ko": "insecurity", "ex": "La inseguridad económica siempre está ahí.", "exKo": "The financial insecurity is always there."},
+    {"es": "manejar", "ko": "to manage, to handle; to drive", "ex": "Imagino que poco a poco aprendes a manejar mejor tu dinero, ¿verdad?", "exKo": "I imagine that little by little you learn to manage your money better, right?"},
+    {"es": "ahorrar", "ko": "to save (money)", "ex": "Con el tiempo aprendes a ahorrar dinero durante los meses buenos.", "exKo": "Over time you learn to save money during the good months."},
+    {"es": "la cuenta de ahorros", "ko": "savings account", "ex": "Ahora tengo una cuenta de ahorros especial.", "exKo": "Now I have a special savings account."},
+    {"es": "gastar", "ko": "to spend (money)", "ex": "Yo también gasto en cosas innecesarias a veces, pero trato de tener cuidado.", "exKo": "I spend on unnecessary things sometimes too, but I try to be careful."},
+    {"es": "el pijama", "ko": "pajamas", "ex": "A veces trabajo en pijama todo el día.", "exKo": "Sometimes I work in my pajamas all day."},
+    {"es": "los pantalones deportivos", "ko": "sweatpants", "ex": "Normalmente me visto con ropa cómoda, como una camiseta y pantalones deportivos.", "exKo": "I normally dress in comfortable clothes, like a T-shirt and sweatpants."},
+    {"es": "la videollamada", "ko": "video call", "ex": "Si tengo una reunión por videollamada, me pongo una camisa bonita.", "exKo": "If I have a video-call meeting, I put on a nice shirt."},
+    {"es": "la trampa", "ko": "cheating; trap", "ex": "Eso es trampa, pero tiene mucho sentido.", "exKo": "That's cheating, but it makes a lot of sense."},
+    {"es": "las zapatillas", "ko": "sneakers", "ex": "A veces me gustaría ir a trabajar en zapatillas, pero mi jefe es muy tradicional.", "exKo": "Sometimes I'd like to go to work in sneakers, but my boss is very traditional."},
+    {"es": "descalzo", "ko": "barefoot", "ex": "Yo estoy descalzo ahora mismo.", "exKo": "I'm barefoot right now."},
+    {"es": "la envidia", "ko": "envy", "ex": "¡Qué envidia me das!", "exKo": "I'm so jealous!"},
+    {"es": "desconectar", "ko": "to disconnect, to switch off", "ex": "Necesitas descansar, cenar tranquilo y desconectar la mente del trabajo.", "exKo": "You need to rest, have a relaxed dinner and switch your mind off from work."},
+    {"es": "la regla", "ko": "rule", "ex": "Ahora tengo una nueva regla.", "exKo": "Now I have a new rule."},
+    {"es": "poner límites", "ko": "to set boundaries", "ex": "Es muy importante poner límites claros.", "exKo": "It's very important to set clear boundaries."},
+    {"es": "el descanso", "ko": "rest", "ex": "El descanso es necesario para la salud.", "exKo": "Rest is necessary for your health."},
+    {"es": "las vacaciones pagadas", "ko": "paid vacation", "ex": "¿Tú tienes días de vacaciones pagadas?", "exKo": "Do you get paid vacation days?"},
+    {"es": "la preocupación", "ko": "worry", "ex": "La playa, el sol, relajarse sin preocupaciones.", "exKo": "The beach, the sun, relaxing without a care."},
+    {"es": "por si acaso", "ko": "just in case", "ex": "A veces llevo mi computadora a las vacaciones por si acaso, pero intento no abrirla.", "exKo": "Sometimes I take my computer on vacation just in case, but I try not to open it."},
+    {"es": "encerrado", "ko": "locked up, shut away", "ex": "La próxima vez dejaré la computadora encerrada.", "exKo": "Next time I'll leave the computer locked away."},
+    {"es": "la gripe", "ko": "flu", "ex": "¿Qué haces si tienes gripe?", "exKo": "What do you do if you have the flu?"},
+    {"es": "cuidarse", "ko": "to take care of yourself", "ex": "Por eso intento cuidarme mucho.", "exKo": "That's why I try to take good care of myself."},
+    {"es": "el contrato fijo", "ko": "permanent contract", "ex": "Es una gran ventaja de tener un contrato fijo.", "exKo": "It's a big advantage of having a permanent contract."},
+    {"es": "protegido", "ko": "protected", "ex": "Me siento protegida si algo malo pasa con mi salud.", "exKo": "I feel protected if something bad happens with my health."},
+    {"es": "valioso", "ko": "valuable", "ex": "La seguridad social y el apoyo de la empresa son cosas muy valiosas.", "exKo": "Social security and the company's support are very valuable things."},
+    {"es": "en lugar de", "ko": "instead of", "ex": "Me gustaría mucho trabajar solo cuatro días a la semana en lugar de cinco.", "exKo": "I'd really like to work only four days a week instead of five."},
+    {"es": "el equilibrio", "ko": "balance", "ex": "Eso suena como un equilibrio perfecto.", "exKo": "That sounds like a perfect balance."},
+    {"es": "la comodidad", "ko": "comfort", "ex": "Tendrías lo mejor de ambos mundos: la oficina y la comodidad de tu casa.", "exKo": "You'd have the best of both worlds: the office and the comfort of your home."},
+    {"es": "afrontar", "ko": "to face, to tackle", "ex": "El ejercicio te da mucha energía para afrontar el día y te quita el estrés.", "exKo": "Exercise gives you lots of energy to face the day and takes away your stress."},
+    {"es": "el bolso", "ko": "bag, handbag", "ex": "Correr detrás del autobús con mi bolso pesado es mi deporte extremo diario.", "exKo": "Running after the bus with my heavy bag is my daily extreme sport."},
+    {"es": "el resumen", "ko": "summary", "ex": "Vamos a hacer un pequeño resumen para nuestros oyentes.", "exKo": "Let's do a short summary for our listeners."},
+    {"es": "sin importar", "ko": "regardless of, no matter", "ex": "Tienes que viajar por la ciudad todos los días sin importar el clima.", "exKo": "You have to travel across the city every day, whatever the weather."},
+    {"es": "la charla", "ko": "chat, talk", "ex": "Ha sido una charla superinteresante hoy.", "exKo": "It's been a super interesting chat today."},
+    {"es": "en voz alta", "ko": "out loud", "ex": "Repitan estas frases útiles en voz alta para practicar la pronunciación.", "exKo": "Repeat these useful phrases out loud to practice your pronunciation."},
+    {"es": "la confianza", "ko": "confidence", "ex": "Poco a poco van a mejorar mucho su confianza y su español.", "exKo": "Little by little, your confidence and your Spanish will improve a lot."}
+  ],
+  "quiz": [
+    {"q": "¿A qué hora sonó la alarma de Sofía hoy?", "options": ["A las cinco", "A las seis", "A las siete", "A las ocho"], "answer": 1, "explain": "A las seis de la mañana. sonar(울리다)의 단순과거 3인칭이 sonó예요. 그래서 소피아는 지금 기운이 없고 커피가 한 잔 더 필요하다고 했어요."},
+    {"q": "¿Desde hace cuánto tiempo es freelance Mateo?", "options": ["Desde hace un año", "Desde hace dos años", "Desde hace tres años", "Desde hace diez años"], "answer": 2, "explain": "Soy freelance desde hace tres años. 지금도 계속되는 일은 '현재형 + desde hace + 기간'으로 말해요."},
+    {"q": "¿Qué es «lo mejor de todo» en la rutina de Mateo por la mañana?", "options": ["Que desayuna en una cafetería", "Que no usa alarma", "Que hace deporte", "Que toma el autobús"], "answer": 1, "explain": "…y, lo mejor de todo, no uso alarma. 몸이 저절로 깬다(Mi cuerpo se despierta solo)고 했어요. lo mejor de todo는 '무엇보다 좋은 점'이에요."},
+    {"q": "¿Qué le pasó a Sofía ayer?", "options": ["Perdió el autobús y llegó tarde al trabajo", "Perdió su bolso en la oficina", "Trabajó en pijama todo el día", "Se quedó en casa con gripe"], "answer": 0, "explain": "Ayer perdí el autobús, empezó a llover y llegué tarde al trabajo. 한 번 일어난 사건이라 모두 단순과거예요. perder el autobús는 '버스를 놓치다'예요."},
+    {"q": "¿Por qué dejó Mateo su trabajo en la oficina?", "options": ["Porque ganaba poco dinero", "Porque la oficina cerró", "Porque quería más libertad y controlar su propio tiempo", "Porque se sentía muy solo"], "answer": 2, "explain": "Quería tener más libertad en mi vida. Quería controlar mi propio tiempo. 엄격한 상사, 바꿀 수 없는 시간표, 하루 두 시간의 차 안 생활이 싫었다고 했어요."},
+    {"q": "¿Por qué volvió Sofía a trabajar en una oficina?", "options": ["Porque no tenía clientes", "Porque se sentía muy sola en su apartamento", "Porque su jefe la llamó", "Porque no le gustaba el diseño gráfico"], "answer": 1, "explain": "Porque me sentía muy sola en mi apartamento. Extrañaba hablar con otras personas durante el día. extrañar는 '그리워하다'예요."},
+    {"q": "¿Cómo se llama el gato de Mateo?", "options": ["Señor Café", "Señor Pijama", "Don Gato", "Señor Bigotes"], "answer": 3, "explain": "Se llama Señor Bigotes. bigotes는 '콧수염, (고양이) 수염'이에요. 좋은 동료지만 아주 말이 없다(muy callado)고 했어요."},
+    {"q": "¿Qué hace Mateo cuando se siente solo trabajando en casa?", "options": ["Llama a Sofía por videollamada", "Vuelve a su antigua oficina", "Va a trabajar a una cafetería cerca de su casa", "Sale a correr al parque"], "answer": 2, "explain": "Tomo mi computadora y voy a trabajar a una cafetería cerca de mi casa. 카페의 배경 소음(el ruido de fondo)이 집중에 도움이 된다고 했어요."},
+    {"q": "Para Mateo, ¿cuál es el mayor problema de ser freelance?", "options": ["El ruido de los vecinos", "La inseguridad económica", "La ropa formal", "El tráfico de la ciudad"], "answer": 1, "explain": "Ese es el mayor problema de ser freelance para mí. La inseguridad económica siempre está ahí. 수입(los ingresos)이 달마다 달라서 좋은 달에 저축해 둔다고 했어요."},
+    {"q": "¿Cuál es la nueva regla de Mateo?", "options": ["Levantarse a las seis todos los días", "No trabajar nunca en pijama", "No llevar la computadora a la cafetería", "Cerrar la computadora a las seis de la tarde en punto"], "answer": 3, "explain": "A las seis de la tarde en punto, cierro la computadora y no la abro más hasta el día siguiente. en punto는 '정각에', la는 la computadora를 받는 목적격 대명사예요."},
+    {"q": "¿Cuántos días de vacaciones pagadas tiene Sofía al año?", "options": ["Quince", "Veinte", "Veinticinco", "Treinta"], "answer": 2, "explain": "Tengo veinticinco días de vacaciones al año y la empresa me paga mi sueldo normal mientras descanso. 프리랜서 마테오는 일하지 않으면 수입이 없어요."},
+    {"q": "¿Cómo sería la rutina de trabajo ideal de Sofía?", "options": ["Trabajar cuatro días a la semana y un día desde casa", "Trabajar solo por las noches", "Ser freelance otra vez", "Trabajar los sábados y domingos"], "answer": 0, "explain": "Me gustaría mucho trabajar solo cuatro días a la semana en lugar de cinco, y me encantaría trabajar un día desde casa. 바람을 말하는 조건법(me gustaría, me encantaría)이에요."}
+  ]
+}
