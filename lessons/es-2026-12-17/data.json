@@ -1,0 +1,2796 @@
+{
+ "id": "es-2026-12-17",
+ "translation": "en",
+ "lang": "es",
+ "date": "2026-12-17",
+ "title": "딥 워크 vs 얕은 일 — 바다 밑까지 잠수하기",
+ "es": "No busques trabajar más horas, busca trabajar con más intensidad.",
+ "emoji": "🤿",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "Deep work vs shallow work (B1) | Learn español with Podcast | episode 50 |  Easy Spanish",
+ "youtube": "UQshpVBL2Ik",
+ "duration": "15:34",
+ "speakers": {
+  "M": "Mateo",
+  "S": "Sofía"
+ },
+ "hideCast": true,
+ "summary": "마테오와 소피아가 '깊은 일(el trabajo profundo)'과 '얕은 일(el trabajo superficial)'의 차이를 이야기해요. 오늘 아침 7시에 일어나 침대에서 30분 동안 휴대폰을 본 소피아의 고백으로 시작해, 늘 연락이 닿아야 한다는 생각이 왜 집중의 적인지, 답장을 안 하면 잊힐까 봐 두려운 '무의미해질 것에 대한 두려움(el miedo a la irrelevancia)', 스페인어 공부 대신 바탕화면 폴더만 한 시간 정리한 이야기가 이어져요. 마테오는 깊은 일을 '물가에서 발만 적시는 대신 바다 밑까지 잠수하는 것'에 비유하고, 더 오래가 아니라 더 강도 높게 일하라고 조언해요. 문을 닫고 서재에서 일하던 할아버지의 완벽한 환경, 휴대폰을 다른 방에 두기, 텔레비전 끄기와 몰입(flujo), 불필요한 회의에 '아니요'라고 말하기, 글을 쓰려고 집 와이파이를 끄는 작가 친구, 설탕 같은 얕은 일과 건강한 식사 같은 깊은 일, 틱톡으로 보낸 휴식과 디지털 피로, 지루함이 천재성의 요람이라는 말, 멀티태스킹이라는 거짓말, 그리고 집중력이 미래의 '새로운 금'이 될 거라는 이야기까지 나눠요. 끝에는 하루의 첫 한 시간을 지키라는 조언과 다섯 가지 요약(방해 요소 찾기, 집중 환경 만들기, 블록으로 일하기, 아침 지키기, 제대로 쉬기)이 나와요. 단순과거와 불완료과거, 현재완료·과거완료, 접속법(espero que, para que, hasta que), tú·ustedes 명령형, 비교 표현, si 조건문과 단순미래, 조건법을 익히기 좋은 회화예요.",
+ "topics": [
+  "깊은 일과 얕은 일: el trabajo profundo · el trabajo superficial · avanzar · estar ocupado · mover la aguja",
+  "아침과 휴대폰: encender el ordenador · mirar el móvil · las notificaciones · el correo electrónico · nada más despertar",
+  "두려움과 회피: el miedo a la irrelevancia · desconectar · las redes sociales · organizar las carpetas · huir del esfuerzo",
+  "집중과 환경: el enfoque · bucear en el fondo del mar · el entorno · el despacho · el santuario de estudio · el estado de flujo",
+  "한계 정하기: decir no · las reuniones innecesarias · interrumpir · poner límites · apagar el wifi · el ruido",
+  "휴식: el descanso · la información basura · la fatiga digital · la luz azul · el aburrimiento · el mundo analógico",
+  "멀티태스킹과 미래: la multitarea · cambiar de tarea · un residuo de atención · la inteligencia artificial · el nuevo oro",
+  "조언과 문법: la primera hora del día · proteger la mañana · trabajar en bloques / 단순과거 vs 불완료과거 · 현재완료·과거완료 · 접속법 · 명령형 · 비교 · si 조건문·미래 · 조건법"
+ ],
+ "grammar": [
+  {
+   "title": "① 단순과거 vs 불완료과거 — 오늘 아침 한 일과 예전의 습관",
+   "lead": "한 번 일어나고 끝난 일은 <b>단순과거</b>(me levanté, encendí, terminé), 그때의 상태·기분이나 예전에 되풀이하던 습관은 <b>불완료과거</b>(me sentía, pensaba, se sentaba)로 말해요. 소피아의 아침 이야기와 할아버지 이야기에 두 시제가 번갈아 나와요.",
+   "table": {
+    "head": [
+     "infinitivo",
+     "indefinido",
+     "imperfecto",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "levantarse",
+      "me levanté",
+      "me levantaba",
+      "I got up / used to get up"
+     ],
+     [
+      "sentirse",
+      "me sentí",
+      "me sentía",
+      "I felt / was feeling"
+     ],
+     [
+      "hacer",
+      "hice",
+      "hacía",
+      "I did / used to do"
+     ],
+     [
+      "pensar",
+      "pensé",
+      "pensaba",
+      "I thought / used to think"
+     ],
+     [
+      "tardar",
+      "tardé",
+      "tardaba",
+      "it took me / used to take me"
+     ],
+     [
+      "sentarse",
+      "se sentó",
+      "se sentaba",
+      "he sat down / used to sit down"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Bueno, la verdad, me levanté a las siete, me sentía un poco estresada.",
+     "Well, to be honest, I got up at seven and was feeling a bit stressed."
+    ],
+    [
+     "Lo primero que hice fue mirar el móvil durante treinta minutos mientras todavía estaba en la cama.",
+     "The first thing I did was look at my phone for thirty minutes while I was still in bed."
+    ],
+    [
+     "Antes de entender estos conceptos, yo pensaba que mirar el correo nada más despertar era ser muy profesional.",
+     "Before I understood these concepts, I used to think that checking email as soon as I woke up meant being very professional."
+    ],
+    [
+     "Él se sentaba en su despacho, cerraba la puerta y nadie lo molestaba por horas.",
+     "He would sit down in his study, close the door, and nobody would bother him for hours."
+    ],
+    [
+     "Entonces, ayer quería estudiar español, pero terminé organizando las carpetas de mi escritorio durante una hora entera.",
+     "So, yesterday I wanted to study Spanish, but I ended up organizing the folders on my desktop for a whole hour."
+    ],
+    [
+     "Pero tardaba tres horas en aprender una sola regla de gramática.",
+     "But it took me three hours to learn a single grammar rule."
+    ]
+   ],
+   "tip": "esta mañana · ayer + 끝난 동작 → 단순과거, antes · mientras · siempre + 배경/습관 → 불완료과거. 'quería…, pero terminé…'처럼 한 문장에 같이 쓰면 '하려던 것(배경) + 실제로 일어난 일'이 돼요."
+  },
+  {
+   "title": "② 현재완료와 과거완료 — he aprendido / había huido",
+   "lead": "<b>haber 현재형 + 과거분사</b>는 지금까지 이어지는 결과(ha crecido 커졌다), <b>haber 불완료과거 + 과거분사</b>는 과거의 어느 시점보다 더 먼저 일어난 일(había huido 도망쳤었다)을 말해요.",
+   "table": {
+    "head": [
+     "form",
+     "example",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "he + participio",
+      "he notado / he aprendido",
+      "I have noticed / learned"
+     ],
+     [
+      "has + participio",
+      "has ganado",
+      "you have won"
+     ],
+     [
+      "ha + participio",
+      "ha crecido / ha entrenado / ha sido",
+      "it has grown / trained / been"
+     ],
+     [
+      "había + participio",
+      "había dado",
+      "I had taken"
+     ],
+     [
+      "habías + participio",
+      "habías huido",
+      "you had run away"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Si hoy lograste una hora de enfoque total, has ganado el día.",
+     "If you managed one hour of total focus today, you've won the day."
+    ],
+    [
+     "He notado eso.",
+     "I've noticed that."
+    ],
+    [
+     "Ahora que grabamos estos episodios largos, tu capacidad de enfoque ha crecido.",
+     "Now that we record these long episodes, your ability to focus has grown."
+    ],
+    [
+     "¿Te sentiste satisfecha o sentiste que habías huido del esfuerzo real?",
+     "Did you feel satisfied, or did you feel you had run away from the real effort?"
+    ],
+    [
+     "No había dado ningún paso profundo.",
+     "I hadn't taken a single deep step."
+    ]
+   ],
+   "tip": "과거분사는 -ar → -ado, -er/-ir → -ido예요(huir → huido, crecer → crecido). haber와 과거분사 사이에는 아무것도 끼워 넣지 않아요: no había dado."
+  },
+  {
+   "title": "③ 접속법 현재 — espero que · para que · no dejes que · hasta que",
+   "lead": "바람(espero que), 목적(para que), 허락·금지(no dejes que), 아직 일어나지 않은 때(hasta que), 불특정한 사람(las personas que sepan) 뒤에는 <b>접속법</b>이 와요. '~하라고 말하다'의 decir que도 접속법을 써요.",
+   "table": {
+    "head": [
+     "infinitivo",
+     "subjuntivo",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "encontrar",
+      "encuentre",
+      "(that it) find"
+     ],
+     [
+      "recuperar",
+      "recupere",
+      "(so that it) recovers"
+     ],
+     [
+      "saber",
+      "sepan",
+      "(who) know"
+     ],
+     [
+      "robar",
+      "roben",
+      "(that they) rob"
+     ],
+     [
+      "empezar",
+      "empiece",
+      "(to) start"
+     ],
+     [
+      "tocar",
+      "toque",
+      "(not to) touch"
+     ],
+     [
+      "haber",
+      "haya hecho",
+      "(until he) has done"
+     ],
+     [
+      "ayudar",
+      "ayude",
+      "(that it) helps"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Espero que mi cerebro encuentre ese flujo.",
+     "I hope my brain finds that flow."
+    ],
+    [
+     "¿Te refieres a practicar el aburrimiento para que el cerebro recupere su capacidad de enfoque profundo después?",
+     "Do you mean practicing boredom so that the brain recovers its capacity for deep focus afterwards?"
+    ],
+    [
+     "No dejes que las pequeñas distracciones de la vida diaria te roben esa profundidad que tienes.",
+     "Don't let the little distractions of daily life rob you of that depth you have."
+    ],
+    [
+     "Le diría que empiece por la mañana, que no toque el móvil hasta que haya hecho una hora de trabajo profundo en su sueño personal.",
+     "I'd tell them to start in the morning, and not to touch their phone until they've done an hour of deep work on their personal dream."
+    ],
+    [
+     "Quiero que sea el lugar más profundo del mundo.",
+     "I want it to be the deepest place in the world."
+    ],
+    [
+     "Ha sido una charla muy inspiradora y espero que ayude a muchos a recuperar su enfoque.",
+     "It's been a very inspiring chat, and I hope it helps many people get their focus back."
+    ]
+   ],
+   "tip": "decir que + 직설법은 '~라고 말하다'(dice que está ocupado), decir que + 접속법은 '~하라고 말하다'(le diría que empiece)예요. hasta que 뒤가 미래의 일이면 접속법을 써요."
+  },
+  {
+   "title": "④ 명령형 — tú에게, ustedes에게, '우리 ~하자'",
+   "lead": "마테오가 소피아에게 조언할 때는 <b>tú 명령형</b>(apaga, camina, haz), 청취자에게 말할 때는 <b>ustedes 명령형</b>(= 접속법: identifiquen, dejen, cierren)을 써요. 부정 명령은 언제나 접속법(no busques, no dejes, no desprecien)이고, hablemos는 '우리 ~하자'예요.",
+   "table": {
+    "head": [
+     "infinitivo",
+     "tú",
+     "ustedes",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "apagar",
+      "apaga",
+      "apaguen",
+      "turn off"
+     ],
+     [
+      "buscar",
+      "busca / no busques",
+      "busquen",
+      "look for, try to"
+     ],
+     [
+      "hacer",
+      "haz",
+      "hagan",
+      "do"
+     ],
+     [
+      "cerrar",
+      "cierra",
+      "cierren",
+      "close"
+     ],
+     [
+      "dejar",
+      "deja / no dejes",
+      "dejen",
+      "leave, let"
+     ],
+     [
+      "proteger",
+      "protege",
+      "protejan",
+      "protect"
+     ],
+     [
+      "ser",
+      "sé",
+      "sean",
+      "be"
+     ],
+     [
+      "volver",
+      "vuelve",
+      "vuelvan",
+      "(do) again, return"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Apaga esa televisión, Sofía.",
+     "Turn that TV off, Sofía."
+    ],
+    [
+     "No busques trabajar más horas, busca trabajar con más intensidad.",
+     "Don't try to work more hours; try to work with more intensity."
+    ],
+    [
+     "Camina, mira por la ventana o simplemente cierra los ojos y respira.",
+     "Walk, look out the window, or simply close your eyes and breathe."
+    ],
+    [
+     "Solo haz eso.",
+     "Do just that."
+    ],
+    [
+     "Dejen el móvil lejos y cierren la puerta.",
+     "Leave your phone far away and close the door."
+    ],
+    [
+     "Sean honestos sobre qué aplicaciones les roban la energía de forma inútil.",
+     "Be honest about which apps steal your energy for nothing."
+    ],
+    [
+     "Hablemos de la multitarea.",
+     "Let's talk about multitasking."
+    ]
+   ],
+   "tip": "철자 변화에 주의하세요: apagar → apa<b>gu</b>en, buscar → bus<b>qu</b>es, proteger → prote<b>j</b>an, identificar → identifi<b>qu</b>en. 소리를 그대로 지키려고 철자가 바뀌는 거예요."
+  },
+  {
+   "title": "⑤ 비교 표현 — más … que · lo mismo que · igual que",
+   "lead": "깊은 일과 얕은 일을 견주는 회화라 비교 표현이 줄줄이 나와요. <b>más/menos + 형용사·명사 + que</b>, <b>lo mismo que</b>(~와 같은 것), <b>igual que</b>(~와 똑같이), <b>mejor que</b>, <b>valer más que</b>를 익혀 두세요.",
+   "examples": [
+    [
+     "Es más fácil mirar notificaciones de Instagram o correos electrónicos rápidos que levantarse a pensar en los grandes proyectos, ¿verdad?",
+     "It's easier to look at Instagram notifications or quick emails than to get up and think about the big projects, right?"
+    ],
+    [
+     "Creer que estar disponible para todos es lo mismo que ser productivo.",
+     "Believing that being available to everyone is the same as being productive."
+    ],
+    [
+     "Mis carpetas estaban perfectas, pero mi español seguía igual que el día anterior.",
+     "My folders were perfect, but my Spanish was just the same as the day before."
+    ],
+    [
+     "Significa que si tengo dos horas de silencio total, puedo llegar mucho más lejos que con cinco horas de interrupciones.",
+     "It means that if I have two hours of total silence, I can get much further than with five hours of interruptions."
+    ],
+    [
+     "Una sesión de veinte minutos profundos vale más que cuatro horas de estudio superficial.",
+     "One session of twenty deep minutes is worth more than four hours of shallow study."
+    ],
+    [
+     "Es mejor una hora de intensidad total que cuatro horas de estudio a medias.",
+     "One hour of total intensity is better than four hours of half-hearted study."
+    ]
+   ],
+   "tip": "숫자 앞에서는 que 대신 de를 써요(más de ocho horas). bueno의 비교급은 más bueno가 아니라 mejor, 최상급은 el/la mejor(su mejor aliado)예요."
+  },
+  {
+   "title": "⑥ 조건문과 단순미래 — si controlas…, controlas… / será, harán",
+   "lead": "실제로 일어날 수 있는 조건은 <b>si + 직설법 현재</b>로 말하고(si 뒤에 미래형·접속법 현재는 못 써요), 결과는 현재·미래·명령형으로 말해요. 미래를 내다볼 때는 <b>단순미래</b>(será, harán, dará, verás)가 나와요.",
+   "table": {
+    "head": [
+     "infinitivo",
+     "futuro",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "ser",
+      "será",
+      "it will be"
+     ],
+     [
+      "hacer",
+      "harás / harán",
+      "you / they will do"
+     ],
+     [
+      "dar",
+      "dará",
+      "it will give"
+     ],
+     [
+      "ver",
+      "verás / verán",
+      "you will see"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Si controlas tu mañana, controlas tu atención.",
+     "If you control your morning, you control your attention."
+    ],
+    [
+     "Sí, si tienes el móvil sobre la mesa, tu cerebro gasta energía intentando no mirarlo.",
+     "Yes, if your phone is on the table, your brain spends energy trying not to look at it."
+    ],
+    [
+     "Si saltas de una cosa a otra, siempre trabajas con el cincuenta por ciento de tu capacidad.",
+     "If you jump from one thing to another, you're always working at fifty percent of your capacity."
+    ],
+    [
+     "El trabajo superficial lo harán las máquinas o la inteligencia artificial.",
+     "Shallow work will be done by machines or artificial intelligence."
+    ],
+    [
+     "Es increíble pensar que la capacidad de concentrarse será el nuevo oro.",
+     "It's incredible to think that the ability to concentrate will be the new gold."
+    ],
+    [
+     "Ese acto de introspección te dará una claridad mental que ninguna red social te puede dar jamás.",
+     "That act of introspection will give you a mental clarity that no social network can ever give you."
+    ]
+   ],
+   "tip": "sí(네)와 si(만약)는 악센트로 구별해요: «Sí, si el texto te cansa…». hacer의 미래 어간은 har-(haré, harás, harán)로 불규칙이에요."
+  },
+  {
+   "title": "⑦ 조건법으로 부드럽게 — me gustaría · debería · le diría · no podría",
+   "lead": "<b>조건법</b>(동사원형 + -ía)은 바람(me gustaría), 조언(debería), 가정한 상황에서의 말(¿qué consejo le darías? — le diría que…)을 부드럽게 표현해요.",
+   "table": {
+    "head": [
+     "infinitivo",
+     "condicional",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "gustar",
+      "me gustaría",
+      "I would like"
+     ],
+     [
+      "deber",
+      "debería",
+      "should"
+     ],
+     [
+      "dar",
+      "darías",
+      "you would give"
+     ],
+     [
+      "decir",
+      "diría",
+      "I would say"
+     ],
+     [
+      "poder",
+      "podría",
+      "I could"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Me gustaría crear mi santuario de estudio.",
+     "I'd like to create my own study sanctuary."
+    ],
+    [
+     "Me gustaría cambiar mi relación con el descanso.",
+     "I'd like to change my relationship with rest."
+    ],
+    [
+     "¿Y qué debería decir un estudiante de español si alguien lo interrumpe mientras está escuchando este podcast con atención?",
+     "And what should a Spanish student say if someone interrupts them while they're listening closely to this podcast?"
+    ],
+    [
+     "Mateo, ¿qué consejo le darías a alguien que hoy siente que su vida es puro trabajo superficial y no avanza en sus sueños?",
+     "Mateo, what advice would you give to someone who feels today that their life is pure shallow work and isn't moving toward their dreams?"
+    ],
+    [
+     "No podría haberlo dicho mejor, Sofía.",
+     "I couldn't have said it better, Sofía."
+    ]
+   ],
+   "tip": "decir → dir-, poder → podr-, hacer → har-처럼 미래형과 같은 불규칙 어간을 써요. 'No podría haberlo dicho mejor'는 통째로 외워 두면 좋은 칭찬 표현이에요."
+  }
+ ],
+ "phrases": [
+  [
+   "Así es.",
+   "That's right."
+  ],
+  [
+   "Yo sé de qué hablas.",
+   "I know what you're talking about."
+  ],
+  [
+   "¿De verdad?",
+   "Really?"
+  ],
+  [
+   "Tienes razón.",
+   "You're right."
+  ],
+  [
+   "¡Qué equivocada estaba!",
+   "How wrong I was!"
+  ],
+  [
+   "¿Y tú qué piensas?",
+   "And what do you think?"
+  ],
+  [
+   "¡Qué frase tan potente!",
+   "What a powerful phrase!"
+  ],
+  [
+   "Esa es la clave.",
+   "That's the key."
+  ],
+  [
+   "Me encanta esa metáfora.",
+   "I love that metaphor."
+  ],
+  [
+   "Es muy motivador pensarlo así.",
+   "It's very motivating to think of it that way."
+  ],
+  [
+   "¿Qué quieres decir con…?",
+   "What do you mean by…?"
+  ],
+  [
+   "Es un desastre.",
+   "It's a disaster."
+  ],
+  [
+   "Pero hablando en serio…",
+   "But seriously…"
+  ],
+  [
+   "He notado eso.",
+   "I've noticed that."
+  ],
+  [
+   "Es un error común.",
+   "It's a common mistake."
+  ],
+  [
+   "Lo voy a intentar hoy.",
+   "I'm going to try it today."
+  ],
+  [
+   "¡Qué desperdicio de talento!",
+   "What a waste of talent!"
+  ],
+  [
+   "¿Se puede saber…?",
+   "May I ask…?"
+  ],
+  [
+   "No podría haberlo dicho mejor.",
+   "I couldn't have said it better."
+  ],
+  [
+   "No pasa nada.",
+   "That's okay. / No problem."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "el trabajo profundo",
+   "ko": "deep work",
+   "ex": "Vamos a hablar sobre el trabajo profundo frente al trabajo superficial.",
+   "exKo": "We're going to talk about deep work versus shallow work."
+  },
+  {
+   "es": "el trabajo superficial",
+   "ko": "shallow work",
+   "ex": "Vaya, eso es trabajo superficial clásico.",
+   "exKo": "Wow, that's classic shallow work."
+  },
+  {
+   "es": "frente a",
+   "ko": "versus, as opposed to",
+   "ex": "Vamos a hablar sobre el trabajo profundo frente al trabajo superficial.",
+   "exKo": "We're going to talk about deep work versus shallow work."
+  },
+  {
+   "es": "gestionar",
+   "ko": "to manage",
+   "ex": "Hoy vamos a hablar de un tema que puede cambiar radicalmente cómo gestionan su tiempo.",
+   "exKo": "Today we're going to talk about a topic that can radically change how you manage your time."
+  },
+  {
+   "es": "avanzar",
+   "ko": "to make progress, to move forward",
+   "ex": "Muchos oyentes se frustran porque estudian mucho, pero no avanzan.",
+   "exKo": "Many listeners get frustrated because they study a lot but don't make progress."
+  },
+  {
+   "es": "estar ocupado",
+   "ko": "to be busy",
+   "ex": "Cuando alguien dice que está muy ocupado, normalmente es porque hace mucho trabajo superficial.",
+   "exKo": "When someone says they're very busy, it's usually because they do a lot of shallow work."
+  },
+  {
+   "es": "encender",
+   "ko": "to turn on",
+   "ex": "Esta mañana, cuando encendí mi ordenador, sentí que mi atención era como una mariposa que quería volar a todas partes, menos a mi trabajo real.",
+   "exKo": "This morning, when I turned on my computer, I felt my attention was like a butterfly that wanted to fly everywhere except to my real work."
+  },
+  {
+   "es": "el ordenador",
+   "ko": "computer (Spain)",
+   "ex": "Esta mañana, cuando encendí mi ordenador, sentí que mi atención era como una mariposa que quería volar a todas partes, menos a mi trabajo real.",
+   "exKo": "This morning, when I turned on my computer, I felt my attention was like a butterfly that wanted to fly everywhere except to my real work."
+  },
+  {
+   "es": "la mariposa",
+   "ko": "butterfly",
+   "ex": "Esta mañana, cuando encendí mi ordenador, sentí que mi atención era como una mariposa que quería volar a todas partes, menos a mi trabajo real.",
+   "exKo": "This morning, when I turned on my computer, I felt my attention was like a butterfly that wanted to fly everywhere except to my real work."
+  },
+  {
+   "es": "enfocado/a",
+   "ko": "focused",
+   "ex": "Pero si tú siempre pareces muy enfocada.",
+   "exKo": "But you always seem so focused."
+  },
+  {
+   "es": "el estudio de grabación",
+   "ko": "recording studio",
+   "ex": "Cuéntanos cómo fue tu rutina de hoy antes de venir aquí al estudio de grabación.",
+   "exKo": "Tell us what your routine was like today before coming here to the recording studio."
+  },
+  {
+   "es": "estresado/a",
+   "ko": "stressed",
+   "ex": "Bueno, la verdad, me levanté a las siete, me sentía un poco estresada.",
+   "exKo": "Well, to be honest, I got up at seven and was feeling a bit stressed."
+  },
+  {
+   "es": "el móvil",
+   "ko": "mobile phone (Spain)",
+   "ex": "Lo primero que hice fue mirar el móvil durante treinta minutos mientras todavía estaba en la cama.",
+   "exKo": "The first thing I did was look at my phone for thirty minutes while I was still in bed."
+  },
+  {
+   "es": "el correo electrónico",
+   "ko": "email",
+   "ex": "Es más fácil mirar notificaciones de Instagram o correos electrónicos rápidos que levantarse a pensar en los grandes proyectos, ¿verdad?",
+   "exKo": "It's easier to look at Instagram notifications or quick emails than to get up and think about the big projects, right?"
+  },
+  {
+   "es": "nada más + infinitivo",
+   "ko": "as soon as, right after (doing)",
+   "ex": "Antes de entender estos conceptos, yo pensaba que mirar el correo nada más despertar era ser muy profesional.",
+   "exKo": "Before I understood these concepts, I used to think that checking email as soon as I woke up meant being very professional."
+  },
+  {
+   "es": "equivocado/a",
+   "ko": "wrong, mistaken",
+   "ex": "¡Qué equivocada estaba!",
+   "exKo": "How wrong I was!"
+  },
+  {
+   "es": "disponible",
+   "ko": "available",
+   "ex": "Creer que estar disponible para todos es lo mismo que ser productivo.",
+   "exKo": "Believing that being available to everyone is the same as being productive."
+  },
+  {
+   "es": "la disponibilidad",
+   "ko": "availability",
+   "ex": "La disponibilidad constante es la enemiga número uno del enfoque profundo.",
+   "exKo": "Constant availability is the number one enemy of deep focus."
+  },
+  {
+   "es": "el enfoque",
+   "ko": "focus",
+   "ex": "Si hoy lograste una hora de enfoque total, has ganado el día.",
+   "exKo": "If you managed one hour of total focus today, you've won the day."
+  },
+  {
+   "es": "desconectar",
+   "ko": "to disconnect, to switch off",
+   "ex": "¿Por qué crees que nos da tanto miedo desconectar de los mensajes y de las redes sociales por un par de horas?",
+   "exKo": "Why do you think we're so afraid of disconnecting from messages and social media for a couple of hours?"
+  },
+  {
+   "es": "las redes sociales",
+   "ko": "social media",
+   "ex": "¿Por qué crees que nos da tanto miedo desconectar de los mensajes y de las redes sociales por un par de horas?",
+   "exKo": "Why do you think we're so afraid of disconnecting from messages and social media for a couple of hours?"
+  },
+  {
+   "es": "la irrelevancia",
+   "ko": "irrelevance",
+   "ex": "Creo que es por el miedo a la irrelevancia.",
+   "exKo": "I think it's because of the fear of irrelevance."
+  },
+  {
+   "es": "potente",
+   "ko": "powerful",
+   "ex": "¡Qué frase tan potente!",
+   "exKo": "What a powerful phrase!"
+  },
+  {
+   "es": "el informe",
+   "ko": "report",
+   "ex": "Pero es verdad, es más fácil responder a diez mensajes cortos que sentarse a escribir un informe de diez páginas que requiere pensar.",
+   "exKo": "But it's true: it's easier to answer ten short messages than to sit down and write a ten-page report that requires thinking."
+  },
+  {
+   "es": "mover la aguja",
+   "ko": "to move the needle",
+   "ex": "El trabajo superficial es fácil, cómodo y nos da una falsa sensación de éxito, pero el trabajo profundo es el que realmente mueve la aguja de nuestra vida.",
+   "exKo": "Shallow work is easy and comfortable and gives us a false sense of success, but deep work is what really moves the needle in our lives."
+  },
+  {
+   "es": "la carpeta",
+   "ko": "folder",
+   "ex": "Mis carpetas estaban perfectas, pero mi español seguía igual que el día anterior.",
+   "exKo": "My folders were perfect, but my Spanish was just the same as the day before."
+  },
+  {
+   "es": "el escritorio",
+   "ko": "desk; desktop",
+   "ex": "Entonces, ayer quería estudiar español, pero terminé organizando las carpetas de mi escritorio durante una hora entera.",
+   "exKo": "So, yesterday I wanted to study Spanish, but I ended up organizing the folders on my desktop for a whole hour."
+  },
+  {
+   "es": "huir de",
+   "ko": "to run away from",
+   "ex": "¿Te sentiste satisfecha o sentiste que habías huido del esfuerzo real?",
+   "exKo": "Did you feel satisfied, or did you feel you had run away from the real effort?"
+  },
+  {
+   "es": "el esfuerzo",
+   "ko": "effort",
+   "ex": "¿Te sentiste satisfecha o sentiste que habías huido del esfuerzo real?",
+   "exKo": "Did you feel satisfied, or did you feel you had run away from the real effort?"
+  },
+  {
+   "es": "frustrado/a",
+   "ko": "frustrated",
+   "ex": "Me sentí un poco frustrada al final.",
+   "exKo": "I felt a bit frustrated in the end."
+  },
+  {
+   "es": "dar un paso",
+   "ko": "to take a step",
+   "ex": "No había dado ningún paso profundo.",
+   "exKo": "I hadn't taken a single deep step."
+  },
+  {
+   "es": "la clave",
+   "ko": "the key",
+   "ex": "Esa es la clave.",
+   "exKo": "That's the key."
+  },
+  {
+   "es": "bucear",
+   "ko": "to dive",
+   "ex": "Es como bucear en el fondo del mar en lugar de quedarse en la orilla mojándose los pies.",
+   "exKo": "It's like diving at the bottom of the sea instead of staying on the shore getting your feet wet."
+  },
+  {
+   "es": "la orilla",
+   "ko": "shore",
+   "ex": "Es como bucear en el fondo del mar en lugar de quedarse en la orilla mojándose los pies.",
+   "exKo": "It's like diving at the bottom of the sea instead of staying on the shore getting your feet wet."
+  },
+  {
+   "es": "mojarse",
+   "ko": "to get wet",
+   "ex": "Es como bucear en el fondo del mar en lugar de quedarse en la orilla mojándose los pies.",
+   "exKo": "It's like diving at the bottom of the sea instead of staying on the shore getting your feet wet."
+  },
+  {
+   "es": "lograr",
+   "ko": "to achieve, to manage",
+   "ex": "Si hoy lograste una hora de enfoque total, has ganado el día.",
+   "exKo": "If you managed one hour of total focus today, you've won the day."
+  },
+  {
+   "es": "castigarse",
+   "ko": "to punish oneself",
+   "ex": "A veces nos castigamos por no trabajar ocho horas, pero quizás solo necesitamos tres horas de calidad suprema.",
+   "exKo": "Sometimes we punish ourselves for not working eight hours, but maybe we only need three hours of supreme quality."
+  },
+  {
+   "es": "el despacho",
+   "ko": "study, office",
+   "ex": "Él se sentaba en su despacho, cerraba la puerta y nadie lo molestaba por horas.",
+   "exKo": "He would sit down in his study, close the door, and nobody would bother him for hours."
+  },
+  {
+   "es": "molestar",
+   "ko": "to bother",
+   "ex": "Él se sentaba en su despacho, cerraba la puerta y nadie lo molestaba por horas.",
+   "exKo": "He would sit down in his study, close the door, and nobody would bother him for hours."
+  },
+  {
+   "es": "el entorno",
+   "ko": "environment, surroundings",
+   "ex": "Él tenía el entorno perfecto.",
+   "exKo": "He had the perfect environment."
+  },
+  {
+   "es": "vibrar",
+   "ko": "to vibrate",
+   "ex": "No tenía un móvil vibrando en su bolsillo cada tres segundos con noticias del mundo.",
+   "exKo": "He didn't have a phone vibrating in his pocket every three seconds with news from around the world."
+  },
+  {
+   "es": "el bolsillo",
+   "ko": "pocket",
+   "ex": "No tenía un móvil vibrando en su bolsillo cada tres segundos con noticias del mundo.",
+   "exKo": "He didn't have a phone vibrating in his pocket every three seconds with news from around the world."
+  },
+  {
+   "es": "gastar",
+   "ko": "to spend, to use up",
+   "ex": "Sí, si tienes el móvil sobre la mesa, tu cerebro gasta energía intentando no mirarlo.",
+   "exKo": "Yes, if your phone is on the table, your brain spends energy trying not to look at it."
+  },
+  {
+   "es": "el santuario",
+   "ko": "sanctuary",
+   "ex": "Me gustaría crear mi santuario de estudio.",
+   "exKo": "I'd like to create my own study sanctuary."
+  },
+  {
+   "es": "de fondo",
+   "ko": "in the background",
+   "ex": "A veces intento estudiar español en el salón con la televisión encendida de fondo.",
+   "exKo": "Sometimes I try to study Spanish in the living room with the TV on in the background."
+  },
+  {
+   "es": "apagar",
+   "ko": "to turn off",
+   "ex": "Apaga esa televisión, Sofía.",
+   "exKo": "Turn that TV off, Sofía."
+  },
+  {
+   "es": "el estado de flujo",
+   "ko": "state of flow",
+   "ex": "Verás que después de veinte minutos tu cerebro entra en un estado de flujo o flow, donde todo el español te parece más claro.",
+   "exKo": "You'll see that after twenty minutes your brain enters a state of flow, where all the Spanish seems clearer to you."
+  },
+  {
+   "es": "la reunión",
+   "ko": "meeting",
+   "ex": "Tienes que decir no a reuniones innecesarias, a llamadas que pueden ser un mensaje y a distracciones que parecen importantes, pero no lo son.",
+   "exKo": "You have to say no to unnecessary meetings, to calls that could be a message, and to distractions that seem important but aren't."
+  },
+  {
+   "es": "interrumpir",
+   "ko": "to interrupt",
+   "ex": "¿Y qué debería decir un estudiante de español si alguien lo interrumpe mientras está escuchando este podcast con atención?",
+   "exKo": "And what should a Spanish student say if someone interrupts them while they're listening closely to this podcast?"
+  },
+  {
+   "es": "atender",
+   "ko": "to attend to, to help (someone)",
+   "ex": "¿Debería decir: «Perdona, ahora estoy en una sesión de enfoque. Te atiendo en treinta minutos»?",
+   "exKo": "Should they say, \"Sorry, I'm in a focus session right now. I'll be with you in thirty minutes\"?"
+  },
+  {
+   "es": "poner límites",
+   "ko": "to set limits",
+   "ex": "Es poner límites para proteger su crecimiento intelectual.",
+   "exKo": "It's about setting limits to protect their intellectual growth."
+  },
+  {
+   "es": "el crecimiento",
+   "ko": "growth",
+   "ex": "Es poner límites para proteger su crecimiento intelectual.",
+   "exKo": "It's about setting limits to protect their intellectual growth."
+  },
+  {
+   "es": "el ruido",
+   "ko": "noise",
+   "ex": "El ruido es el veneno de la profundidad.",
+   "exKo": "Noise is the poison of depth."
+  },
+  {
+   "es": "el veneno",
+   "ko": "poison",
+   "ex": "El ruido es el veneno de la profundidad.",
+   "exKo": "Noise is the poison of depth."
+  },
+  {
+   "es": "la profundidad",
+   "ko": "depth",
+   "ex": "Por eso este podcast es una invitación a la profundidad.",
+   "exKo": "That's why this podcast is an invitation to depth."
+  },
+  {
+   "es": "soler + infinitivo",
+   "ko": "to usually (do)",
+   "ex": "El que trabaja profundo suele tener más tiempo libre.",
+   "exKo": "Someone who works deeply usually has more free time."
+  },
+  {
+   "es": "vacío/a",
+   "ko": "empty",
+   "ex": "Te da energía rápida, pero te deja vacío.",
+   "exKo": "It gives you quick energy, but it leaves you empty."
+  },
+  {
+   "es": "alimentar",
+   "ko": "to nourish, to feed",
+   "ex": "Te alimenta de verdad.",
+   "exKo": "It truly nourishes you."
+  },
+  {
+   "es": "la habilidad",
+   "ko": "skill",
+   "ex": "Una habilidad difícil como hablar un idioma o programar solo se consigue con profundidad.",
+   "exKo": "A difficult skill like speaking a language or programming is only achieved through depth."
+  },
+  {
+   "es": "conseguir",
+   "ko": "to achieve, to get",
+   "ex": "Una habilidad difícil como hablar un idioma o programar solo se consigue con profundidad.",
+   "exKo": "A difficult skill like speaking a language or programming is only achieved through depth."
+  },
+  {
+   "es": "cualquiera",
+   "ko": "anyone",
+   "ex": "Responder correos lo puede hacer cualquiera, pero esto no.",
+   "exKo": "Anyone can answer emails, but not this."
+  },
+  {
+   "es": "al instante",
+   "ko": "instantly, right away",
+   "ex": "Si alguien me escribía, yo sentía la obligación de contestar al instante para ser buena persona.",
+   "exKo": "If someone wrote to me, I felt obliged to reply instantly in order to be a good person."
+  },
+  {
+   "es": "cada rato",
+   "ko": "every little while",
+   "ex": "No puedes grabar un podcast de una hora si estás mirando el móvil cada rato.",
+   "exKo": "You can't record an hour-long podcast if you're looking at your phone every little while."
+  },
+  {
+   "es": "entrenar",
+   "ko": "to train",
+   "ex": "Es verdad, este hábito semanal ha entrenado mi atención.",
+   "exKo": "It's true, this weekly habit has trained my attention."
+  },
+  {
+   "es": "sostener",
+   "ko": "to sustain, to hold",
+   "ex": "Me siento mucho más capaz de sostener una conversación larga y profunda ahora.",
+   "exKo": "I feel much more capable of sustaining a long, deep conversation now."
+  },
+  {
+   "es": "la pantalla",
+   "ko": "screen",
+   "ex": "Si escuchan este podcast mientras caminan o cocinan sin mirar otras pantallas, están entrenando su cerebro.",
+   "exKo": "If you listen to this podcast while you walk or cook without looking at other screens, you're training your brain."
+  },
+  {
+   "es": "el descanso",
+   "ko": "rest, break",
+   "ex": "Me gustaría cambiar mi relación con el descanso.",
+   "exKo": "I'd like to change my relationship with rest."
+  },
+  {
+   "es": "la información basura",
+   "ko": "junk information",
+   "ex": "Queremos descansar, pero le damos al cerebro más información basura para procesar.",
+   "exKo": "We want to rest, but we give our brain more junk information to process."
+  },
+  {
+   "es": "tener ganas de",
+   "ko": "to feel like (doing)",
+   "ex": "Al terminar me sentía más cansada y con menos ganas de trabajar que antes de empezar el descanso.",
+   "exKo": "When I finished, I felt more tired and less like working than before I started the break."
+  },
+  {
+   "es": "la fatiga digital",
+   "ko": "digital fatigue",
+   "ex": "Es la fatiga digital.",
+   "exKo": "That's digital fatigue."
+  },
+  {
+   "es": "alejarse de",
+   "ko": "to get away from",
+   "ex": "Para descansar de verdad tienes que alejarte de la luz azul.",
+   "exKo": "To really rest, you have to get away from blue light."
+  },
+  {
+   "es": "el aburrimiento",
+   "ko": "boredom",
+   "ex": "El aburrimiento es la cuna de la genialidad.",
+   "exKo": "Boredom is the cradle of genius."
+  },
+  {
+   "es": "la cuna",
+   "ko": "cradle",
+   "ex": "El aburrimiento es la cuna de la genialidad.",
+   "exKo": "Boredom is the cradle of genius."
+  },
+  {
+   "es": "estar dispuesto/a a",
+   "ko": "to be willing to",
+   "ex": "Hay que estar dispuesta a estar un poco aburrida con un texto difícil para entenderlo.",
+   "exKo": "You have to be willing to be a little bored with a difficult text in order to understand it."
+  },
+  {
+   "es": "profundizar",
+   "ko": "to go deeper",
+   "ex": "Si todo es fácil y divertido como un juego, quizá no estás profundizando lo suficiente.",
+   "exKo": "If everything is easy and fun like a game, maybe you're not going deep enough."
+  },
+  {
+   "es": "la multitarea",
+   "ko": "multitasking",
+   "ex": "Hablemos de la multitarea.",
+   "exKo": "Let's talk about multitasking."
+  },
+  {
+   "es": "a la vez",
+   "ko": "at the same time",
+   "ex": "La gente promedio piensa que hacer tres cosas a la vez es eficiente.",
+   "exKo": "The average person thinks that doing three things at once is efficient."
+  },
+  {
+   "es": "tardar (en)",
+   "ko": "to take (time) to",
+   "ex": "Pero tardaba tres horas en aprender una sola regla de gramática.",
+   "exKo": "But it took me three hours to learn a single grammar rule."
+  },
+  {
+   "es": "la tarea",
+   "ko": "task",
+   "ex": "Exacto, porque cada vez que cambias de tarea, dejas un residuo de atención en la tarea anterior.",
+   "exKo": "Exactly, because every time you switch tasks, you leave a residue of attention on the previous task."
+  },
+  {
+   "es": "el residuo",
+   "ko": "residue",
+   "ex": "Exacto, porque cada vez que cambias de tarea, dejas un residuo de atención en la tarea anterior.",
+   "exKo": "Exactly, because every time you switch tasks, you leave a residue of attention on the previous task."
+  },
+  {
+   "es": "revelador/a",
+   "ko": "revealing",
+   "ex": "Eso es lo más revelador.",
+   "exKo": "That's the most revealing part."
+  },
+  {
+   "es": "el desperdicio",
+   "ko": "waste",
+   "ex": "¡Qué desperdicio de talento!",
+   "exKo": "What a waste of talent!"
+  },
+  {
+   "es": "elegir",
+   "ko": "to choose",
+   "ex": "Por eso, el primer paso es elegir una sola cosa.",
+   "exKo": "That's why the first step is to choose one single thing."
+  },
+  {
+   "es": "valer más que",
+   "ko": "to be worth more than",
+   "ex": "Una sesión de veinte minutos profundos vale más que cuatro horas de estudio superficial.",
+   "exKo": "One session of twenty deep minutes is worth more than four hours of shallow study."
+  },
+  {
+   "es": "frustrarse",
+   "ko": "to get frustrated",
+   "ex": "Muchos oyentes se frustran porque estudian mucho, pero no avanzan.",
+   "exKo": "Many listeners get frustrated because they study a lot but don't make progress."
+  },
+  {
+   "es": "dejar de + infinitivo",
+   "ko": "to stop (doing)",
+   "ex": "Tienen que dejar de mirar las notificaciones mientras escuchan.",
+   "exKo": "They have to stop looking at notifications while they listen."
+  },
+  {
+   "es": "despreciar",
+   "ko": "to look down on, to underestimate",
+   "ex": "No desprecien el poder del silencio.",
+   "exKo": "Don't underestimate the power of silence."
+  },
+  {
+   "es": "el aprendizaje",
+   "ko": "learning",
+   "ex": "Las mejores ideas y el aprendizaje más sólido ocurren en el silencio absoluto de la mente.",
+   "exKo": "The best ideas and the most solid learning happen in the absolute silence of the mind."
+  },
+  {
+   "es": "distraerse",
+   "ko": "to get distracted",
+   "ex": "Curiosamente, Mateo, ¿tú crees que el mundo del futuro será solo para las personas que sepan trabajar profundamente mientras los demás se distraen?",
+   "exKo": "Interestingly, Mateo, do you think the world of the future will belong only to people who know how to work deeply while everyone else gets distracted?"
+  },
+  {
+   "es": "la inteligencia artificial",
+   "ko": "artificial intelligence",
+   "ex": "El trabajo superficial lo harán las máquinas o la inteligencia artificial.",
+   "exKo": "Shallow work will be done by machines or artificial intelligence."
+  },
+  {
+   "es": "el tesoro",
+   "ko": "treasure",
+   "ex": "Es una habilidad que debemos proteger como un tesoro.",
+   "exKo": "It's a skill we must protect like a treasure."
+  },
+  {
+   "es": "fortalecerse",
+   "ko": "to get stronger",
+   "ex": "Mi identidad de comunicadora profunda se fortalece cada semana.",
+   "exKo": "My identity as a deep communicator gets stronger every week."
+  },
+  {
+   "es": "robar",
+   "ko": "to steal, to rob",
+   "ex": "No dejes que las pequeñas distracciones de la vida diaria te roben esa profundidad que tienes.",
+   "exKo": "Don't let the little distractions of daily life rob you of that depth you have."
+  },
+  {
+   "es": "el consejo",
+   "ko": "(piece of) advice",
+   "ex": "Me voy a aplicar ese consejo.",
+   "exKo": "I'm going to apply that advice to myself."
+  },
+  {
+   "es": "sagrado/a",
+   "ko": "sacred",
+   "ex": "La primera hora del día debe ser sagrada y profunda.",
+   "exKo": "The first hour of the day should be sacred and deep."
+  },
+  {
+   "es": "el destino",
+   "ko": "destiny",
+   "ex": "Si controlas tu atención, controlas tu destino.",
+   "exKo": "If you control your attention, you control your destiny."
+  },
+  {
+   "es": "reflexionar sobre",
+   "ko": "to reflect on",
+   "ex": "Quiero reflexionar sobre mi vida usando solo las palabras que he aprendido aquí.",
+   "exKo": "I want to reflect on my life using only the words I've learned here."
+  },
+  {
+   "es": "el/la guardián/guardiana",
+   "ko": "guardian",
+   "ex": "Me siento con mucha más fuerza para ser la guardiana de mi propio tiempo y de mi propia energía mental.",
+   "exKo": "I feel much stronger now to be the guardian of my own time and my own mental energy."
+  },
+  {
+   "es": "el salario",
+   "ko": "salary",
+   "ex": "Recuerden, queridos oyentes, el trabajo superficial les da un salario, pero el trabajo profundo les da una vida extraordinaria.",
+   "exKo": "Remember, dear listeners: shallow work gives you a salary, but deep work gives you an extraordinary life."
+  },
+  {
+   "es": "repasar",
+   "ko": "to review",
+   "ex": "Vamos a repasar por qué la profundidad es el camino hacia el éxito real y la satisfacción personal duradera.",
+   "exKo": "Let's review why depth is the path to real success and lasting personal satisfaction."
+  },
+  {
+   "es": "duradero/a",
+   "ko": "lasting",
+   "ex": "Vamos a repasar por qué la profundidad es el camino hacia el éxito real y la satisfacción personal duradera.",
+   "exKo": "Let's review why depth is the path to real success and lasting personal satisfaction."
+  },
+  {
+   "es": "el aliado",
+   "ko": "ally",
+   "ex": "El silencio es su mejor aliado.",
+   "exKo": "Silence is your best ally."
+  },
+  {
+   "es": "a medias",
+   "ko": "half-hearted, halfway",
+   "ex": "Es mejor una hora de intensidad total que cuatro horas de estudio a medias.",
+   "exKo": "One hour of total intensity is better than four hours of half-hearted study."
+  },
+  {
+   "es": "el compromiso",
+   "ko": "commitment",
+   "ex": "Siento que mi compromiso con mi propia atención ha crecido mucho en esta hora de conversación contigo, Mateo.",
+   "exKo": "I feel my commitment to my own attention has grown a lot in this hour of conversation with you, Mateo."
+  },
+  {
+   "es": "luchar contra",
+   "ko": "to fight against",
+   "ex": "Todos estamos luchando contra un mundo que quiere robarnos el tiempo a cada segundo.",
+   "exKo": "We're all fighting against a world that wants to steal our time every second."
+  },
+  {
+   "es": "la superficie",
+   "ko": "surface",
+   "ex": "Si hoy se quedaron en la superficie, no pasa nada.",
+   "exKo": "If you stayed on the surface today, that's okay."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Cómo era la atención de Sofía esta mañana cuando encendió el ordenador?",
+   "options": [
+    "Como una mariposa",
+    "Como un tesoro",
+    "Como el fondo del mar",
+    "Como el azúcar"
+   ],
+   "answer": 0,
+   "explain": "Sentí que mi atención era como una mariposa que quería volar a todas partes, menos a mi trabajo real. encendí는 encender(켜다)의 단순과거, era는 그때의 상태를 말하는 불완료과거예요."
+  },
+  {
+   "q": "¿Qué fue lo primero que hizo Sofía después de levantarse a las siete?",
+   "options": [
+    "Preparar un café",
+    "Escribir su diario",
+    "Mirar el móvil durante treinta minutos",
+    "Organizar sus carpetas"
+   ],
+   "answer": 2,
+   "explain": "Lo primero que hice fue mirar el móvil durante treinta minutos mientras todavía estaba en la cama. 마테오는 이걸 'trabajo superficial clásico'(전형적인 얕은 일)라고 해요. 폴더 정리는 '어제' 스페인어 공부 대신 한 일이에요."
+  },
+  {
+   "q": "Según Mateo, ¿por qué nos da miedo desconectar de los mensajes?",
+   "options": [
+    "Por el miedo a la irrelevancia",
+    "Porque el jefe se enfada",
+    "Porque es aburrido",
+    "Porque perdemos dinero"
+   ],
+   "answer": 0,
+   "explain": "Creo que es por el miedo a la irrelevancia. 5분 안에 답하지 않으면 세상이 우리를 잊거나 기회를 놓칠 거라고 생각한다는 거예요. dar miedo는 '겁나게 하다'예요(nos da miedo = 우리는 겁이 나요)."
+  },
+  {
+   "q": "¿Qué terminó haciendo Sofía ayer en lugar de estudiar español?",
+   "options": [
+    "Viendo la televisión",
+    "Organizando las carpetas de su escritorio",
+    "Respondiendo correos",
+    "Mirando TikTok"
+   ],
+   "answer": 1,
+   "explain": "Terminé organizando las carpetas de mi escritorio durante una hora entera. 'terminar + 현재분사'는 '결국 ~하고 말다'예요. 폴더는 완벽해졌지만 스페인어는 전날 그대로여서 조금 답답했다고 해요."
+  },
+  {
+   "q": "¿Con qué compara Mateo el trabajo profundo?",
+   "options": [
+    "Con mojarse los pies en la orilla",
+    "Con volar como una mariposa",
+    "Con bucear en el fondo del mar",
+    "Con caminar por la montaña"
+   ],
+   "answer": 2,
+   "explain": "Es como bucear en el fondo del mar en lugar de quedarse en la orilla mojándose los pies. 물가에서 발만 적시는 것(얕은 일)과 바다 밑으로 잠수하는 것(깊은 일)을 대비한 비유예요. en lugar de = '~ 대신에'."
+  },
+  {
+   "q": "¿Qué hacía el abuelo de Sofía para trabajar?",
+   "options": [
+    "Trabajaba en el salón con la televisión encendida",
+    "Miraba el móvil cada tres segundos",
+    "Trabajaba ocho horas en una oficina ruidosa",
+    "Se sentaba en su despacho y cerraba la puerta"
+   ],
+   "answer": 3,
+   "explain": "Él se sentaba en su despacho, cerraba la puerta y nadie lo molestaba por horas. 예전의 습관이라 불완료과거(se sentaba, cerraba, molestaba)를 써요. 마테오는 할아버지가 '모르는 사이에' 깊은 일을 했다고(sin saberlo) 말해요."
+  },
+  {
+   "q": "¿Dónde es mejor dejar el móvil, según Mateo?",
+   "options": [
+    "Sobre la mesa",
+    "En otra habitación",
+    "En el bolsillo",
+    "Al lado de la cama"
+   ],
+   "answer": 1,
+   "explain": "Es mejor dejarlo en otra habitación para no gastar esa energía. 휴대폰이 책상 위에 있으면 뇌가 그걸 안 보려고 애쓰느라 에너지를 쓴다고 해요. dejarlo의 lo는 el móvil을 가리켜요."
+  },
+  {
+   "q": "¿Qué hace la amiga escritora de Sofía para poder escribir sus capítulos?",
+   "options": [
+    "Apaga el wifi de su casa",
+    "Escribe en una cafetería",
+    "Escucha música",
+    "Se levanta a las cinco"
+   ],
+   "answer": 0,
+   "explain": "Ella apaga el wifi de su casa para poder escribir sus capítulos. 'para + 동사원형'은 목적(~하려고)을 나타내요. 마테오는 'El ruido es el veneno de la profundidad'(소음은 깊이의 독)라고 덧붙여요."
+  },
+  {
+   "q": "Mateo dice que el trabajo superficial es como…",
+   "options": [
+    "una comida sana",
+    "el nuevo oro",
+    "azúcar",
+    "un veneno"
+   ],
+   "answer": 2,
+   "explain": "Dicen que el trabajo superficial es como azúcar. Te da energía rápida, pero te deja vacío. 반대로 깊은 일은 'una comida sana'(건강한 식사)처럼 정말로 영양을 준다고(te alimenta de verdad) 해요."
+  },
+  {
+   "q": "¿Cómo se sentía Sofía después de pasar su descanso mirando TikTok?",
+   "options": [
+    "Más relajada",
+    "Más cansada y con menos ganas de trabajar",
+    "Muy motivada",
+    "Más inteligente"
+   ],
+   "answer": 1,
+   "explain": "Al terminar me sentía más cansada y con menos ganas de trabajar que antes de empezar el descanso. 마테오는 이것을 la fatiga digital(디지털 피로)이라 부르고, 진짜 휴식은 아날로그여야 한다고 해요. 'al + 동사원형'은 '~했을 때', tener ganas de는 '~하고 싶다'예요."
+  },
+  {
+   "q": "¿Qué pasa cada vez que cambias de tarea?",
+   "options": [
+    "Tu cerebro llega al cien por cien",
+    "Aprendes más rápido",
+    "Ganas el día",
+    "Dejas un residuo de atención en la tarea anterior"
+   ],
+   "answer": 3,
+   "explain": "Cada vez que cambias de tarea, dejas un residuo de atención en la tarea anterior. 그래서 뇌가 100% 출력에 이르지 못하고, 멀티태스킹(la multitarea)이 효율적이라는 건 거짓말(una mentira)이라는 거예요. cada vez que = '~할 때마다'."
+  },
+  {
+   "q": "¿Qué consejo le daría Mateo a alguien que siente que su vida es puro trabajo superficial?",
+   "options": [
+    "Que trabaje más horas cada día",
+    "Que responda todos los mensajes al instante",
+    "Que no toque el móvil hasta que haya hecho una hora de trabajo profundo",
+    "Que estudie con la televisión encendida"
+   ],
+   "answer": 2,
+   "explain": "Le diría que empiece por la mañana, que no toque el móvil hasta que haya hecho una hora de trabajo profundo en su sueño personal. '~하라고 말하다'의 decir que 뒤에는 접속법(empiece, toque)이 오고, hasta que 뒤도 아직 일어나지 않은 일이라 접속법 완료(haya hecho)를 써요."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Greetings and today's topic — deep work vs. shallow work",
+   "lines": [
+    {
+     "t": 0.4,
+     "s": "M",
+     "es": "Bienvenidos a Easy Spanish Podcast.",
+     "ko": "Welcome to Easy Spanish Podcast."
+    },
+    {
+     "t": 3.7,
+     "s": "M",
+     "es": "Hola, hola a todos.",
+     "ko": "Hello, hello, everyone."
+    },
+    {
+     "t": 5.8,
+     "s": "M",
+     "es": "Bienvenidos a un nuevo y muy especial episodio de Easy Spanish Podcast.",
+     "ko": "Welcome to a new and very special episode of Easy Spanish Podcast."
+    },
+    {
+     "t": 11.9,
+     "s": "M",
+     "es": "Yo soy Mateo y estoy encantado de saludarlos en este día tan productivo.",
+     "ko": "I'm Mateo, and I'm delighted to greet you on such a productive day."
+    },
+    {
+     "t": 17.1,
+     "s": "S",
+     "es": "Hola, Mateo.",
+     "ko": "Hi, Mateo."
+    },
+    {
+     "t": 18.0,
+     "s": "S",
+     "es": "Y por supuesto, hola a todos nuestros queridos oyentes en todo el mundo.",
+     "ko": "And of course, hello to all our dear listeners around the world."
+    },
+    {
+     "t": 22.8,
+     "s": "S",
+     "es": "Yo soy Sofía.",
+     "ko": "I'm Sofía."
+    },
+    {
+     "t": 23.7,
+     "s": "S",
+     "es": "Hoy vamos a hablar de un tema que puede cambiar radicalmente cómo gestionan su tiempo.",
+     "ko": "Today we're going to talk about a topic that can radically change how you manage your time."
+    },
+    {
+     "t": 29.6,
+     "s": "M",
+     "es": "Así es.",
+     "ko": "That's right."
+    },
+    {
+     "t": 30.2,
+     "s": "M",
+     "es": "Vamos a hablar sobre el trabajo profundo frente al trabajo superficial.",
+     "ko": "We're going to talk about deep work versus shallow work."
+    },
+    {
+     "t": 35.8,
+     "s": "M",
+     "es": "Esa diferencia entre avanzar de verdad o simplemente estar ocupados haciendo nada.",
+     "ko": "That difference between truly making progress and simply being busy doing nothing."
+    },
+    {
+     "t": 42.0,
+     "s": "S",
+     "es": "¡Uf!",
+     "ko": "Phew!"
+    },
+    {
+     "t": 42.2,
+     "s": "S",
+     "es": "Yo sé de qué hablas, Mateo.",
+     "ko": "I know what you're talking about, Mateo."
+    },
+    {
+     "t": 44.2,
+     "s": "S",
+     "es": "Esta mañana, cuando encendí mi ordenador, sentí que mi atención era como una mariposa que quería volar a todas partes, menos a mi trabajo real.",
+     "ko": "This morning, when I turned on my computer, I felt my attention was like a butterfly that wanted to fly everywhere except to my real work."
+    }
+   ]
+  },
+  {
+   "title": "Sofía's morning — half an hour on the phone in bed",
+   "lines": [
+    {
+     "t": 54.0,
+     "s": "M",
+     "es": "¿De verdad, Sofía?",
+     "ko": "Really, Sofía?"
+    },
+    {
+     "t": 55.4,
+     "s": "M",
+     "es": "Pero si tú siempre pareces muy enfocada.",
+     "ko": "But you always seem so focused."
+    },
+    {
+     "t": 58.1,
+     "s": "M",
+     "es": "Cuéntanos cómo fue tu rutina de hoy antes de venir aquí al estudio de grabación.",
+     "ko": "Tell us what your routine was like today before coming here to the recording studio."
+    },
+    {
+     "t": 63.8,
+     "s": "S",
+     "es": "Bueno, la verdad, me levanté a las siete, me sentía un poco estresada.",
+     "ko": "Well, to be honest, I got up at seven and was feeling a bit stressed."
+    },
+    {
+     "t": 69.0,
+     "s": "S",
+     "es": "Lo primero que hice fue mirar el móvil durante treinta minutos mientras todavía estaba en la cama.",
+     "ko": "The first thing I did was look at my phone for thirty minutes while I was still in bed."
+    },
+    {
+     "t": 76.0,
+     "s": "M",
+     "es": "Vaya, eso es trabajo superficial clásico.",
+     "ko": "Wow, that's classic shallow work."
+    },
+    {
+     "t": 78.9,
+     "s": "M",
+     "es": "Es más fácil mirar notificaciones de Instagram o correos electrónicos rápidos que levantarse a pensar en los grandes proyectos, ¿verdad?",
+     "ko": "It's easier to look at Instagram notifications or quick emails than to get up and think about the big projects, right?"
+    },
+    {
+     "t": 88.5,
+     "s": "S",
+     "es": "Tienes razón.",
+     "ko": "You're right."
+    },
+    {
+     "t": 89.5,
+     "s": "S",
+     "es": "Antes de entender estos conceptos, yo pensaba que mirar el correo nada más despertar era ser muy profesional.",
+     "ko": "Before I understood these concepts, I used to think that checking email as soon as I woke up meant being very professional."
+    },
+    {
+     "t": 96.8,
+     "s": "S",
+     "es": "¡Qué equivocada estaba!",
+     "ko": "How wrong I was!"
+    },
+    {
+     "t": 98.4,
+     "s": "M",
+     "es": "Ese es el primer gran error.",
+     "ko": "That's the first big mistake."
+    },
+    {
+     "t": 100.5,
+     "s": "M",
+     "es": "Creer que estar disponible para todos es lo mismo que ser productivo.",
+     "ko": "Believing that being available to everyone is the same as being productive."
+    },
+    {
+     "t": 105.4,
+     "s": "M",
+     "es": "La disponibilidad constante es la enemiga número uno del enfoque profundo.",
+     "ko": "Constant availability is the number one enemy of deep focus."
+    }
+   ]
+  },
+  {
+   "title": "Fear of irrelevance — why we can't disconnect",
+   "lines": [
+    {
+     "t": 110.3,
+     "s": "S",
+     "es": "¿Y tú qué piensas, Mateo?",
+     "ko": "And what do you think, Mateo?"
+    },
+    {
+     "t": 112.0,
+     "s": "S",
+     "es": "¿Por qué crees que nos da tanto miedo desconectar de los mensajes y de las redes sociales por un par de horas?",
+     "ko": "Why do you think we're so afraid of disconnecting from messages and social media for a couple of hours?"
+    },
+    {
+     "t": 119.4,
+     "s": "M",
+     "es": "Creo que es por el miedo a la irrelevancia.",
+     "ko": "I think it's because of the fear of irrelevance."
+    },
+    {
+     "t": 122.4,
+     "s": "M",
+     "es": "Pensamos que si no respondemos en cinco minutos, el mundo se va a olvidar de nosotros o vamos a perder una oportunidad.",
+     "ko": "We think that if we don't reply within five minutes, the world will forget about us or we'll miss an opportunity."
+    },
+    {
+     "t": 130.1,
+     "s": "S",
+     "es": "Miedo a la irrelevancia.",
+     "ko": "Fear of irrelevance."
+    },
+    {
+     "t": 132.1,
+     "s": "S",
+     "es": "¡Qué frase tan potente!",
+     "ko": "What a powerful phrase!"
+    },
+    {
+     "t": 133.9,
+     "s": "S",
+     "es": "Pero es verdad, es más fácil responder a diez mensajes cortos que sentarse a escribir un informe de diez páginas que requiere pensar.",
+     "ko": "But it's true: it's easier to answer ten short messages than to sit down and write a ten-page report that requires thinking."
+    },
+    {
+     "t": 142.5,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 143.1,
+     "s": "M",
+     "es": "El trabajo superficial es fácil, cómodo y nos da una falsa sensación de éxito, pero el trabajo profundo es el que realmente mueve la aguja de nuestra vida.",
+     "ko": "Shallow work is easy and comfortable and gives us a false sense of success, but deep work is what really moves the needle in our lives."
+    },
+    {
+     "t": 154.8,
+     "s": "S",
+     "es": "Mi cerebro es el rey del trabajo superficial.",
+     "ko": "My brain is the king of shallow work."
+    },
+    {
+     "t": 157.6,
+     "s": "S",
+     "es": "Entonces, ayer quería estudiar español, pero terminé organizando las carpetas de mi escritorio durante una hora entera.",
+     "ko": "So, yesterday I wanted to study Spanish, but I ended up organizing the folders on my desktop for a whole hour."
+    },
+    {
+     "t": 165.1,
+     "s": "M",
+     "es": "¿Y cómo te sentiste después de organizar las carpetas en lugar de estudiar, Sofía?",
+     "ko": "And how did you feel after organizing the folders instead of studying, Sofía?"
+    },
+    {
+     "t": 170.3,
+     "s": "M",
+     "es": "¿Te sentiste satisfecha o sentiste que habías huido del esfuerzo real?",
+     "ko": "Did you feel satisfied, or did you feel you had run away from the real effort?"
+    },
+    {
+     "t": 174.9,
+     "s": "S",
+     "es": "Me sentí un poco frustrada al final.",
+     "ko": "I felt a bit frustrated in the end."
+    },
+    {
+     "t": 177.5,
+     "s": "S",
+     "es": "Mis carpetas estaban perfectas, pero mi español seguía igual que el día anterior.",
+     "ko": "My folders were perfect, but my Spanish was just the same as the day before."
+    },
+    {
+     "t": 182.9,
+     "s": "S",
+     "es": "No había dado ningún paso profundo.",
+     "ko": "I hadn't taken a single deep step."
+    }
+   ]
+  },
+  {
+   "title": "Diving to the bottom of the sea — intensity over hours",
+   "lines": [
+    {
+     "t": 185.2,
+     "s": "M",
+     "es": "Esa es la clave.",
+     "ko": "That's the key."
+    },
+    {
+     "t": 186.3,
+     "s": "M",
+     "es": "El trabajo profundo es el que requiere todas tus capacidades cognitivas.",
+     "ko": "Deep work is the kind that requires all your cognitive abilities."
+    },
+    {
+     "t": 191.0,
+     "s": "M",
+     "es": "Es como bucear en el fondo del mar en lugar de quedarse en la orilla mojándose los pies.",
+     "ko": "It's like diving at the bottom of the sea instead of staying on the shore getting your feet wet."
+    },
+    {
+     "t": 191.5,
+     "s": "S",
+     "es": "Bucear en el fondo del mar.",
+     "ko": "Diving at the bottom of the sea."
+    },
+    {
+     "t": 198.4,
+     "s": "S",
+     "es": "Me encanta esa metáfora, Mateo.",
+     "ko": "I love that metaphor, Mateo."
+    },
+    {
+     "t": 200.5,
+     "s": "S",
+     "es": "Significa que si tengo dos horas de silencio total, puedo llegar mucho más lejos que con cinco horas de interrupciones.",
+     "ko": "It means that if I have two hours of total silence, I can get much further than with five hours of interruptions."
+    },
+    {
+     "t": 208.0,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 208.5,
+     "s": "M",
+     "es": "No busques trabajar más horas, busca trabajar con más intensidad.",
+     "ko": "Don't try to work more hours; try to work with more intensity."
+    },
+    {
+     "t": 213.4,
+     "s": "M",
+     "es": "Si hoy lograste una hora de enfoque total, has ganado el día.",
+     "ko": "If you managed one hour of total focus today, you've won the day."
+    },
+    {
+     "t": 218.2,
+     "s": "S",
+     "es": "Es muy motivador pensarlo así.",
+     "ko": "It's very motivating to think of it that way."
+    },
+    {
+     "t": 220.7,
+     "s": "S",
+     "es": "A veces nos castigamos por no trabajar ocho horas, pero quizás solo necesitamos tres horas de calidad suprema.",
+     "ko": "Sometimes we punish ourselves for not working eight hours, but maybe we only need three hours of supreme quality."
+    },
+    {
+     "t": 228.8,
+     "s": "M",
+     "es": "Antes la gente pensaba que estar en una oficina era trabajar.",
+     "ko": "People used to think that being in an office meant working."
+    },
+    {
+     "t": 233.3,
+     "s": "M",
+     "es": "Ahora sabemos que puedes estar en una oficina ocho horas y hacer cero minutos de trabajo profundo.",
+     "ko": "Now we know you can be in an office for eight hours and do zero minutes of deep work."
+    }
+   ]
+  },
+  {
+   "title": "The perfect environment — grandpa's study and a sanctuary",
+   "lines": [
+    {
+     "t": 240.4,
+     "s": "S",
+     "es": "Mi abuelo siempre dice que antes no había tantas distracciones.",
+     "ko": "My grandfather always says there didn't use to be so many distractions."
+    },
+    {
+     "t": 244.5,
+     "s": "S",
+     "es": "Él se sentaba en su despacho, cerraba la puerta y nadie lo molestaba por horas.",
+     "ko": "He would sit down in his study, close the door, and nobody would bother him for hours."
+    },
+    {
+     "t": 250.0,
+     "s": "M",
+     "es": "Tu abuelo hacía trabajo profundo sin saberlo.",
+     "ko": "Your grandfather was doing deep work without knowing it."
+    },
+    {
+     "t": 253.2,
+     "s": "M",
+     "es": "Él tenía el entorno perfecto.",
+     "ko": "He had the perfect environment."
+    },
+    {
+     "t": 255.2,
+     "s": "M",
+     "es": "No tenía un móvil vibrando en su bolsillo cada tres segundos con noticias del mundo.",
+     "ko": "He didn't have a phone vibrating in his pocket every three seconds with news from around the world."
+    },
+    {
+     "t": 261.1,
+     "s": "S",
+     "es": "¿Qué quieres decir con «entorno perfecto»?",
+     "ko": "What do you mean by \"perfect environment\"?"
+    },
+    {
+     "t": 263.9,
+     "s": "M",
+     "es": "Que los hábitos de nuestro espacio físico también deciden si vamos a trabajar profundo o superficial.",
+     "ko": "That the habits of our physical space also decide whether we're going to work deeply or shallowly."
+    },
+    {
+     "t": 271.4,
+     "s": "M",
+     "es": "Sí, si tienes el móvil sobre la mesa, tu cerebro gasta energía intentando no mirarlo.",
+     "ko": "Yes, if your phone is on the table, your brain spends energy trying not to look at it."
+    },
+    {
+     "t": 277.8,
+     "s": "M",
+     "es": "Es mejor dejarlo en otra habitación para no gastar esa energía.",
+     "ko": "It's better to leave it in another room so you don't waste that energy."
+    },
+    {
+     "t": 282.5,
+     "s": "S",
+     "es": "Me gustaría crear mi santuario de estudio.",
+     "ko": "I'd like to create my own study sanctuary."
+    },
+    {
+     "t": 285.7,
+     "s": "S",
+     "es": "A veces intento estudiar español en el salón con la televisión encendida de fondo.",
+     "ko": "Sometimes I try to study Spanish in the living room with the TV on in the background."
+    },
+    {
+     "t": 291.5,
+     "s": "S",
+     "es": "Es un desastre.",
+     "ko": "It's a disaster."
+    },
+    {
+     "t": 292.6,
+     "s": "M",
+     "es": "Apaga esa televisión, Sofía.",
+     "ko": "Turn that TV off, Sofía."
+    },
+    {
+     "t": 294.7,
+     "s": "M",
+     "es": "Verás que después de veinte minutos tu cerebro entra en un estado de flujo o flow, donde todo el español te parece más claro.",
+     "ko": "You'll see that after twenty minutes your brain enters a state of flow, where all the Spanish seems clearer to you."
+    },
+    {
+     "t": 304.2,
+     "s": "S",
+     "es": "Espero que mi cerebro encuentre ese flujo.",
+     "ko": "I hope my brain finds that flow."
+    }
+   ]
+  },
+  {
+   "title": "Saying no — setting limits and cutting the noise",
+   "lines": [
+    {
+     "t": 307.1,
+     "s": "S",
+     "es": "Pero hablando en serio, Mateo, el trabajo profundo también requiere saber decir «no», ¿verdad?",
+     "ko": "But seriously, Mateo, deep work also requires knowing how to say \"no\", right?"
+    },
+    {
+     "t": 313.9,
+     "s": "M",
+     "es": "Influye muchísimo.",
+     "ko": "It makes a huge difference."
+    },
+    {
+     "t": 315.3,
+     "s": "M",
+     "es": "Tienes que decir no a reuniones innecesarias, a llamadas que pueden ser un mensaje y a distracciones que parecen importantes, pero no lo son.",
+     "ko": "You have to say no to unnecessary meetings, to calls that could be a message, and to distractions that seem important but aren't."
+    },
+    {
+     "t": 325.3,
+     "s": "S",
+     "es": "¿Y qué debería decir un estudiante de español si alguien lo interrumpe mientras está escuchando este podcast con atención?",
+     "ko": "And what should a Spanish student say if someone interrupts them while they're listening closely to this podcast?"
+    },
+    {
+     "t": 333.2,
+     "s": "S",
+     "es": "¿Debería decir: «Perdona, ahora estoy en una sesión de enfoque. Te atiendo en treinta minutos»?",
+     "ko": "Should they say, \"Sorry, I'm in a focus session right now. I'll be with you in thirty minutes\"?"
+    },
+    {
+     "t": 339.7,
+     "s": "M",
+     "es": "Es poner límites para proteger su crecimiento intelectual.",
+     "ko": "It's about setting limits to protect their intellectual growth."
+    },
+    {
+     "t": 343.9,
+     "s": "S",
+     "es": "Ayer hablé con una amiga que es escritora.",
+     "ko": "Yesterday I talked to a friend who is a writer."
+    },
+    {
+     "t": 347.0,
+     "s": "S",
+     "es": "Ella apaga el wifi de su casa para poder escribir sus capítulos.",
+     "ko": "She turns off the wifi at home so she can write her chapters."
+    },
+    {
+     "t": 351.7,
+     "s": "S",
+     "es": "Sentí que su identidad de trabajadora profunda era muy fuerte.",
+     "ko": "I felt that her identity as a deep worker was very strong."
+    },
+    {
+     "t": 356.4,
+     "s": "M",
+     "es": "Ese es el nivel que necesitamos.",
+     "ko": "That's the level we need."
+    },
+    {
+     "t": 358.9,
+     "s": "M",
+     "es": "Ella sabe que su talento solo sale cuando no hay ruido exterior.",
+     "ko": "She knows her talent only comes out when there's no outside noise."
+    },
+    {
+     "t": 363.6,
+     "s": "M",
+     "es": "El ruido es el veneno de la profundidad.",
+     "ko": "Noise is the poison of depth."
+    },
+    {
+     "t": 366.6,
+     "s": "S",
+     "es": "He notado eso.",
+     "ko": "I've noticed that."
+    },
+    {
+     "t": 367.5,
+     "s": "S",
+     "es": "Cuando alguien dice que está muy ocupado, normalmente es porque hace mucho trabajo superficial.",
+     "ko": "When someone says they're very busy, it's usually because they do a lot of shallow work."
+    },
+    {
+     "t": 373.9,
+     "s": "S",
+     "es": "El que trabaja profundo suele tener más tiempo libre.",
+     "ko": "Someone who works deeply usually has more free time."
+    }
+   ]
+  },
+  {
+   "title": "Sugar vs. a healthy meal — training your attention",
+   "lines": [
+    {
+     "t": 377.6,
+     "s": "M",
+     "es": "Dicen que el trabajo superficial es como azúcar.",
+     "ko": "They say shallow work is like sugar."
+    },
+    {
+     "t": 381.0,
+     "s": "M",
+     "es": "Te da energía rápida, pero te deja vacío.",
+     "ko": "It gives you quick energy, but it leaves you empty."
+    },
+    {
+     "t": 384.1,
+     "s": "M",
+     "es": "El trabajo profundo es como una comida sana.",
+     "ko": "Deep work is like a healthy meal."
+    },
+    {
+     "t": 387.5,
+     "s": "M",
+     "es": "Te alimenta de verdad.",
+     "ko": "It truly nourishes you."
+    },
+    {
+     "t": 389.3,
+     "s": "S",
+     "es": "¿Qué quieres decir con «alimentar de verdad»?",
+     "ko": "What do you mean by \"truly nourish\"?"
+    },
+    {
+     "t": 392.6,
+     "s": "M",
+     "es": "Que los resultados del trabajo profundo duran más tiempo en nuestra carrera o en nuestra mente.",
+     "ko": "That the results of deep work last longer in our careers or in our minds."
+    },
+    {
+     "t": 399.9,
+     "s": "M",
+     "es": "Una habilidad difícil como hablar un idioma o programar solo se consigue con profundidad.",
+     "ko": "A difficult skill like speaking a language or programming is only achieved through depth."
+    },
+    {
+     "t": 406.2,
+     "s": "M",
+     "es": "Responder correos lo puede hacer cualquiera, pero esto no.",
+     "ko": "Anyone can answer emails, but not this."
+    },
+    {
+     "t": 410.4,
+     "s": "S",
+     "es": "Antes yo vivía respondiendo mensajes.",
+     "ko": "I used to spend my life answering messages."
+    },
+    {
+     "t": 413.3,
+     "s": "S",
+     "es": "Si alguien me escribía, yo sentía la obligación de contestar al instante para ser buena persona.",
+     "ko": "If someone wrote to me, I felt obliged to reply instantly in order to be a good person."
+    },
+    {
+     "t": 420.0,
+     "s": "M",
+     "es": "Ahora que grabamos estos episodios largos, tu capacidad de enfoque ha crecido.",
+     "ko": "Now that we record these long episodes, your ability to focus has grown."
+    },
+    {
+     "t": 425.4,
+     "s": "M",
+     "es": "No puedes grabar un podcast de una hora si estás mirando el móvil cada rato.",
+     "ko": "You can't record an hour-long podcast if you're looking at your phone every little while."
+    },
+    {
+     "t": 430.9,
+     "s": "S",
+     "es": "Es verdad, este hábito semanal ha entrenado mi atención.",
+     "ko": "It's true, this weekly habit has trained my attention."
+    },
+    {
+     "t": 434.9,
+     "s": "S",
+     "es": "Me siento mucho más capaz de sostener una conversación larga y profunda ahora.",
+     "ko": "I feel much more capable of sustaining a long, deep conversation now."
+    },
+    {
+     "t": 440.6,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 441.2,
+     "s": "M",
+     "es": "Y lo mismo pasa con nuestros oyentes.",
+     "ko": "And the same goes for our listeners."
+    },
+    {
+     "t": 443.7,
+     "s": "M",
+     "es": "Si escuchan este podcast mientras caminan o cocinan sin mirar otras pantallas, están entrenando su cerebro.",
+     "ko": "If you listen to this podcast while you walk or cook without looking at other screens, you're training your brain."
+    }
+   ]
+  },
+  {
+   "title": "Real rest — digital fatigue and boredom",
+   "lines": [
+    {
+     "t": 450.8,
+     "s": "S",
+     "es": "Me gustaría cambiar mi relación con el descanso.",
+     "ko": "I'd like to change my relationship with rest."
+    },
+    {
+     "t": 454.1,
+     "s": "S",
+     "es": "A veces uso mi descanso para hacer más trabajo superficial, como mirar las noticias.",
+     "ko": "Sometimes I use my break to do more shallow work, like looking at the news."
+    },
+    {
+     "t": 460.5,
+     "s": "M",
+     "es": "Es un error común.",
+     "ko": "It's a common mistake."
+    },
+    {
+     "t": 461.9,
+     "s": "M",
+     "es": "Queremos descansar, pero le damos al cerebro más información basura para procesar.",
+     "ko": "We want to rest, but we give our brain more junk information to process."
+    },
+    {
+     "t": 467.4,
+     "s": "M",
+     "es": "El descanso real debe ser analógico.",
+     "ko": "Real rest has to be analog."
+    },
+    {
+     "t": 470.1,
+     "s": "S",
+     "es": "Ayer pasé mi descanso mirando TikTok.",
+     "ko": "Yesterday I spent my break watching TikTok."
+    },
+    {
+     "t": 473.0,
+     "s": "S",
+     "es": "Al terminar me sentía más cansada y con menos ganas de trabajar que antes de empezar el descanso.",
+     "ko": "When I finished, I felt more tired and less like working than before I started the break."
+    },
+    {
+     "t": 479.8,
+     "s": "M",
+     "es": "Es la fatiga digital.",
+     "ko": "That's digital fatigue."
+    },
+    {
+     "t": 481.2,
+     "s": "M",
+     "es": "Para descansar de verdad tienes que alejarte de la luz azul.",
+     "ko": "To really rest, you have to get away from blue light."
+    },
+    {
+     "t": 485.4,
+     "s": "M",
+     "es": "Camina, mira por la ventana o simplemente cierra los ojos y respira.",
+     "ko": "Walk, look out the window, or simply close your eyes and breathe."
+    },
+    {
+     "t": 490.0,
+     "s": "S",
+     "es": "¿Cerrar los ojos?",
+     "ko": "Close my eyes?"
+    },
+    {
+     "t": 491.2,
+     "s": "S",
+     "es": "¿Te refieres a practicar el aburrimiento para que el cerebro recupere su capacidad de enfoque profundo después?",
+     "ko": "Do you mean practicing boredom so that the brain recovers its capacity for deep focus afterwards?"
+    },
+    {
+     "t": 499.0,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 499.9,
+     "s": "M",
+     "es": "Si siempre estás estimulada, tu cerebro olvida cómo concentrarse.",
+     "ko": "If you're always stimulated, your brain forgets how to concentrate."
+    },
+    {
+     "t": 504.5,
+     "s": "M",
+     "es": "El aburrimiento es la cuna de la genialidad.",
+     "ko": "Boredom is the cradle of genius."
+    },
+    {
+     "t": 508.2,
+     "s": "S",
+     "es": "¡Qué inteligente!",
+     "ko": "How clever!"
+    },
+    {
+     "t": 509.3,
+     "s": "S",
+     "es": "Y para el estudio de español, supongo que es igual.",
+     "ko": "And I suppose it's the same for studying Spanish."
+    },
+    {
+     "t": 512.6,
+     "s": "S",
+     "es": "Hay que estar dispuesta a estar un poco aburrida con un texto difícil para entenderlo.",
+     "ko": "You have to be willing to be a little bored with a difficult text in order to understand it."
+    },
+    {
+     "t": 518.8,
+     "s": "M",
+     "es": "Sí, si el texto te cansa es porque estás aprendiendo.",
+     "ko": "Yes, if the text tires you out, it's because you're learning."
+    },
+    {
+     "t": 522.6,
+     "s": "M",
+     "es": "Si todo es fácil y divertido como un juego, quizá no estás profundizando lo suficiente.",
+     "ko": "If everything is easy and fun like a game, maybe you're not going deep enough."
+    },
+    {
+     "t": 528.2,
+     "s": "S",
+     "es": "Lo voy a intentar hoy.",
+     "ko": "I'm going to try it today."
+    },
+    {
+     "t": 529.8,
+     "s": "S",
+     "es": "Voy a leer ese artículo sobre gramática que tanto miedo me da.",
+     "ko": "I'm going to read that grammar article that scares me so much."
+    },
+    {
+     "t": 534.4,
+     "s": "S",
+     "es": "Sin diccionarios rápidos, solo yo y el texto.",
+     "ko": "No quick dictionaries, just me and the text."
+    }
+   ]
+  },
+  {
+   "title": "The multitasking lie — choose one single thing",
+   "lines": [
+    {
+     "t": 538.0,
+     "s": "M",
+     "es": "Hablemos de la multitarea.",
+     "ko": "Let's talk about multitasking."
+    },
+    {
+     "t": 540.1,
+     "s": "M",
+     "es": "La gente promedio piensa que hacer tres cosas a la vez es eficiente.",
+     "ko": "The average person thinks that doing three things at once is efficient."
+    },
+    {
+     "t": 544.9,
+     "s": "M",
+     "es": "La gente profunda sabe que es una mentira.",
+     "ko": "Deep people know that it's a lie."
+    },
+    {
+     "t": 547.9,
+     "s": "S",
+     "es": "Yo antes decía: «Puedo escuchar música, chatear y estudiar a la vez».",
+     "ko": "I used to say, \"I can listen to music, chat, and study at the same time.\""
+    },
+    {
+     "t": 553.6,
+     "s": "S",
+     "es": "Pero tardaba tres horas en aprender una sola regla de gramática.",
+     "ko": "But it took me three hours to learn a single grammar rule."
+    },
+    {
+     "t": 558.2,
+     "s": "M",
+     "es": "Exacto, porque cada vez que cambias de tarea, dejas un residuo de atención en la tarea anterior.",
+     "ko": "Exactly, because every time you switch tasks, you leave a residue of attention on the previous task."
+    },
+    {
+     "t": 564.9,
+     "s": "M",
+     "es": "Tu cerebro nunca llega al cien por cien de potencia.",
+     "ko": "Your brain never reaches one hundred percent power."
+    },
+    {
+     "t": 567.9,
+     "s": "S",
+     "es": "Eso es lo más revelador.",
+     "ko": "That's the most revealing part."
+    },
+    {
+     "t": 569.9,
+     "s": "S",
+     "es": "Si saltas de una cosa a otra, siempre trabajas con el cincuenta por ciento de tu capacidad.",
+     "ko": "If you jump from one thing to another, you're always working at fifty percent of your capacity."
+    },
+    {
+     "t": 575.9,
+     "s": "S",
+     "es": "¡Qué desperdicio de talento!",
+     "ko": "What a waste of talent!"
+    },
+    {
+     "t": 577.9,
+     "s": "M",
+     "es": "Por eso, el primer paso es elegir una sola cosa.",
+     "ko": "That's why the first step is to choose one single thing."
+    },
+    {
+     "t": 581.6,
+     "s": "M",
+     "es": "¿Quieres aprender español?",
+     "ko": "Do you want to learn Spanish?"
+    },
+    {
+     "t": 583.6,
+     "s": "M",
+     "es": "Solo haz eso.",
+     "ko": "Do just that."
+    },
+    {
+     "t": 584.7,
+     "s": "M",
+     "es": "Olvida el resto del mundo por cuarenta minutos.",
+     "ko": "Forget the rest of the world for forty minutes."
+    },
+    {
+     "t": 588.1,
+     "s": "S",
+     "es": "Cuarenta minutos parece poco, pero en el mundo de hoy cuarenta minutos de enfoque total es casi un superpoder heroico.",
+     "ko": "Forty minutes doesn't seem like much, but in today's world forty minutes of total focus is almost a heroic superpower."
+    },
+    {
+     "t": 596.8,
+     "s": "M",
+     "es": "Al principio, lo importante no es el tiempo, es la calidad.",
+     "ko": "At the beginning, the important thing isn't the time, it's the quality."
+    },
+    {
+     "t": 601.4,
+     "s": "M",
+     "es": "Una sesión de veinte minutos profundos vale más que cuatro horas de estudio superficial.",
+     "ko": "One session of twenty deep minutes is worth more than four hours of shallow study."
+    },
+    {
+     "t": 607.2,
+     "s": "S",
+     "es": "Me gusta esa idea.",
+     "ko": "I like that idea."
+    },
+    {
+     "t": 608.6,
+     "s": "S",
+     "es": "No tengo que trabajar más, tengo que trabajar mejor.",
+     "ko": "I don't have to work more, I have to work better."
+    },
+    {
+     "t": 612.4,
+     "s": "S",
+     "es": "Es un intercambio de energía mucho más justo y sano.",
+     "ko": "It's a much fairer and healthier exchange of energy."
+    },
+    {
+     "t": 616.1,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 617.0,
+     "s": "M",
+     "es": "Muchos oyentes se frustran porque estudian mucho, pero no avanzan.",
+     "ko": "Many listeners get frustrated because they study a lot but don't make progress."
+    },
+    {
+     "t": 621.4,
+     "s": "M",
+     "es": "Quizás es porque su estudio es demasiado superficial.",
+     "ko": "Maybe it's because their studying is too shallow."
+    },
+    {
+     "t": 624.7,
+     "s": "S",
+     "es": "Tienen que dejar de mirar las notificaciones mientras escuchan.",
+     "ko": "They have to stop looking at notifications while they listen."
+    },
+    {
+     "t": 628.8,
+     "s": "S",
+     "es": "Ese es su voto ganado para su nueva identidad de personas enfocadas.",
+     "ko": "That is a vote won for their new identity as focused people."
+    },
+    {
+     "t": 633.6,
+     "s": "M",
+     "es": "Así es.",
+     "ko": "That's right."
+    },
+    {
+     "t": 634.2,
+     "s": "M",
+     "es": "No desprecien el poder del silencio.",
+     "ko": "Don't underestimate the power of silence."
+    },
+    {
+     "t": 637.2,
+     "s": "M",
+     "es": "Las mejores ideas y el aprendizaje más sólido ocurren en el silencio absoluto de la mente.",
+     "ko": "The best ideas and the most solid learning happen in the absolute silence of the mind."
+    }
+   ]
+  },
+  {
+   "title": "The future — concentration is the new gold",
+   "lines": [
+    {
+     "t": 643.5,
+     "s": "S",
+     "es": "Curiosamente, Mateo, ¿tú crees que el mundo del futuro será solo para las personas que sepan trabajar profundamente mientras los demás se distraen?",
+     "ko": "Interestingly, Mateo, do you think the world of the future will belong only to people who know how to work deeply while everyone else gets distracted?"
+    },
+    {
+     "t": 653.5,
+     "s": "M",
+     "es": "Creo que sí.",
+     "ko": "I think so."
+    },
+    {
+     "t": 654.4,
+     "s": "M",
+     "es": "El trabajo superficial lo harán las máquinas o la inteligencia artificial.",
+     "ko": "Shallow work will be done by machines or artificial intelligence."
+    },
+    {
+     "t": 659.4,
+     "s": "M",
+     "es": "El valor más caro del mercado será la profundidad humana.",
+     "ko": "The most valuable asset on the market will be human depth."
+    },
+    {
+     "t": 663.5,
+     "s": "S",
+     "es": "Es increíble pensar que la capacidad de concentrarse será el nuevo oro.",
+     "ko": "It's incredible to think that the ability to concentrate will be the new gold."
+    },
+    {
+     "t": 668.5,
+     "s": "S",
+     "es": "Es una habilidad que debemos proteger como un tesoro.",
+     "ko": "It's a skill we must protect like a treasure."
+    },
+    {
+     "t": 672.3,
+     "s": "M",
+     "es": "Totalmente.",
+     "ko": "Totally."
+    },
+    {
+     "t": 673.1,
+     "s": "M",
+     "es": "Por eso este podcast es una invitación a la profundidad.",
+     "ko": "That's why this podcast is an invitation to depth."
+    },
+    {
+     "t": 677.3,
+     "s": "M",
+     "es": "No solo enseñamos español, enseñamos a escuchar y a pensar con calma.",
+     "ko": "We don't just teach Spanish; we teach how to listen and think calmly."
+    },
+    {
+     "t": 682.4,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "It's true."
+    },
+    {
+     "t": 683.2,
+     "s": "S",
+     "es": "Ahora cuando grabamos siento que el resto del mundo desaparece.",
+     "ko": "Now, when we record, I feel the rest of the world disappears."
+    },
+    {
+     "t": 687.9,
+     "s": "S",
+     "es": "Mi identidad de comunicadora profunda se fortalece cada semana.",
+     "ko": "My identity as a deep communicator gets stronger every week."
+    },
+    {
+     "t": 692.8,
+     "s": "M",
+     "es": "Tienes una capacidad increíble.",
+     "ko": "You have an incredible ability."
+    },
+    {
+     "t": 694.7,
+     "s": "M",
+     "es": "No dejes que las pequeñas distracciones de la vida diaria te roben esa profundidad que tienes.",
+     "ko": "Don't let the little distractions of daily life rob you of that depth you have."
+    }
+   ]
+  },
+  {
+   "title": "Mateo's advice — the sacred first hour of the day",
+   "lines": [
+    {
+     "t": 700.6,
+     "s": "S",
+     "es": "Mateo, ¿qué consejo le darías a alguien que hoy siente que su vida es puro trabajo superficial y no avanza en sus sueños?",
+     "ko": "Mateo, what advice would you give to someone who feels today that their life is pure shallow work and isn't moving toward their dreams?"
+    },
+    {
+     "t": 708.8,
+     "s": "M",
+     "es": "Le diría que empiece por la mañana, que no toque el móvil hasta que haya hecho una hora de trabajo profundo en su sueño personal.",
+     "ko": "I'd tell them to start in the morning, and not to touch their phone until they've done an hour of deep work on their personal dream."
+    },
+    {
+     "t": 716.9,
+     "s": "M",
+     "es": "Puede ser escribir su libro, practicar su español o planificar su negocio.",
+     "ko": "It could be writing their book, practicing their Spanish, or planning their business."
+    },
+    {
+     "t": 721.7,
+     "s": "S",
+     "es": "La primera hora del día debe ser sagrada y profunda.",
+     "ko": "The first hour of the day should be sacred and deep."
+    },
+    {
+     "t": 725.4,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 725.7,
+     "s": "M",
+     "es": "La victoria se gana en la primera hora.",
+     "ko": "The victory is won in the first hour."
+    },
+    {
+     "t": 728.7,
+     "s": "M",
+     "es": "Si controlas tu mañana, controlas tu atención.",
+     "ko": "If you control your morning, you control your attention."
+    },
+    {
+     "t": 732.0,
+     "s": "M",
+     "es": "Si controlas tu atención, controlas tu destino.",
+     "ko": "If you control your attention, you control your destiny."
+    },
+    {
+     "t": 735.2,
+     "s": "S",
+     "es": "Me voy a aplicar ese consejo.",
+     "ko": "I'm going to apply that advice to myself."
+    },
+    {
+     "t": 737.2,
+     "s": "S",
+     "es": "Mañana voy a intentar no abrir el correo hasta las diez de la mañana.",
+     "ko": "Tomorrow I'm going to try not to open my email until ten in the morning."
+    },
+    {
+     "t": 741.6,
+     "s": "S",
+     "es": "Quiero recuperar mi cerebro.",
+     "ko": "I want to get my brain back."
+    },
+    {
+     "t": 743.6,
+     "s": "M",
+     "es": "¿Y qué harás de ocho a diez, Sofía?",
+     "ko": "And what will you do from eight to ten, Sofía?"
+    },
+    {
+     "t": 745.5,
+     "s": "M",
+     "es": "¿Se puede saber qué gran proyecto profundo vas a iniciar mañana?",
+     "ko": "May I ask what great deep project you're going to start tomorrow?"
+    },
+    {
+     "t": 749.6,
+     "s": "S",
+     "es": "Quiero terminar de escribir mi diario en español.",
+     "ko": "I want to finish writing my diary in Spanish."
+    },
+    {
+     "t": 753.1,
+     "s": "S",
+     "es": "Quiero reflexionar sobre mi vida usando solo las palabras que he aprendido aquí.",
+     "ko": "I want to reflect on my life using only the words I've learned here."
+    },
+    {
+     "t": 758.8,
+     "s": "M",
+     "es": "Eso es profundidad pura.",
+     "ko": "That is pure depth."
+    },
+    {
+     "t": 760.6,
+     "s": "M",
+     "es": "Ese acto de introspección te dará una claridad mental que ninguna red social te puede dar jamás.",
+     "ko": "That act of introspection will give you a mental clarity that no social network can ever give you."
+    },
+    {
+     "t": 767.2,
+     "s": "S",
+     "es": "Gracias, Mateo.",
+     "ko": "Thank you, Mateo."
+    },
+    {
+     "t": 768.2,
+     "s": "S",
+     "es": "Me siento con mucha más fuerza para ser la guardiana de mi propio tiempo y de mi propia energía mental.",
+     "ko": "I feel much stronger now to be the guardian of my own time and my own mental energy."
+    }
+   ]
+  },
+  {
+   "title": "Final summary — five points",
+   "lines": [
+    {
+     "t": 775.2,
+     "s": "M",
+     "es": "Recuerden, queridos oyentes, el trabajo superficial les da un salario, pero el trabajo profundo les da una vida extraordinaria.",
+     "ko": "Remember, dear listeners: shallow work gives you a salary, but deep work gives you an extraordinary life."
+    },
+    {
+     "t": 783.6,
+     "s": "M",
+     "es": "Vamos a hacer nuestro pequeño resumen final para que estas ideas se queden en nuestro vocabulario y en nuestra alma para siempre.",
+     "ko": "Let's do our little final summary so that these ideas stay in our vocabulary and in our souls forever."
+    },
+    {
+     "t": 792.2,
+     "s": "S",
+     "es": "Perfecto.",
+     "ko": "Perfect."
+    },
+    {
+     "t": 792.8,
+     "s": "S",
+     "es": "Vamos a repasar por qué la profundidad es el camino hacia el éxito real y la satisfacción personal duradera.",
+     "ko": "Let's review why depth is the path to real success and lasting personal satisfaction."
+    },
+    {
+     "t": 799.7,
+     "s": "S",
+     "es": "Punto número uno, identifiquen sus distracciones.",
+     "ko": "Point number one: identify your distractions."
+    },
+    {
+     "t": 803.2,
+     "s": "S",
+     "es": "Sean honestos sobre qué aplicaciones les roban la energía de forma inútil.",
+     "ko": "Be honest about which apps steal your energy for nothing."
+    },
+    {
+     "t": 808.5,
+     "s": "M",
+     "es": "Punto número dos, creen un entorno de enfoque.",
+     "ko": "Point number two: create an environment for focus."
+    },
+    {
+     "t": 812.0,
+     "s": "M",
+     "es": "Dejen el móvil lejos y cierren la puerta.",
+     "ko": "Leave your phone far away and close the door."
+    },
+    {
+     "t": 815.1,
+     "s": "M",
+     "es": "El silencio es su mejor aliado.",
+     "ko": "Silence is your best ally."
+    },
+    {
+     "t": 817.6,
+     "s": "S",
+     "es": "Punto número tres, trabajen en bloques.",
+     "ko": "Point number three: work in blocks."
+    },
+    {
+     "t": 820.7,
+     "s": "S",
+     "es": "Es mejor una hora de intensidad total que cuatro horas de estudio a medias.",
+     "ko": "One hour of total intensity is better than four hours of half-hearted study."
+    },
+    {
+     "t": 826.2,
+     "s": "M",
+     "es": "Punto número cuatro, protejan su mañana.",
+     "ko": "Point number four: protect your morning."
+    },
+    {
+     "t": 829.2,
+     "s": "M",
+     "es": "Dediquen el inicio del día a lo más difícil y lo más importante para su futuro.",
+     "ko": "Devote the start of the day to what is hardest and most important for your future."
+    },
+    {
+     "t": 834.6,
+     "s": "S",
+     "es": "Y punto número cinco, descansen de verdad, apaguen las pantallas y dejen que su cerebro se recupere en el mundo analógico.",
+     "ko": "And point number five: rest properly, turn off your screens, and let your brain recover in the analog world."
+    }
+   ]
+  },
+  {
+   "title": "Closing — one small change today",
+   "lines": [
+    {
+     "t": 842.9,
+     "s": "M",
+     "es": "No podría haberlo dicho mejor, Sofía.",
+     "ko": "I couldn't have said it better, Sofía."
+    },
+    {
+     "t": 845.6,
+     "s": "M",
+     "es": "Ha sido una charla muy inspiradora y espero que ayude a muchos a recuperar su enfoque.",
+     "ko": "It's been a very inspiring chat, and I hope it helps many people get their focus back."
+    },
+    {
+     "t": 851.6,
+     "s": "S",
+     "es": "Para mí también.",
+     "ko": "For me too."
+    },
+    {
+     "t": 852.7,
+     "s": "S",
+     "es": "Siento que mi compromiso con mi propia atención ha crecido mucho en esta hora de conversación contigo, Mateo.",
+     "ko": "I feel my commitment to my own attention has grown a lot in this hour of conversation with you, Mateo."
+    },
+    {
+     "t": 859.5,
+     "s": "M",
+     "es": "No están solos en este camino.",
+     "ko": "You're not alone on this path."
+    },
+    {
+     "t": 861.5,
+     "s": "M",
+     "es": "Todos estamos luchando contra un mundo que quiere robarnos el tiempo a cada segundo.",
+     "ko": "We're all fighting against a world that wants to steal our time every second."
+    },
+    {
+     "t": 867.2,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "It's true."
+    },
+    {
+     "t": 868.1,
+     "s": "S",
+     "es": "Cada vez que escuchan este podcast con atención, están ganando una batalla contra la superficialidad.",
+     "ko": "Every time you listen to this podcast attentively, you're winning a battle against superficiality."
+    },
+    {
+     "t": 875.4,
+     "s": "S",
+     "es": "¡Felicidades!",
+     "ko": "Congratulations!"
+    },
+    {
+     "t": 876.3,
+     "s": "M",
+     "es": "Muchas gracias de corazón por su tiempo.",
+     "ko": "Thank you from the bottom of my heart for your time."
+    },
+    {
+     "t": 879.0,
+     "s": "M",
+     "es": "Practiquen su español con profundidad.",
+     "ko": "Practice your Spanish with depth."
+    },
+    {
+     "t": 881.5,
+     "s": "M",
+     "es": "Cuiden su mente y, sobre todo, vivan con mucha intención.",
+     "ko": "Take care of your mind and, above all, live with great intention."
+    },
+    {
+     "t": 885.5,
+     "s": "S",
+     "es": "Queridos amigos, intenten aplicar un solo cambio hoy, uno pequeño.",
+     "ko": "Dear friends, try to apply just one change today, a small one."
+    },
+    {
+     "t": 890.5,
+     "s": "S",
+     "es": "Verán que su capacidad de pensar se vuelve más brillante.",
+     "ko": "You'll see that your ability to think becomes sharper."
+    },
+    {
+     "t": 894.5,
+     "s": "M",
+     "es": "Mañana es una nueva oportunidad para bucear profundo.",
+     "ko": "Tomorrow is a new opportunity to dive deep."
+    },
+    {
+     "t": 898.0,
+     "s": "M",
+     "es": "Si hoy se quedaron en la superficie, no pasa nada.",
+     "ko": "If you stayed on the surface today, that's okay."
+    },
+    {
+     "t": 901.3,
+     "s": "M",
+     "es": "Mañana vuelvan a intentar.",
+     "ko": "Try again tomorrow."
+    },
+    {
+     "t": 903.3,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 903.8,
+     "s": "S",
+     "es": "Bueno, Mateo, me voy a preparar mi espacio de estudio para mañana.",
+     "ko": "Well, Mateo, I'm off to prepare my study space for tomorrow."
+    },
+    {
+     "t": 908.7,
+     "s": "S",
+     "es": "Quiero que sea el lugar más profundo del mundo.",
+     "ko": "I want it to be the deepest place in the world."
+    },
+    {
+     "t": 911.8,
+     "s": "M",
+     "es": "Y yo voy a apagar mi móvil ahora mismo para disfrutar de la tarde.",
+     "ko": "And I'm going to turn off my phone right now to enjoy the afternoon."
+    },
+    {
+     "t": 916.0,
+     "s": "M",
+     "es": "Muchas gracias a todos por acompañarnos en Easy Spanish Podcast.",
+     "ko": "Thank you all very much for joining us on Easy Spanish Podcast."
+    },
+    {
+     "t": 920.2,
+     "s": "S",
+     "es": "Hasta el próximo episodio.",
+     "ko": "Until the next episode."
+    },
+    {
+     "t": 921.9,
+     "s": "S",
+     "es": "Sigan aprendiendo español y sigan buscando esa profundidad que los hace únicos.",
+     "ko": "Keep learning Spanish and keep seeking that depth that makes you unique."
+    },
+    {
+     "t": 927.2,
+     "s": "M",
+     "es": "Un abrazo.",
+     "ko": "A big hug."
+    },
+    {
+     "t": 928.2,
+     "s": "M",
+     "es": "Chao, chao.",
+     "ko": "Bye-bye."
+    },
+    {
+     "t": 929.2,
+     "s": "S",
+     "es": "Nos vemos pronto.",
+     "ko": "See you soon."
+    },
+    {
+     "t": 930.9,
+     "s": "S",
+     "es": "Cuídense mucho.",
+     "ko": "Take good care."
+    },
+    {
+     "t": 932.3,
+     "s": "S",
+     "es": "Adiós a todos.",
+     "ko": "Goodbye, everyone."
+    }
+   ]
+  }
+ ]
+}
