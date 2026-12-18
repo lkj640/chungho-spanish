@@ -7,6 +7,7 @@
   // 강세 표시 (강의 화면의 「강세 표시」 옵션과 같이 켜고 꺼져요)
   const ES = U.esStress;
   document.body.classList.toggle("no-st", !store.get("opt_st", true));
+  document.body.classList.toggle("no-nw", !store.get("opt_nw", true));
   const $ = id => document.getElementById(id);
   const lang = "es";
   const P = new URLSearchParams(location.search);

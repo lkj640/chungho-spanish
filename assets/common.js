@@ -87,7 +87,51 @@ const U = (() => {
     const [a, b] = syl[k];
     return esc(w.slice(0, a)) + `<span class="st">${esc(w.slice(a, b))}</span>` + esc(w.slice(b));
   }
-  const esStress = text => String(text ?? "").split(/([A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)/).map((p, i) => i % 2 ? esStressWord(p) : esc(p)).join("");
+  const esStressPlain = text => String(text ?? "").split(/([A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)/).map((p, i) => i % 2 ? esStressWord(p) : esc(p)).join("");
+  // 숫자를 스페인어로 읽어요: 20 → veinte
+  const ES_U = ["cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez", "once", "doce", "trece", "catorce", "quince", "dieciséis", "diecisiete", "dieciocho", "diecinueve", "veinte", "veintiuno", "veintidós", "veintitrés", "veinticuatro", "veinticinco", "veintiséis", "veintisiete", "veintiocho", "veintinueve"];
+  const ES_T = ["", "", "", "treinta", "cuarenta", "cincuenta", "sesenta", "setenta", "ochenta", "noventa"];
+  const ES_H = ["", "ciento", "doscientos", "trescientos", "cuatrocientos", "quinientos", "seiscientos", "setecientos", "ochocientos", "novecientos"];
+  const es100 = n => n < 30 ? ES_U[n] : ES_T[Math.floor(n / 10)] + (n % 10 ? " y " + ES_U[n % 10] : "");
+  const es1000 = n => n === 100 ? "cien" : n < 100 ? es100(n) : ES_H[Math.floor(n / 100)] + (n % 100 ? " " + es100(n % 100) : "");
+  const esApo = w => w.replace(/veintiuno$/, "veintiún").replace(/uno$/, "un");
+  function esNum(n) {
+    if (!Number.isInteger(n) || n < 0 || n >= 1e9) return null;
+    if (n < 1000) return es1000(n);
+    if (n < 1e6) { const t = Math.floor(n / 1000), r = n % 1000; return (t === 1 ? "mil" : esApo(es1000(t)) + " mil") + (r ? " " + es1000(r) : ""); }
+    const m = Math.floor(n / 1e6), r = n % 1e6;
+    return (m === 1 ? "un millón" : esApo(esNum(m)) + " millones") + (r ? " " + esNum(r) : "");
+  }
+  function esNumWords(tok) {
+    let m;
+    if ((m = tok.match(/^(\d{1,2}):(\d{2})$/))) {
+      const h = +m[1], mm = +m[2];
+      if (h > 24 || mm > 59) return null;
+      const hw = h === 1 ? "una" : h === 21 ? "veintiuna" : esNum(h);
+      return hw + (mm === 0 ? "" : mm === 15 ? " y cuarto" : mm === 30 ? " y media" : " y " + esNum(mm));
+    }
+    if ((m = tok.match(/^(\d+),(\d{1,2})$/))) {
+      if (m[1].length > 1 && m[1][0] === "0") return null;
+      const d = m[2][0] === "0" ? m[2].split("").map(c => ES_U[+c]).join(" ") : esNum(+m[2]);
+      return esNum(+m[1]) + " coma " + d;
+    }
+    const v = tok.replace(/\./g, "");
+    if (v.length > 1 && v[0] === "0") return null;
+    return esNum(+v);
+  }
+  // 글자에 붙은 숫자(A1, B2, 3er, 1º)는 그대로 둬요
+  const ES_NUM_RE = /(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9.,:])(\d{1,2}:\d{2}|\d{1,3}(?:\.\d{3})+|\d+,\d{1,2}(?!\d)|\d+)(%?)(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9ºª°]|[.,:]\d)/g;
+  function esStress(text) {
+    const s = String(text ?? "");
+    let out = "", last = 0;
+    for (const m of s.matchAll(ES_NUM_RE)) {
+      const w = esNumWords(m[1]);
+      if (!w) continue;
+      out += esStressPlain(s.slice(last, m.index)) + esc(m[0]) + `<span class="nw">(${esStressPlain(w + (m[2] ? " por ciento" : ""))})</span>`;
+      last = m.index + m[0].length;
+    }
+    return out + esStressPlain(s.slice(last));
+  }
   const loadIndex = () => fetch("lessons.json", { cache: "no-cache" }).then(r => r.json());
-  return { LANGS, esc, fmtDate, store, say, loadIndex, fixId, esStress, esSyllables };
+  return { LANGS, esc, fmtDate, store, say, loadIndex, fixId, esStress, esSyllables, esNum, esNumWords };
 })();

@@ -93,7 +93,7 @@
     $("optPyWrap").lastChild.textContent = lang === "ja" ? " 후리가나 보기" : " 병음 보기";
     bindOpt("optPy", "opt_py", true, v => document.body.classList.toggle("no-py", !v));
   }
-  if (lang === "es") { $("optStWrap").hidden = false; bindOpt("optSt", "opt_st", true, v => document.body.classList.toggle("no-st", !v)); }
+  if (lang === "es") { $("optStWrap").hidden = false; bindOpt("optSt", "opt_st", true, v => document.body.classList.toggle("no-st", !v)); $("optNwWrap").hidden = false; bindOpt("optNw", "opt_nw", true, v => document.body.classList.toggle("no-nw", !v)); }
   bindOpt("optKo", "opt_ko", true, v => document.body.classList.toggle("no-ko", !v));
   $("hideLbl").textContent = `${LG.native} 가리기`;
   bindOpt("optHide", "opt_hide", false, v => document.body.classList.toggle("hide-es", v));

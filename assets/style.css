@@ -328,3 +328,5 @@ figure.secImg img { display: block; width: 100%; max-width: 560px; height: auto;
 /* 스페인어 강세 음절 표시 */
 .st { text-decoration: underline 2px var(--yc); text-underline-offset: 3px; color: var(--yc); }
 body.no-st .st { text-decoration: none; color: inherit; }
+.nw { color: var(--mut, #888); font-size: .92em; }
+body.no-nw .nw { display: none; }
