@@ -443,5 +443,6 @@ FORCE.update({"照片": "zhào piàn", "大声地": "dà shēng de", "吃惊地"
 FORCE.update({"我们得先": "wǒ men děi xiān", "我得查": "wǒ děi chá", "切开": "qiē kāi", "会计划": "huì jì huà"})  # 2026-12-08 zh
 FORCE.update({"教我们合作": "jiāo wǒ men hé zuò", "种了一个": "zhòng le yí gè", "倒在地上": "dǎo zài dì shàng", "不得了": "bù dé liǎo", "弄倒": "nòng dǎo", "高兴地大喊": "gāo xìng de dà hǎn", "又长又软": "yòu cháng yòu ruǎn", "无处不在": "wú chù bú zài"})  # 2026-12-16 zh
 FORCE.update({"我倒是": "wǒ dào shì", "弹弹": "tán tán"})  # 2026-12-17 zh
+FORCE.update({"那只是": "nà zhǐ shì", "温暖和能量": "wēn nuǎn hé néng liàng", "向左倒了": "xiàng zuǒ dǎo le", "向右倒了": "xiàng yòu dǎo le", "微调": "wēi tiáo"})  # 2026-12-18 zh
 if __name__ == "__main__":
     main()
