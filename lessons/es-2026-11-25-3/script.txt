@@ -1,262 +1,263 @@
-# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 한국어
+# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 영어 번역
 # 화자: N = 낭독. 단어 → 예문 순서로 읽는 어휘 교재 오디오예요 (1장 es-2026-11-23-2 · 2장 es-2026-11-25-2). END = 오디오 끝 시각
 # 원본: 사용자 제공 오디오 03-01(1과) · 03-02(2과) · 03-03(3과)을 순서대로 이어 붙이고 Whisper(medium)로 받아쓰기. 인식 오류(Barón→Varón, Embra→Hembra, estrella-shibon.com→estrella@siwon.com)는 다시 들어서 바로잡았어요.
 # 시각은 Whisper 단어 시각으로 구한 문장별 시작 시각이에요.
+# 번역: 사용자 요청으로 한국어 대신 영어 번역을 달았어요 (2026-12-19).
 END 9:08
 
-## Unidad 1 — 개인 정보 ① 이름·연락처·국적
+## Unit 1 — Personal information ① Name, contact details, nationality
 [00:06.10]
-N | Capítulo 3. Unidad 1. | 3장. 1과.
+N | Capítulo 3. Unidad 1. | Chapter 3. Unit 1.
 [00:17.70]
-N | Apellido | 성
+N | Apellido | Surname
 [00:19.68]
-N | ¿Cuál es tu primer apellido? | 네 첫 번째 성은 뭐야?
+N | ¿Cuál es tu primer apellido? | What is your first surname?
 [00:24.28]
-N | Nombre | 이름
+N | Nombre | First name
 [00:25.68]
-N | ¿Cuál es tu nombre completo? | 네 이름 전체(성까지)가 뭐야?
+N | ¿Cuál es tu nombre completo? | What is your full name?
 [00:28.88]
-N | Ana Pérez Ramos. | 아나 페레스 라모스예요.
+N | Ana Pérez Ramos. | Ana Pérez Ramos.
 [00:33.58]
-N | Llamarse | 이름이 ~이다
+N | Llamarse | To be called
 [00:35.88]
-N | Me llamo Ana Pérez Muñoz. | 제 이름은 아나 페레스 무뇨스예요.
+N | Me llamo Ana Pérez Muñoz. | My name is Ana Pérez Muñoz.
 [00:41.44]
-N | Señor | ~씨 (남성), 신사
+N | Señor | Mr., sir, gentleman
 [00:43.76]
-N | Señor Serrano, puede pasar. | 세라노 씨, 들어오세요.
+N | Señor Serrano, puede pasar. | Mr. Serrano, you may come in.
 [00:49.24]
-N | Señora | ~씨 (여성), 부인
+N | Señora | Mrs., lady
 [00:51.34]
-N | Esta tarde nos va a visitar la señora Pérez. | 오늘 오후에 페레스 부인이 우리를 방문할 거예요.
+N | Esta tarde nos va a visitar la señora Pérez. | Mrs. Pérez is going to visit us this afternoon.
 [00:58.20]
-N | Correo electrónico | 이메일
+N | Correo electrónico | Email
 [01:01.88]
-N | Mi correo electrónico es estrella@siwon.com. | 제 이메일은 estrella@siwon.com이에요. (arroba = @, punto = .)
+N | Mi correo electrónico es estrella@siwon.com. | My email is estrella@siwon.com. (arroba = @, punto = .)
 [01:12.72]
-N | Dirección | 주소
+N | Dirección | Address
 [01:14.06]
-N | Aquí está la dirección de mi casa. | 여기 우리 집 주소가 있어요.
+N | Aquí está la dirección de mi casa. | Here is my home address.
 [01:20.28]
-N | Número de teléfono | 전화번호
+N | Número de teléfono | Phone number
 [01:22.94]
-N | ¿Cuál es su número de teléfono? | 전화번호가 어떻게 되세요?
+N | ¿Cuál es su número de teléfono? | What is your phone number?
 [01:28.86]
-N | Nacionalidad | 국적
+N | Nacionalidad | Nationality
 [01:31.92]
-N | Tengo nacionalidad española. | 저는 스페인 국적이에요.
+N | Tengo nacionalidad española. | I have Spanish nationality.
 [01:37.48]
-N | Extranjero | 외국인; 외국
+N | Extranjero | Foreigner; abroad
 [01:38.88]
-N | Hay muchos extranjeros en España. | 스페인에는 외국인이 많아요.
-## Unidad 1 — 개인 정보 ② 나이와 사람을 부르는 말
+N | Hay muchos extranjeros en España. | There are many foreigners in Spain.
+## Unit 1 — Personal information ② Age and words for people
 [01:45.16]
-N | Edad | 나이
+N | Edad | Age
 [01:47.26]
-N | ¿Qué edad tienes? | 몇 살이야?
+N | ¿Qué edad tienes? | How old are you?
 [01:51.32]
-N | Tener años | ~살이다
+N | Tener años | To be ... years old
 [01:55.56]
-N | Tengo veinte años. | 저는 스무 살이에요.
+N | Tengo veinte años. | I'm twenty years old.
 [02:00.18]
-N | Bebé | 아기
+N | Bebé | Baby
 [02:03.08]
-N | El bebé está llorando. | 아기가 울고 있어요.
+N | El bebé está llorando. | The baby is crying.
 [02:07.82]
-N | Niño | 어린아이
+N | Niño | Child
 [02:09.72]
-N | ¿Dónde están los niños? | 아이들은 어디 있어요?
+N | ¿Dónde están los niños? | Where are the children?
 [02:14.28]
-N | Chico | 남자아이, 청년
+N | Chico | Boy, young man
 [02:16.14]
-N | Ese chico es muy guapo. | 저 남자애 정말 잘생겼다.
+N | Ese chico es muy guapo. | That guy is really good-looking.
 [02:21.14]
-N | Joven | 젊은이; 젊은
+N | Joven | Young person; young
 [02:23.36]
-N | Los jóvenes viajan mucho al extranjero. | 젊은이들은 해외여행을 많이 해요.
+N | Los jóvenes viajan mucho al extranjero. | Young people travel abroad a lot.
 [02:29.52]
-N | Hombre | 남자
+N | Hombre | Man
 [02:31.74]
-N | Juan es un hombre responsable. | 후안은 책임감 있는 남자예요.
+N | Juan es un hombre responsable. | Juan is a responsible man.
 [02:37.44]
-N | Mujer | 여자
+N | Mujer | Woman
 [02:39.16]
-N | Gema es una mujer valiente. | 헤마는 용감한 여자예요.
+N | Gema es una mujer valiente. | Gema is a brave woman.
 [02:44.68]
-N | Viejo | 나이 든, 늙은
+N | Viejo | Old, elderly
 [02:45.82]
-N | Mis padres son muy viejos. | 우리 부모님은 연세가 아주 많으세요.
+N | Mis padres son muy viejos. | My parents are very old.
 [02:52.10]
-N | Adolescente | 청소년
+N | Adolescente | Teenager
 [02:54.74]
-N | Los adolescentes suelen ser sensibles. | 청소년들은 대개 예민해요.
+N | Los adolescentes suelen ser sensibles. | Teenagers tend to be sensitive.
 [03:01.22]
-N | Lugar de nacimiento | 출생지
+N | Lugar de nacimiento | Place of birth
 [03:04.60]
-N | Málaga fue el lugar de nacimiento de Picasso. | 말라가는 피카소가 태어난 곳이에요.
+N | Málaga fue el lugar de nacimiento de Picasso. | Málaga was Picasso's birthplace.
 [03:10.32]
-N | Fecha de nacimiento | 생년월일
+N | Fecha de nacimiento | Date of birth
 [03:13.72]
-N | ¿Cuál es su fecha de nacimiento? | 생년월일이 어떻게 되세요?
+N | ¿Cuál es su fecha de nacimiento? | What is your date of birth?
 [03:19.98]
-N | Presentarse | 자기소개하다
+N | Presentarse | To introduce oneself
 [03:22.34]
-N | Voy a presentarme. | 제 소개를 할게요.
+N | Voy a presentarme. | I'm going to introduce myself.
 [03:26.70]
-N | Firmar | 서명하다
+N | Firmar | To sign
 [03:28.86]
-N | Hoy voy a firmar el contrato. | 오늘 계약서에 서명할 거예요.
+N | Hoy voy a firmar el contrato. | Today I'm going to sign the contract.
 [03:35.16]
-N | Prefijo | 국가·지역 번호
+N | Prefijo | Country/area code
 [03:37.44]
-N | El prefijo de Corea es el número 82. | 한국의 국가 번호는 82예요.
+N | El prefijo de Corea es el número 82. | The country code for Korea is 82.
 [03:45.28]
-N | Recién nacido | 신생아
+N | Recién nacido | Newborn
 [03:48.84]
-N | Los recién nacidos necesitan una atención especial. | 신생아는 특별한 보살핌이 필요해요.
+N | Los recién nacidos necesitan una atención especial. | Newborns need special care.
 [03:57.26]
-N | Varón | 남자, 남성
+N | Varón | Male, boy
 [03:59.10]
-N | Luisa tiene dos hijos y ambos son varones. | 루이사는 아이가 둘인데 둘 다 아들이에요.
+N | Luisa tiene dos hijos y ambos son varones. | Luisa has two children, and both are boys.
 [04:05.86]
-N | Anciano | 노인
+N | Anciano | Elderly person
 [04:08.60]
-N | El anciano recoge a su nieta cada día. | 그 할아버지는 매일 손녀를 데리러 가요.
+N | El anciano recoge a su nieta cada día. | The old man picks up his granddaughter every day.
 [04:15.08]
-N | Persona mayor | 어르신, 노인
+N | Persona mayor | Senior, elderly person
 [04:19.04]
-N | Organizamos actividades dirigidas a personas mayores. | 어르신들을 위한 활동을 열어요.
+N | Organizamos actividades dirigidas a personas mayores. | We organize activities aimed at older people.
 [04:27.24]
-N | Hembra | (동물의) 암컷
+N | Hembra | Female (animal)
 [04:29.52]
-N | La hembra del toro es la vaca. | 황소의 암컷은 암소예요.
+N | La hembra del toro es la vaca. | The female of the bull is the cow.
 [04:34.76]
-N | Macho | (동물의) 수컷
+N | Macho | Male (animal)
 [04:36.48]
-N | Mi mascota es macho. | 우리 반려동물은 수컷이에요.
-## Unidad 2 — 결혼과 가족 상태
+N | Mi mascota es macho. | My pet is male.
+## Unit 2 — Marriage and marital status
 [04:44.30]
-N | Unidad 2. | 2과.
+N | Unidad 2. | Unit 2.
 [04:48.60]
-N | Marido | 남편
+N | Marido | Husband
 [04:50.96]
-N | Mi marido trabaja en una empresa alemana. | 남편은 독일 회사에서 일해요.
+N | Mi marido trabaja en una empresa alemana. | My husband works for a German company.
 [04:57.36]
-N | Esposa | 아내
+N | Esposa | Wife
 [05:00.34]
-N | Mi esposa trabaja en una compañía de publicidad. | 아내는 광고 회사에서 일해요.
+N | Mi esposa trabaja en una compañía de publicidad. | My wife works for an advertising company.
 [05:06.88]
-N | Estado civil | 혼인 여부
+N | Estado civil | Marital status
 [05:10.84]
-N | Usted tiene que indicar el estado civil correspondiente. | 해당하는 혼인 여부를 표시하셔야 해요.
+N | Usted tiene que indicar el estado civil correspondiente. | You must indicate the appropriate marital status.
 [05:18.70]
-N | Soltero | 미혼의
+N | Soltero | Single
 [05:21.04]
-N | Ana está soltera. | 아나는 미혼이에요.
+N | Ana está soltera. | Ana is single.
 [05:25.52]
-N | Casado | 결혼한
+N | Casado | Married
 [05:28.00]
-N | Está casado con una colombiana. | 그는 콜롬비아 여자와 결혼했어요.
+N | Está casado con una colombiana. | He is married to a Colombian woman.
 [05:33.60]
-N | Casarse | 결혼하다
+N | Casarse | To get married
 [05:35.00]
-N | Nos casamos el año pasado. | 우리는 작년에 결혼했어요.
+N | Nos casamos el año pasado. | We got married last year.
 [05:40.60]
-N | Separado | 별거 중인
+N | Separado | Separated
 [05:43.06]
-N | Los padres de Paula están separados. | 파울라의 부모님은 별거 중이에요.
+N | Los padres de Paula están separados. | Paula's parents are separated.
 [05:49.68]
-N | Divorciado | 이혼한
+N | Divorciado | Divorced
 [05:52.62]
-N | Los padres de mi mejor amiga están divorciados. | 가장 친한 친구의 부모님은 이혼하셨어요.
+N | Los padres de mi mejor amiga están divorciados. | My best friend's parents are divorced.
 [06:00.28]
-N | Separarse | 별거하다, 헤어지다
+N | Separarse | To separate, to split up
 [06:02.26]
-N | Rocío y Juan decidieron separarse. | 로시오와 후안은 헤어지기로 했어요.
+N | Rocío y Juan decidieron separarse. | Rocío and Juan decided to separate.
 [06:08.50]
-N | Divorciarse | 이혼하다
+N | Divorciarse | To get divorced
 [06:11.30]
-N | Se divorcian cada vez más parejas. | 이혼하는 부부가 점점 늘고 있어요.
+N | Se divorcian cada vez más parejas. | More and more couples are getting divorced.
 [06:17.08]
-N | Casarse por lo civil | 법적 혼인(구청 결혼식)을 하다
+N | Casarse por lo civil | To have a civil wedding
 [06:20.42]
-N | Se casaron por lo civil. | 그들은 구청에서 결혼식을 했어요.
+N | Se casaron por lo civil. | They had a civil wedding.
 [06:24.52]
-N | Casarse por la iglesia | 성당(교회)에서 결혼하다
+N | Casarse por la iglesia | To get married in church
 [06:28.78]
-N | Me gustaría casarme por la iglesia. | 성당에서 결혼하고 싶어요.
+N | Me gustaría casarme por la iglesia. | I would like to get married in church.
 [06:34.64]
-N | Matrimonio | 결혼, 부부
+N | Matrimonio | Marriage, married couple
 [06:37.16]
-N | Para un matrimonio feliz, hay que intentar entenderse. | 행복한 결혼 생활을 하려면 서로 이해하려고 노력해야 해요.
+N | Para un matrimonio feliz, hay que intentar entenderse. | For a happy marriage, you have to try to understand each other.
 [06:44.08]
-N | Pareja de hecho | 사실혼 관계 (등록 동거 커플)
+N | Pareja de hecho | Domestic partnership (registered unmarried couple)
 [06:48.26]
-N | Nos inscribimos como pareja de hecho. | 우리는 사실혼 커플로 등록했어요.
+N | Nos inscribimos como pareja de hecho. | We registered as a domestic partnership.
 [06:53.70]
-N | Viudo | 홀아비, 배우자를 잃은
+N | Viudo | Widower; widowed
 [06:55.94]
-N | Juan se quedó viudo hace cinco años. | 후안은 5년 전에 아내를 여의었어요.
-## Unidad 3 — 소지품과 액세서리
+N | Juan se quedó viudo hace cinco años. | Juan was widowed five years ago.
+## Unit 3 — Belongings and accessories
 [07:05.58]
-N | Unidad 3. | 3과.
+N | Unidad 3. | Unit 3.
 [07:11.34]
-N | Llave | 열쇠
+N | Llave | Key
 [07:12.62]
-N | No sé dónde está mi llave. | 내 열쇠가 어디 있는지 모르겠어요.
+N | No sé dónde está mi llave. | I don't know where my key is.
 [07:17.58]
-N | Cartera | 지갑
+N | Cartera | Wallet
 [07:19.82]
-N | Mi cartera es de cuero. | 내 지갑은 가죽이에요.
+N | Mi cartera es de cuero. | My wallet is made of leather.
 [07:24.08]
-N | Bolso | 가방, 핸드백
+N | Bolso | Bag, handbag
 [07:26.50]
-N | ¿Cuántos bolsos tienes? | 가방이 몇 개 있어?
+N | ¿Cuántos bolsos tienes? | How many bags do you have?
 [07:30.20]
-N | Reloj | 시계
+N | Reloj | Watch, clock
 [07:32.36]
-N | No me gusta llevar reloj. | 시계 차는 걸 안 좋아해요.
+N | No me gusta llevar reloj. | I don't like wearing a watch.
 [07:37.98]
-N | Gafa | 안경 (보통 복수 gafas)
+N | Gafa | Glasses (usually plural, gafas)
 [07:39.24]
-N | Voy a ponerme gafas de sol. | 선글라스를 쓸게요.
+N | Voy a ponerme gafas de sol. | I'm going to put on sunglasses.
 [07:44.84]
-N | Paraguas | 우산
+N | Paraguas | Umbrella
 [07:46.92]
-N | No tengo paraguas en casa. | 집에 우산이 없어요.
+N | No tengo paraguas en casa. | I don't have an umbrella at home.
 [07:51.70]
-N | Agenda | 수첩, 다이어리
+N | Agenda | Planner, notebook, diary
 [07:53.88]
-N | Me gusta apuntar todo en mi agenda. | 수첩에 뭐든 적어 두는 걸 좋아해요.
+N | Me gusta apuntar todo en mi agenda. | I like to write everything down in my planner.
 [07:59.30]
-N | Tarjeta de visita | 명함
+N | Tarjeta de visita | Business card
 [08:03.38]
-N | Para entrar allí, se necesita una tarjeta de visita. | 거기 들어가려면 명함이 필요해요.
+N | Para entrar allí, se necesita una tarjeta de visita. | To get in there, you need a business card.
 [08:11.82]
-N | Maletín | 서류 가방
+N | Maletín | Briefcase
 [08:14.18]
-N | Mi padre me regaló un maletín. | 아빠가 서류 가방을 선물해 주셨어요.
+N | Mi padre me regaló un maletín. | My father gave me a briefcase.
 [08:19.66]
-N | Diario | 일기장; 일간지
+N | Diario | Diary; daily newspaper
 [08:21.82]
-N | He dejado tu diario en la mesa. | 네 일기장을 탁자 위에 두었어.
+N | He dejado tu diario en la mesa. | I've left your diary on the table.
 [08:27.76]
-N | Joya | 보석, 장신구
+N | Joya | Jewel, piece of jewelry
 [08:30.06]
-N | Mi hermana mayor colecciona joyas de lujo. | 언니(누나)는 고급 보석을 모아요.
+N | Mi hermana mayor colecciona joyas de lujo. | My older sister collects luxury jewelry.
 [08:36.46]
-N | Anillo | 반지
+N | Anillo | Ring
 [08:39.00]
-N | Tengo dos anillos de plata y uno de oro. | 은반지 두 개랑 금반지 하나가 있어요.
+N | Tengo dos anillos de plata y uno de oro. | I have two silver rings and one gold one.
 [08:45.32]
-N | Collar | 목걸이
+N | Collar | Necklace
 [08:47.06]
-N | Me encantan los collares brillantes. | 반짝이는 목걸이를 정말 좋아해요.
+N | Me encantan los collares brillantes. | I love sparkly necklaces.
 [08:52.80]
-N | Pendiente | 귀걸이
+N | Pendiente | Earring
 [08:55.24]
-N | Los pendientes de Zara son muy bonitos. | 사라의 귀걸이는 아주 예뻐요.
+N | Los pendientes de Zara son muy bonitos. | Zara's earrings are very pretty.
 [09:00.70]
-N | Pulsera | 팔찌
+N | Pulsera | Bracelet
 [09:03.10]
-N | En verano me gusta llevar pulseras de cuero. | 여름엔 가죽 팔찌를 차는 걸 좋아해요.
+N | En verano me gusta llevar pulseras de cuero. | In summer I like to wear leather bracelets.

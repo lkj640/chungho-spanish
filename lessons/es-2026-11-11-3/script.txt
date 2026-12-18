@@ -1,699 +1,700 @@
-# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 한국어
+# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 영어 번역
 # 화자: N = Día 번호 읽기, S = 문장, A·B·C = 회화 등장인물. END = 오디오 끝 시각
 # 원본: 사용자 제공 '독학 스페인어 첫걸음' 본문 음성(본문 모든 문장.mp3)과 직접 친 교정본(손으로 친 모든 문장들 교정본 1.docx). 음성에 나오는 문장만 싱크하고, 악센트·¿¡·오타(passa→pasa, curto→cuarto, nobela→novela 등)를 바로잡았어요. 시각은 Whisper 단어 시각 기준.
+# 번역: 사용자 요청으로 한국어 대신 영어 번역을 달았어요 (2026-12-19).
 END 18:04
 
 
 [00:01.79]
-## Día 02 · 인사 표현 — ¡Hola! ¡Buenos días!
-S | ¡Hola! | 안녕!
+## Día 02 · Greetings — ¡Hola! ¡Buenos días!
+S | ¡Hola! | Hi!
 [00:03.57]
-S | ¡Hola! | 안녕!
+S | ¡Hola! | Hi!
 [00:07.04]
-S | ¡Buenos días! | 좋은 아침이에요! (오전 인사)
+S | ¡Buenos días! | Good morning! (morning greeting)
 [00:08.64]
-S | ¡Buenos días! | 좋은 아침이에요!
+S | ¡Buenos días! | Good morning!
 [00:12.06]
-S | ¡Buenas tardes! | 안녕하세요! (오후 인사)
+S | ¡Buenas tardes! | Good afternoon! (afternoon greeting)
 [00:13.70]
-S | ¡Buenas tardes! | 안녕하세요!
+S | ¡Buenas tardes! | Good afternoon!
 [00:17.23]
-S | ¡Buenas noches! | 안녕하세요! (저녁·밤 인사)
+S | ¡Buenas noches! | Good evening! (evening/night greeting)
 [00:19.13]
-S | ¡Buenas noches! | 안녕하세요!
+S | ¡Buenas noches! | Good evening!
 [00:22.79]
-S | Mucho gusto. | 만나서 반가워요.
+S | Mucho gusto. | Nice to meet you.
 [00:24.57]
-S | Encantada. | 반가워요. (여자가 말할 때, 남자는 Encantado)
+S | Encantada. | Nice to meet you. (said by a woman; a man says Encantado)
 [00:27.74]
-S | ¡Chao! | 안녕! (헤어질 때)
+S | ¡Chao! | Bye! (when parting)
 [00:29.00]
-S | ¡Adiós! | 잘 가요!
+S | ¡Adiós! | Goodbye!
 [00:30.36]
-S | ¡Hasta luego! | 나중에 봐요!
+S | ¡Hasta luego! | See you later!
 [00:34.27]
-S | ¡Buenas noches! | 안녕히 주무세요! (헤어질 때의 밤 인사)
+S | ¡Buenas noches! | Good night! (night greeting when parting)
 [00:36.03]
-S | ¡Buenas noches! | 안녕히 주무세요!
+S | ¡Buenas noches! | Good night!
 [00:39.27]
-S | ¡Felicidades! | 축하해요!
+S | ¡Felicidades! | Congratulations!
 [00:41.65]
-S | Gracias. | 고마워요.
+S | Gracias. | Thank you.
 [00:45.89]
-S | ¡Muchas gracias! | 정말 고마워요!
+S | ¡Muchas gracias! | Thank you very much!
 [00:47.51]
-S | De nada. | 천만에요.
+S | De nada. | You're welcome.
 [00:51.60]
-S | Lo siento. | 미안해요.
+S | Lo siento. | I'm sorry.
 [00:53.06]
-S | No importa. | 괜찮아요.
+S | No importa. | It doesn't matter.
 [00:56.75]
-S | Perdón. | 죄송해요. / 실례합니다.
+S | Perdón. | Sorry. / Excuse me.
 [00:58.05]
-S | No pasa nada. | 괜찮아요, 별일 아니에요.
+S | No pasa nada. | It's okay, no big deal.
 [01:01.35]
-S | ¡Buen provecho! | 맛있게 드세요!
+S | ¡Buen provecho! | Enjoy your meal!
 [01:03.47]
-S | Estoy satisfecho. | 배불러요. (여자는 satisfecha)
+S | Estoy satisfecho. | I'm full. (a woman says satisfecha)
 [01:07.49]
-## Día 03 · 현재형 규칙 동사 (-ar · -er · -ir) — Yo hablo español.
-N | Día 3. | 3일차.
+## Día 03 · Regular present-tense verbs (-ar · -er · -ir) — Yo hablo español.
+N | Día 3. | Day 3.
 [01:09.31]
-S | Yo hablo español. | 나는 스페인어를 말해요.
+S | Yo hablo español. | I speak Spanish.
 [01:12.17]
-S | Yo hablo español. | 나는 스페인어를 말해요.
+S | Yo hablo español. | I speak Spanish.
 [01:17.15]
-S | ¿Hablas tú español? | 너는 스페인어를 하니?
+S | ¿Hablas tú español? | Do you speak Spanish?
 [01:21.47]
-S | Él come una hamburguesa. | 그는 햄버거를 먹어요.
+S | Él come una hamburguesa. | He eats a hamburger.
 [01:26.35]
-S | Yo no vivo en Seúl. | 나는 서울에 살지 않아요.
+S | Yo no vivo en Seúl. | I don't live in Seoul.
 [01:31.36]
-## Día 03 · 회화 — 요즘 이탈리아어 공부해
-A | Hola, buenos días, Ana. | 안녕, 좋은 아침이야, 아나.
+## Día 03 · Dialogue — These days I'm studying Italian
+A | Hola, buenos días, Ana. | Hi, good morning, Ana.
 [01:33.50]
-A | ¿Qué tal? | 잘 지내?
+A | ¿Qué tal? | How are you?
 [01:34.82]
-B | Bien. | 잘 지내.
+B | Bien. | Fine.
 [01:35.66]
-B | ¿Y tú? | 너는?
+B | ¿Y tú? | And you?
 [01:37.14]
-A | Muy bien. | 아주 잘 지내.
+A | Muy bien. | Very well.
 [01:40.29]
-A | Estos días estudio italiano. | 요즘 이탈리아어를 공부해.
+A | Estos días estudio italiano. | These days I'm studying Italian.
 [01:44.15]
-B | Ah, ¿hablas tú italiano? | 아, 너 이탈리아어 해?
+B | Ah, ¿hablas tú italiano? | Oh, do you speak Italian?
 [01:46.79]
-A | Sí, un poco. | 응, 조금.
+A | Sí, un poco. | Yes, a little.
 [01:51.53]
-## Día 03 · 연습
-S | Yo hablo español. | 나는 스페인어를 말해요.
+## Día 03 · Practice
+S | Yo hablo español. | I speak Spanish.
 [01:53.73]
-S | Nosotros hablamos chino. | 우리는 중국어를 말해요.
+S | Nosotros hablamos chino. | We speak Chinese.
 [01:57.75]
-S | Ella habla ruso. | 그녀는 러시아어를 말해요.
+S | Ella habla ruso. | She speaks Russian.
 [02:00.47]
-S | Tú comes una hamburguesa. | 너는 햄버거를 먹어.
+S | Tú comes una hamburguesa. | You eat a hamburger.
 [02:04.05]
-S | Los coreanos comen arroz. | 한국 사람들은 밥을 먹어요.
+S | Los coreanos comen arroz. | Koreans eat rice.
 [02:06.93]
-S | Comemos pizza. | 우리는 피자를 먹어요.
+S | Comemos pizza. | We eat pizza.
 [02:09.83]
-S | Vivo en Seúl. | 나는 서울에 살아요.
+S | Vivo en Seúl. | I live in Seoul.
 [02:11.49]
-S | Usted vive en Daegu. | 당신은 대구에 살아요.
+S | Usted vive en Daegu. | You live in Daegu.
 [02:14.73]
-S | Viven en Uruguay. | 그들은 우루과이에 살아요.
+S | Viven en Uruguay. | They live in Uruguay.
 [02:19.23]
-## Día 04 · ser 동사 · 시간 말하기 — Yo soy coreano.
-N | Día 4. | 4일차.
+## Día 04 · The verb ser · telling time — Yo soy coreano.
+N | Día 4. | Day 4.
 [02:21.15]
-S | Yo soy coreano. | 나는 한국 사람이에요.
+S | Yo soy coreano. | I am Korean.
 [02:22.85]
-S | Yo soy coreano. | 나는 한국 사람이에요.
+S | Yo soy coreano. | I am Korean.
 [02:28.00]
-S | ¿De dónde eres tú? | 너는 어디 출신이야?
+S | ¿De dónde eres tú? | Where are you from?
 [02:32.78]
-S | Este libro es grande. | 이 책은 커요.
+S | Este libro es grande. | This book is big.
 [02:37.45]
-S | ¿Qué hora es? | 몇 시예요?
+S | ¿Qué hora es? | What time is it?
 [02:40.97]
-## Día 04 · 회화 — 너 학생이야?
-A | ¿Eres tú estudiante? | 너 학생이야?
+## Día 04 · Dialogue — Are you a student?
+A | ¿Eres tú estudiante? | Are you a student?
 [02:43.11]
-B | Sí, soy estudiante. | 응, 학생이야.
+B | Sí, soy estudiante. | Yes, I'm a student.
 [02:45.85]
-A | ¿Es Elena profesora? | 엘레나는 선생님이야?
+A | ¿Es Elena profesora? | Is Elena a teacher?
 [02:48.09]
-B | No, no es profesora. | 아니, 선생님 아니야.
+B | No, no es profesora. | No, she's not a teacher.
 [02:51.11]
-B | Ella es cantante. | 그녀는 가수야.
+B | Ella es cantante. | She's a singer.
 [02:55.15]
-## Día 04 · 연습 — 남성형 / 여성형
-S | Soy mexicano. | 나는 멕시코 사람이에요. (남)
+## Día 04 · Practice — masculine / feminine
+S | Soy mexicano. | I'm Mexican. (male)
 [02:57.72]
-S | Soy mexicana. | 나는 멕시코 사람이에요. (여)
+S | Soy mexicana. | I'm Mexican. (female)
 [03:00.26]
-S | Soy chino. | 나는 중국 사람이에요. (남)
+S | Soy chino. | I'm Chinese. (male)
 [03:01.98]
-S | Soy china. | 나는 중국 사람이에요. (여)
+S | Soy china. | I'm Chinese. (female)
 [03:03.98]
-S | Soy estudiante. | 나는 학생이에요.
+S | Soy estudiante. | I'm a student.
 [03:06.26]
-S | Soy cantante. | 나는 가수예요.
+S | Soy cantante. | I'm a singer.
 [03:08.92]
-S | Soy amable. | 나는 친절해요.
+S | Soy amable. | I'm kind.
 [03:09.84]
-S | Soy bajo. | 나는 키가 작아요. (남)
+S | Soy bajo. | I'm short. (male)
 [03:12.66]
-S | Soy baja. | 나는 키가 작아요. (여)
+S | Soy baja. | I'm short. (female)
 [03:15.20]
-S | Soy delgado. | 나는 날씬해요. (남)
+S | Soy delgado. | I'm slim. (male)
 [03:16.98]
-S | Soy delgada. | 나는 날씬해요. (여)
+S | Soy delgada. | I'm slim. (female)
 [03:19.24]
-S | Soy activo. | 나는 활발해요. (남)
+S | Soy activo. | I'm active. (male)
 [03:21.14]
-S | Soy activa. | 나는 활발해요. (여)
+S | Soy activa. | I'm active. (female)
 [03:24.96]
-## Día 05 · estar 동사 — 위치와 상태
-N | Día 5. | 5일차.
+## Día 05 · The verb estar — location and state
+N | Día 5. | Day 5.
 [03:26.82]
-S | Juan está en la biblioteca. | 후안은 도서관에 있어요.
+S | Juan está en la biblioteca. | Juan is in the library.
 [03:30.40]
-S | ¿Dónde está Juan? | 후안은 어디 있어요?
+S | ¿Dónde está Juan? | Where is Juan?
 [03:34.27]
-S | Juan está en la biblioteca. | 후안은 도서관에 있어요.
+S | Juan está en la biblioteca. | Juan is in the library.
 [03:39.28]
-S | ¿Cómo está tu profesor? | 너희 선생님은 어떠셔?
+S | ¿Cómo está tu profesor? | How is your teacher?
 [03:43.29]
-S | Mi profesor está muy bien. | 우리 선생님은 아주 잘 지내셔.
+S | Mi profesor está muy bien. | My teacher is doing very well.
 [03:45.77]
-## Día 05 · 회화 — 요즘 바빠
-A | Hola, Ana. | 안녕, 아나.
+## Día 05 · Dialogue — I've been busy lately
+A | Hola, Ana. | Hi, Ana.
 [03:49.58]
-A | ¿Cómo estás? | 어떻게 지내?
+A | ¿Cómo estás? | How are you?
 [03:51.42]
-B | Así, así. | 그냥 그래.
+B | Así, así. | So-so.
 [03:52.76]
-B | ¿Y tú? | 너는?
+B | ¿Y tú? | And you?
 [03:53.96]
-A | Bien, pero estoy ocupado estos días. | 잘 지내. 그런데 요즘 바빠.
+A | Bien, pero estoy ocupado estos días. | Good, but I'm busy these days.
 [03:58.06]
-B | Yo también estoy muy ocupada. | 나도 아주 바빠.
+B | Yo también estoy muy ocupada. | I'm very busy too.
 [04:03.75]
-## Día 05 · 연습
-S | Estoy en la escuela. | 나는 학교에 있어요.
+## Día 05 · Practice
+S | Estoy en la escuela. | I'm at school.
 [04:06.59]
-S | Estoy en el metro. | 나는 지하철에 있어요.
+S | Estoy en el metro. | I'm on the subway.
 [04:09.57]
-S | Estoy en la parada de autobús. | 나는 버스 정류장에 있어요.
+S | Estoy en la parada de autobús. | I'm at the bus stop.
 [04:12.97]
-S | Estoy en la habitación. | 나는 방에 있어요.
+S | Estoy en la habitación. | I'm in the room.
 [04:16.71]
-S | Estoy triste. | 나는 슬퍼요.
+S | Estoy triste. | I'm sad.
 [04:17.59]
-S | Estoy alegre. | 나는 기뻐요.
+S | Estoy alegre. | I'm happy.
 [04:20.79]
-S | Estoy cansado. | 나는 피곤해요. (남)
+S | Estoy cansado. | I'm tired. (male)
 [04:22.91]
-S | Estoy cansada. | 나는 피곤해요. (여)
+S | Estoy cansada. | I'm tired. (female)
 [04:25.05]
-S | Estoy resfriado. | 나는 감기에 걸렸어요. (남)
+S | Estoy resfriado. | I have a cold. (male)
 [04:27.25]
-S | Estoy resfriada. | 나는 감기에 걸렸어요. (여)
+S | Estoy resfriada. | I have a cold. (female)
 [04:31.36]
-## Día 06 · hay — 있다 / hay que — ~해야 한다
-N | Día 6. | 6일차.
+## Día 06 · hay — there is / hay que — one has to
+N | Día 6. | Day 6.
 [04:33.62]
-S | ¿Hay una farmacia cerca de aquí? | 이 근처에 약국이 있어요?
+S | ¿Hay una farmacia cerca de aquí? | Is there a pharmacy near here?
 [04:37.64]
-S | Hay un libro en la cama. | 침대 위에 책이 한 권 있어요.
+S | Hay un libro en la cama. | There is a book on the bed.
 [04:43.52]
-S | ¿Hay una farmacia cerca de aquí? | 이 근처에 약국이 있어요?
+S | ¿Hay una farmacia cerca de aquí? | Is there a pharmacy near here?
 [04:49.71]
-S | Sí, hay una enfrente de mi casa. | 네, 우리 집 맞은편에 하나 있어요.
+S | Sí, hay una enfrente de mi casa. | Yes, there is one across from my house.
 [04:55.02]
-S | Hay que estudiar mucho. | 공부를 많이 해야 해요.
+S | Hay que estudiar mucho. | You have to study a lot.
 [05:00.56]
-## Día 06 · 회화 — 상자 안에 뭐가 있어?
-A | Hay una caja en la sala de estar. | 거실에 상자가 하나 있어.
+## Día 06 · Dialogue — What's in the box?
+A | Hay una caja en la sala de estar. | There's a box in the living room.
 [05:03.80]
-B | ¿Qué hay en la caja? | 상자 안에 뭐가 있어?
+B | ¿Qué hay en la caja? | What's in the box?
 [05:06.12]
-A | En la caja hay un regalo. | 상자 안에 선물이 있어.
+A | En la caja hay un regalo. | There's a gift in the box.
 [05:09.08]
-B | Ah, hoy es el cumpleaños de tu madre. | 아, 오늘 너희 어머니 생신이구나.
+B | Ah, hoy es el cumpleaños de tu madre. | Ah, today is your mother's birthday.
 [05:15.29]
-## Día 06 · 연습
-S | Hay un sombrero. | 모자가 하나 있어요.
+## Día 06 · Practice
+S | Hay un sombrero. | There is a hat.
 [05:17.71]
-S | Hay una pluma. | 펜이 하나 있어요.
+S | Hay una pluma. | There is a pen.
 [05:20.11]
-S | Hay diez muchachos. | 남자아이가 열 명 있어요.
+S | Hay diez muchachos. | There are ten boys.
 [05:23.01]
-S | ¿Hay un piano? | 피아노가 있어요?
+S | ¿Hay un piano? | Is there a piano?
 [05:25.23]
-S | ¿Hay una silla? | 의자가 있어요?
+S | ¿Hay una silla? | Is there a chair?
 [05:26.51]
-S | ¿Hay música? | 음악이 있어요?
+S | ¿Hay música? | Is there any music?
 [05:29.57]
-S | Hay que dormir bien. | 잠을 잘 자야 해요.
+S | Hay que dormir bien. | You have to sleep well.
 [05:32.25]
-S | Hay que bailar. | 춤을 춰야 해요.
+S | Hay que bailar. | You have to dance.
 [05:34.49]
-S | Hay que limpiar la casa. | 집을 청소해야 해요.
+S | Hay que limpiar la casa. | You have to clean the house.
 [05:38.82]
-## Día 07 · ir 동사 · ir a + 동사원형 · para — ¿Adónde vas?
-N | Día 7. | 7일차.
+## Día 07 · ir · ir a + infinitive · para — ¿Adónde vas?
+N | Día 7. | Day 7.
 [05:40.84]
-S | ¿Adónde vas? | 어디 가?
+S | ¿Adónde vas? | Where are you going?
 [05:43.38]
-S | ¿Adónde vas? | 어디 가?
+S | ¿Adónde vas? | Where are you going?
 [05:47.34]
-S | Voy a la oficina para trabajar. | 일하러 사무실에 가요.
+S | Voy a la oficina para trabajar. | I go to the office to work.
 [05:52.77]
-S | ¿Qué vas a comprar? | 뭘 살 거야?
+S | ¿Qué vas a comprar? | What are you going to buy?
 [05:56.66]
-S | ¡Vamos a ir al hotel! | 호텔에 가자!
+S | ¡Vamos a ir al hotel! | Let's go to the hotel!
 [06:00.67]
-## Día 07 · 회화 — 어디 가?
-A | ¡Hola, Ana! | 안녕, 아나!
+## Día 07 · Dialogue — Where are you going?
+A | ¡Hola, Ana! | Hi, Ana!
 [06:02.33]
-A | ¿Adónde vas? | 어디 가?
+A | ¿Adónde vas? | Where are you going?
 [06:03.93]
-B | Voy al gimnasio. | 헬스장에 가.
+B | Voy al gimnasio. | I'm going to the gym.
 [06:05.87]
-B | ¿Y tú? | 너는?
+B | ¿Y tú? | And you?
 [06:06.83]
-B | ¿Adónde vas? | 너는 어디 가?
+B | ¿Adónde vas? | Where are you going?
 [06:08.35]
-A | Voy al parque de atracciones. | 나는 놀이공원에 가.
+A | Voy al parque de atracciones. | I'm going to the amusement park.
 [06:11.53]
-B | Hasta luego. | 나중에 봐.
+B | Hasta luego. | See you later.
 [06:13.21]
-A | Chao. | 안녕.
+A | Chao. | Bye.
 [06:16.46]
-## Día 07 · 연습
-S | ¿Adónde vas? | 너는 어디 가?
+## Día 07 · Practice
+S | ¿Adónde vas? | Where are you going?
 [06:18.12]
-S | ¿Adónde va Elena? | 엘레나는 어디 가요?
+S | ¿Adónde va Elena? | Where is Elena going?
 [06:20.36]
-S | ¿Adónde van los profesores? | 선생님들은 어디 가세요?
+S | ¿Adónde van los profesores? | Where are the teachers going?
 [06:22.88]
-S | ¿Adónde vais? | 너희는 어디 가?
+S | ¿Adónde vais? | Where are you (all) going?
 [06:26.23]
-S | Él va a la oficina para trabajar. | 그는 일하러 사무실에 가요.
+S | Él va a la oficina para trabajar. | He goes to the office to work.
 [06:28.75]
-S | Nosotros vamos al supermercado para comprar comida. | 우리는 음식을 사러 슈퍼마켓에 가요.
+S | Nosotros vamos al supermercado para comprar comida. | We go to the supermarket to buy food.
 [06:35.65]
-S | Ellos van a la biblioteca para estudiar. | 그들은 공부하러 도서관에 가요.
+S | Ellos van a la biblioteca para estudiar. | They go to the library to study.
 [06:39.53]
-S | ¡Vamos a bailar! | 춤추자!
+S | ¡Vamos a bailar! | Let's dance!
 [06:42.29]
-S | ¡Vamos a ir al aeropuerto! | 공항에 가자!
+S | ¡Vamos a ir al aeropuerto! | Let's go to the airport!
 [06:45.15]
-S | ¡Vamos a comer comida coreana! | 한국 음식 먹자!
+S | ¡Vamos a comer comida coreana! | Let's eat Korean food!
 [06:52.48]
 ## Día 08 · tener · tener que · conocer / saber — Tengo un hermano.
-N | Día 8. | 8일차.
+N | Día 8. | Day 8.
 [06:54.30]
-S | Tengo un hermano. | 나는 형(남동생)이 한 명 있어요.
+S | Tengo un hermano. | I have a brother.
 [06:56.98]
-S | ¿Cuántos hermanos tienes? | 형제가 몇 명이야?
+S | ¿Cuántos hermanos tienes? | How many siblings do you have?
 [07:01.94]
-S | Tengo dolor de estómago. | 배가 아파요.
+S | Tengo dolor de estómago. | I have a stomachache.
 [07:06.23]
-S | Tengo que ver la película. | 그 영화를 봐야 해요.
+S | Tengo que ver la película. | I have to watch the movie.
 [07:11.79]
-S | Conozco un buen restaurante. | 좋은 식당을 하나 알아요.
+S | Conozco un buen restaurante. | I know a good restaurant.
 [07:17.36]
-## Día 08 · 회화 — 돈키호테 식당 알아?
-A | ¿Sabes dónde está el restaurante Don Quijote? | 돈키호테 식당이 어디 있는지 알아?
+## Día 08 · Dialogue — Do you know the Don Quijote restaurant?
+A | ¿Sabes dónde está el restaurante Don Quijote? | Do you know where the Don Quijote restaurant is?
 [07:20.96]
-B | Sí, aquí tienes su dirección. | 응, 여기 주소 있어.
+B | Sí, aquí tienes su dirección. | Yes, here's its address.
 [07:24.90]
-A | Gracias. | 고마워.
+A | Gracias. | Thanks.
 [07:25.94]
-A | Si tienes tiempo, vamos a comer juntos. | 시간 있으면 같이 먹으러 가자.
+A | Si tienes tiempo, vamos a comer juntos. | If you have time, let's go eat together.
 [07:29.80]
-B | ¡Qué bien! | 좋아!
+B | ¡Qué bien! | Great!
 [07:30.96]
-B | ¡Vamos! | 가자!
+B | ¡Vamos! | Let's go!
 [07:34.12]
-## Día 08 · 연습
-S | Tenemos un libro francés. | 우리는 프랑스어 책이 한 권 있어요.
+## Día 08 · Practice
+S | Tenemos un libro francés. | We have a French book.
 [07:37.36]
-S | Ellos tienen muchos hijos. | 그들은 자녀가 많아요.
+S | Ellos tienen muchos hijos. | They have many children.
 [07:39.52]
-S | Julio tiene una computadora blanca. | 훌리오는 하얀 컴퓨터가 있어요.
+S | Julio tiene una computadora blanca. | Julio has a white computer.
 [07:44.38]
-S | Tú tienes que comer mucho. | 너는 많이 먹어야 해.
+S | Tú tienes que comer mucho. | You have to eat a lot.
 [07:47.72]
-S | Tengo que esperar diez minutos. | 나는 10분 기다려야 해요.
+S | Tengo que esperar diez minutos. | I have to wait ten minutes.
 [07:51.02]
-S | Ellos tienen que cuidar a los niños. | 그들은 아이들을 돌봐야 해요.
+S | Ellos tienen que cuidar a los niños. | They have to take care of the children.
 [07:54.90]
-S | Sabemos bailar y cantar. | 우리는 춤추고 노래할 줄 알아요.
+S | Sabemos bailar y cantar. | We know how to dance and sing.
 [07:58.22]
-S | Usted sabe enseñar historia. | 당신은 역사를 가르칠 줄 알아요.
+S | Usted sabe enseñar historia. | You know how to teach history.
 [08:01.30]
-S | Ellos saben tocar el piano. | 그들은 피아노를 칠 줄 알아요.
+S | Ellos saben tocar el piano. | They know how to play the piano.
 [08:06.41]
-## Día 09 · 어간 변화 동사 · -mente 부사 — ¿Cómo puedo llegar ahí?
-N | Día 9. | 9일차.
+## Día 09 · Stem-changing verbs · -mente adverbs — ¿Cómo puedo llegar ahí?
+N | Día 9. | Day 9.
 [08:07.87]
-S | ¿Cómo puedo llegar ahí? | 거기에 어떻게 갈 수 있어요?
+S | ¿Cómo puedo llegar ahí? | How can I get there?
 [08:10.19]
-S | ¿Cómo puedo llegar ahí? | 거기에 어떻게 갈 수 있어요?
+S | ¿Cómo puedo llegar ahí? | How can I get there?
 [08:15.99]
-S | ¿A qué hora empieza la película? | 영화는 몇 시에 시작해요?
+S | ¿A qué hora empieza la película? | What time does the movie start?
 [08:21.42]
-S | Ellos piden más torta. | 그들은 케이크를 더 달라고 해요.
+S | Ellos piden más torta. | They ask for more cake.
 [08:26.48]
-S | Josefina cierra la puerta rápidamente. | 호세피나는 문을 빨리 닫아요.
+S | Josefina cierra la puerta rápidamente. | Josefina closes the door quickly.
 [08:33.32]
-## Día 09 · 회화 — 옷 가게에서
-A | Buenas tardes. | 안녕하세요.
+## Día 09 · Dialogue — At a clothing store
+A | Buenas tardes. | Good afternoon.
 [08:34.58]
-A | ¿Qué desea usted? | 무엇을 찾으세요?
+A | ¿Qué desea usted? | What would you like?
 [08:36.66]
-B | Buenas tardes. | 안녕하세요.
+B | Buenas tardes. | Good afternoon.
 [08:38.44]
-B | Quiero comprar un vestido. | 원피스를 사고 싶어요.
+B | Quiero comprar un vestido. | I want to buy a dress.
 [08:40.88]
-B | ¿Cuánto cuesta este vestido? | 이 원피스 얼마예요?
+B | ¿Cuánto cuesta este vestido? | How much does this dress cost?
 [08:44.08]
-A | Cuesta cincuenta euros. | 50유로예요.
+A | Cuesta cincuenta euros. | It costs fifty euros.
 [08:46.24]
-B | ¿Puedo pagar con tarjeta de crédito? | 신용카드로 계산할 수 있어요?
+B | ¿Puedo pagar con tarjeta de crédito? | Can I pay by credit card?
 [08:50.76]
-A | Por supuesto. | 물론이죠.
+A | Por supuesto. | Of course.
 [08:55.39]
-## Día 09 · 연습
-S | ¿Puedes hablar español? | 너 스페인어 할 수 있어?
+## Día 09 · Practice
+S | ¿Puedes hablar español? | Can you speak Spanish?
 [08:57.87]
-S | Puedes escribir una novela. | 너는 소설을 쓸 수 있어.
+S | Puedes escribir una novela. | You can write a novel.
 [09:01.53]
-S | ¿Puedes cantar una canción? | 노래 한 곡 불러 줄 수 있어?
+S | ¿Puedes cantar una canción? | Can you sing a song?
 [09:05.39]
-S | Prefiero el café. | 나는 커피가 더 좋아요.
+S | Prefiero el café. | I prefer coffee.
 [09:07.61]
-S | Prefiero la fruta. | 나는 과일이 더 좋아요.
+S | Prefiero la fruta. | I prefer fruit.
 [09:10.29]
-S | Prefiero la música coreana. | 나는 한국 음악이 더 좋아요.
+S | Prefiero la música coreana. | I prefer Korean music.
 [09:13.11]
-S | Él pide una hamburguesa de queso. | 그는 치즈버거를 주문해요.
+S | Él pide una hamburguesa de queso. | He orders a cheeseburger.
 [09:17.45]
-S | Él pide una sopa de verduras. | 그는 채소 수프를 주문해요.
+S | Él pide una sopa de verduras. | He orders a vegetable soup.
 [09:21.17]
-S | Él pide una ensalada. | 그는 샐러드를 주문해요.
+S | Él pide una ensalada. | He orders a salad.
 [09:27.22]
-## Día 10 · 재귀동사 · 목적격 대명사 — ¿Cómo te llamas?
-N | Día 10. | 10일차.
+## Día 10 · Reflexive verbs · object pronouns — ¿Cómo te llamas?
+N | Día 10. | Day 10.
 [09:28.96]
-S | ¿Cómo te llamas? | 이름이 뭐야?
+S | ¿Cómo te llamas? | What's your name?
 [09:31.08]
-S | ¿Cómo te llamas? | 이름이 뭐야?
+S | ¿Cómo te llamas? | What's your name?
 [09:34.88]
-S | Ellos lo compran. | 그들이 그것을 사요.
+S | Ellos lo compran. | They buy it.
 [09:39.19]
-S | Mi madre me prepara la cena. | 엄마가 나에게 저녁을 차려 줘요.
+S | Mi madre me prepara la cena. | My mother makes dinner for me.
 [09:44.62]
-S | Josefina me lo compra. | 호세피나가 나에게 그것을 사 줘요.
+S | Josefina me lo compra. | Josefina buys it for me.
 [09:48.47]
-## Día 10 · 회화 — 내 친구를 소개할게
-A | Hola, Felipe. Te presento a mi amiga. | 안녕, 펠리페. 내 친구를 소개할게.
+## Día 10 · Dialogue — Let me introduce my friend
+A | Hola, Felipe. Te presento a mi amiga. | Hi, Felipe. Let me introduce my friend.
 [09:53.29]
-B | Mucho gusto. | 만나서 반가워.
+B | Mucho gusto. | Nice to meet you.
 [09:54.91]
-C | Encantada. | 반가워.
+C | Encantada. | Nice to meet you.
 [09:56.47]
-B | Me llamo Felipe. | 나는 펠리페야.
+B | Me llamo Felipe. | My name is Felipe.
 [09:58.23]
-B | ¿Cómo te llamas? | 너는 이름이 뭐야?
+B | ¿Cómo te llamas? | What's your name?
 [09:59.87]
-C | Me llamo Ana. | 나는 아나야.
+C | Me llamo Ana. | My name is Ana.
 [10:04.17]
-## Día 10 · 연습
-S | Me llamo Felipe. | 내 이름은 펠리페예요.
+## Día 10 · Practice
+S | Me llamo Felipe. | My name is Felipe.
 [10:06.73]
-S | Él se llama Andrés. | 그의 이름은 안드레스예요.
+S | Él se llama Andrés. | His name is Andrés.
 [10:09.77]
-S | Usted se llama Pablo. | 당신의 이름은 파블로예요.
+S | Usted se llama Pablo. | Your name is Pablo.
 [10:12.95]
-S | Me lavo la cara todos los días. | 나는 매일 세수해요.
+S | Me lavo la cara todos los días. | I wash my face every day.
 [10:16.59]
-S | Me afeito a veces. | 나는 가끔 면도해요.
+S | Me afeito a veces. | I shave sometimes.
 [10:18.19]
-S | Me cepillo los dientes. | 나는 이를 닦아요.
+S | Me cepillo los dientes. | I brush my teeth.
 [10:22.53]
-S | No me levanto temprano. | 나는 일찍 일어나지 않아요.
+S | No me levanto temprano. | I don't get up early.
 [10:25.65]
-S | No me lavo la cara. | 나는 세수하지 않아요.
+S | No me lavo la cara. | I don't wash my face.
 [10:28.01]
-S | No me ducho por la mañana. | 나는 아침에 샤워하지 않아요.
+S | No me ducho por la mañana. | I don't shower in the morning.
 [10:33.55]
-## Día 11 · 현재진행형 · ¡Qué…! 감탄문 — Estoy tocando el piano.
-N | Día 11. | 11일차.
+## Día 11 · Present progressive · ¡Qué…! exclamations — Estoy tocando el piano.
+N | Día 11. | Day 11.
 [10:35.73]
-S | Estoy tocando el piano. | 나는 피아노를 치고 있어요.
+S | Estoy tocando el piano. | I'm playing the piano.
 [10:39.09]
-S | ¿Qué estás haciendo ahora? | 지금 뭐 하고 있어?
+S | ¿Qué estás haciendo ahora? | What are you doing now?
 [10:43.22]
-S | Estoy estudiando la cultura mexicana. | 멕시코 문화를 공부하고 있어요.
+S | Estoy estudiando la cultura mexicana. | I'm studying Mexican culture.
 [10:48.90]
-S | Marisa es mi vieja amiga. | 마리사는 내 오랜 친구예요.
+S | Marisa es mi vieja amiga. | Marisa is my old friend.
 [10:52.91]
-S | ¡Qué bueno! | 정말 좋다!
+S | ¡Qué bueno! | How nice!
 [10:57.19]
-## Día 11 · 회화 — 뭐 하고 있어?
-A | Hola, amiga, ¿qué estás haciendo? | 안녕, 친구야. 뭐 하고 있어?
+## Día 11 · Dialogue — What are you doing?
+A | Hola, amiga, ¿qué estás haciendo? | Hi, friend, what are you doing?
 [11:00.55]
-B | Estoy comprando un vestido nuevo. | 새 원피스를 사고 있어.
+B | Estoy comprando un vestido nuevo. | I'm buying a new dress.
 [11:03.95]
-A | ¡Qué bonito! | 정말 예쁘다!
+A | ¡Qué bonito! | How pretty!
 [11:05.85]
-A | ¿Qué estás buscando? | 뭘 찾고 있어?
+A | ¿Qué estás buscando? | What are you looking for?
 [11:08.47]
-B | Solo estoy mirando. | 그냥 구경하고 있어.
+B | Solo estoy mirando. | I'm just looking.
 [11:13.16]
-## Día 11 · 연습
-S | Estoy comiendo tacos. | 타코를 먹고 있어요.
+## Día 11 · Practice
+S | Estoy comiendo tacos. | I'm eating tacos.
 [11:16.02]
-S | Estoy bailando. | 춤추고 있어요.
+S | Estoy bailando. | I'm dancing.
 [11:18.74]
-S | Estoy leyendo la Biblia. | 성경을 읽고 있어요.
+S | Estoy leyendo la Biblia. | I'm reading the Bible.
 [11:21.76]
-S | Vienen tomando helado. | 그들은 아이스크림을 먹으면서 와요.
+S | Vienen tomando helado. | They come eating ice cream.
 [11:23.78]
-S | Juan trabaja escuchando música. | 후안은 음악을 들으면서 일해요.
+S | Juan trabaja escuchando música. | Juan works while listening to music.
 [11:28.46]
-S | Descanso tomando el sol. | 나는 햇볕을 쬐면서 쉬어요.
+S | Descanso tomando el sol. | I rest while sunbathing.
 [11:32.36]
-S | ¿Qué estás comiendo? | 뭘 먹고 있어?
+S | ¿Qué estás comiendo? | What are you eating?
 [11:34.40]
-S | ¿Qué estás mirando? | 뭘 보고 있어?
+S | ¿Qué estás mirando? | What are you looking at?
 [11:37.04]
-S | ¿Qué estás haciendo? | 뭐 하고 있어?
+S | ¿Qué estás haciendo? | What are you doing?
 [11:42.27]
-## Día 12 · 날씨 · 날짜 · hace … que — Hace buen tiempo.
-N | Día 12. | 12일차.
+## Día 12 · Weather · dates · hace … que — Hace buen tiempo.
+N | Día 12. | Day 12.
 [11:44.69]
-S | Hace buen tiempo. | 날씨가 좋아요.
+S | Hace buen tiempo. | The weather is nice.
 [11:47.19]
-S | ¿Qué tiempo hace hoy? | 오늘 날씨 어때요?
+S | ¿Qué tiempo hace hoy? | What's the weather like today?
 [11:49.57]
-S | Hace buen tiempo. | 날씨가 좋아요.
+S | Hace buen tiempo. | The weather is nice.
 [11:54.11]
-S | Está nublado. | 흐려요.
+S | Está nublado. | It's cloudy.
 [11:57.42]
-S | Hace un mes que estudio español. | 스페인어를 공부한 지 한 달 됐어요.
+S | Hace un mes que estudio español. | I've been studying Spanish for a month.
 [12:03.27]
-S | ¿Qué fecha es hoy? | 오늘 며칠이에요?
+S | ¿Qué fecha es hoy? | What's the date today?
 [12:05.51]
-S | Hoy es 7 de noviembre. | 오늘은 11월 7일이에요.
+S | Hoy es 7 de noviembre. | Today is November 7.
 [12:11.09]
-S | Hoy hace buen tiempo. | 오늘은 날씨가 좋아요.
+S | Hoy hace buen tiempo. | The weather is nice today.
 [12:14.33]
-S | Siempre hace sol en España. | 스페인은 늘 화창해요.
+S | Siempre hace sol en España. | It's always sunny in Spain.
 [12:17.63]
-## Día 12 · 회화 — 내일이 호세피나 생일이네
-A | ¿Qué fecha es hoy? | 오늘 며칠이야?
+## Día 12 · Dialogue — Tomorrow is Josefina's birthday
+A | ¿Qué fecha es hoy? | What's the date today?
 [12:20.43]
-B | Hoy es 5 de septiembre. | 오늘은 9월 5일이야.
+B | Hoy es 5 de septiembre. | Today is September 5.
 [12:23.79]
-A | Ah, entonces mañana es el cumpleaños de Josefina. | 아, 그럼 내일이 호세피나 생일이네.
+A | Ah, entonces mañana es el cumpleaños de Josefina. | Ah, then tomorrow is Josefina's birthday.
 [12:30.15]
-## Día 12 · 연습
-S | Hace buen tiempo. | 날씨가 좋아요.
+## Día 12 · Practice
+S | Hace buen tiempo. | The weather is nice.
 [12:33.77]
-S | Hace mal tiempo. | 날씨가 나빠요.
+S | Hace mal tiempo. | The weather is bad.
 [12:36.43]
-S | Hace sol. | 해가 났어요. / 화창해요.
+S | Hace sol. | It's sunny. / It's a sunny day.
 [12:38.39]
-S | Hace viento. | 바람이 불어요.
+S | Hace viento. | It's windy.
 [12:40.75]
-S | Hoy es lunes. | 오늘은 월요일이에요.
+S | Hoy es lunes. | Today is Monday.
 [12:43.07]
-S | Hoy es 12 de abril. | 오늘은 4월 12일이에요.
+S | Hoy es 12 de abril. | Today is April 12.
 [12:45.97]
-S | Hoy es el cumpleaños de mi primo. | 오늘은 내 사촌의 생일이에요.
+S | Hoy es el cumpleaños de mi primo. | Today is my cousin's birthday.
 [12:49.63]
-S | Hoy es un día especial. | 오늘은 특별한 날이에요.
+S | Hoy es un día especial. | Today is a special day.
 [12:53.07]
-S | Hace diez días que estudio italiano. | 이탈리아어를 공부한 지 열흘 됐어요.
+S | Hace diez días que estudio italiano. | I've been studying Italian for ten days.
 [12:56.19]
-S | Hace una semana que leo la revista. | 그 잡지를 읽은 지 일주일 됐어요.
+S | Hace una semana que leo la revista. | I've been reading the magazine for a week.
 [13:01.45]
-S | Hace un mes que viajo por España. | 스페인을 여행한 지 한 달 됐어요.
+S | Hace un mes que viajo por España. | I've been traveling around Spain for a month.
 [13:07.02]
-## Día 13 · gustar 동사 — Me gusta la manzana.
-N | Día 13. | 13일차.
+## Día 13 · The verb gustar — Me gusta la manzana.
+N | Día 13. | Day 13.
 [13:09.24]
-S | Me gusta la manzana. | 나는 사과를 좋아해요.
+S | Me gusta la manzana. | I like apples.
 [13:12.00]
-S | Me gusta la manzana. | 나는 사과를 좋아해요.
+S | Me gusta la manzana. | I like apples.
 [13:17.05]
-S | Me gusta cantar. | 나는 노래하는 걸 좋아해요.
+S | Me gusta cantar. | I like singing.
 [13:21.50]
-S | A mí me gusta el chocolate. | 나는 초콜릿을 좋아해요.
+S | A mí me gusta el chocolate. | I like chocolate.
 [13:25.91]
-S | ¿Qué te gusta hacer en tu tiempo libre? | 시간 날 때 뭐 하는 걸 좋아해?
+S | ¿Qué te gusta hacer en tu tiempo libre? | What do you like to do in your free time?
 [13:30.93]
-## Día 13 · 회화 — 시간 날 때 뭐 해?
-A | ¿Te gusta bailar? | 춤추는 거 좋아해?
+## Día 13 · Dialogue — What do you do in your free time?
+A | ¿Te gusta bailar? | Do you like dancing?
 [13:33.85]
-B | Sí, me gusta bailar y cantar. | 응, 춤추고 노래하는 거 좋아해.
+B | Sí, me gusta bailar y cantar. | Yes, I like dancing and singing.
 [13:37.99]
-B | ¿Qué te gusta hacer en tu tiempo libre? | 너는 시간 날 때 뭐 하는 걸 좋아해?
+B | ¿Qué te gusta hacer en tu tiempo libre? | What do you like to do in your free time?
 [13:41.17]
-A | Me gusta leer libros y dormir. | 나는 책 읽고 자는 걸 좋아해.
+A | Me gusta leer libros y dormir. | I like reading books and sleeping.
 [13:44.61]
-B | A mí también. | 나도.
+B | A mí también. | Me too.
 [13:49.86]
-## Día 13 · 연습
-S | Me gusta la computadora. | 나는 컴퓨터를 좋아해요.
+## Día 13 · Practice
+S | Me gusta la computadora. | I like computers.
 [13:53.02]
-S | Me gustan las lenguas extranjeras. | 나는 외국어를 좋아해요.
+S | Me gustan las lenguas extranjeras. | I like foreign languages.
 [13:56.68]
-S | Me gustan los parques naturales. | 나는 자연공원을 좋아해요.
+S | Me gustan los parques naturales. | I like nature parks.
 [14:00.50]
-S | Me gusta pintar. | 나는 그림 그리는 걸 좋아해요.
+S | Me gusta pintar. | I like painting.
 [14:02.32]
-S | Me gusta jugar al fútbol. | 나는 축구하는 걸 좋아해요.
+S | Me gusta jugar al fútbol. | I like playing soccer.
 [14:06.18]
-S | No me gusta ir de compras. | 나는 쇼핑하러 가는 걸 좋아하지 않아요.
+S | No me gusta ir de compras. | I don't like going shopping.
 [14:09.34]
-S | No me gusta montar en bicicleta. | 나는 자전거 타는 걸 좋아하지 않아요.
+S | No me gusta montar en bicicleta. | I don't like riding a bike.
 [14:13.14]
-S | ¿Te gusta jugar al baloncesto? | 농구하는 거 좋아해?
+S | ¿Te gusta jugar al baloncesto? | Do you like playing basketball?
 [14:16.14]
-S | ¿Te gusta cocinar? | 요리하는 거 좋아해?
+S | ¿Te gusta cocinar? | Do you like cooking?
 [14:18.40]
-S | ¿Te gusta conducir? | 운전하는 거 좋아해?
+S | ¿Te gusta conducir? | Do you like driving?
 [14:23.21]
-## Día 14 · 과거분사 · 현재완료 — He estado en Inglaterra.
-N | Día 14. | 14일차.
+## Día 14 · Past participle · present perfect — He estado en Inglaterra.
+N | Día 14. | Day 14.
 [14:25.73]
-S | José es un estudiante divertido. | 호세는 재미있는 학생이에요.
+S | José es un estudiante divertido. | José is a fun student.
 [14:29.83]
-S | José es un estudiante divertido. | 호세는 재미있는 학생이에요.
+S | José es un estudiante divertido. | José is a fun student.
 [14:34.68]
-S | La tienda ya está cerrada. | 가게는 벌써 닫혔어요.
+S | La tienda ya está cerrada. | The store is already closed.
 [14:40.51]
-S | He estado en Inglaterra. | 나는 영국에 가 본 적이 있어요.
+S | He estado en Inglaterra. | I have been to England.
 [14:44.79]
-S | Hoy me he levantado tarde. | 오늘 나는 늦게 일어났어요.
+S | Hoy me he levantado tarde. | I got up late today.
 [14:50.05]
-## Día 14 · 회화 — 추로스 먹어 봤어?
-A | ¿Has probado churros? | 추로스 먹어 봤어?
+## Día 14 · Dialogue — Have you tried churros?
+A | ¿Has probado churros? | Have you tried churros?
 [14:52.39]
-B | Todavía no. | 아직.
+B | Todavía no. | Not yet.
 [14:54.33]
-A | Te invito a comer. | 내가 사 줄게.
+A | Te invito a comer. | My treat, let's go eat.
 [14:56.57]
-B | Gracias, pero no he terminado la tarea. | 고마워, 그런데 아직 숙제를 못 끝냈어.
+B | Gracias, pero no he terminado la tarea. | Thanks, but I haven't finished my homework.
 [15:00.43]
-A | Bueno. Pues, vamos a comerlos la semana próxima. | 좋아. 그럼 다음 주에 먹으러 가자.
+A | Bueno. Pues, vamos a comerlos la semana próxima. | Okay. Then let's go eat them next week.
 [15:05.74]
-## Día 14 · 연습
-S | La tienda está cerrada. | 가게가 닫혀 있어요.
+## Día 14 · Practice
+S | La tienda está cerrada. | The store is closed.
 [15:09.38]
-S | El centro está cerrado. | 센터가 닫혀 있어요.
+S | El centro está cerrado. | The center is closed.
 [15:12.56]
-S | La carnicería está cerrada. | 정육점이 닫혀 있어요.
+S | La carnicería está cerrada. | The butcher shop is closed.
 [15:16.30]
-S | He estado en Japón. | 나는 일본에 가 본 적이 있어요.
+S | He estado en Japón. | I have been to Japan.
 [15:19.26]
-S | He estado en esa iglesia. | 나는 그 성당에 가 본 적이 있어요.
+S | He estado en esa iglesia. | I have been to that church.
 [15:22.38]
-S | He estado en aquel hotel. | 나는 저 호텔에 가 본 적이 있어요.
+S | He estado en aquel hotel. | I have been to that hotel.
 [15:25.68]
-S | Hoy he ido a la escuela. | 오늘 나는 학교에 갔어요.
+S | Hoy he ido a la escuela. | Today I went to school.
 [15:28.76]
-S | Hoy he comido un pollo asado. | 오늘 나는 통닭구이를 먹었어요.
+S | Hoy he comido un pollo asado. | Today I ate a roast chicken.
 [15:31.42]
-S | Hoy he terminado la tarea. | 오늘 나는 숙제를 끝냈어요.
+S | Hoy he terminado la tarea. | Today I finished my homework.
 [15:37.51]
-## Día 15 · 비교급 · 최상급 — Juan es más alto que Daniela.
-N | Día 15. | 15일차.
+## Día 15 · Comparatives · superlatives — Juan es más alto que Daniela.
+N | Día 15. | Day 15.
 [15:39.63]
-S | Juan es más alto que Daniela. | 후안은 다니엘라보다 키가 커요.
+S | Juan es más alto que Daniela. | Juan is taller than Daniela.
 [15:43.99]
-S | Juan es más alto que Daniela. | 후안은 다니엘라보다 키가 커요.
+S | Juan es más alto que Daniela. | Juan is taller than Daniela.
 [15:49.67]
-S | Eduardo es tan alto como Juan. | 에두아르도는 후안만큼 키가 커요.
+S | Eduardo es tan alto como Juan. | Eduardo is as tall as Juan.
 [15:55.11]
-S | Este violín es mejor que aquel. | 이 바이올린이 저것보다 좋아요.
+S | Este violín es mejor que aquel. | This violin is better than that one.
 [16:00.86]
-S | Esta flor es la más hermosa de todas. | 이 꽃이 모든 꽃 중에서 가장 아름다워요.
+S | Esta flor es la más hermosa de todas. | This flower is the most beautiful of all.
 [16:06.27]
-## Día 15 · 회화 — 반에서 누가 제일 똑똑해?
-A | Elena es más delgada que Juan. | 엘레나는 후안보다 날씬해.
+## Día 15 · Dialogue — Who's the smartest in the class?
+A | Elena es más delgada que Juan. | Elena is slimmer than Juan.
 [16:11.29]
-B | Sí, pero ella es menos alta que Juan. | 응, 하지만 후안보다 키는 작아.
+B | Sí, pero ella es menos alta que Juan. | Yes, but she's shorter than Juan.
 [16:15.75]
-A | ¿Quién es el más inteligente de la clase? | 반에서 누가 제일 똑똑해?
+A | ¿Quién es el más inteligente de la clase? | Who is the smartest in the class?
 [16:19.27]
-B | Eduardo es el más inteligente de la clase. | 에두아르도가 반에서 제일 똑똑해.
+B | Eduardo es el más inteligente de la clase. | Eduardo is the smartest in the class.
 [16:25.28]
-## Día 15 · 연습
-S | Juan es más fuerte que Andrea. | 후안은 안드레아보다 힘이 세요.
+## Día 15 · Practice
+S | Juan es más fuerte que Andrea. | Juan is stronger than Andrea.
 [16:29.76]
-S | Este refrigerador es menos caro que aquel. | 이 냉장고는 저것보다 덜 비싸요.
+S | Este refrigerador es menos caro que aquel. | This refrigerator is less expensive than that one.
 [16:33.52]
-S | Mi primo es menos simpático que Juan. | 내 사촌은 후안보다 덜 상냥해요.
+S | Mi primo es menos simpático que Juan. | My cousin is less friendly than Juan.
 [16:39.00]
-S | Tú eres tan inteligente como mi tío. | 너는 우리 삼촌만큼 똑똑해.
+S | Tú eres tan inteligente como mi tío. | You are as smart as my uncle.
 [16:43.44]
-S | Esta flor es tan hermosa como esa. | 이 꽃은 그 꽃만큼 아름다워요.
+S | Esta flor es tan hermosa como esa. | This flower is as beautiful as that one.
 [16:48.28]
-S | Luis corre tan rápido como ellos. | 루이스는 그들만큼 빨리 달려요.
+S | Luis corre tan rápido como ellos. | Luis runs as fast as they do.
 [16:52.72]
-S | Juan es el más bajo del grupo. | 후안이 그룹에서 키가 제일 작아요.
+S | Juan es el más bajo del grupo. | Juan is the shortest in the group.
 [16:56.90]
-S | Juan es el menos amable de la clase. | 후안이 반에서 제일 덜 친절해요.
+S | Juan es el menos amable de la clase. | Juan is the least kind in the class.
 [17:00.28]
-S | Esta ciudad es la más hermosa del mundo. | 이 도시가 세상에서 가장 아름다워요.
+S | Esta ciudad es la más hermosa del mundo. | This city is the most beautiful in the world.
 [17:08.89]
-## Día 16 · 명령형 — Abre la ventana.
-N | Día 16. | 16일차.
+## Día 16 · Imperatives — Abre la ventana.
+N | Día 16. | Day 16.
 [17:11.49]
-S | Abre la ventana. | 창문 열어.
+S | Abre la ventana. | Open the window.
 [17:14.03]
-S | Abre la ventana. | 창문 열어.
+S | Abre la ventana. | Open the window.
 [17:18.43]
-S | No uses ese teléfono. | 그 전화기 쓰지 마.
+S | No uses ese teléfono. | Don't use that phone.
 [17:23.53]
-S | Coma frutas. | 과일을 드세요.
+S | Coma frutas. | Eat fruit. (formal)
 [17:27.61]
-S | No beba mucho refresco. | 탄산음료를 많이 드시지 마세요.
+S | No beba mucho refresco. | Don't drink a lot of soda. (formal)
 [17:32.78]
-## Día 16 · 회화 — 소금 좀 건네줘
-A | Come esto, está delicioso. | 이거 먹어 봐, 맛있어.
+## Día 16 · Dialogue — Pass me the salt
+A | Come esto, está delicioso. | Eat this, it's delicious.
 [17:35.26]
-B | Gracias. | 고마워.
+B | Gracias. | Thanks.
 [17:37.30]
-B | Está muy rico. | 정말 맛있다.
+B | Está muy rico. | It's really tasty.
 [17:39.60]
-B | Pásame la sal, por favor. | 소금 좀 건네줘.
+B | Pásame la sal, por favor. | Pass me the salt, please.
 [17:42.20]
-A | Toma. | 여기 있어.
+A | Toma. | Here you go.
 [17:45.11]
-## Día 16 · 연습 — tú / usted 긍정·부정 명령
-S | ¡Haz la tarea! | 숙제해! (tú)
+## Día 16 · Practice — tú / usted affirmative and negative commands
+S | ¡Haz la tarea! | Do your homework! (tú)
 [17:47.55]
-S | ¡Haz la cama! | 침대 정리해! (tú)
+S | ¡Haz la cama! | Make the bed! (tú)
 [17:49.77]
-S | ¡No hagas la tarea! | 숙제하지 마! (tú)
+S | ¡No hagas la tarea! | Don't do your homework! (tú)
 [17:52.51]
-S | ¡No hagas la cama! | 침대 정리하지 마! (tú)
+S | ¡No hagas la cama! | Don't make the bed! (tú)
 [17:55.07]
-S | ¡Haga la tarea! | 숙제하세요! (usted)
+S | ¡Haga la tarea! | Do your homework! (usted)
 [17:57.47]
-S | ¡Haga la cama! | 침대 정리하세요! (usted)
+S | ¡Haga la cama! | Make the bed! (usted)
 [17:59.33]
-S | ¡No haga la tarea! | 숙제하지 마세요! (usted)
+S | ¡No haga la tarea! | Don't do your homework! (usted)
 [18:01.27]
-S | ¡No haga la cama! | 침대 정리하지 마세요! (usted)
+S | ¡No haga la cama! | Don't make the bed! (usted)

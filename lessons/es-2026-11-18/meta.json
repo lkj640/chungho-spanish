@@ -5,6 +5,7 @@
  "es": "Tengo una entrevista de trabajo mañana.",
  "emoji": "💼",
  "level": "A2",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "Learn Spanish Quickly with Shadowing (A2) | Learn Spanish with Podcast | episode 28 | Easy Spanish",
  "youtube": "U-hQYHJpuUU",
@@ -29,29 +30,29 @@
    "lead": "이미 말한 사물·사람을 받는 <b>직접목적격 대명사</b>는 <b>동사 앞</b>에 놓고, 받는 명사의 성·수에 맞춰요.",
    "table": {
     "head": [
-     "대명사",
-     "뜻",
-     "예문"
+     "pronoun",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "lo",
-      "그를 / 그것을(남성)",
+      "him / it (masc.)",
       "Lo vi en el parque."
      ],
      [
       "la",
-      "그녀를 / 그것을(여성)",
+      "her / it (fem.)",
       "La compré ayer."
      ],
      [
       "los",
-      "그들을 / 그것들을(남성·복수)",
+      "them (masc. pl.)",
       "Los vi ayer."
      ],
      [
       "las",
-      "그녀들을 / 그것들을(여성·복수)",
+      "them (fem. pl.)",
       "Las has visto."
      ]
     ]
@@ -63,34 +64,34 @@
    "lead": "누구에게(~에게) 하는지를 나타내요. 직접목적격과 모양이 같은 me·te·nos는 문맥으로 구분해요.",
    "table": {
     "head": [
-     "대명사",
-     "뜻",
-     "예문"
+     "pronoun",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "me",
-      "나에게/나를",
+      "to me / me",
       "¿Me escuchas?"
      ],
      [
       "te",
-      "너에게/너를",
+      "to you / you",
       "Te quiero mucho. / Te llamaré mañana."
      ],
      [
       "le",
-      "그/그녀/당신에게",
+      "to him / her / you (formal)",
       "Le di el regalo a mi madre."
      ],
      [
       "nos",
-      "우리에게/우리를",
+      "to us / us",
       "Nos invitaron a la fiesta."
      ],
      [
       "les",
-      "그들/당신들에게",
+      "to them / you all",
       "No les digas nada."
      ]
     ]
@@ -102,30 +103,30 @@
    "lead": "간접·직접목적격이 함께 오면 <b>간접 → 직접</b> 순서예요. 그리고 <b>le/les + lo/la/los/las</b>는 <b>se lo/se la…</b>로 바뀌어요.",
    "table": {
     "head": [
-     "원래 문장",
-     "바뀐 형태",
-     "의미"
+     "original sentence",
+     "changed form",
+     "meaning"
     ],
     "rows": [
      [
       "Le dije el secreto",
       "Se lo dije",
-      "그에게 그걸 말했다"
+      "I told him it"
      ],
      [
       "Le di el regalo",
       "Se lo di",
-      "그에게 그걸 줬다"
+      "I gave him it"
      ],
      [
       "Me das la llave",
       "Me la das",
-      "내게 그걸 준다"
+      "you give it to me"
      ],
      [
       "Dame lo",
       "Dámelo",
-      "그걸 나한테 줘"
+      "give it to me"
      ]
     ]
    },
@@ -136,28 +137,28 @@
    "lead": "긍정 명령은 대명사를 <b>동사 뒤에 붙이고</b>, 강세 위치를 지키려고 <b>악센트 부호</b>를 찍어요. 부정 명령은 <b>동사 앞</b>에 둬요.",
    "table": {
     "head": [
-     "형태",
-     "예문",
-     "설명"
+     "form",
+     "example",
+     "explanation"
     ],
     "rows": [
      [
-      "긍정 명령",
+      "affirmative command",
       "Dámelo, por favor.",
       "da + me + lo → dámelo"
      ],
      [
-      "부정 명령",
+      "negative command",
       "No me lo des.",
-      "대명사는 동사 앞"
+      "the pronoun goes before the verb"
      ],
      [
-      "부정 명령",
+      "negative command",
       "No les digas nada.",
       "decir → no digas"
      ],
      [
-      "긍정 명령",
+      "affirmative command",
       "Dime la verdad.",
       "di + me → dime"
      ]
@@ -170,30 +171,30 @@
    "lead": "이 에피소드에는 두 과거가 나와요. <b>현재완료(haber + 과거분사)</b>는 지금과 이어지는 느낌, <b>단순과거</b>는 끝난 시점이 분명한 일이에요.",
    "table": {
     "head": [
-     "시제",
-     "예문",
-     "설명"
+     "tense",
+     "example",
+     "explanation"
     ],
     "rows": [
      [
-      "현재완료",
+      "present perfect",
       "Mi jefe me ha subido el sueldo.",
-      "(최근) 월급을 올려 줬다"
+      "(recently) gave me a raise"
      ],
      [
-      "단순과거",
+      "preterite",
       "La compré ayer.",
-      "어제(분명한 때) 샀다"
+      "bought it yesterday (a clear time)"
      ],
      [
-      "단순과거",
+      "preterite",
       "Estudié medicina en la universidad.",
-      "대학 때 공부했다"
+      "studied at university"
      ],
      [
-      "단순과거",
+      "preterite",
       "Hice un curso el año pasado.",
-      "작년에 들었다"
+      "took it last year"
      ]
     ]
    },
@@ -204,30 +205,30 @@
    "lead": "가까운 미래·계획은 <b>ir a + 동사원형</b>, 약속·예측은 <b>-é, -ás, -á…</b> 단순미래로 말해요.",
    "table": {
     "head": [
-     "형태",
-     "예문",
-     "뜻"
+     "form",
+     "example",
+     "meaning"
     ],
     "rows": [
      [
-      "ir a + 동사원형",
+      "ir a + infinitive",
       "Voy a conseguir el trabajo.",
-      "(곧) 얻을 거예요"
+      "I'm going to get it (soon)"
      ],
      [
-      "ir a + 동사원형",
+      "ir a + infinitive",
       "Vamos a bailar.",
-      "춤추러 가요"
+      "let's go dancing"
      ],
      [
-      "단순미래",
+      "simple future",
       "Te llamaré mañana.",
-      "내일 전화할게요"
+      "I'll call you tomorrow"
      ],
      [
-      "ir a + 동사원형",
+      "ir a + infinitive",
       "Vamos a practicar el vocabulario.",
-      "어휘를 연습해 봐요"
+      "let's practice the vocabulary"
      ]
     ]
    },
@@ -238,30 +239,30 @@
    "lead": "해야 하는 일·필요·바람은 <b>동사 하나 + 동사원형</b>으로 간단히 말할 수 있어요.",
    "table": {
     "head": [
-     "표현",
-     "예문",
-     "뜻"
+     "expression",
+     "example",
+     "meaning"
     ],
     "rows": [
      [
-      "tener que + 원형",
+      "tener que + infinitive",
       "Tengo que enviar correos.",
-      "보내야 해요"
+      "I have to send"
      ],
      [
-      "tener que + 원형",
+      "tener que + infinitive",
       "Tengo que preparar una presentación.",
-      "준비해야 해요"
+      "I have to prepare"
      ],
      [
-      "necesitar + 원형",
+      "necesitar + infinitive",
       "Necesito enviar mi currículum.",
-      "보내야 해요(필요)"
+      "I need to send"
      ],
      [
-      "querer + 원형",
+      "querer + infinitive",
       "Quiero mejorar mi español.",
-      "향상시키고 싶어요"
+      "I want to improve"
      ]
     ]
    },
@@ -271,361 +272,361 @@
  "phrases": [
   [
    "Estoy buscando un trabajo a tiempo completo.",
-   "저는 풀타임 일자리를 찾고 있어요."
+   "I'm looking for a full-time job."
   ],
   [
    "Tengo una entrevista de trabajo mañana.",
-   "저는 내일 면접이 있어요."
+   "I have a job interview tomorrow."
   ],
   [
    "¿A qué te dedicas?",
-   "무슨 일을 하세요?"
+   "What do you do for a living?"
   ],
   [
    "Necesito enviar mi currículum antes de las cinco.",
-   "5시 전에 이력서를 보내야 해요."
+   "I need to send my résumé before five."
   ],
   [
    "Quiero mejorar mi español para mi trabajo.",
-   "일 때문에 스페인어 실력을 키우고 싶어요."
+   "I want to improve my Spanish for my job."
   ],
   [
    "¿Cuántos años de experiencia tienes?",
-   "경력이 몇 년이에요?"
+   "How many years of experience do you have?"
   ],
   [
    "Dámelo, por favor.",
-   "그거 나 줘, 제발."
+   "Give it to me, please."
   ],
   [
    "Lo siento, no lo sabía.",
-   "미안해요, 몰랐어요."
+   "I'm sorry, I didn't know."
   ]
  ],
  "vocab": [
   {
    "es": "buscar un trabajo",
-   "ko": "일자리를 구하다",
+   "ko": "to look for a job",
    "ex": "Estoy buscando un trabajo a tiempo completo.",
-   "exKo": "저는 풀타임 일자리를 찾고 있어요."
+   "exKo": "I'm looking for a full-time job."
   },
   {
    "es": "a tiempo completo",
-   "ko": "풀타임으로",
+   "ko": "full-time",
    "ex": "Busco un trabajo a tiempo completo.",
-   "exKo": "풀타임 일자리를 찾아요."
+   "exKo": "I'm looking for a full-time job."
   },
   {
    "es": "la entrevista de trabajo",
-   "ko": "면접",
+   "ko": "job interview",
    "ex": "Tengo una entrevista de trabajo mañana.",
-   "exKo": "내일 면접이 있어요."
+   "exKo": "I have a job interview tomorrow."
   },
   {
    "es": "el jefe / la jefa",
-   "ko": "상사, 사장",
+   "ko": "boss, employer",
    "ex": "Mi jefe me ha subido el sueldo.",
-   "exKo": "사장님이 월급을 올려 주셨어요."
+   "exKo": "My boss gave me a raise."
   },
   {
    "es": "el sueldo",
-   "ko": "월급",
+   "ko": "salary",
    "ex": "El sueldo es bueno.",
-   "exKo": "월급이 좋아요."
+   "exKo": "The salary is good."
   },
   {
    "es": "subir el sueldo",
-   "ko": "월급을 올리다",
+   "ko": "to raise someone's salary",
    "ex": "Me han subido el sueldo.",
-   "exKo": "월급이 올랐어요."
+   "exKo": "They've given me a raise."
   },
   {
    "es": "dedicarse a",
-   "ko": "~을 직업으로 하다",
+   "ko": "to work as, to do for a living",
    "ex": "¿A qué te dedicas?",
-   "exKo": "무슨 일을 하세요?"
+   "exKo": "What do you do for a living?"
   },
   {
    "es": "la empresa",
-   "ko": "회사",
+   "ko": "company",
    "ex": "Trabajo en una empresa grande.",
-   "exKo": "큰 회사에서 일해요."
+   "exKo": "I work at a big company."
   },
   {
    "es": "el ingeniero",
-   "ko": "엔지니어",
+   "ko": "engineer",
    "ex": "Trabajo como ingeniero.",
-   "exKo": "엔지니어로 일해요."
+   "exKo": "I work as an engineer."
   },
   {
    "es": "el currículum",
-   "ko": "이력서",
+   "ko": "résumé, CV",
    "ex": "Necesito enviar mi currículum.",
-   "exKo": "이력서를 보내야 해요."
+   "exKo": "I need to send my résumé."
   },
   {
    "es": "enviar",
-   "ko": "보내다",
+   "ko": "to send",
    "ex": "Tengo que enviar correos.",
-   "exKo": "메일을 보내야 해요."
+   "exKo": "I have to send emails."
   },
   {
    "es": "el correo",
-   "ko": "이메일, 우편",
+   "ko": "email, mail",
    "ex": "Envío un correo a mi jefe.",
-   "exKo": "상사에게 메일을 보내요."
+   "exKo": "I send an email to my boss."
   },
   {
    "es": "el horario",
-   "ko": "시간표, 근무 시간",
+   "ko": "timetable, working hours",
    "ex": "El horario de trabajo es flexible.",
-   "exKo": "근무 시간이 유연해요."
+   "exKo": "The work schedule is flexible."
   },
   {
    "es": "flexible",
-   "ko": "유연한",
+   "ko": "flexible",
    "ex": "Es un trabajo flexible.",
-   "exKo": "유연한 직업이에요."
+   "exKo": "It's a flexible job."
   },
   {
    "es": "estudiar medicina",
-   "ko": "의학을 공부하다",
+   "ko": "to study medicine",
    "ex": "Estudié medicina en la universidad.",
-   "exKo": "대학에서 의학을 공부했어요."
+   "exKo": "I studied medicine at university."
   },
   {
    "es": "la universidad",
-   "ko": "대학교",
+   "ko": "university",
    "ex": "Estudié en la universidad.",
-   "exKo": "대학에서 공부했어요."
+   "exKo": "I studied at university."
   },
   {
    "es": "preparar",
-   "ko": "준비하다",
+   "ko": "to prepare",
    "ex": "Tengo que preparar una presentación.",
-   "exKo": "발표를 준비해야 해요."
+   "exKo": "I have to prepare a presentation."
   },
   {
    "es": "la presentación",
-   "ko": "발표, 프레젠테이션",
+   "ko": "presentation",
    "ex": "La presentación es mañana.",
-   "exKo": "발표는 내일이에요."
+   "exKo": "The presentation is tomorrow."
   },
   {
    "es": "los compañeros de trabajo",
-   "ko": "직장 동료들",
+   "ko": "coworkers",
    "ex": "Mis compañeros de trabajo son amables.",
-   "exKo": "제 동료들은 친절해요."
+   "exKo": "My coworkers are kind."
   },
   {
    "es": "amable",
-   "ko": "친절한",
+   "ko": "kind, friendly",
    "ex": "Mi jefa es muy amable.",
-   "exKo": "제 상사는 아주 친절해요."
+   "exKo": "My boss is very kind."
   },
   {
    "es": "mejorar",
-   "ko": "향상시키다",
+   "ko": "to improve",
    "ex": "Quiero mejorar mi español.",
-   "exKo": "스페인어 실력을 키우고 싶어요."
+   "exKo": "I want to improve my Spanish."
   },
   {
    "es": "la experiencia",
-   "ko": "경력, 경험",
+   "ko": "experience, work history",
    "ex": "¿Cuántos años de experiencia tienes?",
-   "exKo": "경력이 몇 년이에요?"
+   "exKo": "How many years of experience do you have?"
   },
   {
    "es": "desempleado",
-   "ko": "실직한",
+   "ko": "unemployed",
    "ex": "Estoy desempleado en este momento.",
-   "exKo": "지금 실직 상태예요."
+   "exKo": "I'm unemployed at the moment."
   },
   {
    "es": "el curso de informática",
-   "ko": "컴퓨터 과정",
+   "ko": "computer course",
    "ex": "Hice un curso de informática.",
-   "exKo": "컴퓨터 과정을 들었어요."
+   "exKo": "I took a computer course."
   },
   {
    "es": "el año pasado",
-   "ko": "작년",
+   "ko": "last year",
    "ex": "Lo hice el año pasado.",
-   "exKo": "작년에 했어요."
+   "exKo": "I did it last year."
   },
   {
    "es": "estresante",
-   "ko": "스트레스가 심한",
+   "ko": "stressful",
    "ex": "Es un trabajo muy estresante.",
-   "exKo": "스트레스가 아주 심한 일이에요."
+   "exKo": "It's a very stressful job."
   },
   {
    "es": "el pronombre",
-   "ko": "대명사",
+   "ko": "pronoun",
    "ex": "Practicamos los pronombres.",
-   "exKo": "대명사를 연습해요."
+   "exKo": "We practice pronouns."
   },
   {
    "es": "comprar",
-   "ko": "사다",
+   "ko": "to buy",
    "ex": "La compré ayer.",
-   "exKo": "어제 그걸 샀어요."
+   "exKo": "I bought it yesterday."
   },
   {
    "es": "ayer",
-   "ko": "어제",
+   "ko": "yesterday",
    "ex": "Se lo dije ayer.",
-   "exKo": "어제 말했어요."
+   "exKo": "I told him yesterday."
   },
   {
    "es": "la camisa",
-   "ko": "셔츠",
+   "ko": "shirt",
    "ex": "Una camisa nueva.",
-   "exKo": "새 셔츠예요."
+   "exKo": "It's a new shirt."
   },
   {
    "es": "el parque",
-   "ko": "공원",
+   "ko": "park",
    "ex": "Lo vi en el parque.",
-   "exKo": "공원에서 그를 봤어요."
+   "exKo": "I saw him in the park."
   },
   {
    "es": "escuchar",
-   "ko": "듣다",
+   "ko": "to listen, to hear",
    "ex": "¿Me escuchas?",
-   "exKo": "내 말 들려요?"
+   "exKo": "Can you hear me?"
   },
   {
    "es": "querer (a alguien)",
-   "ko": "사랑하다, 좋아하다",
+   "ko": "to love, to like",
    "ex": "Te quiero mucho.",
-   "exKo": "많이 사랑해요."
+   "exKo": "I love you very much."
   },
   {
    "es": "el regalo",
-   "ko": "선물",
+   "ko": "gift, present",
    "ex": "Le di el regalo a mi madre.",
-   "exKo": "어머니께 선물을 드렸어요."
+   "exKo": "I gave my mother the gift."
   },
   {
    "es": "encantar",
-   "ko": "아주 마음에 들다",
+   "ko": "to like a lot, to delight",
    "ex": "Le encantó.",
-   "exKo": "그분이 무척 좋아하셨어요."
+   "exKo": "She loved it."
   },
   {
    "es": "invitar",
-   "ko": "초대하다",
+   "ko": "to invite",
    "ex": "Nos invitaron a la fiesta.",
-   "exKo": "우리는 파티에 초대받았어요."
+   "exKo": "They invited us to the party."
   },
   {
    "es": "la fiesta",
-   "ko": "파티",
+   "ko": "party",
    "ex": "La fiesta es el sábado.",
-   "exKo": "파티는 토요일이에요."
+   "exKo": "The party is on Saturday."
   },
   {
    "es": "bailar",
-   "ko": "춤추다",
+   "ko": "to dance",
    "ex": "Vamos a bailar.",
-   "exKo": "춤추러 가요."
+   "exKo": "Let's go dancing."
   },
   {
    "es": "entender",
-   "ko": "이해하다",
+   "ko": "to understand",
    "ex": "No lo entiendo.",
-   "exKo": "이해가 안 돼요."
+   "exKo": "I don't understand it."
   },
   {
    "es": "complicado",
-   "ko": "복잡한",
+   "ko": "complicated",
    "ex": "Es muy complicado.",
-   "exKo": "너무 복잡해요."
+   "exKo": "It's very complicated."
   },
   {
    "es": "dar",
-   "ko": "주다",
+   "ko": "to give",
    "ex": "Dámelo, por favor.",
-   "exKo": "그것 좀 줘요."
+   "exKo": "Give it to me, please."
   },
   {
    "es": "decir",
-   "ko": "말하다",
+   "ko": "to say, to tell",
    "ex": "Se lo dije ayer.",
-   "exKo": "어제 그에게 말했어요."
+   "exKo": "I told him yesterday."
   },
   {
    "es": "el secreto",
-   "ko": "비밀",
+   "ko": "secret",
    "ex": "Es un secreto.",
-   "exKo": "비밀이에요."
+   "exKo": "It's a secret."
   },
   {
    "es": "la llave",
-   "ko": "열쇠",
+   "ko": "key",
    "ex": "Mis llaves.",
-   "exKo": "제 열쇠요."
+   "exKo": "My keys."
   },
   {
    "es": "doler",
-   "ko": "아프다",
+   "ko": "to hurt, to ache",
    "ex": "Me duele la cabeza.",
-   "exKo": "머리가 아파요."
+   "exKo": "My head hurts."
   },
   {
    "es": "la cabeza",
-   "ko": "머리",
+   "ko": "head",
    "ex": "Me duele la cabeza.",
-   "exKo": "머리가 아파요."
+   "exKo": "My head hurts."
   },
   {
    "es": "llamar",
-   "ko": "전화하다",
+   "ko": "to call, to phone",
    "ex": "Te llamaré mañana.",
-   "exKo": "내일 전화할게요."
+   "exKo": "I'll call you tomorrow."
   },
   {
    "es": "prometer",
-   "ko": "약속하다",
+   "ko": "to promise",
    "ex": "Lo prometo.",
-   "exKo": "약속해요."
+   "exKo": "I promise."
   },
   {
    "es": "la película",
-   "ko": "영화",
+   "ko": "movie, film",
    "ex": "Quiero ver la película.",
-   "exKo": "그 영화를 보고 싶어요."
+   "exKo": "I want to see the movie."
   },
   {
    "es": "no decir nada",
-   "ko": "아무 말도 하지 않다",
+   "ko": "to not say anything",
    "ex": "No les digas nada.",
-   "exKo": "그들에게 아무 말도 하지 마."
+   "exKo": "Don't tell them anything."
   },
   {
    "es": "sentir / lo siento",
-   "ko": "미안하다",
+   "ko": "to be sorry",
    "ex": "Lo siento, no lo sabía.",
-   "exKo": "미안해요, 몰랐어요."
+   "exKo": "I'm sorry, I didn't know."
   },
   {
    "es": "saber",
-   "ko": "알다",
+   "ko": "to know",
    "ex": "No lo sabía.",
-   "exKo": "몰랐어요."
+   "exKo": "I didn't know."
   },
   {
    "es": "conseguir un trabajo",
-   "ko": "일자리를 얻다",
+   "ko": "to get a job",
    "ex": "Voy a conseguir el trabajo.",
-   "exKo": "이 일자리를 따낼 거예요."
+   "exKo": "I'm going to get the job."
   },
   {
    "es": "¡Mucha suerte!",
-   "ko": "행운을 빌어요!",
+   "ko": "Good luck!",
    "ex": "Mucha suerte en tu entrevista.",
-   "exKo": "면접 행운을 빌어요."
+   "exKo": "Good luck in your interview."
   }
  ],
  "quiz": [

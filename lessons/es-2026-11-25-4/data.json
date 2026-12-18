@@ -6,6 +6,7 @@
  "es": "Gemma y yo nos llevamos muy bien.",
  "emoji": "👨‍👩‍👧",
  "level": "A1–A2",
+ "translation": "en",
  "channel": "스페인어 어휘 교재 오디오",
  "videoTitle": "Capítulo 4 · Unidad 1–3 (04-01 · 04-02 · 04-03)",
  "audio": "audio.m4a",
@@ -28,39 +29,39 @@
    "lead": "스페인어 남성 복수형은 남녀가 섞인 무리도 뜻해요. padres = 부모님, hermanos = 형제자매.",
    "table": {
     "head": [
-     "단수 (남/여)",
-     "복수",
-     "예문"
+     "singular (m/f)",
+     "plural",
+     "example"
     ],
     "rows": [
      [
       "padre / madre",
-      "padres = 부모님",
+      "padres = parents",
       "Mis padres viven en Madrid."
      ],
      [
       "hijo / hija",
-      "hijos = 자녀",
-      "Soy hijo único. (외아들)"
+      "hijos = children",
+      "Soy hijo único. (only son)"
      ],
      [
       "hermano / hermana",
-      "hermanos = 형제자매",
+      "hermanos = siblings (brothers and sisters)",
       "Juan y Luis son hermanos gemelos."
      ],
      [
       "tío / tía",
-      "tíos = 삼촌·이모들",
+      "tíos = uncles and aunts",
       "Mi tío está casado con una coreana."
      ],
      [
       "primo / prima · sobrino / sobrina",
-      "primos = 사촌들 · sobrinos = 조카들",
+      "primos = cousins · sobrinos = nephews and nieces",
       "Tengo dos sobrinos."
      ],
      [
       "abuelo / abuela · nieto / nieta",
-      "abuelos = 조부모 · nietos = 손주들",
+      "abuelos = grandparents · nietos = grandchildren",
       "Juan tiene dos nietos y una nieta."
      ]
     ]
@@ -72,11 +73,11 @@
    "examples": [
     [
      "Vivimos juntos desde hace dos años.",
-     "우리는 2년 전부터 같이 살아요. (desde hace = ~ 전부터)"
+     "We've been living together for two years. (desde hace = for / since ... ago)"
     ],
     [
      "Llevamos dos años viviendo juntos.",
-     "우리는 같이 산 지 2년 됐어요. (llevar + 기간 + 현재분사)"
+     "We've been living together for two years. (llevar + period + present participle)"
     ]
    ],
    "tip": "현재분사: vivir → viviendo, trabajar → trabajando, estudiar → estudiando."
@@ -87,11 +88,11 @@
    "examples": [
     [
      "Gemma y yo nos llevamos muy bien.",
-     "헤마와 나는 아주 사이가 좋아요. (llevarse = 재귀동사)"
+     "Gemma and I get along very well. (llevarse = reflexive verb)"
     ],
     [
      "Me cae bien Gemma.",
-     "나는 헤마가 마음에 들어요. (헤마가 나에게 좋게 떨어진다)"
+     "I like Gemma. (Gemma 'falls well' on me)"
     ]
    ],
    "tip": "반대말: llevarse mal (사이가 나쁘다), caer mal (마음에 안 들다)."
@@ -102,15 +103,15 @@
    "examples": [
     [
      "Los dos se abrazaron para despedirse.",
-     "두 사람은 작별하며 서로 껴안았어요."
+     "The two hugged each other goodbye."
     ],
     [
      "Los dos se besaron apasionadamente.",
-     "두 사람은 열정적으로 키스했어요."
+     "The two kissed passionately."
     ],
     [
      "Gemma y yo nos llevamos muy bien.",
-     "헤마와 나는 서로 사이가 좋아요."
+     "Gemma and I get along very well with each other."
     ]
    ]
   },
@@ -119,34 +120,34 @@
    "lead": "연애의 시작부터 끝까지 쓰는 표현이에요. 상대 앞에는 <b>con</b>.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "ligar con",
-      "작업을 걸다 (구어)",
+      "to flirt, to hit on (colloquial)",
       "A Juan le gusta ligar con chicas rubias."
      ],
      [
       "salir con alguien",
-      "~와 사귀다",
+      "to date someone",
       "Raúl está saliendo con Gemma."
      ],
      [
       "tener novio/a",
-      "애인이 있다",
+      "to have a boyfriend/girlfriend",
       "¿Tienes novio?"
      ],
      [
       "tener una aventura",
-      "바람을 피우다",
+      "to have an affair",
       "Juan está teniendo una aventura."
      ],
      [
       "romper con alguien",
-      "~와 헤어지다",
+      "to break up with someone",
       "Gemma ha roto con Raúl. (romper → roto)"
      ]
     ]
@@ -158,19 +159,19 @@
    "examples": [
     [
      "Al empezar una relación, es muy importante confiar en la otra persona.",
-     "관계를 시작할 때는 상대를 믿는 게 아주 중요해요."
+     "When starting a relationship, it's very important to trust the other person."
     ],
     [
      "Me pongo nervioso al abrir un regalo.",
-     "선물을 열 때면 설레요."
+     "I get excited when I open a gift."
     ],
     [
      "Pórtate bien con tus abuelos.",
-     "할머니 할아버지께 얌전히 굴어. (portarse → pórtate)"
+     "Behave yourself with your grandparents. (portarse -> pórtate)"
     ],
     [
      "¿Me lo puede envolver para regalo?",
-     "선물용으로 포장해 주시겠어요?"
+     "Could you gift-wrap it for me?"
     ]
    ]
   },
@@ -179,44 +180,44 @@
    "lead": "fiesta는 '파티'도 되고 '축제'도 돼요.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "fiesta de cumpleaños",
-      "생일 파티",
+      "birthday party",
       "Estás invitado a mi fiesta de cumpleaños."
      ],
      [
       "fiesta de fin de curso",
-      "종강 파티",
+      "end-of-term party",
       "Mañana tenemos la fiesta de fin de curso."
      ],
      [
       "fiesta popular / tradicional",
-      "지역 축제 / 전통 축제",
+      "local festival / traditional festival",
       "La Tomatina de Buñol es una fiesta popular de España."
      ],
      [
       "fiesta de disfraces",
-      "코스튬 파티",
+      "costume party",
       "Me encantan las fiestas de disfraces."
      ],
      [
       "comida de Navidad",
-      "크리스마스 식사 모임",
+      "Christmas meal",
       "Tengo una comida de Navidad con mis compañeros."
      ],
      [
       "despedida de soltero/a",
-      "총각·처녀 파티",
+      "bachelor / bachelorette party",
       "¿Cuándo le organizamos la despedida de soltero a Gabriel?"
      ],
      [
       "irse / estar de luna de miel",
-      "신혼여행을 떠나다 / 신혼여행 중이다",
+      "to go on a honeymoon / to be on one's honeymoon",
       "Se van de luna de miel a España."
      ]
     ]
@@ -226,349 +227,349 @@
  "phrases": [
   [
    "En mi familia somos tres personas.",
-   "우리 가족은 세 명이에요."
+   "There are three of us in my family."
   ],
   [
    "Soy hijo único.",
-   "저는 외아들이에요."
+   "I'm an only child."
   ],
   [
    "Llevamos dos años viviendo juntos.",
-   "우리는 같이 산 지 2년 됐어요."
+   "We've been living together for two years."
   ],
   [
    "Juan y yo somos amigos de toda la vida.",
-   "후안과 나는 평생 친구예요."
+   "Juan and I are lifelong friends."
   ],
   [
    "Me cae bien Gemma.",
-   "나는 헤마가 마음에 들어요."
+   "I like Gemma."
   ],
   [
    "¿Tienes novio?",
-   "남자 친구 있어?"
+   "Do you have a boyfriend?"
   ],
   [
    "¿Qué me vas a regalar por mi cumpleaños?",
-   "내 생일에 뭐 선물해 줄 거야?"
+   "What are you going to give me for my birthday?"
   ],
   [
    "¿Me lo puede envolver para regalo?",
-   "선물용으로 포장해 주시겠어요?"
+   "Could you gift-wrap it for me?"
   ]
  ],
  "vocab": [
   {
    "es": "la familia",
-   "ko": "가족",
+   "ko": "family",
    "ex": "En mi familia somos tres personas.",
-   "exKo": "우리 가족은 세 명이에요."
+   "exKo": "There are three of us in my family."
   },
   {
    "es": "los padres",
-   "ko": "부모님",
+   "ko": "parents",
    "ex": "Mis padres viven en Madrid.",
-   "exKo": "부모님은 마드리드에 사세요."
+   "exKo": "My parents live in Madrid."
   },
   {
    "es": "hijo único",
-   "ko": "외아들",
+   "ko": "only child",
    "ex": "Soy hijo único.",
-   "exKo": "저는 외아들이에요."
+   "exKo": "I'm an only child."
   },
   {
    "es": "hermanos gemelos",
-   "ko": "쌍둥이 형제",
+   "ko": "twin brothers",
    "ex": "Juan y Luis son hermanos gemelos.",
-   "exKo": "후안과 루이스는 쌍둥이 형제예요."
+   "exKo": "Juan and Luis are twin brothers."
   },
   {
    "es": "el tío / la tía",
-   "ko": "삼촌·이모부 / 이모·고모",
+   "ko": "uncle / aunt",
    "ex": "Mi tío está casado con una coreana.",
-   "exKo": "삼촌은 한국 여자와 결혼했어요."
+   "exKo": "My uncle is married to a Korean woman."
   },
   {
    "es": "el sobrino",
-   "ko": "조카",
+   "ko": "nephew",
    "ex": "Tengo dos sobrinos.",
-   "exKo": "조카가 둘 있어요."
+   "exKo": "I have two nephews."
   },
   {
    "es": "el primo",
-   "ko": "사촌",
+   "ko": "cousin",
    "ex": "Todos mis primos viven en el extranjero.",
-   "exKo": "사촌들은 모두 외국에 살아요."
+   "exKo": "All my cousins live abroad."
   },
   {
    "es": "apoyar",
-   "ko": "응원하다, 지지하다",
+   "ko": "to support",
    "ex": "Mi abuelo me apoya en todo lo que hago.",
-   "exKo": "할아버지는 내가 하는 모든 일을 응원해 주세요."
+   "exKo": "My grandfather supports me in everything I do."
   },
   {
    "es": "el nieto",
-   "ko": "손자",
+   "ko": "grandson",
    "ex": "Juan tiene dos nietos y una nieta.",
-   "exKo": "후안은 손자 둘과 손녀 하나가 있어요."
+   "exKo": "Juan has two grandsons and a granddaughter."
   },
   {
    "es": "la pareja",
-   "ko": "커플, 짝, 배우자",
+   "ko": "couple, partner, spouse",
    "ex": "Ana y Luis hacen una pareja preciosa.",
-   "exKo": "아나와 루이스는 잘 어울리는 커플이에요."
+   "exKo": "Ana and Luis make a lovely couple."
   },
   {
    "es": "el novio",
-   "ko": "남자 친구",
+   "ko": "boyfriend",
    "ex": "Mi novio es alto y guapo.",
-   "exKo": "남자 친구는 키 크고 잘생겼어요."
+   "exKo": "My boyfriend is tall and handsome."
   },
   {
    "es": "el exmarido",
-   "ko": "전 남편",
+   "ko": "ex-husband",
    "ex": "El exmarido de Ana está saliendo con una actriz.",
-   "exKo": "아나의 전 남편은 여배우와 사귀어요."
+   "exKo": "Ana's ex-husband is dating an actress."
   },
   {
    "es": "vivir juntos",
-   "ko": "함께 살다",
+   "ko": "to live together",
    "ex": "Vivimos juntos desde hace dos años.",
-   "exKo": "2년 전부터 같이 살아요."
+   "exKo": "We've been living together for two years."
   },
   {
    "es": "padre soltero",
-   "ko": "싱글 대디",
+   "ko": "single dad",
    "ex": "Jorge es padre soltero.",
-   "exKo": "호르헤는 싱글 대디예요."
+   "exKo": "Jorge is a single father."
   },
   {
    "es": "adoptar",
-   "ko": "입양하다",
+   "ko": "to adopt",
    "ex": "Queremos adoptar un niño en el futuro.",
-   "exKo": "나중에 아이를 입양하고 싶어요."
+   "exKo": "We want to adopt a child in the future."
   },
   {
    "es": "obedecer",
-   "ko": "복종하다, 말을 듣다",
+   "ko": "to obey",
    "ex": "Juan obedece mucho a sus padres.",
-   "exKo": "후안은 부모님 말씀을 잘 들어요."
+   "exKo": "Juan obeys his parents a lot."
   },
   {
    "es": "discutir",
-   "ko": "말다툼하다, 토론하다",
+   "ko": "to argue, to discuss",
    "ex": "No me gusta discutir con mis padres.",
-   "exKo": "부모님과 다투는 건 싫어요."
+   "exKo": "I don't like arguing with my parents."
   },
   {
    "es": "crecer sano",
-   "ko": "건강하게 자라다",
+   "ko": "to grow up healthy",
    "ex": "Mis hijos crecieron muy sanos.",
-   "exKo": "아이들은 아주 건강하게 자랐어요."
+   "exKo": "My children grew up very healthy."
   },
   {
    "es": "amigos de toda la vida",
-   "ko": "평생 친구",
+   "ko": "lifelong friends",
    "ex": "Juan y yo somos amigos de toda la vida.",
-   "exKo": "후안과 나는 평생 친구예요."
+   "exKo": "Juan and I are lifelong friends."
   },
   {
    "es": "el vecino",
-   "ko": "이웃",
+   "ko": "neighbor",
    "ex": "Juan es mi vecino.",
-   "exKo": "후안은 우리 이웃이에요."
+   "exKo": "Juan is my neighbor."
   },
   {
    "es": "el socio",
-   "ko": "회원; 동업자",
+   "ko": "member; business partner",
    "ex": "Soy socio de un club de lectura.",
-   "exKo": "독서 모임 회원이에요."
+   "exKo": "I'm a member of a book club."
   },
   {
    "es": "la reunión",
-   "ko": "모임, 회의",
+   "ko": "meeting, gathering",
    "ex": "Mañana tengo una reunión familiar.",
-   "exKo": "내일 가족 모임이 있어요."
+   "exKo": "Tomorrow I have a family get-together."
   },
   {
    "es": "la cita",
-   "ko": "약속, 데이트",
+   "ko": "appointment, date",
    "ex": "Mañana tengo una cita.",
-   "exKo": "내일 데이트가 있어요."
+   "exKo": "Tomorrow I have a date."
   },
   {
    "es": "la exposición",
-   "ko": "전시회",
+   "ko": "exhibition",
    "ex": "Me gusta visitar exposiciones de fotografía.",
-   "exKo": "사진전 보러 다니는 걸 좋아해요."
+   "exKo": "I like visiting photography exhibitions."
   },
   {
    "es": "amigo de la infancia",
-   "ko": "어릴 적 친구",
+   "ko": "childhood friend",
    "ex": "Luis es uno de mis amigos de la infancia.",
-   "exKo": "루이스는 어릴 적 친구예요."
+   "exKo": "Luis is one of my childhood friends."
   },
   {
    "es": "llevarse bien",
-   "ko": "사이가 좋다",
+   "ko": "to get along well",
    "ex": "Gemma y yo nos llevamos muy bien.",
-   "exKo": "헤마와 나는 사이가 아주 좋아요."
+   "exKo": "Gemma and I get along very well."
   },
   {
    "es": "caer bien",
-   "ko": "마음에 들다, 호감 가다",
+   "ko": "to be likable, to like (someone)",
    "ex": "Me cae bien Gemma.",
-   "exKo": "헤마가 마음에 들어요."
+   "exKo": "I like Gemma."
   },
   {
    "es": "dar un abrazo",
-   "ko": "안아 주다",
+   "ko": "to give a hug",
    "ex": "Te doy un abrazo antes de irme.",
-   "exKo": "가기 전에 안아 줄게."
+   "exKo": "I'll give you a hug before I go."
   },
   {
    "es": "despedirse",
-   "ko": "작별 인사하다",
+   "ko": "to say goodbye",
    "ex": "Los dos se abrazaron para despedirse.",
-   "exKo": "둘은 작별하며 껴안았어요."
+   "exKo": "The two hugged each other goodbye."
   },
   {
    "es": "salir con alguien",
-   "ko": "~와 사귀다",
+   "ko": "to date someone",
    "ex": "Raúl está saliendo con Gemma.",
-   "exKo": "라울은 헤마와 사귀고 있어요."
+   "exKo": "Raúl is dating Gemma."
   },
   {
    "es": "confiar en",
-   "ko": "~을 믿다",
+   "ko": "to trust",
    "ex": "Es importante confiar en la otra persona.",
-   "exKo": "상대를 믿는 게 중요해요."
+   "exKo": "It's important to trust the other person."
   },
   {
    "es": "tener una aventura",
-   "ko": "바람을 피우다",
+   "ko": "to have an affair",
    "ex": "Juan está teniendo una aventura.",
-   "exKo": "후안은 바람을 피우고 있어요."
+   "exKo": "Juan is having an affair."
   },
   {
    "es": "romper con alguien",
-   "ko": "~와 헤어지다",
+   "ko": "to break up with someone",
    "ex": "Gemma ha roto con Raúl.",
-   "exKo": "헤마는 라울과 헤어졌어요."
+   "exKo": "Gemma has broken up with Raúl."
   },
   {
    "es": "dar un beso",
-   "ko": "입맞춤하다",
+   "ko": "to give a kiss",
    "ex": "¿Me das un besito?",
-   "exKo": "뽀뽀해 줄래?"
+   "exKo": "Can I have a little kiss?"
   },
   {
    "es": "apasionadamente",
-   "ko": "열정적으로",
+   "ko": "passionately",
    "ex": "Los dos se besaron apasionadamente.",
-   "exKo": "둘은 열정적으로 키스했어요."
+   "exKo": "The two kissed passionately."
   },
   {
    "es": "ligar",
-   "ko": "작업을 걸다 (구어)",
+   "ko": "to flirt (colloquial)",
    "ex": "A Juan le gusta ligar con chicas rubias.",
-   "exKo": "후안은 금발 여자에게 작업 거는 걸 좋아해요."
+   "exKo": "Juan likes flirting with blonde girls."
   },
   {
    "es": "la actitud",
-   "ko": "태도",
+   "ko": "attitude",
    "ex": "Es importante tener una actitud positiva.",
-   "exKo": "긍정적인 태도가 중요해요."
+   "exKo": "It's important to have a positive attitude."
   },
   {
    "es": "portarse bien",
-   "ko": "얌전히 굴다",
+   "ko": "to behave well",
    "ex": "Pórtate bien con tus abuelos.",
-   "exKo": "할머니 할아버지께 얌전히 굴어."
+   "exKo": "Behave yourself with your grandparents."
   },
   {
    "es": "tratar bien",
-   "ko": "잘 대해 주다",
+   "ko": "to treat well",
    "ex": "En el trabajo todo el mundo me trata bien.",
-   "exKo": "직장에서 다들 나를 잘 대해 줘요."
+   "exKo": "At work, everyone treats me well."
   },
   {
    "es": "la fiesta",
-   "ko": "파티, 축제",
+   "ko": "party, festival",
    "ex": "Quiero hacer una fiesta este fin de semana.",
-   "exKo": "이번 주말에 파티를 열고 싶어요."
+   "exKo": "I want to throw a party this weekend."
   },
   {
    "es": "estar invitado",
-   "ko": "초대받다",
+   "ko": "to be invited",
    "ex": "Estás invitado a mi fiesta de cumpleaños.",
-   "exKo": "내 생일 파티에 초대할게."
+   "exKo": "You're invited to my birthday party."
   },
   {
    "es": "el fin de curso",
-   "ko": "학기 말, 종강",
+   "ko": "end of term",
    "ex": "Mañana tenemos la fiesta de fin de curso.",
-   "exKo": "내일 종강 파티가 있어요."
+   "exKo": "Tomorrow we have the end-of-term party."
   },
   {
    "es": "el regalo",
-   "ko": "선물",
+   "ko": "gift, present",
    "ex": "Tengo que comprar un regalo para Gemma.",
-   "exKo": "헤마 선물을 사야 해요."
+   "exKo": "I have to buy a gift for Gemma."
   },
   {
    "es": "regalar",
-   "ko": "선물하다",
+   "ko": "to give as a gift",
    "ex": "¿Qué me vas a regalar por mi cumpleaños?",
-   "exKo": "내 생일에 뭐 선물해 줄 거야?"
+   "exKo": "What are you going to give me for my birthday?"
   },
   {
    "es": "la boda",
-   "ko": "결혼식",
+   "ko": "wedding",
    "ex": "Su boda será en un hotel de lujo.",
-   "exKo": "결혼식은 고급 호텔에서 열려요."
+   "exKo": "Their wedding will be at a luxury hotel."
   },
   {
    "es": "la luna de miel",
-   "ko": "신혼여행",
+   "ko": "honeymoon",
    "ex": "Se van de luna de miel a España.",
-   "exKo": "스페인으로 신혼여행을 가요."
+   "exKo": "They're going to Spain on their honeymoon."
   },
   {
    "es": "felicitar",
-   "ko": "축하하다",
+   "ko": "to congratulate",
    "ex": "Gracias por felicitarme.",
-   "exKo": "축하해 줘서 고마워."
+   "exKo": "Thanks for congratulating me."
   },
   {
    "es": "envolver",
-   "ko": "포장하다",
+   "ko": "to wrap",
    "ex": "¿Me lo puede envolver para regalo?",
-   "exKo": "선물용으로 포장해 주시겠어요?"
+   "exKo": "Could you gift-wrap it for me?"
   },
   {
    "es": "apreciar",
-   "ko": "소중히 여기다, 감상하다",
+   "ko": "to appreciate, to value",
    "ex": "Deberíamos apreciar más nuestras fiestas tradicionales.",
-   "exKo": "전통 축제를 더 소중히 여겨야 해요."
+   "exKo": "We should appreciate our traditional festivals more."
   },
   {
    "es": "el disfraz",
-   "ko": "변장, 코스튬",
+   "ko": "costume, disguise",
    "ex": "Me encantan las fiestas de disfraces.",
-   "exKo": "코스튬 파티를 정말 좋아해요."
+   "exKo": "I love costume parties."
   },
   {
    "es": "la despedida de soltero",
-   "ko": "총각 파티",
+   "ko": "bachelor party",
    "ex": "¿Cuándo le organizamos la despedida de soltero a Gabriel?",
-   "exKo": "가브리엘 총각 파티는 언제 열어 줄까?"
+   "exKo": "When shall we organize Gabriel's bachelor party?"
   },
   {
    "es": "invitar",
-   "ko": "초대하다",
+   "ko": "to invite",
    "ex": "Pepe me ha invitado a su fiesta de cumpleaños.",
-   "exKo": "페페가 생일 파티에 초대했어요."
+   "exKo": "Pepe has invited me to his birthday party."
   }
  ],
  "quiz": [
@@ -707,849 +708,849 @@
  ],
  "sections": [
   {
-   "title": "Unidad 1 — 가족 ① 가족 구성원",
+   "title": "Unit 1 — Family ① Family members",
    "lines": [
     {
      "t": 7.2,
      "s": "N",
      "es": "Capítulo 4. Unidad 1.",
-     "ko": "4장. 1과."
+     "ko": "Chapter 4. Unit 1."
     },
     {
      "t": 18.2,
      "s": "N",
      "es": "Familia",
-     "ko": "가족"
+     "ko": "Family"
     },
     {
      "t": 19.6,
      "s": "N",
      "es": "En mi familia somos tres personas.",
-     "ko": "우리 가족은 세 명이에요."
+     "ko": "There are three of us in my family."
     },
     {
      "t": 26.5,
      "s": "N",
      "es": "Padres",
-     "ko": "부모님"
+     "ko": "Parents"
     },
     {
      "t": 27.9,
      "s": "N",
      "es": "Mis padres viven en Madrid.",
-     "ko": "우리 부모님은 마드리드에 사세요."
+     "ko": "My parents live in Madrid."
     },
     {
      "t": 34.0,
      "s": "N",
      "es": "Padre",
-     "ko": "아버지"
+     "ko": "Father"
     },
     {
      "t": 35.6,
      "s": "N",
      "es": "Mi padre trabaja en una empresa de automóviles.",
-     "ko": "아버지는 자동차 회사에서 일하세요."
+     "ko": "My father works at a car company."
     },
     {
      "t": 43.6,
      "s": "N",
      "es": "Hijo",
-     "ko": "아들, 자식"
+     "ko": "Son, child"
     },
     {
      "t": 44.8,
      "s": "N",
      "es": "Soy hijo único.",
-     "ko": "저는 외아들이에요."
+     "ko": "I'm an only child."
     },
     {
      "t": 50.2,
      "s": "N",
      "es": "Hermano",
-     "ko": "형제"
+     "ko": "Brother"
     },
     {
      "t": 51.6,
      "s": "N",
      "es": "Juan y Luis son hermanos gemelos.",
-     "ko": "후안과 루이스는 쌍둥이 형제예요."
+     "ko": "Juan and Luis are twin brothers."
     },
     {
      "t": 60.3,
      "s": "N",
      "es": "Tío",
-     "ko": "삼촌, 이모부·고모부"
+     "ko": "Uncle"
     },
     {
      "t": 61.7,
      "s": "N",
      "es": "Mi tío está casado con una coreana.",
-     "ko": "삼촌은 한국 여자와 결혼했어요."
+     "ko": "My uncle is married to a Korean woman."
     },
     {
      "t": 68.9,
      "s": "N",
      "es": "Sobrino",
-     "ko": "조카"
+     "ko": "Nephew"
     },
     {
      "t": 70.3,
      "s": "N",
      "es": "Tengo dos sobrinos.",
-     "ko": "조카가 둘 있어요."
+     "ko": "I have two nephews."
     },
     {
      "t": 75.7,
      "s": "N",
      "es": "Primo",
-     "ko": "사촌"
+     "ko": "Cousin"
     },
     {
      "t": 77.1,
      "s": "N",
      "es": "Todos mis primos viven en el extranjero.",
-     "ko": "내 사촌들은 모두 외국에 살아요."
+     "ko": "All my cousins live abroad."
     },
     {
      "t": 85.2,
      "s": "N",
      "es": "Abuelo",
-     "ko": "할아버지"
+     "ko": "Grandfather"
     },
     {
      "t": 86.9,
      "s": "N",
      "es": "Mi abuelo me apoya en todo lo que hago.",
-     "ko": "할아버지는 내가 하는 모든 일을 응원해 주세요."
+     "ko": "My grandfather supports me in everything I do."
     },
     {
      "t": 94.8,
      "s": "N",
      "es": "Nieto",
-     "ko": "손자"
+     "ko": "Grandson"
     },
     {
      "t": 96.2,
      "s": "N",
      "es": "Juan tiene dos nietos y una nieta.",
-     "ko": "후안은 손자 둘과 손녀 하나가 있어요."
+     "ko": "Juan has two grandsons and a granddaughter."
     },
     {
      "t": 103.5,
      "s": "N",
      "es": "Pareja",
-     "ko": "커플, 짝, 배우자"
+     "ko": "Couple, partner, spouse"
     },
     {
      "t": 104.9,
      "s": "N",
      "es": "Ana y Luis hacen una pareja preciosa.",
-     "ko": "아나와 루이스는 아주 잘 어울리는 커플이에요."
+     "ko": "Ana and Luis make a lovely couple."
     },
     {
      "t": 112.3,
      "s": "N",
      "es": "Novio",
-     "ko": "남자 친구"
+     "ko": "Boyfriend"
     },
     {
      "t": 113.1,
      "s": "N",
      "es": "Mi novio es alto y guapo.",
-     "ko": "내 남자 친구는 키 크고 잘생겼어요."
+     "ko": "My boyfriend is tall and handsome."
     },
     {
      "t": 120.6,
      "s": "N",
      "es": "Papá",
-     "ko": "아빠"
+     "ko": "Dad"
     },
     {
      "t": 122.0,
      "s": "N",
      "es": "Papá, ¿dónde está mamá?",
-     "ko": "아빠, 엄마 어디 있어요?"
+     "ko": "Dad, where is Mom?"
     },
     {
      "t": 127.7,
      "s": "N",
      "es": "Exmarido",
-     "ko": "전 남편"
+     "ko": "Ex-husband"
     },
     {
      "t": 129.1,
      "s": "N",
      "es": "El exmarido de Ana está saliendo con una actriz.",
-     "ko": "아나의 전 남편은 여배우와 사귀고 있어요."
+     "ko": "Ana's ex-husband is dating an actress."
     }
    ]
   },
   {
-   "title": "Unidad 1 — 가족 ② 함께 살기와 자라기",
+   "title": "Unit 1 — Family ② Living together and growing up",
    "lines": [
     {
      "t": 138.4,
      "s": "N",
      "es": "Vivir juntos",
-     "ko": "함께 살다"
+     "ko": "To live together"
     },
     {
      "t": 141.3,
      "s": "N",
      "es": "Vivimos juntos desde hace dos años.",
-     "ko": "우리는 2년 전부터 같이 살아요."
+     "ko": "We've been living together for two years."
     },
     {
      "t": 149.2,
      "s": "N",
      "es": "Vivir con la pareja",
-     "ko": "연인·배우자와 살다"
+     "ko": "To live with one's partner"
     },
     {
      "t": 152.7,
      "s": "N",
      "es": "¿Te gustaría vivir con tu pareja en el futuro?",
-     "ko": "나중에 연인과 같이 살고 싶어?"
+     "ko": "Would you like to live with your partner in the future?"
     },
     {
      "t": 160.4,
      "s": "N",
      "es": "Padre soltero",
-     "ko": "싱글 대디"
+     "ko": "Single dad"
     },
     {
      "t": 163.2,
      "s": "N",
      "es": "Jorge es padre soltero.",
-     "ko": "호르헤는 싱글 대디예요."
+     "ko": "Jorge is a single father."
     },
     {
      "t": 167.3,
      "s": "N",
      "es": "Adoptar un niño",
-     "ko": "아이를 입양하다"
+     "ko": "To adopt a child"
     },
     {
      "t": 171.3,
      "s": "N",
      "es": "Queremos adoptar un niño en el futuro.",
-     "ko": "우리는 나중에 아이를 입양하고 싶어요."
+     "ko": "We want to adopt a child in the future."
     },
     {
      "t": 177.4,
      "s": "N",
      "es": "Llevar años viviendo juntos",
-     "ko": "함께 산 지 몇 년 되다"
+     "ko": "To have been living together for years"
     },
     {
      "t": 182.3,
      "s": "N",
      "es": "Llevamos dos años viviendo juntos.",
-     "ko": "우리는 같이 산 지 2년 됐어요."
+     "ko": "We've been living together for two years."
     },
     {
      "t": 189.1,
      "s": "N",
      "es": "Obedecer a los padres",
-     "ko": "부모님 말씀을 따르다"
+     "ko": "To obey one's parents"
     },
     {
      "t": 192.3,
      "s": "N",
      "es": "Juan obedece mucho a sus padres.",
-     "ko": "후안은 부모님 말씀을 잘 들어요."
+     "ko": "Juan obeys his parents a lot."
     },
     {
      "t": 198.0,
      "s": "N",
      "es": "Discutir con los padres",
-     "ko": "부모님과 말다툼하다"
+     "ko": "To argue with one's parents"
     },
     {
      "t": 201.8,
      "s": "N",
      "es": "No me gusta discutir con mis padres.",
-     "ko": "부모님과 다투는 건 싫어요."
+     "ko": "I don't like arguing with my parents."
     },
     {
      "t": 207.9,
      "s": "N",
      "es": "Crecer feliz",
-     "ko": "행복하게 자라다"
+     "ko": "To grow up happy"
     },
     {
      "t": 210.3,
      "s": "N",
      "es": "Los niños deberían crecer felices.",
-     "ko": "아이들은 행복하게 자라야 해요."
+     "ko": "Children should grow up happy."
     },
     {
      "t": 216.6,
      "s": "N",
      "es": "Crecer sano",
-     "ko": "건강하게 자라다"
+     "ko": "To grow up healthy"
     },
     {
      "t": 219.3,
      "s": "N",
      "es": "Mis hijos crecieron muy sanos.",
-     "ko": "우리 아이들은 아주 건강하게 자랐어요."
+     "ko": "My children grew up very healthy."
     }
    ]
   },
   {
-   "title": "Unidad 2 — 사람 사이 ① 친구와 만남",
+   "title": "Unit 2 — Relationships ① Friends and meetings",
    "lines": [
     {
      "t": 229.2,
      "s": "N",
      "es": "Unidad 2",
-     "ko": "2과"
+     "ko": "Unit 2"
     },
     {
      "t": 233.1,
      "s": "N",
      "es": "Amigo",
-     "ko": "친구"
+     "ko": "Friend"
     },
     {
      "t": 235.3,
      "s": "N",
      "es": "Juan y yo somos amigos de toda la vida.",
-     "ko": "후안과 나는 평생 친구예요."
+     "ko": "Juan and I are lifelong friends."
     },
     {
      "t": 243.0,
      "s": "N",
      "es": "Vecino",
-     "ko": "이웃"
+     "ko": "Neighbor"
     },
     {
      "t": 245.0,
      "s": "N",
      "es": "Juan es mi vecino.",
-     "ko": "후안은 우리 이웃이에요."
+     "ko": "Juan is my neighbor."
     },
     {
      "t": 249.8,
      "s": "N",
      "es": "Socio",
-     "ko": "회원; 동업자"
+     "ko": "Member; business partner"
     },
     {
      "t": 250.8,
      "s": "N",
      "es": "Soy socio de un club de lectura.",
-     "ko": "나는 독서 모임 회원이에요."
+     "ko": "I'm a member of a book club."
     },
     {
      "t": 258.4,
      "s": "N",
      "es": "Reunión",
-     "ko": "모임, 회의"
+     "ko": "Meeting, gathering"
     },
     {
      "t": 259.8,
      "s": "N",
      "es": "Mañana tengo una reunión familiar.",
-     "ko": "내일 가족 모임이 있어요."
+     "ko": "Tomorrow I have a family get-together."
     },
     {
      "t": 266.4,
      "s": "N",
      "es": "Cita",
-     "ko": "약속, 데이트; (병원) 예약"
+     "ko": "Appointment, date; (medical) appointment"
     },
     {
      "t": 268.2,
      "s": "N",
      "es": "Mañana tengo una cita.",
-     "ko": "내일 데이트가 있어요."
+     "ko": "Tomorrow I have a date."
     },
     {
      "t": 273.3,
      "s": "N",
      "es": "Visitar",
-     "ko": "방문하다, 구경하다"
+     "ko": "To visit, to go see"
     },
     {
      "t": 275.3,
      "s": "N",
      "es": "Me gusta visitar exposiciones de fotografía.",
-     "ko": "사진전 보러 다니는 걸 좋아해요."
+     "ko": "I like visiting photography exhibitions."
     },
     {
      "t": 282.7,
      "s": "N",
      "es": "Amigo de la infancia",
-     "ko": "어릴 적 친구"
+     "ko": "Childhood friend"
     },
     {
      "t": 285.7,
      "s": "N",
      "es": "Luis es uno de mis amigos de la infancia.",
-     "ko": "루이스는 내 어릴 적 친구 중 한 명이에요."
+     "ko": "Luis is one of my childhood friends."
     },
     {
      "t": 293.2,
      "s": "N",
      "es": "Amigo de la universidad",
-     "ko": "대학 친구"
+     "ko": "College friend"
     },
     {
      "t": 296.7,
      "s": "N",
      "es": "Ana y yo somos amigos de la universidad.",
-     "ko": "아나와 나는 대학 친구예요."
+     "ko": "Ana and I are college friends."
     },
     {
      "t": 303.9,
      "s": "N",
      "es": "Llevarse bien",
-     "ko": "사이가 좋다"
+     "ko": "To get along well"
     },
     {
      "t": 306.6,
      "s": "N",
      "es": "Gemma y yo nos llevamos muy bien.",
-     "ko": "헤마와 나는 아주 사이가 좋아요."
+     "ko": "Gemma and I get along very well."
     },
     {
      "t": 312.0,
      "s": "N",
      "es": "Caer bien",
-     "ko": "(사람이) 마음에 들다, 호감이 가다"
+     "ko": "(for a person) to be likable, to like someone"
     },
     {
      "t": 314.6,
      "s": "N",
      "es": "Me cae bien Gemma.",
-     "ko": "나는 헤마가 마음에 들어요."
+     "ko": "I like Gemma."
     },
     {
      "t": 319.3,
      "s": "N",
      "es": "Dar un abrazo",
-     "ko": "안아 주다"
+     "ko": "To give a hug"
     },
     {
      "t": 322.0,
      "s": "N",
      "es": "Te doy un abrazo antes de irme.",
-     "ko": "가기 전에 한번 안아 줄게."
+     "ko": "I'll give you a hug before I go."
     },
     {
      "t": 328.2,
      "s": "N",
      "es": "Abrazar",
-     "ko": "껴안다"
+     "ko": "To hug"
     },
     {
      "t": 329.6,
      "s": "N",
      "es": "Los dos se abrazaron para despedirse.",
-     "ko": "두 사람은 작별하며 서로 껴안았어요."
+     "ko": "The two hugged each other goodbye."
     }
    ]
   },
   {
-   "title": "Unidad 2 — 사람 사이 ② 연애와 태도",
+   "title": "Unit 2 — Relationships ② Dating and attitude",
    "lines": [
     {
      "t": 336.8,
      "s": "N",
      "es": "Salir con alguien",
-     "ko": "~와 사귀다"
+     "ko": "To date someone"
     },
     {
      "t": 339.9,
      "s": "N",
      "es": "Raúl está saliendo con Gemma.",
-     "ko": "라울은 헤마와 사귀고 있어요."
+     "ko": "Raúl is dating Gemma."
     },
     {
      "t": 345.9,
      "s": "N",
      "es": "Tener novio",
-     "ko": "남자 친구가 있다"
+     "ko": "To have a boyfriend"
     },
     {
      "t": 348.4,
      "s": "N",
      "es": "¿Tienes novio?",
-     "ko": "남자 친구 있어?"
+     "ko": "Do you have a boyfriend?"
     },
     {
      "t": 352.5,
      "s": "N",
      "es": "Empezar una relación",
-     "ko": "관계를 시작하다"
+     "ko": "To start a relationship"
     },
     {
      "t": 356.7,
      "s": "N",
      "es": "Al empezar una relación, es muy importante confiar en la otra persona.",
-     "ko": "관계를 시작할 때는 상대를 믿는 게 아주 중요해요."
+     "ko": "When starting a relationship, it's very important to trust the other person."
     },
     {
      "t": 366.4,
      "s": "N",
      "es": "Tener una aventura",
-     "ko": "바람을 피우다"
+     "ko": "To have an affair"
     },
     {
      "t": 370.5,
      "s": "N",
      "es": "Juan está teniendo una aventura.",
-     "ko": "후안은 바람을 피우고 있어요."
+     "ko": "Juan is having an affair."
     },
     {
      "t": 376.7,
      "s": "N",
      "es": "Romper con alguien",
-     "ko": "~와 헤어지다"
+     "ko": "To break up with someone"
     },
     {
      "t": 379.0,
      "s": "N",
      "es": "Gemma ha roto con Raúl.",
-     "ko": "헤마는 라울과 헤어졌어요."
+     "ko": "Gemma has broken up with Raúl."
     },
     {
      "t": 385.2,
      "s": "N",
      "es": "Dar un beso",
-     "ko": "입맞춤하다, 뽀뽀하다"
+     "ko": "To give a kiss"
     },
     {
      "t": 388.1,
      "s": "N",
      "es": "¿Me das un besito?",
-     "ko": "뽀뽀해 줄래?"
+     "ko": "Can I have a little kiss?"
     },
     {
      "t": 393.9,
      "s": "N",
      "es": "Besar",
-     "ko": "입 맞추다"
+     "ko": "To kiss"
     },
     {
      "t": 395.3,
      "s": "N",
      "es": "Los dos se besaron apasionadamente.",
-     "ko": "두 사람은 열정적으로 키스했어요."
+     "ko": "The two kissed passionately."
     },
     {
      "t": 401.6,
      "s": "N",
      "es": "Ligar",
-     "ko": "이성에게 작업을 걸다 (구어)"
+     "ko": "To flirt, to hit on someone (colloquial)"
     },
     {
      "t": 403.0,
      "s": "N",
      "es": "A Juan le gusta ligar con chicas rubias.",
-     "ko": "후안은 금발 여자들에게 작업 거는 걸 좋아해요."
+     "ko": "Juan likes flirting with blonde girls."
     },
     {
      "t": 410.2,
      "s": "N",
      "es": "Tener una actitud positiva",
-     "ko": "긍정적인 태도를 가지다"
+     "ko": "To have a positive attitude"
     },
     {
      "t": 414.3,
      "s": "N",
      "es": "Es importante tener una actitud positiva en una entrevista de trabajo.",
-     "ko": "면접에서는 긍정적인 태도가 중요해요."
+     "ko": "It's important to have a positive attitude in a job interview."
     },
     {
      "t": 423.7,
      "s": "N",
      "es": "Tener una buena actitud",
-     "ko": "태도가 좋다"
+     "ko": "To have a good attitude"
     },
     {
      "t": 427.3,
      "s": "N",
      "es": "Enrique siempre tiene una buena actitud, haga lo que haga.",
-     "ko": "엔리케는 무엇을 하든 늘 태도가 좋아요."
+     "ko": "Enrique always has a good attitude, whatever he does."
     },
     {
      "t": 435.8,
      "s": "N",
      "es": "Portarse bien",
-     "ko": "얌전히 굴다, 예의 바르게 행동하다"
+     "ko": "To behave well"
     },
     {
      "t": 438.5,
      "s": "N",
      "es": "Pórtate bien con tus abuelos.",
-     "ko": "할머니 할아버지께 얌전히 굴어."
+     "ko": "Behave yourself with your grandparents."
     },
     {
      "t": 443.8,
      "s": "N",
      "es": "Tratar bien a alguien",
-     "ko": "~를 잘 대해 주다"
+     "ko": "To treat someone well"
     },
     {
      "t": 447.2,
      "s": "N",
      "es": "En el trabajo todo el mundo me trata bien.",
-     "ko": "직장에서 모두가 나를 잘 대해 줘요."
+     "ko": "At work, everyone treats me well."
     }
    ]
   },
   {
-   "title": "Unidad 3 — 파티·선물·결혼식",
+   "title": "Unit 3 — Parties, gifts, and weddings",
    "lines": [
     {
      "t": 456.9,
      "s": "N",
      "es": "Unidad 3",
-     "ko": "3과"
+     "ko": "Unit 3"
     },
     {
      "t": 460.7,
      "s": "N",
      "es": "Fiesta",
-     "ko": "파티, 축제"
+     "ko": "Party, festival"
     },
     {
      "t": 462.9,
      "s": "N",
      "es": "Quiero hacer una fiesta este fin de semana.",
-     "ko": "이번 주말에 파티를 열고 싶어요."
+     "ko": "I want to throw a party this weekend."
     },
     {
      "t": 470.5,
      "s": "N",
      "es": "Fiesta de cumpleaños",
-     "ko": "생일 파티"
+     "ko": "Birthday party"
     },
     {
      "t": 473.9,
      "s": "N",
      "es": "Estás invitado a mi fiesta de cumpleaños.",
-     "ko": "내 생일 파티에 초대할게."
+     "ko": "You're invited to my birthday party."
     },
     {
      "t": 481.1,
      "s": "N",
      "es": "Fiesta de fin de curso",
-     "ko": "종강 파티"
+     "ko": "End-of-term party"
     },
     {
      "t": 484.9,
      "s": "N",
      "es": "Mañana tenemos la fiesta de fin de curso.",
-     "ko": "내일 종강 파티가 있어요."
+     "ko": "Tomorrow we have the end-of-term party."
     },
     {
      "t": 492.0,
      "s": "N",
      "es": "Regalo",
-     "ko": "선물"
+     "ko": "Gift, present"
     },
     {
      "t": 493.4,
      "s": "N",
      "es": "Tengo que comprar un regalo para Gemma.",
-     "ko": "헤마에게 줄 선물을 사야 해요."
+     "ko": "I have to buy a gift for Gemma."
     },
     {
      "t": 500.2,
      "s": "N",
      "es": "Regalar",
-     "ko": "선물하다"
+     "ko": "To give as a gift"
     },
     {
      "t": 502.2,
      "s": "N",
      "es": "¿Qué me vas a regalar por mi cumpleaños?",
-     "ko": "내 생일에 뭐 선물해 줄 거야?"
+     "ko": "What are you going to give me for my birthday?"
     },
     {
      "t": 508.4,
      "s": "N",
      "es": "Hacer un regalo",
-     "ko": "선물을 하다"
+     "ko": "To give a gift"
     },
     {
      "t": 511.4,
      "s": "N",
      "es": "Hacer un regalo original es difícil.",
-     "ko": "독창적인 선물을 하는 건 어려워요."
+     "ko": "Giving an original gift is hard."
     },
     {
      "t": 518.5,
      "s": "N",
      "es": "Boda",
-     "ko": "결혼식"
+     "ko": "Wedding"
     },
     {
      "t": 519.3,
      "s": "N",
      "es": "Su boda será en un hotel de lujo.",
-     "ko": "그들의 결혼식은 고급 호텔에서 열릴 거예요."
+     "ko": "Their wedding will be at a luxury hotel."
     },
     {
      "t": 525.3,
      "s": "N",
      "es": "Irse de luna de miel",
-     "ko": "신혼여행을 떠나다"
+     "ko": "To go on a honeymoon"
     },
     {
      "t": 528.2,
      "s": "N",
      "es": "Se van de luna de miel a España.",
-     "ko": "그들은 스페인으로 신혼여행을 가요."
+     "ko": "They're going to Spain on their honeymoon."
     },
     {
      "t": 533.9,
      "s": "N",
      "es": "Estar de luna de miel",
-     "ko": "신혼여행 중이다"
+     "ko": "To be on one's honeymoon"
     },
     {
      "t": 537.6,
      "s": "N",
      "es": "Están de luna de miel en España.",
-     "ko": "그들은 스페인에서 신혼여행 중이에요."
+     "ko": "They're on their honeymoon in Spain."
     },
     {
      "t": 543.6,
      "s": "N",
      "es": "Felicitar",
-     "ko": "축하하다"
+     "ko": "To congratulate"
     },
     {
      "t": 545.4,
      "s": "N",
      "es": "Gracias por felicitarme.",
-     "ko": "축하해 줘서 고마워."
+     "ko": "Thanks for congratulating me."
     },
     {
      "t": 550.3,
      "s": "N",
      "es": "Envolver",
-     "ko": "포장하다"
+     "ko": "To wrap"
     },
     {
      "t": 552.4,
      "s": "N",
      "es": "¿Me lo puede envolver para regalo?",
-     "ko": "선물용으로 포장해 주시겠어요?"
+     "ko": "Could you gift-wrap it for me?"
     },
     {
      "t": 557.9,
      "s": "N",
      "es": "Abrir un regalo",
-     "ko": "선물을 열다"
+     "ko": "To open a gift"
     },
     {
      "t": 561.2,
      "s": "N",
      "es": "Me pongo nervioso al abrir un regalo.",
-     "ko": "선물을 열 때면 설레요."
+     "ko": "I get excited when I open a gift."
     },
     {
      "t": 567.7,
      "s": "N",
      "es": "Fiesta tradicional",
-     "ko": "전통 축제"
+     "ko": "Traditional festival"
     },
     {
      "t": 570.5,
      "s": "N",
      "es": "Deberíamos apreciar más nuestras fiestas tradicionales.",
-     "ko": "우리 전통 축제를 더 소중히 여겨야 해요."
+     "ko": "We should appreciate our traditional festivals more."
     },
     {
      "t": 578.1,
      "s": "N",
      "es": "Fiesta popular",
-     "ko": "민속 축제, 지역 축제"
+     "ko": "Folk festival, local festival"
     },
     {
      "t": 580.5,
      "s": "N",
      "es": "La Tomatina de Buñol es una fiesta popular de España.",
-     "ko": "부뇰의 토마티나는 스페인의 지역 축제예요."
+     "ko": "La Tomatina in Buñol is a popular festival in Spain."
     },
     {
      "t": 588.9,
      "s": "N",
      "es": "Fiesta de disfraces",
-     "ko": "가장무도회, 코스튬 파티"
+     "ko": "Costume party"
     },
     {
      "t": 591.0,
      "s": "N",
      "es": "A mí me encantan las fiestas de disfraces.",
-     "ko": "나는 코스튬 파티를 정말 좋아해요."
+     "ko": "I love costume parties."
     },
     {
      "t": 597.5,
      "s": "N",
      "es": "Fiesta formal",
-     "ko": "격식 있는 파티"
+     "ko": "Formal party"
     },
     {
      "t": 600.7,
      "s": "N",
      "es": "Necesito comprarme un vestido de fiesta formal.",
-     "ko": "격식 있는 파티용 드레스를 사야 해요."
+     "ko": "I need to buy myself a formal party dress."
     },
     {
      "t": 607.8,
      "s": "N",
      "es": "Reunión",
-     "ko": "모임"
+     "ko": "Meeting, gathering"
     },
     {
      "t": 609.0,
      "s": "N",
      "es": "Me cansan mucho las reuniones formales.",
-     "ko": "격식 차린 모임은 너무 피곤해요."
+     "ko": "Formal gatherings tire me out a lot."
     },
     {
      "t": 616.3,
      "s": "N",
      "es": "Comida de Navidad",
-     "ko": "크리스마스 식사 모임"
+     "ko": "Christmas meal, Christmas lunch"
     },
     {
      "t": 618.1,
      "s": "N",
      "es": "Esta noche tengo una comida de Navidad con mis compañeros de trabajo.",
-     "ko": "오늘 밤 직장 동료들과 크리스마스 식사 모임이 있어요."
+     "ko": "Tonight I have a Christmas meal with my coworkers."
     },
     {
      "t": 627.1,
      "s": "N",
      "es": "Despedida de soltero",
-     "ko": "총각 파티"
+     "ko": "Bachelor party"
     },
     {
      "t": 630.3,
      "s": "N",
      "es": "¿Cuándo le organizamos la despedida de soltero a Gabriel?",
-     "ko": "가브리엘 총각 파티는 언제 열어 줄까?"
+     "ko": "When shall we organize Gabriel's bachelor party?"
     },
     {
      "t": 637.6,
      "s": "N",
      "es": "Invitar a alguien a una fiesta",
-     "ko": "누군가를 파티에 초대하다"
+     "ko": "To invite someone to a party"
     },
     {
      "t": 641.7,
      "s": "N",
      "es": "Pepe me ha invitado a su fiesta de cumpleaños.",
-     "ko": "페페가 자기 생일 파티에 나를 초대했어요."
+     "ko": "Pepe has invited me to his birthday party."
     }
    ]
   }

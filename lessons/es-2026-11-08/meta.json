@@ -5,6 +5,7 @@
  "es": "Ayer fui, hoy he ido",
  "emoji": "⏳",
  "level": "A2–B1",
+ "translation": "en",
  "channel": "Español Auténtico",
  "videoTitle": "Master the Spanish Past Tense: Pretérito Indefinido vs Perfecto | Spanish Listening Practice",
  "youtube": "Me-dP9__BRA",
@@ -31,8 +32,8 @@
    "table": {
     "head": [
      "",
-     "pretérito perfecto (현재완료)",
-     "pretérito indefinido (단순과거)"
+     "pretérito perfecto (present perfect)",
+     "pretérito indefinido (preterite)"
     ],
     "rows": [
      [
@@ -57,7 +58,7 @@
      ]
     ]
    },
-   "tip": "Hablamos de acciones terminadas en un tiempo terminado. (끝난 시간 속의 끝난 행동)"
+   "tip": "Hablamos de acciones terminadas en un tiempo terminado. (finished actions in a finished time)"
   },
   {
    "title": "② 규칙 동사 어미 — -ar / -er·-ir",
@@ -116,15 +117,15 @@
    "examples": [
     [
      "Ayer fui al cine con mi hermana.",
-     "어제 언니와 영화관에 갔어요. — al cine(장소·이동) → ir"
+     "Yesterday I went to the movies with my sister. — al cine (place/movement) → ir"
     ],
     [
      "La película de ayer fue muy aburrida.",
-     "어제 영화는 아주 지루했어요. — 묘사 → ser"
+     "Yesterday's movie was very boring. — description → ser"
     ],
     [
      "¿Fuiste sola o fuiste con amigos?",
-     "혼자 갔어요, 친구들과 갔어요? — ir"
+     "Did you go alone or did you go with friends? — ir"
     ]
    ],
    "tip": "El contexto te da la respuesta siempre."
@@ -220,11 +221,11 @@
    "examples": [
     [
      "El mes pasado María pidió muchos favores.",
-     "지난달 마리아는 부탁을 많이 했어요."
+     "Last month María asked for a lot of favors."
     ],
     [
      "Ayer mi perro durmió todo el día en el sofá.",
-     "어제 우리 개는 소파에서 하루 종일 잤어요."
+     "Yesterday my dog slept all day on the sofa."
     ]
    ]
   },
@@ -233,8 +234,8 @@
    "lead": "같은 행동도 시계(시간 표지어)에 따라 시제가 바뀌어요. Una misma acción, dos tiempos diferentes según el reloj.",
    "table": {
     "head": [
-     "hoy / esta semana (현재완료)",
-     "ayer / la semana pasada (단순과거)"
+     "hoy / esta semana (present perfect)",
+     "ayer / la semana pasada (preterite)"
     ],
     "rows": [
      [
@@ -270,11 +271,11 @@
    "examples": [
     [
      "Yo comí, él comió.",
-     "나는 먹었다, 그는 먹었다. — 강세가 끝에"
+     "I ate, he ate. — stress on the last syllable"
     ],
     [
      "Ayer nosotros comimos una pizza enorme.",
-     "어제 우리는 거대한 피자를 먹었어요. — comimos(부호 없음)"
+     "Yesterday we ate an enormous pizza. — comimos (no accent mark)"
     ]
    ],
    "tip": "El acento fuerte al final nos dice claramente que la acción es en el pasado."
@@ -285,19 +286,19 @@
    "examples": [
     [
      "¿Qué has hecho esta mañana? — He ido al supermercado y he limpiado mi casa.",
-     "오늘 아침엔 뭐 했어? — 슈퍼에 가고 집 청소했어."
+     "What did you do this morning? — I went to the supermarket and cleaned my house."
     ],
     [
      "Hoy he trabajado toda la mañana. Pero ayer no trabajé.",
-     "오늘은 오전 내내 일했어. 그런데 어제는 일 안 했어."
+     "Today I worked all morning. But yesterday I didn't work."
     ],
     [
      "Ayer fui a la montaña. Salimos muy temprano. Estuvimos caminando casi tres horas.",
-     "어제 산에 갔어. 아주 일찍 나섰고, 거의 세 시간을 걸었어."
+     "Yesterday I went to the mountains. We left very early. We were walking for almost three hours."
     ],
     [
      "Pablo pidió carne asada y después durmió en una silla.",
-     "파블로는 숯불 고기를 시키고, 그 뒤 의자에서 잤어."
+     "Pablo ordered grilled meat and afterward slept in a chair."
     ]
    ]
   }
@@ -305,359 +306,359 @@
  "phrases": [
   [
    "El pretérito indefinido: acciones terminadas en un tiempo terminado.",
-   "단순과거: 끝난 시간 속에서 끝난 행동."
+   "The preterite: finished actions in a finished time."
   ],
   [
    "El año pasado ya terminó, es historia.",
-   "작년은 이미 끝났어요, 역사죠."
+   "Last year is already over, it's history."
   ],
   [
    "Son como señales de tránsito para el tiempo.",
-   "(시간 표지어는) 시간을 위한 교통 표지판 같은 거예요."
+   "(Time markers) are like traffic signs for time."
   ],
   [
    "Es un capricho del vocabulario español.",
-   "스페인어 어휘의 변덕이죠."
+   "It's a quirk of Spanish vocabulary."
   ],
   [
    "El contexto te da la respuesta siempre.",
-   "맥락이 언제나 답을 줘요."
+   "Context always gives you the answer."
   ],
   [
    "La práctica constante hace al maestro.",
-   "꾸준한 연습이 달인을 만든다."
+   "Constant practice makes the master."
   ],
   [
    "Qué buen oído tienes.",
-   "귀가 정말 좋네요."
+   "What a good ear you have."
   ],
   [
    "No te preocupes. Vamos paso a paso.",
-   "걱정 마요. 한 걸음씩 가요."
+   "Don't worry. We'll go step by step."
   ],
   [
    "Su apoyo hace que todo este trabajo valga la pena.",
-   "여러분의 응원 덕분에 이 모든 작업이 보람 있어요."
+   "Your support makes all this work worthwhile."
   ]
  ],
  "vocab": [
   {
    "es": "el pretérito indefinido",
-   "ko": "단순과거",
+   "ko": "past simple (preterite)",
    "ex": "Para eso usamos el pretérito indefinido.",
-   "exKo": "그럴 때 단순과거를 써요."
+   "exKo": "The preterite is what we use for that."
   },
   {
    "es": "el pretérito perfecto",
-   "ko": "현재완료",
+   "ko": "present perfect",
    "ex": "El pretérito perfecto lo usamos para un pasado muy reciente.",
-   "exKo": "현재완료는 아주 가까운 과거에 써요."
+   "exKo": "We use the present perfect for a very recent past."
   },
   {
    "es": "el marcador temporal",
-   "ko": "시간 표지어",
+   "ko": "time marker",
    "ex": "Las llamamos marcadores temporales.",
-   "exKo": "그걸 시간 표지어라고 불러요."
+   "exKo": "We call them time markers."
   },
   {
    "es": "anteayer",
-   "ko": "그저께",
+   "ko": "the day before yesterday",
    "ex": "ayer, anteayer, la semana pasada",
-   "exKo": "어제, 그저께, 지난주"
+   "exKo": "yesterday, the day before yesterday, last week"
   },
   {
    "es": "anoche",
-   "ko": "어젯밤",
+   "ko": "last night",
    "ex": "Anoche no dormí bien.",
-   "exKo": "어젯밤 잘 못 잤어요."
+   "exKo": "I didn't sleep well last night."
   },
   {
    "es": "la señal de tránsito",
-   "ko": "교통 표지판",
+   "ko": "traffic sign",
    "ex": "Son como señales de tránsito para el tiempo.",
-   "exKo": "시간의 교통 표지판 같아요."
+   "exKo": "They're like traffic signs for time."
   },
   {
    "es": "la acción terminada",
-   "ko": "끝난 행동",
+   "ko": "finished action",
    "ex": "Es una acción que empezó en el pasado y terminó en el pasado.",
-   "exKo": "과거에 시작해 과거에 끝난 행동이에요."
+   "exKo": "It's an action that began in the past and ended in the past."
   },
   {
    "es": "útil",
-   "ko": "유용한",
+   "ko": "useful",
    "ex": "Aprender estos verbos es muy útil.",
-   "exKo": "이 동사들을 배우는 건 아주 유용해요."
+   "exKo": "Learning these verbs is very useful."
   },
   {
    "es": "fijarse en",
-   "ko": "~에 주목하다",
+   "ko": "to pay attention to, to notice",
    "ex": "Fíjate en un detalle muy interesante.",
-   "exKo": "아주 흥미로운 디테일에 주목해 봐요."
+   "exKo": "Notice a very interesting detail."
   },
   {
    "es": "darse cuenta de",
-   "ko": "~을 깨닫다, 눈치채다",
+   "ko": "to realize, to notice",
    "ex": "No me había dado cuenta de eso.",
-   "exKo": "그건 눈치채지 못했어요."
+   "exKo": "I hadn't noticed that."
   },
   {
    "es": "con fluidez",
-   "ko": "유창하게",
+   "ko": "fluently",
    "ex": "para hablar español con fluidez",
-   "exKo": "스페인어를 유창하게 말하려면"
+   "exKo": "to speak Spanish fluently"
   },
   {
    "es": "el verbo irregular",
-   "ko": "불규칙 동사",
+   "ko": "irregular verb",
    "ex": "Se llaman verbos irregulares.",
-   "exKo": "불규칙 동사라고 해요."
+   "exKo": "They're called irregular verbs."
   },
   {
    "es": "la excepción",
-   "ko": "예외",
+   "ko": "exception",
    "ex": "Siempre hay excepciones.",
-   "exKo": "늘 예외가 있어요."
+   "exKo": "There are always exceptions."
   },
   {
    "es": "paso a paso",
-   "ko": "한 걸음씩",
+   "ko": "step by step",
    "ex": "Vamos paso a paso.",
-   "exKo": "한 걸음씩 가요."
+   "exKo": "We'll go step by step."
   },
   {
    "es": "tomar notas / anotar",
-   "ko": "필기하다 / 적어 두다",
+   "ko": "to take notes / to jot down",
    "ex": "Necesito anotar esto.",
-   "exKo": "이걸 적어 둬야겠어요."
+   "exKo": "I need to write this down."
   },
   {
    "es": "el capricho",
-   "ko": "변덕",
+   "ko": "whim, quirk",
    "ex": "Es un capricho del vocabulario español.",
-   "exKo": "스페인어 어휘의 변덕이에요."
+   "exKo": "It's a quirk of Spanish vocabulary."
   },
   {
    "es": "el contexto",
-   "ko": "맥락",
+   "ko": "context",
    "ex": "Por el contexto, Carlos.",
-   "exKo": "맥락으로 알아요, 카를로스."
+   "exKo": "You can tell from the context, Carlos."
   },
   {
    "es": "aburrido/a",
-   "ko": "지루한",
+   "ko": "boring",
    "ex": "La película de ayer fue muy aburrida.",
-   "exKo": "어제 영화는 아주 지루했어요."
+   "exKo": "Yesterday's movie was very boring."
   },
   {
    "es": "el movimiento",
-   "ko": "이동, 움직임",
+   "ko": "movement",
    "ex": "No hay movimiento hacia ningún lugar.",
-   "exKo": "어디로도 이동하지 않아요."
+   "exKo": "There's no movement toward any place."
   },
   {
    "es": "describir",
-   "ko": "묘사하다",
+   "ko": "to describe",
    "ex": "Ahí estás describiendo la película.",
-   "exKo": "거기선 영화를 묘사하고 있어요."
+   "exKo": "There you're describing the movie."
   },
   {
    "es": "acompañar",
-   "ko": "함께하다, 동반하다",
+   "ko": "to accompany, to go with",
    "ex": "las palabras que acompañan al verbo",
-   "exKo": "동사와 함께 오는 단어들"
+   "exKo": "the words that go with the verb"
   },
   {
    "es": "el truco",
-   "ko": "요령, 꿀팁",
+   "ko": "trick, tip",
    "ex": "Aprender estos trucos es genial.",
-   "exKo": "이런 요령을 배우는 거 정말 좋아요."
+   "exKo": "Learning these tricks is great."
   },
   {
    "es": "la observación",
-   "ko": "관찰",
+   "ko": "observation",
    "ex": "Muy buena observación, Carlos.",
-   "exKo": "아주 좋은 관찰이에요, 카를로스."
+   "exKo": "Very good observation, Carlos."
   },
   {
    "es": "la clave",
-   "ko": "열쇠, 핵심",
+   "ko": "key",
    "ex": "La palabra clave es ayer.",
-   "exKo": "핵심 단어는 ayer예요."
+   "exKo": "The key word is ayer."
   },
   {
    "es": "prestar atención a",
-   "ko": "~에 주의를 기울이다",
+   "ko": "to pay attention to",
    "ex": "Tu trabajo es prestar atención a los verbos.",
-   "exKo": "당신이 할 일은 동사에 주의를 기울이는 거예요."
+   "exKo": "Your job is to pay attention to the verbs."
   },
   {
    "es": "durar",
-   "ko": "(시간이) 걸리다, 지속되다",
+   "ko": "to last",
    "ex": "El viaje duró 2 horas.",
-   "exKo": "여행은 2시간 걸렸어요."
+   "exKo": "The trip lasted 2 hours."
   },
   {
    "es": "el plato típico",
-   "ko": "전통 음식, 향토 요리",
+   "ko": "typical dish, local specialty",
    "ex": "Comí un plato típico.",
-   "exKo": "전통 음식을 먹었어요."
+   "exKo": "I ate a typical dish."
   },
   {
    "es": "hacer sol",
-   "ko": "햇볕이 나다",
+   "ko": "to be sunny",
    "ex": "Hacía mucho sol ese día.",
-   "exKo": "그날은 햇볕이 아주 좋았어요."
+   "exKo": "It was very sunny that day."
   },
   {
    "es": "el oído",
-   "ko": "청각, 귀",
+   "ko": "hearing, ear",
    "ex": "Qué buen oído tienes.",
-   "exKo": "귀가 정말 좋네요."
+   "exKo": "What a good ear you have."
   },
   {
    "es": "rebelde",
-   "ko": "반항적인",
+   "ko": "rebellious",
    "ex": "el verbo tener es otro de esos verbos rebeldes",
-   "exKo": "tener도 반항아 동사 중 하나예요"
+   "exKo": "the verb tener is another one of those rebellious verbs"
   },
   {
    "es": "poseer",
-   "ko": "소유하다",
+   "ko": "to possess, to own",
    "ex": "La acción de poseer el coche terminó.",
-   "exKo": "차를 소유한 행동은 끝났어요."
+   "exKo": "The action of owning the car ended."
   },
   {
    "es": "la intuición",
-   "ko": "직관, 감",
+   "ko": "intuition, instinct",
    "ex": "Tienes una intuición excelente.",
-   "exKo": "감이 정말 뛰어나요."
+   "exKo": "You have excellent intuition."
   },
   {
    "es": "parecido/a",
-   "ko": "닮은, 비슷한",
+   "ko": "similar, alike",
    "ex": "Mira qué parecidos son.",
-   "exKo": "얼마나 닮았는지 보세요."
+   "exKo": "Look how similar they are."
   },
   {
    "es": "agrupar",
-   "ko": "묶다, 분류하다",
+   "ko": "to group, to classify",
    "ex": "Agrupar los verbos por sonidos similares",
-   "exKo": "비슷한 소리끼리 동사를 묶기"
+   "exKo": "Grouping verbs by similar sounds"
   },
   {
    "es": "ocupado/a",
-   "ko": "바쁜",
+   "ko": "busy",
    "ex": "Ayer estuve muy ocupada.",
-   "exKo": "어제 나는 아주 바빴어요."
+   "exKo": "Yesterday I was very busy."
   },
   {
    "es": "la terminación",
-   "ko": "어미, 끝부분",
+   "ko": "ending",
    "ex": "comparten las mismas terminaciones",
-   "exKo": "어미가 똑같아요"
+   "exKo": "they share the same endings"
   },
   {
    "es": "idéntico/a",
-   "ko": "똑같은",
+   "ko": "identical",
    "ex": "Son idénticos.",
-   "exKo": "똑같아요."
+   "exKo": "They're identical."
   },
   {
    "es": "el ahorro",
-   "ko": "절약",
+   "ko": "saving",
    "ex": "un gran ahorro de tiempo",
-   "exKo": "큰 시간 절약"
+   "exKo": "a big time saving"
   },
   {
    "es": "la palabra llana",
-   "ko": "끝에서 두 번째 음절에 강세가 오는 단어",
+   "ko": "word stressed on the second-to-last syllable (palabra llana)",
    "ex": "Comimos es una palabra llana.",
-   "exKo": "comimos는 palabra llana예요."
+   "exKo": "Comimos is a palabra llana."
   },
   {
    "es": "el salvador",
-   "ko": "구원자",
+   "ko": "savior",
    "ex": "El contexto vuelve a ser nuestro salvador.",
-   "exKo": "맥락이 또 우리의 구원자가 돼요."
+   "exKo": "Context is once again our savior."
   },
   {
    "es": "la naturalidad",
-   "ko": "자연스러움",
+   "ko": "naturalness",
    "ex": "hablar español con naturalidad",
-   "exKo": "스페인어를 자연스럽게 말하기"
+   "exKo": "speaking Spanish naturally"
   },
   {
    "es": "ponerte a prueba",
-   "ko": "너를 시험해 보다",
+   "ko": "to put yourself to the test",
    "ex": "Quiero ponerte a prueba un poco más.",
-   "exKo": "당신을 조금 더 시험해 보고 싶어요."
+   "exKo": "I want to test you a little more."
   },
   {
    "es": "el reto",
-   "ko": "도전",
+   "ko": "challenge",
    "ex": "Vamos con el reto.",
-   "exKo": "도전해 봐요."
+   "exKo": "Let's go with the challenge."
   },
   {
    "es": "el fallo",
-   "ko": "실수, 오류",
+   "ko": "mistake, error",
    "ex": "No tienes fallos, Carlos.",
-   "exKo": "하나도 안 틀리네요, 카를로스."
+   "exKo": "You don't make any mistakes, Carlos."
   },
   {
    "es": "la vocal",
-   "ko": "모음",
+   "ko": "vowel",
    "ex": "En español hay cinco vocales.",
-   "exKo": "스페인어에는 모음이 다섯 개 있어요."
+   "exKo": "In Spanish there are five vowels."
   },
   {
    "es": "la tercera persona",
-   "ko": "3인칭",
+   "ko": "third person",
    "ex": "María es ella, tercera persona.",
-   "exKo": "마리아는 ella, 3인칭이에요."
+   "exKo": "María is ella, third person."
   },
   {
    "es": "pedir un favor",
-   "ko": "부탁하다",
+   "ko": "to ask a favor",
    "ex": "pedir un favor a un amigo",
-   "exKo": "친구에게 부탁하기"
+   "exKo": "to ask a friend for a favor"
   },
   {
    "es": "el juego de roles",
-   "ko": "역할극",
+   "ko": "role-play",
    "ex": "Vamos a hacer un juego de roles.",
-   "exKo": "역할극을 해 봐요."
+   "exKo": "We're going to do a role-play."
   },
   {
    "es": "el bosque",
-   "ko": "숲",
+   "ko": "forest",
    "ex": "Caminamos por un bosque muy grande.",
-   "exKo": "아주 큰 숲을 걸었어요."
+   "exKo": "We walked through a very big forest."
   },
   {
    "es": "tener hambre",
-   "ko": "배고프다",
+   "ko": "to be hungry",
    "ex": "Después tuvimos mucha hambre.",
-   "exKo": "그 뒤엔 엄청 배가 고팠어요."
+   "exKo": "Afterward we were very hungry."
   },
   {
    "es": "la carne asada",
-   "ko": "숯불(직화) 구이 고기",
+   "ko": "grilled meat (over an open fire)",
    "ex": "Pablo pidió un plato de carne asada.",
-   "exKo": "파블로는 숯불 고기 요리를 주문했어요."
+   "exKo": "Pablo ordered a plate of grilled meat."
   },
   {
    "es": "profundamente",
-   "ko": "깊이",
+   "ko": "deeply",
    "ex": "Él durmió muy profundamente.",
-   "exKo": "그는 아주 깊이 잠들었어요."
+   "exKo": "He slept very deeply."
   },
   {
    "es": "valer la pena",
-   "ko": "보람 있다, ~할 가치가 있다",
+   "ko": "to be worthwhile, to be worth it",
    "ex": "Su apoyo hace que todo este trabajo valga la pena.",
-   "exKo": "여러분의 응원 덕분에 이 작업이 보람 있어요."
+   "exKo": "Your support makes all this work worthwhile."
   }
  ],
  "quiz": [

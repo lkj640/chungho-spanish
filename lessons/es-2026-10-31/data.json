@@ -6,6 +6,7 @@
  "es": "¿Qué hora es? · No tengo tiempo · Una vez",
  "emoji": "⏰",
  "level": "A1–A2",
+ "translation": "en",
  "channel": "Español Auténtico",
  "videoTitle": "How to Say TIME in Spanish: Hora, Tiempo or Vez | Spanish for Beginners",
  "youtube": "0OfvBOAOtkg",
@@ -30,39 +31,39 @@
    "lead": "무엇을 말하려는지에 따라 단어가 달라져요. <b>얼마 동안·날씨 → tiempo</b>, <b>몇 시·때 → hora</b>, <b>몇 번 → vez</b>.",
    "table": {
     "head": [
-     "단어",
-     "쓰임",
-     "예문"
+     "word",
+     "usage",
+     "example"
     ],
     "rows": [
      [
       "tiempo ①",
-      "기간, 일반적인 시간",
+      "duration, time in general",
       "No tengo tiempo. / El tiempo vuela."
      ],
      [
       "tiempo ②",
-      "날씨",
+      "weather",
       "Hoy hace muy buen tiempo. / ¿Qué tiempo hace?"
      ],
      [
       "hora ①",
-      "시계의 시각",
+      "clock time",
       "¿Qué hora es? / ¿A qué hora empieza?"
      ],
      [
       "hora ②",
-      "~할 때(시간)",
+      "time to (do something)",
       "Es hora de comer. / Llegó la hora de estudiar."
      ],
      [
       "vez / veces",
-      "횟수, 빈도",
+      "number of times, frequency",
       "una vez · dos veces a la semana · muchas veces"
      ],
      [
       "a veces",
-      "가끔",
+      "sometimes",
       "A veces el autobús tiene retraso."
      ]
     ]
@@ -75,23 +76,23 @@
    "examples": [
     [
      "¿Qué hora es? — Son las seis.",
-     "몇 시예요? — 6시예요. (1시만 Es la una)"
+     "What time is it? — It's six o'clock. (Only one o'clock is Es la una)"
     ],
     [
      "Mi alarma suena a las seis de la mañana.",
-     "알람이 아침 6시에 울려요. (a las + 시각 = ~시에)"
+     "My alarm goes off at six in the morning. (a las + time = at ... o'clock)"
     ],
     [
      "Mi hora de despertar es a las ocho, a veces a las ocho y media.",
-     "기상 시각은 8시, 가끔 8시 반이에요. (y media = 30분)"
+     "My wake-up time is at eight, sometimes at eight thirty. (y media = half past)"
     ],
     [
      "¿A qué hora quedamos?",
-     "몇 시에 만날까? (a qué hora = 몇 시에)"
+     "What time shall we meet? (a qué hora = at what time)"
     ],
     [
      "Siempre me levanto a la misma hora.",
-     "늘 같은 시각에 일어나요."
+     "I always get up at the same time."
     ]
    ]
   },
@@ -101,23 +102,23 @@
    "examples": [
     [
      "¿Qué tiempo hace en tu ciudad hoy?",
-     "오늘 당신 도시는 날씨가 어때요?"
+     "What's the weather like in your city today?"
     ],
     [
      "Hace sol y no hace frío.",
-     "해가 나고 춥지 않아요."
+     "It's sunny and it isn't cold."
     ],
     [
      "Ayer llovió un poco, hizo mal tiempo.",
-     "어제는 비가 좀 와서 날씨가 나빴어요. (hizo = hacer 과거)"
+     "Yesterday it rained a little, the weather was bad. (hizo = past of hacer)"
     ],
     [
      "Va a hacer buen tiempo.",
-     "날씨가 좋을 거예요. (ir a + 동사원형 = 미래)"
+     "The weather is going to be nice. (ir a + infinitive = future)"
     ],
     [
      "mirar el tiempo",
-     "날씨를 확인하다"
+     "to check the weather"
     ]
    ],
    "tip": "Hace calor / frío / sol / viento — 모두 hacer를 써요. 비는 llover(Llueve), 눈은 nevar(Nieva)."
@@ -127,44 +128,44 @@
    "lead": "숫자 + vez/veces + al día / a la semana / al mes 로 얼마나 자주 하는지 말해요.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "una vez",
-      "한 번",
+      "once",
       "Solo tomo café una vez por la mañana."
      ],
      [
       "dos / tres veces",
-      "두 번 / 세 번",
+      "twice / three times",
       "Voy al gimnasio dos veces a la semana."
      ],
      [
       "muchas veces",
-      "여러 번, 자주",
+      "many times, often",
       "Escucho este podcast muchas veces."
      ],
      [
       "a veces",
-      "가끔",
+      "sometimes",
       "A veces voy caminando."
      ],
      [
       "otra vez / una vez más",
-      "한 번 더",
+      "again / once more",
       "otra vez cuando llego a la oficina"
      ],
      [
       "la primera / segunda vez",
-      "처음 / 두 번째",
+      "the first / second time",
       "Es la primera vez que como aquí."
      ],
      [
       "cada vez más",
-      "점점 더",
+      "more and more",
       "Cada vez me siento más seguro."
      ]
     ]
@@ -176,15 +177,15 @@
    "lead": "직역하면 틀리는 표현들이에요. 통째로 외우세요.",
    "table": {
     "head": [
-     "영어",
-     "✓ 스페인어",
-     "✗ 직역"
+     "English",
+     "✓ Spanish",
+     "✗ literal"
     ],
     "rows": [
      [
       "to be on time",
       "llegar a tiempo",
-      "llegar a la hora (덜 자연스러움)"
+      "llegar a la hora (less natural)"
      ],
      [
       "to waste time",
@@ -219,323 +220,323 @@
  "phrases": [
   [
    "¿Has tenido mucho tiempo libre?",
-   "자유 시간 많았어요?"
+   "Did you have a lot of free time?"
   ],
   [
    "No tengo tiempo para descansar.",
-   "쉴 시간이 없어요."
+   "I have no time to rest."
   ],
   [
    "El tiempo vuela.",
-   "시간이 날아가듯 빨리 가요."
+   "Time flies."
   ],
   [
    "¿Qué tiempo hace hoy?",
-   "오늘 날씨 어때요?"
+   "What's the weather like today?"
   ],
   [
    "¿Qué hora es?",
-   "몇 시예요?"
+   "What time is it?"
   ],
   [
    "Es hora de comer.",
-   "밥 먹을 시간이에요."
+   "It's time to eat."
   ],
   [
    "Voy al gimnasio dos veces a la semana.",
-   "일주일에 두 번 헬스장에 가요."
+   "I go to the gym twice a week."
   ],
   [
    "Voy a llegar a tiempo a mi reunión.",
-   "회의에 제때 도착할 거예요."
+   "I'm going to arrive on time for my meeting."
   ],
   [
    "Esta es la segunda vez en la semana que llego tarde.",
-   "이번 주에 두 번째로 늦었어요."
+   "This is the second time this week that I've been late."
   ],
   [
    "¿A qué hora quedamos?",
-   "몇 시에 만날까?"
+   "What time shall we meet?"
   ],
   [
    "Me encanta pasar tiempo con mi familia.",
-   "가족과 시간을 보내는 게 정말 좋아요."
+   "I love spending time with my family."
   ],
   [
    "Me lo estoy pasando muy bien.",
-   "정말 즐겁게 보내고 있어요."
+   "I'm having a really good time."
   ]
  ],
  "vocab": [
   {
    "es": "el tiempo",
-   "ko": "시간(기간); 날씨",
+   "ko": "time (duration); weather",
    "ex": "No tengo tiempo. / Hace buen tiempo.",
-   "exKo": "시간이 없어. / 날씨가 좋아."
+   "exKo": "I have no time. / The weather is nice."
   },
   {
    "es": "la hora",
-   "ko": "시각; ~할 때",
+   "ko": "hour; time (to do something)",
    "ex": "¿Qué hora es?",
-   "exKo": "몇 시예요?"
+   "exKo": "What time is it?"
   },
   {
    "es": "la vez (pl. veces)",
-   "ko": "번, 회",
+   "ko": "time (occurrence), times",
    "ex": "dos veces a la semana",
-   "exKo": "일주일에 두 번"
+   "exKo": "twice a week"
   },
   {
    "es": "a veces",
-   "ko": "가끔",
+   "ko": "sometimes",
    "ex": "A veces el autobús tiene retraso.",
-   "exKo": "가끔 버스가 늦어."
+   "exKo": "Sometimes the bus is delayed."
   },
   {
    "es": "el tiempo libre",
-   "ko": "자유 시간, 여가",
+   "ko": "free time, leisure",
    "ex": "¿Has tenido mucho tiempo libre?",
-   "exKo": "자유 시간 많았어?"
+   "exKo": "Did you have a lot of free time?"
   },
   {
    "es": "ocupado / ocupada",
-   "ko": "바쁜",
+   "ko": "busy",
    "ex": "Esta semana he estado muy ocupado.",
-   "exKo": "이번 주는 아주 바빴어."
+   "exKo": "This week I've been very busy."
   },
   {
    "es": "volar",
-   "ko": "날다; (시간이) 빨리 가다",
+   "ko": "to fly; (of time) to pass quickly",
    "ex": "El tiempo vuela.",
-   "exKo": "시간이 쏜살같아."
+   "exKo": "Time flies."
   },
   {
    "es": "el clima",
-   "ko": "날씨, 기후",
+   "ko": "weather, climate",
    "ex": "Hoy el clima está perfecto.",
-   "exKo": "오늘 날씨가 완벽해."
+   "exKo": "Today the weather is perfect."
   },
   {
    "es": "hacer buen / mal tiempo",
-   "ko": "날씨가 좋다 / 나쁘다",
+   "ko": "for the weather to be good / bad",
    "ex": "Ayer hizo mal tiempo.",
-   "exKo": "어제는 날씨가 나빴어."
+   "exKo": "Yesterday the weather was bad."
   },
   {
    "es": "llover",
-   "ko": "비가 오다",
+   "ko": "to rain",
    "ex": "Ayer llovió un poco.",
-   "exKo": "어제 비가 좀 왔어."
+   "exKo": "Yesterday it rained a little."
   },
   {
    "es": "el reloj",
-   "ko": "시계",
+   "ko": "clock, watch",
    "ex": "el momento exacto en el reloj",
-   "exKo": "시계의 정확한 시각"
+   "exKo": "the exact moment on the clock"
   },
   {
    "es": "la reunión",
-   "ko": "회의",
+   "ko": "meeting",
    "ex": "La reunión es a la hora de siempre.",
-   "exKo": "회의는 늘 하던 시간이야."
+   "exKo": "The meeting is at the usual time."
   },
   {
    "es": "el jefe / la jefa",
-   "ko": "상사",
+   "ko": "boss",
    "ex": "Tengo una reunión con mi jefe.",
-   "exKo": "상사와 회의가 있어."
+   "exKo": "I have a meeting with my boss."
   },
   {
    "es": "la frecuencia",
-   "ko": "빈도",
+   "ko": "frequency",
    "ex": "Usamos vez para hablar de la frecuencia.",
-   "exKo": "vez는 빈도를 말할 때 써."
+   "exKo": "We use vez to talk about frequency."
   },
   {
    "es": "confundir(se)",
-   "ko": "헷갈리다, 혼동하다",
+   "ko": "to get confused, to mix up",
    "ex": "Yo siempre me confundo.",
-   "exKo": "나는 늘 헷갈려."
+   "exKo": "I always get confused."
   },
   {
    "es": "levantarse",
-   "ko": "일어나다",
+   "ko": "to get up",
    "ex": "¿A qué hora te levantas?",
-   "exKo": "몇 시에 일어나?"
+   "exKo": "What time do you get up?"
   },
   {
    "es": "despertar(se)",
-   "ko": "잠에서 깨다",
+   "ko": "to wake up",
    "ex": "Odio despertar temprano.",
-   "exKo": "일찍 깨는 거 싫어."
+   "exKo": "I hate waking up early."
   },
   {
    "es": "la alarma",
-   "ko": "알람",
+   "ko": "alarm",
    "ex": "Mi alarma suena a las seis.",
-   "exKo": "알람이 6시에 울려."
+   "exKo": "My alarm goes off at six."
   },
   {
    "es": "temprano",
-   "ko": "일찍",
+   "ko": "early",
    "ex": "Me levanto muy temprano.",
-   "exKo": "아주 일찍 일어나."
+   "exKo": "I get up very early."
   },
   {
    "es": "la rutina",
-   "ko": "일과, 루틴",
+   "ko": "routine",
    "ex": "Mi rutina empieza a las seis.",
-   "exKo": "내 일과는 6시에 시작해."
+   "exKo": "My routine starts at six."
   },
   {
    "es": "con calma / sin prisa",
-   "ko": "천천히 / 서두르지 않고",
+   "ko": "calmly / without rushing",
    "ex": "Me gusta desayunar con calma, sin prisa.",
-   "exKo": "서두르지 않고 천천히 아침 먹는 게 좋아."
+   "exKo": "I like to have breakfast calmly, without rushing."
   },
   {
    "es": "el estrés",
-   "ko": "스트레스",
+   "ko": "stress",
    "ex": "El día empieza con mucho estrés.",
-   "exKo": "하루가 스트레스로 시작해."
+   "exKo": "The day starts with a lot of stress."
   },
   {
    "es": "el hábito",
-   "ko": "습관",
+   "ko": "habit",
    "ex": "Es un hábito un poco malo.",
-   "exKo": "좀 나쁜 습관이야."
+   "exKo": "It's a slightly bad habit."
   },
   {
    "es": "el paraguas",
-   "ko": "우산",
+   "ko": "umbrella",
    "ex": "Salgo a la calle sin paraguas.",
-   "exKo": "우산 없이 나가."
+   "exKo": "I go out into the street without an umbrella."
   },
   {
    "es": "el abrigo",
-   "ko": "외투; ropa de abrigo 따뜻한 옷",
+   "ko": "coat; ropa de abrigo = warm clothes",
    "ex": "Preparo un paraguas y ropa de abrigo.",
-   "exKo": "우산과 따뜻한 옷을 챙겨."
+   "exKo": "I get an umbrella and warm clothes ready."
   },
   {
    "es": "ligero / ligera",
-   "ko": "가벼운",
+   "ko": "light (not heavy)",
    "ex": "Me pongo ropa más ligera.",
-   "exKo": "더 가벼운 옷을 입어."
+   "exKo": "I put on lighter clothes."
   },
   {
    "es": "la hora punta",
-   "ko": "출퇴근 시간대, 러시아워",
+   "ko": "rush hour",
    "ex": "Trato de evitar la hora punta.",
-   "exKo": "러시아워를 피하려고 해."
+   "exKo": "I try to avoid rush hour."
   },
   {
    "es": "el tráfico",
-   "ko": "교통(량), 차 막힘",
+   "ko": "traffic",
    "ex": "Hay mucho tráfico.",
-   "exKo": "차가 많이 막혀."
+   "exKo": "There's a lot of traffic."
   },
   {
    "es": "perder el tiempo",
-   "ko": "시간을 낭비하다",
+   "ko": "to waste time",
    "ex": "Estar parado en el coche es perder el tiempo.",
-   "exKo": "차에 멈춰 있는 건 시간 낭비야."
+   "exKo": "Sitting stopped in the car is a waste of time."
   },
   {
    "es": "llegar a tiempo",
-   "ko": "제때 도착하다",
+   "ko": "to arrive on time",
    "ex": "Voy a llegar a tiempo.",
-   "exKo": "제때 도착할 거야."
+   "exKo": "I'm going to arrive on time."
   },
   {
    "es": "llegar tarde",
-   "ko": "늦다, 지각하다",
+   "ko": "to be late",
    "ex": "Llego tarde por culpa del tráfico.",
-   "exKo": "차가 막혀서 늦어."
+   "exKo": "I'm late because of the traffic."
   },
   {
    "es": "el retraso",
-   "ko": "지연",
+   "ko": "delay",
    "ex": "El autobús tiene retraso.",
-   "exKo": "버스가 늦어."
+   "exKo": "The bus is delayed."
   },
   {
    "es": "averiarse",
-   "ko": "고장 나다",
+   "ko": "to break down",
    "ex": "El tren se avería.",
-   "exKo": "기차가 고장 나."
+   "exKo": "The train breaks down."
   },
   {
    "es": "por culpa de",
-   "ko": "~ 때문에 (부정적)",
+   "ko": "because of (negative)",
    "ex": "por culpa del tráfico",
-   "exKo": "교통 체증 때문에"
+   "exKo": "because of the traffic"
   },
   {
    "es": "el rompecabezas",
-   "ko": "퍼즐",
+   "ko": "puzzle",
    "ex": "Aprender español puede parecer un rompecabezas.",
-   "exKo": "스페인어 배우기는 퍼즐 같을 수 있어."
+   "exKo": "Learning Spanish can seem like a puzzle."
   },
   {
    "es": "pasar tiempo",
-   "ko": "시간을 보내다",
+   "ko": "to spend time",
    "ex": "Me encanta pasar tiempo con mi familia.",
-   "exKo": "가족과 시간 보내는 게 좋아."
+   "exKo": "I love spending time with my family."
   },
   {
    "es": "la afición / el pasatiempo",
-   "ko": "취미",
+   "ko": "hobby",
    "ex": "Hablemos de nuestras aficiones.",
-   "exKo": "취미 얘기를 해 보자."
+   "exKo": "Let's talk about our hobbies."
   },
   {
    "es": "quedar",
-   "ko": "(약속하고) 만나다",
+   "ko": "to meet up (by arrangement)",
    "ex": "He quedado con Marta a las cinco.",
-   "exKo": "마르타랑 5시에 만나기로 했어."
+   "exKo": "I've arranged to meet Marta at five."
   },
   {
    "es": "el partido",
-   "ko": "경기",
+   "ko": "match, game",
    "ex": "¿A qué hora es el partido?",
-   "exKo": "경기 몇 시야?"
+   "exKo": "What time is the game?"
   },
   {
    "es": "el desastre",
-   "ko": "엉망, 재앙",
+   "ko": "mess, disaster",
    "ex": "Fue un desastre total.",
-   "exKo": "완전 엉망이었어."
+   "exKo": "It was a total disaster."
   },
   {
    "es": "relajado / relajada",
-   "ko": "느긋한, 편안한",
+   "ko": "relaxed, laid-back",
    "ex": "El fin de semana es más relajado.",
-   "exKo": "주말은 더 느긋해."
+   "exKo": "The weekend is more relaxed."
   },
   {
    "es": "pasarlo bien",
-   "ko": "즐겁게 보내다",
+   "ko": "to have a good time",
    "ex": "Lo pasamos muy bien.",
-   "exKo": "정말 즐거웠어."
+   "exKo": "We had a really good time."
   },
   {
    "es": "divertirse",
-   "ko": "즐기다, 재미있게 놀다",
+   "ko": "to enjoy oneself, to have fun",
    "ex": "Me estoy divirtiendo mucho.",
-   "exKo": "정말 재밌어."
+   "exKo": "I'm having a lot of fun."
   },
   {
    "es": "la trampa",
-   "ko": "함정",
+   "ko": "trap",
    "ex": "La traducción literal es una trampa.",
-   "exKo": "직역은 함정이야."
+   "exKo": "Literal translation is a trap."
   },
   {
    "es": "la fluidez",
-   "ko": "유창함",
+   "ko": "fluency",
    "ex": "hablar español con fluidez",
-   "exKo": "스페인어를 유창하게 말하다"
+   "exKo": "to speak Spanish fluently"
   }
  ],
  "quiz": [
@@ -674,1678 +675,1678 @@
  ],
  "sections": [
   {
-   "title": "인사 — 영어 time 하나, 스페인어는 세 개",
+   "title": "Greetings — one English \"time,\" three Spanish words",
    "lines": [
     {
      "t": 0.0,
      "s": "S",
      "es": "Hola, hola, bienvenidos a Español Auténtico.",
-     "ko": "안녕, 안녕하세요, Español Auténtico에 오신 걸 환영해요."
+     "ko": "Hi, hi, welcome to Español Auténtico."
     },
     {
      "t": 3.0,
      "s": "S",
      "es": "Si tu objetivo es aprender español de una manera natural y divertida, estás en el lugar correcto.",
-     "ko": "자연스럽고 재미있게 스페인어를 배우는 게 목표라면, 제대로 찾아오셨어요."
+     "ko": "If your goal is to learn Spanish in a natural and fun way, you're in the right place."
     },
     {
      "t": 10.0,
      "s": "S",
      "es": "Este episodio es ideal como Spanish listening practice y está pensado especialmente como español para principiantes, aunque todos pueden aprender algo nuevo hoy.",
-     "ko": "이 에피소드는 듣기 연습용으로 딱이고, 특히 초급자를 위해 만들었지만 누구나 오늘 새로운 걸 배울 수 있어요."
+     "ko": "This episode is ideal as Spanish listening practice and is designed especially as Spanish for beginners, although everyone can learn something new today."
     },
     {
      "t": 22.0,
      "s": "S",
      "es": "Hoy tenemos un tema muy especial y muy útil para las clases de español de todos los días.",
-     "ko": "오늘은 매일의 스페인어 수업에 아주 특별하고 유용한 주제가 있어요."
+     "ko": "Today we have a very special and very useful topic for everyday Spanish classes."
     },
     {
      "t": 30.0,
      "s": "S",
      "es": "Vamos a hablar de una confusión muy común.",
-     "ko": "아주 흔한 혼동에 대해 이야기할 거예요."
+     "ko": "We're going to talk about a very common confusion."
     },
     {
      "t": 33.0,
      "s": "S",
      "es": "En inglés usamos una sola palabra, \"time\", para muchas cosas, pero en nuestro vocabulario español tenemos tres palabras diferentes: hora, tiempo y vez.",
-     "ko": "영어에서는 'time'이라는 한 단어를 여러 데 쓰지만, 스페인어에는 hora, tiempo, vez라는 서로 다른 세 단어가 있어요."
+     "ko": "In English we use a single word, \"time,\" for many things, but in our Spanish vocabulary we have three different words: hora, tiempo, and vez."
     },
     {
      "t": 45.0,
      "s": "S",
      "es": "Antes de empezar con nuestra conversación, quiero pedirles un pequeño favor para que este canal Español Auténtico pueda seguir creciendo y ayudando a más personas a aprender español.",
-     "ko": "대화를 시작하기 전에, Español Auténtico 채널이 계속 성장하고 더 많은 분이 스페인어를 배우도록 도울 수 있게 작은 부탁을 드릴게요."
+     "ko": "Before we start our conversation, I'd like to ask you a small favor so that this channel, Español Auténtico, can keep growing and help more people learn Spanish."
     },
     {
      "t": 59.0,
      "s": "S",
      "es": "Es muy importante que te suscribas. Por favor, dale me gusta a este video y deja un comentario abajo.",
-     "ko": "구독해 주시는 게 정말 중요해요. 이 영상에 좋아요를 누르고 아래에 댓글을 남겨 주세요."
+     "ko": "It's very important that you subscribe. Please like this video and leave a comment below."
     },
     {
      "t": 66.0,
      "s": "S",
      "es": "Además, si quieres apoyar nuestro trabajo de una forma más directa, puedes hacerte miembro y abonarte al canal.",
-     "ko": "그리고 더 직접적으로 응원하고 싶다면 채널 멤버로 가입하실 수 있어요."
+     "ko": "Also, if you want to support our work in a more direct way, you can become a member and subscribe to the channel's membership."
     },
     {
      "t": 74.0,
      "s": "S",
      "es": "Tu apoyo es fundamental para nosotros. Muchas gracias por estar aquí y por querer escuchar español con nosotros.",
-     "ko": "여러분의 응원은 저희에게 정말 중요해요. 함께해 주시고 저희와 스페인어를 들어 주셔서 고마워요."
+     "ko": "Your support is essential for us. Thank you so much for being here and for wanting to listen to Spanish with us."
     },
     {
      "t": 82.0,
      "s": "C",
      "es": "Hola, Sofía. Y hola a todas las personas que nos escuchan en casa, en el coche o mientras cocinan.",
-     "ko": "안녕, 소피아. 그리고 집에서, 차 안에서, 요리하면서 듣고 계신 모든 분 안녕하세요."
+     "ko": "Hi, Sofía. And hello to all the people listening to us at home, in the car, or while cooking."
     },
     {
      "t": 88.0,
      "s": "C",
      "es": "Suscribirse es muy fácil, solo tienen que hacer clic en el botón.",
-     "ko": "구독은 아주 쉬워요. 버튼만 누르면 돼요."
+     "ko": "Subscribing is very easy, you just have to click the button."
     },
     {
      "t": 93.0,
      "s": "C",
      "es": "Sofía, el tema de hoy es perfecto. Yo, como estudiante que quiere hablar español fluidamente, tengo muchos problemas con la palabra \"time\".",
-     "ko": "소피아, 오늘 주제 완벽해요. 스페인어를 유창하게 하고 싶은 학생으로서, 저는 'time'이라는 단어 때문에 고생이 많아요."
+     "ko": "Sofía, today's topic is perfect. As a student who wants to speak Spanish fluently, I have a lot of trouble with the word \"time.\""
     },
     {
      "t": 103.0,
      "s": "C",
      "es": "A veces quiero decir la hora, a veces quiero hablar del clima y a veces hablo de la cantidad de veces que hago algo. Es un poco difícil.",
-     "ko": "어떤 때는 시각을 말하고 싶고, 어떤 때는 날씨를 말하고 싶고, 어떤 때는 뭔가를 몇 번 하는지 말해요. 좀 어려워요."
+     "ko": "Sometimes I want to say the hour, sometimes I want to talk about the weather, and sometimes I'm talking about the number of times I do something. It's a bit difficult."
     },
     {
      "t": 112.0,
      "s": "S",
      "es": "Es completamente normal, Carlos. Muchos estudiantes de español para extranjeros tienen la misma duda.",
-     "ko": "완전히 정상이에요, 카를로스. 스페인어를 배우는 외국인 학생 대부분이 같은 걸 헷갈려해요."
+     "ko": "That's completely normal, Carlos. Many students of Spanish as a foreign language have the same doubt."
     },
     {
      "t": 119.0,
      "s": "S",
      "es": "Por eso hoy vamos a practicar la conversación en español usando estas tres palabras: tiempo, hora y vez.",
-     "ko": "그래서 오늘은 tiempo, hora, vez 이 세 단어를 써서 스페인어 회화를 연습할 거예요."
+     "ko": "That's why today we're going to practice conversation in Spanish using these three words: tiempo, hora, and vez."
     },
     {
      "t": 127.0,
      "s": "S",
      "es": "Vamos a hacerlo muy despacio, con frases cortas y claras, para mejorar tu nivel y que todos puedan practicar.",
-     "ko": "실력을 올리고 모두 연습할 수 있도록, 짧고 분명한 문장으로 아주 천천히 해 볼게요."
+     "ko": "We're going to do it very slowly, with short, clear sentences, to improve your level and so that everyone can practice."
     }
    ]
   },
   {
-   "title": "tiempo ① — 시간(기간)",
+   "title": "tiempo ① — time (duration)",
    "lines": [
     {
      "t": 137.0,
      "s": "S",
      "es": "Empecemos con la palabra tiempo. Carlos, ¿cómo ha sido tu semana? ¿Has tenido mucho tiempo libre?",
-     "ko": "tiempo부터 시작해요. 카를로스, 이번 주 어땠어요? 자유 시간 많았어요?"
+     "ko": "Let's start with the word tiempo. Carlos, how was your week? Did you have a lot of free time?"
     },
     {
      "t": 145.0,
      "s": "C",
      "es": "Ay, Sofía, la verdad es que no. Esta semana he estado muy ocupado. He tenido mucho trabajo en la oficina.",
-     "ko": "아, 소피아, 솔직히 아니에요. 이번 주는 아주 바빴어요. 회사에 일이 많았거든요."
+     "ko": "Oh, Sofía, honestly, no. This week I've been very busy. I've had a lot of work at the office."
     },
     {
      "t": 153.0,
      "s": "C",
      "es": "No tengo tiempo para descansar. El tiempo pasa muy rápido cuando tienes muchas cosas que hacer.",
-     "ko": "쉴 시간이 없어요. 할 일이 많으면 시간이 정말 빨리 가요."
+     "ko": "I have no time to rest. Time goes by very fast when you have lots of things to do."
     },
     {
      "t": 160.0,
      "s": "C",
      "es": "Por ejemplo, ayer quería estudiar un poco de gramática, pero no tuve tiempo.",
-     "ko": "예를 들어 어제는 문법을 좀 공부하고 싶었는데 시간이 없었어요."
+     "ko": "For example, yesterday I wanted to study a bit of grammar, but I didn't have time."
     },
     {
      "t": 165.0,
      "s": "S",
      "es": "Te entiendo perfectamente. La vida moderna es muy rápida y a veces sentimos que no tenemos tiempo.",
-     "ko": "완전히 이해해요. 현대 생활은 너무 빨라서 가끔 시간이 없다고 느끼죠."
+     "ko": "I understand you perfectly. Modern life is very fast, and sometimes we feel that we don't have time."
     },
     {
      "t": 173.0,
      "s": "S",
      "es": "Aquí usamos la palabra tiempo para hablar de la duración de los eventos. Es el concepto general de los minutos, los días o los meses.",
-     "ko": "여기서는 tiempo를 일이 얼마나 걸리는지(기간)를 말할 때 써요. 분, 일, 달 같은 시간의 일반적인 개념이에요."
+     "ko": "Here we use the word tiempo to talk about the duration of events. It's the general concept of minutes, days, or months."
     },
     {
      "t": 183.0,
      "s": "S",
      "es": "Decimos: \"No tengo tiempo\", \"Necesito más tiempo\", o \"El tiempo vuela\". Es una palabra muy importante en nuestro vocabulario español.",
-     "ko": "\"시간이 없어\", \"시간이 더 필요해\", \"시간이 날아가듯 빨리 가\"라고 해요. 스페인어 어휘에서 아주 중요한 단어예요."
+     "ko": "We say: \"I don't have time,\" \"I need more time,\" or \"Time flies.\" It's a very important word in our Spanish vocabulary."
     }
    ]
   },
   {
-   "title": "tiempo ② — 날씨",
+   "title": "tiempo ② — weather",
    "lines": [
     {
      "t": 194.0,
      "s": "C",
      "es": "Claro, el tiempo en general. Pero, Sofía, la palabra tiempo también se usa para otra cosa, ¿verdad?",
-     "ko": "그렇죠, 일반적인 시간. 그런데 소피아, tiempo는 다른 데도 쓰죠?"
+     "ko": "Right, time in general. But, Sofía, the word tiempo is also used for something else, isn't it?"
     },
     {
      "t": 201.0,
      "s": "C",
      "es": "Cuando miro por la ventana y veo el sol o la lluvia, también uso la misma palabra.",
-     "ko": "창밖을 보고 해나 비를 볼 때도 같은 단어를 쓰잖아요."
+     "ko": "When I look out the window and see the sun or the rain, I also use the same word."
     },
     {
      "t": 207.0,
      "s": "S",
      "es": "Exactamente, Carlos. Muy buena observación. En español usamos la palabra tiempo para hablar del clima o la meteorología.",
-     "ko": "맞아요, 카를로스. 아주 좋은 관찰이에요. 스페인어에서는 tiempo를 날씨나 기상을 말할 때도 써요."
+     "ko": "Exactly, Carlos. Very good observation. In Spanish we use the word tiempo to talk about the weather or meteorology."
     },
     {
      "t": 217.0,
      "s": "S",
      "es": "Por ejemplo, hoy en mi ciudad hace muy buen tiempo. Hace sol, el cielo está azul y no hace frío.",
-     "ko": "예를 들어 오늘 우리 도시는 날씨가 아주 좋아요. 해가 나고, 하늘이 파랗고, 춥지 않아요."
+     "ko": "For example, today in my city the weather is very nice. It's sunny, the sky is blue, and it isn't cold."
     },
     {
      "t": 224.0,
      "s": "S",
      "es": "¿Qué tiempo hace en tu ciudad hoy, Carlos?",
-     "ko": "카를로스, 오늘 당신 도시는 날씨가 어때요?"
+     "ko": "What's the weather like in your city today, Carlos?"
     },
     {
      "t": 227.0,
      "s": "C",
      "es": "Pues aquí también hace muy buen tiempo. Ayer llovió un poco, hizo mal tiempo, pero hoy el clima está perfecto.",
-     "ko": "여기도 날씨가 아주 좋아요. 어제는 비가 좀 와서 날씨가 나빴는데, 오늘은 완벽해요."
+     "ko": "Well, here the weather is very nice too. Yesterday it rained a little, the weather was bad, but today the weather is perfect."
     },
     {
      "t": 235.0,
      "s": "C",
      "es": "Entonces, usamos tiempo para la duración general y para el clima. Eso está muy claro.",
-     "ko": "그러니까 tiempo는 일반적인 기간과 날씨에 쓰는 거네요. 아주 분명해요."
+     "ko": "So, we use tiempo for general duration and for the weather. That's very clear."
     },
     {
      "t": 241.0,
      "s": "C",
      "es": "Pero, ¿qué pasa cuando quiero saber en qué momento exacto del día estamos? Uso la palabra tiempo, ¿no?",
-     "ko": "그런데 지금 하루 중 정확히 몇 시인지 알고 싶을 땐요? tiempo를 쓰는 거죠, 아니에요?"
+     "ko": "But what happens when I want to know what exact moment of the day it is? I use the word tiempo, right?"
     }
    ]
   },
   {
-   "title": "hora — 시각, ~할 시간",
+   "title": "hora — clock time, time to do something",
    "lines": [
     {
      "t": 248.0,
      "s": "S",
      "es": "Ahí es donde entra nuestra segunda palabra importante.",
-     "ko": "바로 거기서 두 번째 중요한 단어가 나와요."
+     "ko": "That's where our second important word comes in."
     },
     {
      "t": 252.0,
      "s": "S",
      "es": "Ahora, cuando queremos saber el momento exacto en el reloj, preguntamos: \"¿Qué hora es?\" No decimos \"¿Qué tiempo es?\". Eso es un error muy común.",
-     "ko": "시계의 정확한 시각을 알고 싶을 때는 \"¿Qué hora es?(몇 시예요?)\"라고 물어요. \"¿Qué tiempo es?\"라고 하지 않아요. 아주 흔한 실수예요."
+     "ko": "Now, when we want to know the exact moment on the clock, we ask: \"What time is it?\" We don't say \"¿Qué tiempo es?\" That's a very common mistake."
     },
     {
      "t": 264.0,
      "s": "C",
      "es": "Ah, claro. Por ejemplo, si quiero saber cuándo empieza mi programa favorito de televisión, pregunto: \"¿A qué hora empieza?\"",
-     "ko": "아, 그렇군요. 예를 들어 좋아하는 TV 프로그램이 언제 시작하는지 알고 싶으면 \"몇 시에 시작해?\"라고 묻는 거죠."
+     "ko": "Ah, of course. For example, if I want to know when my favorite TV show starts, I ask: \"What time does it start?\""
     },
     {
      "t": 273.0,
      "s": "C",
      "es": "O si tengo una reunión con mi jefe, digo: \"La reunión es a la hora de siempre.\"",
-     "ko": "아니면 상사와 회의가 있으면 \"회의는 늘 하던 시간이에요\"라고 하고요."
+     "ko": "Or if I have a meeting with my boss, I say: \"The meeting is at the usual time.\""
     },
     {
      "t": 278.0,
      "s": "S",
      "es": "Muy bien. La palabra hora se refiere al momento específico del día marcado por el reloj.",
-     "ko": "아주 좋아요. hora는 시계가 가리키는 하루 중 특정한 시각을 말해요."
+     "ko": "Very good. The word hora refers to the specific moment of the day marked by the clock."
     },
     {
      "t": 285.0,
      "s": "S",
      "es": "También usamos hora para indicar que es el momento correcto para hacer algo.",
-     "ko": "또 뭔가를 할 알맞은 때라는 걸 나타낼 때도 hora를 써요."
+     "ko": "We also use hora to indicate that it's the right moment to do something."
     },
     {
      "t": 290.0,
      "s": "S",
      "es": "Por ejemplo, decimos: \"Es hora de comer\", \"Es hora de ir a dormir\" o \"Llegó la hora de estudiar español\".",
-     "ko": "예를 들어 \"밥 먹을 시간이야\", \"잘 시간이야\", \"스페인어 공부할 시간이 왔어\"라고 해요."
+     "ko": "For example, we say: \"It's time to eat,\" \"It's time to go to sleep,\" or \"The time has come to study Spanish.\""
     }
    ]
   },
   {
-   "title": "vez / veces — 횟수",
+   "title": "vez / veces — number of times",
    "lines": [
     {
      "t": 299.0,
      "s": "C",
      "es": "Entiendo. Entonces, el tiempo es general y la hora es específica en el reloj.",
-     "ko": "이해했어요. 그러니까 tiempo는 일반적인 것이고, hora는 시계의 구체적인 시각이네요."
+     "ko": "I see. So, tiempo is general and hora is specific on the clock."
     },
     {
      "t": 305.0,
      "s": "C",
      "es": "Pero hay otra palabra que me confunde mucho: es la palabra vez. ¿Cuándo la uso? Porque en inglés también uso \"time\" para decir \"one time, two times\".",
-     "ko": "그런데 저를 아주 헷갈리게 하는 단어가 또 있어요. vez예요. 언제 써요? 영어에서는 'one time, two times'에도 time을 쓰거든요."
+     "ko": "But there's another word that confuses me a lot: the word vez. When do I use it? Because in English I also use \"time\" to say \"one time, two times.\""
     },
     {
      "t": 316.0,
      "s": "S",
      "es": "Sí, esa es la tercera clave. Usamos la palabra vez, o en plural veces, para hablar de la frecuencia, es decir, para contar cuántas repeticiones hay de un evento.",
-     "ko": "네, 그게 세 번째 열쇠예요. vez, 복수형 veces는 빈도를 말할 때, 즉 어떤 일이 몇 번 반복되는지 셀 때 써요."
+     "ko": "Yes, that's the third key. We use the word vez, or in the plural veces, to talk about frequency, that is, to count how many repetitions of an event there are."
     },
     {
      "t": 330.0,
      "s": "S",
      "es": "Si tú vas al gimnasio el lunes y también el miércoles, tú vas al gimnasio dos veces a la semana.",
-     "ko": "월요일과 수요일에 헬스장에 가면, 일주일에 두 번 헬스장에 가는 거예요."
+     "ko": "If you go to the gym on Monday and also on Wednesday, you go to the gym twice a week."
     },
     {
      "t": 337.0,
      "s": "C",
      "es": "Dos veces, ya lo entiendo. Y si solo voy el viernes, voy una vez a la semana.",
-     "ko": "두 번, 이제 알겠어요. 금요일에만 가면 일주일에 한 번 가는 거고요."
+     "ko": "Twice, I get it now. And if I only go on Friday, I go once a week."
     },
     {
      "t": 342.0,
      "s": "C",
      "es": "Como este podcast, que lo escucho muchas veces porque quiero mejorar mi pronunciación española.",
-     "ko": "이 팟캐스트처럼요. 스페인어 발음을 늘리고 싶어서 여러 번 들어요. (웃음)"
+     "ko": "Like this podcast, which I listen to many times because I want to improve my Spanish pronunciation."
     },
     {
      "t": 350.0,
      "s": "S",
      "es": "Qué buen ejemplo, Carlos. Así es. Decimos una vez, dos veces, muchas veces o a veces.",
-     "ko": "좋은 예예요, 카를로스. 맞아요. una vez(한 번), dos veces(두 번), muchas veces(여러 번), a veces(가끔)라고 해요."
+     "ko": "What a good example, Carlos. That's right. We say one time, two times, many times, or sometimes."
     },
     {
      "t": 359.0,
      "s": "S",
      "es": "\"A veces\" significa que no lo haces siempre, solo en algunas ocasiones.",
-     "ko": "'a veces'는 늘 하는 게 아니라 가끔만 한다는 뜻이에요."
+     "ko": "\"A veces\" means that you don't always do it, only on some occasions."
     }
    ]
   },
   {
-   "title": "어휘 정리 ① tiempo · hora · vez · ocupado · confundir",
+   "title": "Vocabulary review ① tiempo · hora · vez · ocupado · confundir",
    "lines": [
     {
      "t": 364.0,
      "s": "S",
      "es": "Vamos a hacer una pequeña pausa para explicar bien las palabras que hemos usado. Esto es muy útil para aprender español.",
-     "ko": "잠깐 멈춰서 지금까지 쓴 단어들을 제대로 설명해 볼게요. 스페인어를 배우는 데 아주 유용해요."
+     "ko": "Let's take a short break to explain well the words we've used. This is very useful for learning Spanish."
     },
     {
      "t": 373.0,
      "s": "S",
      "es": "Tiempo. Esta palabra tiene dos significados principales.",
-     "ko": "tiempo. 이 단어에는 주요한 뜻이 두 가지 있어요."
+     "ko": "Tiempo. This word has two main meanings."
     },
     {
      "t": 378.0,
      "s": "S",
      "es": "Uno es el paso de los días, horas o minutos de forma general, como cuando dices: \"No tengo tiempo.\"",
-     "ko": "하나는 날, 시간, 분이 흘러가는 일반적인 시간이에요. \"시간이 없어\"라고 할 때처럼요."
+     "ko": "One is the passing of days, hours, or minutes in a general way, like when you say: \"I don't have time.\""
     },
     {
      "t": 385.0,
      "s": "S",
      "es": "El segundo significado es el clima, como cuando dices: \"Hoy hace buen tiempo porque hace sol.\"",
-     "ko": "두 번째 뜻은 날씨예요. \"해가 나서 오늘 날씨가 좋아\"라고 할 때처럼요."
+     "ko": "The second meaning is the weather, like when you say: \"Today the weather is nice because it's sunny.\""
     },
     {
      "t": 392.0,
      "s": "S",
      "es": "Hora. Usamos esta palabra para preguntar o decir el momento exacto en el reloj.",
-     "ko": "hora. 이 단어는 시계의 정확한 시각을 묻거나 말할 때 써요."
+     "ko": "Hora. We use this word to ask about or say the exact moment on the clock."
     },
     {
      "t": 399.0,
      "s": "S",
      "es": "Por ejemplo: \"¿Qué hora es?\" o \"Mi tren sale a las tres.\" Es la hora exacta.",
-     "ko": "예를 들어 \"몇 시예요?\", \"내 기차는 3시에 출발해.\" 정확한 시각이에요."
+     "ko": "For example: \"What time is it?\" or \"My train leaves at three.\" It's the exact time."
     },
     {
      "t": 403.0,
      "s": "S",
      "es": "También significa que es el momento de hacer una acción, como \"Es hora de cenar.\"",
-     "ko": "또 어떤 행동을 할 때라는 뜻도 있어요. \"저녁 먹을 시간이야\"처럼요."
+     "ko": "It also means that it's the moment to do an action, like \"It's time to have dinner.\""
     },
     {
      "t": 409.0,
      "s": "S",
      "es": "Vez. Se usa para contar repeticiones, es decir, la frecuencia con la que ocurre un evento.",
-     "ko": "vez. 반복 횟수, 즉 어떤 일이 일어나는 빈도를 셀 때 써요."
+     "ko": "Vez. It's used to count repetitions, that is, the frequency with which an event occurs."
     },
     {
      "t": 417.0,
      "s": "S",
      "es": "Puedes decir: \"Fui a España una vez\" o \"Leo un libro muchas veces\". El plural de vez es veces.",
-     "ko": "\"스페인에 한 번 갔어\", \"책 한 권을 여러 번 읽어\"라고 할 수 있어요. vez의 복수형은 veces예요."
+     "ko": "You can say: \"I went to Spain once\" or \"I read a book many times.\" The plural of vez is veces."
     },
     {
      "t": 426.0,
      "s": "S",
      "es": "Ocupado significa tener mucho trabajo o muchas cosas que hacer. Si estás ocupado, generalmente no tienes tiempo libre.",
-     "ko": "ocupado(바쁜)는 일이 많거나 할 일이 많다는 뜻이에요. 바쁘면 보통 자유 시간이 없죠."
+     "ko": "Ocupado means having a lot of work or many things to do. If you're busy, you generally don't have free time."
     },
     {
      "t": 435.0,
      "s": "S",
      "es": "Por ejemplo: \"Hoy estoy muy ocupado en la oficina y no puedo salir a tomar un café.\"",
-     "ko": "예: \"오늘 회사에서 너무 바빠서 커피 마시러 나갈 수가 없어.\""
+     "ko": "For example: \"Today I'm very busy at the office and I can't go out for a coffee.\""
     },
     {
      "t": 440.0,
      "s": "S",
      "es": "Confundir es un verbo que significa mezclar ideas o no entender la diferencia entre dos cosas.",
-     "ko": "confundir(헷갈리다, 혼동하다)는 생각을 뒤섞거나 두 가지의 차이를 모르는 걸 뜻하는 동사예요."
+     "ko": "Confundir is a verb that means to mix up ideas or not to understand the difference between two things."
     },
     {
      "t": 448.0,
      "s": "S",
      "es": "En este caso, muchos estudiantes de español para extranjeros se confunden con las palabras tiempo, hora y vez, porque en inglés son una sola palabra.",
-     "ko": "이 경우, 영어에서는 한 단어라서 많은 외국인 학생이 tiempo, hora, vez를 헷갈려해요."
+     "ko": "In this case, many students of Spanish as a foreign language get confused by the words tiempo, hora, and vez, because in English they are a single word."
     }
    ]
   },
   {
-   "title": "아침 일과 속 tiempo · hora · vez",
+   "title": "tiempo · hora · vez in the morning routine",
    "lines": [
     {
      "t": 459.0,
      "s": "C",
      "es": "Me gusta mucho esta explicación. Las tres palabras son fundamentales para la conversación en español.",
-     "ko": "이 설명 정말 좋아요. 세 단어 모두 스페인어 회화에 꼭 필요하네요."
+     "ko": "I really like this explanation. The three words are fundamental for conversation in Spanish."
     },
     {
      "t": 467.0,
      "s": "C",
      "es": "Ahora que entiendo la diferencia teórica, me gustaría ver cómo funcionan en la vida real, en un día normal.",
-     "ko": "이론적인 차이는 이해했으니, 실생활에서, 평범한 하루에서 어떻게 쓰이는지 보고 싶어요."
+     "ko": "Now that I understand the theoretical difference, I'd like to see how they work in real life, on a normal day."
     },
     {
      "t": 474.0,
      "s": "C",
      "es": "Por ejemplo, Sofía, si pensamos en tu rutina diaria desde que te levantas en la mañana, ¿cómo usas estas palabras para organizar tu día?",
-     "ko": "예를 들어 소피아, 아침에 일어나서부터의 일과를 생각하면, 하루를 계획할 때 이 단어들을 어떻게 써요?"
+     "ko": "For example, Sofía, if we think about your daily routine from when you get up in the morning, how do you use these words to organize your day?"
     },
     {
      "t": 482.0,
      "s": "C",
      "es": "¿A qué hora te levantas normalmente?",
-     "ko": "보통 몇 시에 일어나요?"
+     "ko": "What time do you normally get up?"
     },
     {
      "t": 484.0,
      "s": "S",
      "es": "Es una pregunta muy buena, Carlos. Para mejorar tu nivel de Spanish conversation, hablar de la rutina es un ejercicio perfecto.",
-     "ko": "아주 좋은 질문이에요, 카를로스. 회화 실력을 늘리는 데 일과 이야기는 완벽한 연습이에요."
+     "ko": "That's a very good question, Carlos. To improve your level of Spanish conversation, talking about your routine is a perfect exercise."
     },
     {
      "t": 494.0,
      "s": "S",
      "es": "Normalmente me levanto muy temprano. Mi alarma suena a las seis de la mañana. Esa es mi hora de despertar.",
-     "ko": "저는 보통 아주 일찍 일어나요. 알람이 아침 6시에 울려요. 그게 제 기상 시각이에요."
+     "ko": "I normally get up very early. My alarm goes off at six in the morning. That's my wake-up time."
     },
     {
      "t": 502.0,
      "s": "S",
      "es": "Siempre me levanto a la misma hora, de lunes a viernes.",
-     "ko": "월요일부터 금요일까지 늘 같은 시각에 일어나요."
+     "ko": "I always get up at the same time, Monday to Friday."
     },
     {
      "t": 506.0,
      "s": "S",
      "es": "Para mí, empezar el día a esa hora es muy importante porque me da tranquilidad.",
-     "ko": "저한테는 그 시각에 하루를 시작하는 게 아주 중요해요. 마음이 편해지거든요."
+     "ko": "For me, starting the day at that time is very important because it gives me peace of mind."
     },
     {
      "t": 512.0,
      "s": "C",
      "es": "¿A las seis de la mañana? Eso es muy temprano. Yo no puedo levantarme a esa hora.",
-     "ko": "아침 6시요? 너무 이르다. 저는 그 시각에 못 일어나요."
+     "ko": "At six in the morning? That's very early. I can't get up at that hour."
     },
     {
      "t": 519.0,
      "s": "C",
      "es": "Mi hora de despertar es a las ocho, a veces a las ocho y media si estoy muy cansado.",
-     "ko": "제 기상 시각은 8시, 많이 피곤하면 가끔 8시 반이에요."
+     "ko": "My wake-up time is at eight, sometimes at eight thirty if I'm very tired."
     },
     {
      "t": 524.0,
      "s": "C",
      "es": "¿Y por qué te levantas a una hora tan temprana, Sofía? ¿Tienes que ir a trabajar muy lejos?",
-     "ko": "그런데 왜 그렇게 이른 시각에 일어나요, 소피아? 회사가 아주 멀어요?"
+     "ko": "And why do you get up at such an early hour, Sofía? Do you have to go to work very far away?"
     },
     {
      "t": 531.0,
      "s": "S",
      "es": "No, mi trabajo está cerca, pero me gusta tener mucho tiempo por la mañana.",
-     "ko": "아니요, 회사는 가까워요. 그런데 아침에 시간이 넉넉한 게 좋아요."
+     "ko": "No, my work is nearby, but I like to have a lot of time in the morning."
     },
     {
      "t": 536.0,
      "s": "S",
      "es": "Aquí volvemos a usar la palabra tiempo como duración. Me gusta tomar mi desayuno con calma, sin prisa.",
-     "ko": "여기서 다시 tiempo를 '기간'의 뜻으로 써요. 아침을 서두르지 않고 천천히 먹는 게 좋아요."
+     "ko": "Here we use the word tiempo again as duration. I like to have my breakfast calmly, without rushing."
     },
     {
      "t": 544.0,
      "s": "S",
      "es": "Necesito mi tiempo para beber mi café, leer las noticias y pensar en mi día.",
-     "ko": "커피를 마시고, 뉴스를 읽고, 하루를 생각할 내 시간이 필요해요."
+     "ko": "I need my time to drink my coffee, read the news, and think about my day."
     },
     {
      "t": 549.0,
      "s": "S",
      "es": "Si me levanto a las ocho, siento que no tengo tiempo para nada. Todo es muy rápido.",
-     "ko": "8시에 일어나면 아무것도 할 시간이 없는 것 같아요. 모든 게 너무 빨라요."
+     "ko": "If I get up at eight, I feel like I have no time for anything. Everything is very rushed."
     },
     {
      "t": 555.0,
      "s": "C",
      "es": "Tienes razón. Cuando no tienes tiempo en la mañana, el día empieza con mucho estrés. Yo siempre salgo corriendo de mi casa.",
-     "ko": "맞아요. 아침에 시간이 없으면 하루가 스트레스로 시작해요. 저는 늘 집에서 뛰어나가요."
+     "ko": "You're right. When you don't have time in the morning, the day starts with a lot of stress. I always run out of my house."
     },
     {
      "t": 564.0,
      "s": "C",
      "es": "Pero dime, ¿cuántas veces tomas café por la mañana?",
-     "ko": "그런데 아침에 커피를 몇 번 마셔요?"
+     "ko": "But tell me, how many times do you have coffee in the morning?"
     },
     {
      "t": 568.0,
      "s": "C",
      "es": "Yo, por ejemplo, necesito beber café muchas veces al día para tener energía. Ahí está nuestra tercera palabra.",
-     "ko": "저는 예를 들어 기운을 내려면 하루에 커피를 여러 번 마셔야 해요. 여기 세 번째 단어가 나왔네요."
+     "ko": "I, for example, need to drink coffee many times a day to have energy. There's our third word."
     },
     {
      "t": 577.0,
      "s": "S",
      "es": "Excelente uso de vez. Yo solo tomo café una vez por la mañana. Una taza de café es suficiente para mí.",
-     "ko": "vez를 아주 잘 썼어요. 저는 아침에 커피를 한 번만 마셔요. 커피 한 잔이면 충분해요."
+     "ko": "Excellent use of vez. I only have coffee once in the morning. One cup of coffee is enough for me."
     },
     {
      "t": 584.0,
      "s": "S",
      "es": "Pero durante el resto del día bebo té verde unas dos o tres veces.",
-     "ko": "그런데 나머지 시간에는 녹차를 두세 번 정도 마셔요."
+     "ko": "But during the rest of the day I drink green tea about two or three times."
     },
     {
      "t": 589.0,
      "s": "S",
      "es": "Aprender español y enseñar español online requiere mucha energía, pero prefiero el té. ¿Y tú, Carlos, cuántas veces tomas café?",
-     "ko": "스페인어를 배우고 온라인으로 가르치는 데는 기운이 많이 필요하지만, 저는 차가 좋아요. 카를로스는 커피를 몇 번 마셔요?"
+     "ko": "Learning Spanish and teaching Spanish online takes a lot of energy, but I prefer tea. And you, Carlos, how many times do you have coffee?"
     },
     {
      "t": 599.0,
      "s": "C",
      "es": "Ay, yo creo que tomo café cuatro o cinco veces al día.",
-     "ko": "아, 저는 하루에 네다섯 번 마시는 것 같아요."
+     "ko": "Oh, I think I have coffee four or five times a day."
     },
     {
      "t": 604.0,
      "s": "C",
      "es": "Una vez cuando me levanto, otra vez cuando llego a la oficina, una vez más después de comer… Es un hábito un poco malo.",
-     "ko": "일어날 때 한 번, 회사에 도착해서 또 한 번, 점심 먹고 한 번 더… 좀 나쁜 습관이죠."
+     "ko": "Once when I get up, another time when I get to the office, one more time after lunch... It's a slightly bad habit."
     },
     {
      "t": 613.0,
      "s": "C",
      "es": "Pero bueno, hablemos de la ropa. Cuando te levantas temprano y tienes mucho tiempo, ¿cómo decides qué ropa ponerte? ¿Miras tu teléfono?",
-     "ko": "아무튼, 옷 얘기를 해 봐요. 일찍 일어나서 시간이 많을 때, 뭘 입을지 어떻게 정해요? 휴대폰을 봐요?"
+     "ko": "But anyway, let's talk about clothes. When you get up early and have a lot of time, how do you decide what clothes to wear? Do you look at your phone?"
     },
     {
      "t": 623.0,
      "s": "S",
      "es": "Sí, claro. Y aquí entra el otro significado de tiempo.",
-     "ko": "네, 물론이죠. 여기서 tiempo의 다른 뜻이 나와요."
+     "ko": "Yes, of course. And here the other meaning of tiempo comes in."
     },
     {
      "t": 627.0,
      "s": "S",
      "es": "Lo primero que hago es mirar la aplicación del clima en mi teléfono para saber qué tiempo va a hacer.",
-     "ko": "제일 먼저 휴대폰 날씨 앱을 보고 날씨가 어떨지 확인해요."
+     "ko": "The first thing I do is look at the weather app on my phone to know what the weather is going to be like."
     },
     {
      "t": 634.0,
      "s": "S",
      "es": "Si la aplicación dice que va a hacer mal tiempo, por ejemplo, si va a llover, entonces preparo un paraguas y ropa de abrigo.",
-     "ko": "앱에서 날씨가 나쁠 거라고 하면, 예를 들어 비가 올 거라면 우산과 따뜻한 옷을 챙겨요."
+     "ko": "If the app says the weather is going to be bad, for example, if it's going to rain, then I get an umbrella and warm clothes ready."
     },
     {
      "t": 642.0,
      "s": "S",
      "es": "Si dice que va a hacer buen tiempo, me pongo ropa más ligera.",
-     "ko": "날씨가 좋을 거라고 하면 더 가벼운 옷을 입어요."
+     "ko": "If it says the weather is going to be nice, I put on lighter clothes."
     },
     {
      "t": 646.0,
      "s": "C",
      "es": "Eso es muy inteligente. Yo muchas veces no miro el tiempo, salgo a la calle y de repente llueve, y yo sin paraguas. Es un gran error.",
-     "ko": "아주 똑똑하네요. 저는 날씨를 안 볼 때가 많아서, 밖에 나가면 갑자기 비가 오는데 우산이 없어요. 큰 실수죠."
+     "ko": "That's very smart. Many times I don't check the weather, I go out into the street and suddenly it rains, and I'm without an umbrella. It's a big mistake."
     },
     {
      "t": 656.0,
      "s": "C",
      "es": "Entonces, vamos a repasar esta parte de la rutina para las personas que nos escuchan y quieren aprender español con nosotros.",
-     "ko": "그럼 듣고 계신, 저희와 스페인어를 배우고 싶은 분들을 위해 이 일과 부분을 복습해 봐요."
+     "ko": "So, let's review this part of the routine for the people listening to us who want to learn Spanish with us."
     },
     {
      "t": 665.0,
      "s": "C",
      "es": "Hablamos de la hora de levantarse, del tiempo que pasamos desayunando, del tiempo que hace afuera y de las veces que tomamos café. Todo en la misma mañana.",
-     "ko": "일어나는 시각(hora), 아침 먹는 데 쓰는 시간(tiempo), 바깥 날씨(tiempo), 커피 마시는 횟수(veces)를 이야기했어요. 전부 같은 아침에요."
+     "ko": "We talked about the time to get up, the time we spend having breakfast, the weather outside, and the number of times we have coffee. All in the same morning."
     },
     {
      "t": 676.0,
      "s": "S",
      "es": "Exacto, Carlos, lo has resumido perfectamente. Es un ejercicio maravilloso de Spanish vocabulary para nuestros estudiantes.",
-     "ko": "맞아요, 카를로스, 완벽하게 정리했어요. 학생들에게 아주 좋은 어휘 연습이에요."
+     "ko": "Exactly, Carlos, you've summed it up perfectly. It's a wonderful Spanish vocabulary exercise for our students."
     },
     {
      "t": 685.0,
      "s": "S",
      "es": "Entender esto ayuda mucho a hablar español de forma más natural, como un nativo.",
-     "ko": "이걸 이해하면 원어민처럼 더 자연스럽게 스페인어를 말하는 데 큰 도움이 돼요."
+     "ko": "Understanding this helps a lot to speak Spanish more naturally, like a native."
     }
    ]
   },
   {
-   "title": "어휘 정리 ② rutina · despertar · estrés · hábito · abrigo",
+   "title": "Vocabulary review ② rutina · despertar · estrés · hábito · abrigo",
    "lines": [
     {
      "t": 691.0,
      "s": "S",
      "es": "Ahora vamos a hacer una pequeña pausa para explicar algunas palabras nuevas que hemos usado en esta conversación. Esto es clave en nuestras clases de español.",
-     "ko": "이제 잠깐 멈춰서 이 대화에서 쓴 새 단어들을 설명할게요. 스페인어 수업의 핵심이에요."
+     "ko": "Now we're going to take a short break to explain some new words we've used in this conversation. This is key in our Spanish classes."
     },
     {
      "t": 701.0,
      "s": "S",
      "es": "Rutina son las cosas que hacemos todos los días en el mismo orden.",
-     "ko": "rutina(일과, 루틴)는 매일 같은 순서로 하는 일들이에요."
+     "ko": "Rutina is the things we do every day in the same order."
     },
     {
      "t": 706.0,
      "s": "S",
      "es": "Por ejemplo: \"Mi rutina empieza a las seis de la mañana con un buen desayuno.\"",
-     "ko": "예: \"내 일과는 아침 6시에 든든한 아침 식사로 시작해.\""
+     "ko": "For example: \"My routine starts at six in the morning with a good breakfast.\""
     },
     {
      "t": 712.0,
      "s": "S",
      "es": "Despertar es la acción de abrir los ojos por la mañana y terminar de dormir. \"Yo odio despertar temprano, prefiero dormir más.\"",
-     "ko": "despertar(잠에서 깨다)는 아침에 눈을 뜨고 잠을 끝내는 행동이에요. \"일찍 깨는 거 너무 싫어, 더 자고 싶어.\""
+     "ko": "Despertar is the action of opening your eyes in the morning and finishing sleeping. \"I hate waking up early, I prefer to sleep more.\""
     },
     {
      "t": 722.0,
      "s": "S",
      "es": "Estrés es esa sensación de nervios y tensión cuando tienes prisa o muchas cosas que hacer.",
-     "ko": "estrés(스트레스)는 급하거나 할 일이 많을 때 느끼는 초조함과 긴장감이에요."
+     "ko": "Estrés is that feeling of nerves and tension when you're in a hurry or have lots of things to do."
     },
     {
      "t": 729.0,
      "s": "S",
      "es": "Por ejemplo, cuando no tienes tiempo por la mañana, sientes mucho estrés.",
-     "ko": "예를 들어 아침에 시간이 없으면 스트레스를 많이 받아요."
+     "ko": "For example, when you don't have time in the morning, you feel a lot of stress."
     },
     {
      "t": 735.0,
      "s": "S",
      "es": "Hábito es una costumbre, algo que haces muchas veces casi sin pensar.",
-     "ko": "hábito(습관)는 버릇, 거의 생각 없이 여러 번 하는 일이에요."
+     "ko": "Hábito is a custom, something you do many times almost without thinking."
     },
     {
      "t": 740.0,
      "s": "S",
      "es": "\"Mi hábito es tomar café cuatro veces al día, aunque sé que es mucho.\"",
-     "ko": "\"많다는 건 알지만, 하루에 커피 네 번 마시는 게 내 습관이야.\""
+     "ko": "\"My habit is to drink coffee four times a day, although I know it's a lot.\""
     },
     {
      "t": 745.0,
      "s": "S",
      "es": "Abrigo es la ropa gruesa que usamos cuando hace frío.",
-     "ko": "abrigo(외투, 코트)는 추울 때 입는 두꺼운 옷이에요."
+     "ko": "Abrigo is the thick clothing we use when it's cold."
     },
     {
      "t": 749.0,
      "s": "S",
      "es": "Si hace mal tiempo en invierno, es necesario llevar un abrigo para salir a la calle.",
-     "ko": "겨울에 날씨가 나쁘면 밖에 나갈 때 외투를 꼭 입어야 해요."
+     "ko": "If the weather is bad in winter, it's necessary to wear a coat to go out into the street."
     },
     {
      "t": 755.0,
      "s": "S",
      "es": "Son palabras muy útiles para la vida diaria.",
-     "ko": "일상생활에 아주 유용한 단어들이에요."
+     "ko": "These are very useful words for daily life."
     }
    ]
   },
   {
-   "title": "출근길 — hora punta, perder el tiempo, llegar a tiempo",
+   "title": "The commute — hora punta, perder el tiempo, llegar a tiempo",
    "lines": [
     {
      "t": 757.0,
      "s": "C",
      "es": "Ya entiendo mejor cómo explicar mi mañana en español.",
-     "ko": "이제 제 아침을 스페인어로 어떻게 설명하는지 더 잘 알겠어요."
+     "ko": "Now I understand better how to explain my morning in Spanish."
     },
     {
      "t": 762.0,
      "s": "C",
      "es": "Pero, Sofía, después del desayuno y de prepararte, sales de casa. En el transporte público o en el tráfico, el reloj sigue avanzando.",
-     "ko": "그런데 소피아, 아침을 먹고 준비하고 나면 집을 나서잖아요. 대중교통이나 차 막히는 길에서도 시계는 계속 가요."
+     "ko": "But, Sofía, after breakfast and getting ready, you leave the house. On public transport or in traffic, the clock keeps moving."
     },
     {
      "t": 772.0,
      "s": "C",
      "es": "¿Cómo usas estas tres palabras cuando viajas al trabajo o cuando tienes una cita importante y vas tarde?",
-     "ko": "출근할 때나, 중요한 약속이 있는데 늦을 때 이 세 단어를 어떻게 써요?"
+     "ko": "How do you use these three words when you travel to work, or when you have an important appointment and you're running late?"
     },
     {
      "t": 779.0,
      "s": "S",
      "es": "Esa es una situación que todos vivimos, Carlos, y es una pregunta perfecta para continuar.",
-     "ko": "그건 누구나 겪는 상황이에요, 카를로스. 이어 가기 딱 좋은 질문이네요."
+     "ko": "That's a situation we all experience, Carlos, and it's a perfect question to continue with."
     },
     {
      "t": 786.0,
      "s": "S",
      "es": "Cuando salimos de casa para ir al trabajo, la ciudad es toda una aventura.",
-     "ko": "출근하려고 집을 나서면 도시는 그야말로 모험이에요."
+     "ko": "When we leave the house to go to work, the city is a whole adventure."
     },
     {
      "t": 792.0,
      "s": "S",
      "es": "Aquí las palabras tiempo, hora y vez son fundamentales para comunicarte como un español nativo.",
-     "ko": "여기서 tiempo, hora, vez는 원어민처럼 소통하는 데 꼭 필요해요."
+     "ko": "Here the words tiempo, hora, and vez are essential for communicating like a native Spaniard."
     },
     {
      "t": 801.0,
      "s": "S",
      "es": "Por ejemplo, en mi viaje diario siempre trato de evitar la famosa hora punta.",
-     "ko": "예를 들어 저는 매일 출근길에 그 유명한 hora punta(출퇴근 시간대)를 늘 피하려고 해요."
+     "ko": "For example, on my daily commute I always try to avoid the famous rush hour."
     },
     {
      "t": 808.0,
      "s": "C",
      "es": "¿La hora punta? Entiendo que hora es el momento del reloj, pero ¿qué significa exactamente hora punta? ¿Es cuando hay muchos coches en la calle?",
-     "ko": "hora punta요? hora가 시계의 시각인 건 알겠는데, hora punta는 정확히 뭐예요? 길에 차가 많을 때예요?"
+     "ko": "Rush hour? I understand that hora is the moment on the clock, but what exactly does \"hora punta\" mean? Is it when there are lots of cars on the street?"
     },
     {
      "t": 818.0,
      "s": "S",
      "es": "Exactamente. La hora punta es ese momento específico de la mañana o de la tarde cuando todo el mundo va al trabajo o regresa a casa.",
-     "ko": "맞아요. hora punta는 모두가 출근하거나 집에 돌아가는 아침이나 저녁의 특정한 때예요."
+     "ko": "Exactly. Rush hour is that specific moment in the morning or afternoon when everybody goes to work or comes back home."
     },
     {
      "t": 829.0,
      "s": "S",
      "es": "A esa hora, las calles están llenas, hay mucho tráfico.",
-     "ko": "그 시각에는 길이 꽉 차고 차가 많이 막혀요."
+     "ko": "At that hour, the streets are full and there's a lot of traffic."
     },
     {
      "t": 833.0,
      "s": "S",
      "es": "Si viajas a esa hora, necesitas más tiempo para llegar a tu destino. El viaje no dura diez minutos, dura mucho más tiempo.",
-     "ko": "그 시각에 이동하면 목적지까지 시간이 더 걸려요. 10분이 아니라 훨씬 오래 걸리죠."
+     "ko": "If you travel at that hour, you need more time to reach your destination. The trip doesn't take ten minutes, it takes much longer."
     },
     {
      "t": 842.0,
      "s": "C",
      "es": "¡Uf! Sí. El tráfico en mi ciudad es terrible. Muchas veces, cuando hay tráfico, siento que pierdo mi tiempo.",
-     "ko": "휴! 맞아요. 우리 도시 교통은 끔찍해요. 차가 막히면 시간을 버리는 기분이 들 때가 많아요."
+     "ko": "Ugh! Yes. The traffic in my city is terrible. Many times, when there's traffic, I feel like I'm wasting my time."
     },
     {
      "t": 850.0,
      "s": "C",
      "es": "Estar en el coche sin moverme me produce mucho estrés. ¿Cuántas veces a la semana te encuentras con mucho tráfico, Sofía?",
-     "ko": "차 안에서 꼼짝 못 하면 스트레스가 엄청나요. 소피아는 일주일에 몇 번이나 심하게 막혀요?"
+     "ko": "Sitting in the car without moving causes me a lot of stress. How many times a week do you run into heavy traffic, Sofía?"
     },
     {
      "t": 858.0,
      "s": "S",
      "es": "Afortunadamente, no muchas veces. Intento salir de casa un poco antes de la hora punta para evitar los coches.",
-     "ko": "다행히 많지 않아요. 차를 피하려고 출퇴근 시간대보다 조금 일찍 집을 나서려고 해요."
+     "ko": "Fortunately, not many times. I try to leave home a little before rush hour to avoid the cars."
     },
     {
      "t": 866.0,
      "s": "S",
      "es": "Pero tienes razón. Usar la expresión perder el tiempo es perfecto en esa situación.",
-     "ko": "그래도 당신 말이 맞아요. 그 상황엔 'perder el tiempo(시간을 낭비하다)'라는 표현이 딱이에요."
+     "ko": "But you're right. Using the expression \"perder el tiempo\" is perfect in that situation."
     },
     {
      "t": 872.0,
      "s": "S",
      "es": "Perder el tiempo significa usar tu tiempo de una forma que no es útil o productiva. Estar parado en el coche es perder el tiempo.",
-     "ko": "perder el tiempo는 쓸모없거나 생산적이지 않게 시간을 쓰는 거예요. 차 안에 멈춰 있는 건 시간 낭비죠."
+     "ko": "Perder el tiempo means using your time in a way that isn't useful or productive. Sitting stopped in the car is a waste of time."
     },
     {
      "t": 881.0,
      "s": "S",
      "es": "Para no perder el tiempo, muchas veces escucho música en español o repaso nuestro vocabulario español mientras voy en el autobús.",
-     "ko": "시간을 낭비하지 않으려고, 버스 타고 가면서 스페인어 음악을 듣거나 어휘를 복습할 때가 많아요."
+     "ko": "So as not to waste time, I often listen to music in Spanish or review our Spanish vocabulary while I'm on the bus."
     },
     {
      "t": 890.0,
      "s": "S",
      "es": "Es una forma excelente de mejorar el español y practicar la comprensión auditiva mientras viajo.",
-     "ko": "이동하면서 스페인어를 늘리고 듣기 연습을 하는 아주 좋은 방법이에요."
+     "ko": "It's an excellent way to improve your Spanish and practice listening comprehension while I travel."
     },
     {
      "t": 896.0,
      "s": "C",
      "es": "Es una gran idea. Escuchar a personas hablar español mientras viajas es muy productivo y es perfecto para no perder el tiempo.",
-     "ko": "좋은 생각이에요. 이동하면서 스페인어 대화를 듣는 건 아주 생산적이고, 시간 낭비하지 않기에 딱이에요."
+     "ko": "That's a great idea. Listening to people speak Spanish while you travel is very productive and perfect for not wasting time."
     },
     {
      "t": 905.0,
      "s": "C",
      "es": "Yo hago lo mismo, escucho tus episodios muchas veces en el coche.",
-     "ko": "저도 똑같이 해요. 차에서 당신 에피소드를 여러 번 들어요."
+     "ko": "I do the same thing, I listen to your episodes many times in the car."
     },
     {
      "t": 909.0,
      "s": "C",
      "es": "Pero volviendo al tema de los horarios y de llegar tarde: en inglés decimos \"to be on time\". ¿Cómo se dice eso en español?",
-     "ko": "그런데 시간표와 지각 얘기로 돌아가면, 영어로는 'to be on time'이라고 하잖아요. 스페인어로는 뭐라고 해요?"
+     "ko": "But going back to the topic of schedules and arriving late: in English we say \"to be on time.\" How do you say that in Spanish?"
     },
     {
      "t": 917.0,
      "s": "C",
      "es": "¿Usamos la palabra hora o la palabra tiempo? Porque yo siempre me confundo.",
-     "ko": "hora를 써요, tiempo를 써요? 저는 늘 헷갈려요."
+     "ko": "Do we use the word hora or the word tiempo? Because I always get confused."
     },
     {
      "t": 923.0,
      "s": "S",
      "es": "Esa es una pregunta fantástica y muy importante en nuestras clases de español. Presta mucha atención.",
-     "ko": "아주 멋지고 중요한 질문이에요. 잘 들으세요."
+     "ko": "That's a fantastic and very important question in our Spanish classes. Pay close attention."
     },
     {
      "t": 930.0,
      "s": "S",
      "es": "Aunque miramos el reloj para saber el momento exacto, para decir \"to be on time\" usamos la palabra tiempo. Decimos \"llegar a tiempo\".",
-     "ko": "정확한 시각은 시계를 보고 알지만, 'to be on time'을 말할 때는 tiempo를 써요. 'llegar a tiempo(제때 도착하다)'라고 해요."
+     "ko": "Although we look at the clock to know the exact moment, to say \"to be on time\" we use the word tiempo. We say \"llegar a tiempo.\""
     },
     {
      "t": 941.0,
      "s": "S",
      "es": "Por ejemplo: \"Hoy no hay tráfico. Voy a llegar a tiempo a mi reunión del trabajo.\"",
-     "ko": "예: \"오늘은 안 막혀. 회사 회의에 제때 도착할 거야.\""
+     "ko": "For example: \"Today there's no traffic. I'm going to arrive on time for my work meeting.\""
     },
     {
      "t": 946.0,
      "s": "S",
      "es": "Es una de esas frases en español muy comunes que debes memorizar.",
-     "ko": "꼭 외워야 할 아주 흔한 스페인어 표현 중 하나예요."
+     "ko": "It's one of those very common Spanish phrases that you should memorize."
     },
     {
      "t": 951.0,
      "s": "C",
      "es": "Ah, entonces no decimos \"llegar a la hora\", decimos \"llegar a tiempo\".",
-     "ko": "아, 그럼 'llegar a la hora'가 아니라 'llegar a tiempo'라고 하는군요."
+     "ko": "Ah, so we don't say \"llegar a la hora,\" we say \"llegar a tiempo.\""
     },
     {
      "t": 956.0,
      "s": "C",
      "es": "Es un poco raro para mí, porque la reunión del trabajo es a una hora específica, en un momento exacto.",
-     "ko": "저한텐 좀 이상해요. 회사 회의는 특정한 시각, 정확한 때에 있잖아요."
+     "ko": "It's a bit strange for me, because the work meeting is at a specific hour, at an exact moment."
     },
     {
      "t": 963.0,
      "s": "S",
      "es": "Lo sé, Carlos. Entiendo perfectamente tu confusión. Al principio, aprender español puede parecer un pequeño rompecabezas.",
-     "ko": "알아요, 카를로스. 헷갈리는 거 충분히 이해해요. 처음엔 스페인어 배우기가 작은 퍼즐 같을 수 있어요."
+     "ko": "I know, Carlos. I completely understand your confusion. At first, learning Spanish can seem like a little puzzle."
     },
     {
      "t": 972.0,
      "s": "S",
      "es": "Pero piensa que llegar a tiempo significa que tienes la cantidad de tiempo suficiente para llegar antes de que el evento empiece.",
-     "ko": "그런데 llegar a tiempo는 일이 시작되기 전에 도착할 만큼 시간이 충분하다는 뜻이라고 생각해 보세요."
+     "ko": "But think of it this way: arriving \"a tiempo\" means that you have enough time to get there before the event starts."
     },
     {
      "t": 981.0,
      "s": "S",
      "es": "Es verdad que también puedes decir \"llegar a la hora acordada\", pero la expresión \"llegar a tiempo\" es muchísimo más común y natural para conversar.",
-     "ko": "'llegar a la hora acordada(약속한 시각에 도착하다)'라고 해도 되지만, 대화에서는 'llegar a tiempo'가 훨씬 흔하고 자연스러워요."
+     "ko": "It's true that you can also say \"llegar a la hora acordada,\" but the expression \"llegar a tiempo\" is much more common and natural for conversation."
     },
     {
      "t": 991.0,
      "s": "S",
      "es": "Si quieres hablar español de forma fluida, usa \"llegar a tiempo\". ¿Entendido?",
-     "ko": "스페인어를 유창하게 하고 싶다면 'llegar a tiempo'를 쓰세요. 알겠죠?"
+     "ko": "If you want to speak Spanish fluently, use \"llegar a tiempo.\" Understood?"
     },
     {
      "t": 996.0,
      "s": "C",
      "es": "Llegar a tiempo. Lo voy a escribir ahora mismo en mi cuaderno de apuntes.",
-     "ko": "llegar a tiempo. 지금 바로 노트에 적어 둘게요."
+     "ko": "Llegar a tiempo. I'm going to write it down in my notebook right now."
     },
     {
      "t": 1001.0,
      "s": "C",
      "es": "¿Y si el tren o el autobús tienen un problema y llego tarde? ¿Cómo explico eso usando nuestras tres famosas palabras?",
-     "ko": "그럼 기차나 버스에 문제가 생겨서 늦으면요? 우리의 유명한 세 단어로 어떻게 설명해요?"
+     "ko": "And what if the train or the bus has a problem and I'm late? How do I explain that using our three famous words?"
     },
     {
      "t": 1010.0,
      "s": "C",
      "es": "Por ejemplo, si el tren se avería y no funciona una vez a la semana.",
-     "ko": "예를 들어 기차가 일주일에 한 번 고장 나서 안 다니면요."
+     "ko": "For example, if the train breaks down and doesn't run once a week."
     },
     {
      "t": 1014.0,
      "s": "S",
      "es": "Si el medio de transporte tiene problemas, puedes usar la palabra vez. Puedes decir: \"A veces el autobús tiene retraso.\"",
-     "ko": "교통수단에 문제가 있으면 vez를 쓸 수 있어요. \"가끔 버스가 늦어\"라고 할 수 있죠."
+     "ko": "If the means of transport has problems, you can use the word vez. You can say: \"Sometimes the bus is delayed.\""
     },
     {
      "t": 1023.0,
      "s": "S",
      "es": "Recuerda que \"a veces\" significa que ocurre en algunas ocasiones, pero no todos los días.",
-     "ko": "'a veces'는 가끔 일어나지만 매일은 아니라는 뜻이라는 것 기억하세요."
+     "ko": "Remember that \"a veces\" means it happens on some occasions, but not every day."
     },
     {
      "t": 1029.0,
      "s": "S",
      "es": "O también puedes decir a tu jefe: \"Lo siento mucho, esta es la segunda vez en la semana que llego tarde por culpa del tráfico.\"",
-     "ko": "아니면 상사에게 \"정말 죄송합니다. 차가 막혀서 이번 주에 두 번째로 늦었어요\"라고 할 수도 있어요."
+     "ko": "Or you can also say to your boss: \"I'm very sorry, this is the second time this week that I've been late because of the traffic.\""
     },
     {
      "t": 1038.0,
      "s": "S",
      "es": "Así usas la palabra vez para contar las ocasiones exactas en las que llegas tarde.",
-     "ko": "이렇게 vez로 늦은 횟수를 정확히 세는 거예요."
+     "ko": "That's how you use the word vez to count the exact occasions on which you're late."
     },
     {
      "t": 1045.0,
      "s": "C",
      "es": "Claro, contar las ocasiones. Esta es la primera vez, esta es la segunda vez. Es muy lógico.",
-     "ko": "그렇죠, 횟수를 세는 거네요. 이번이 첫 번째, 이번이 두 번째. 아주 논리적이에요."
+     "ko": "Right, counting occasions. This is the first time, this is the second time. It's very logical."
     },
     {
      "t": 1051.0,
      "s": "C",
      "es": "Lo peor es cuando llego tarde a la oficina y mi jefe siempre mira su reloj de pulsera y me pregunta con voz muy seria: \"¿Qué hora es, Carlos?\"",
-     "ko": "최악은 회사에 늦게 도착했는데 상사가 늘 손목시계를 보면서 아주 진지한 목소리로 \"카를로스, 지금 몇 시죠?\"라고 물을 때예요."
+     "ko": "The worst is when I arrive late at the office and my boss always looks at his wristwatch and asks me in a very serious voice: \"What time is it, Carlos?\""
     },
     {
      "t": 1061.0,
      "s": "C",
      "es": "Y yo me pongo muy nervioso. No me gusta nada esa pregunta en ese contexto.",
-     "ko": "그러면 저는 엄청 긴장해요. 그 상황에서 그 질문은 정말 싫어요. (웃음)"
+     "ko": "And I get very nervous. I don't like that question at all in that context."
     },
     {
      "t": 1067.0,
      "s": "S",
      "es": "Pobre Carlos. Sí, te entiendo muy bien.",
-     "ko": "불쌍한 카를로스. 네, 정말 이해해요."
+     "ko": "Poor Carlos. Yes, I understand you very well."
     },
     {
      "t": 1070.0,
      "s": "S",
      "es": "Cuando alguien te pregunta qué hora es con tono serio, justo cuando entras por la puerta llegando tarde, definitivamente no es una buena señal.",
-     "ko": "늦게 문을 들어서는 바로 그때 누가 진지한 말투로 몇 시냐고 물으면, 분명 좋은 신호가 아니죠."
+     "ko": "When someone asks you what time it is in a serious tone, just as you walk through the door arriving late, it's definitely not a good sign."
     },
     {
      "t": 1080.0,
      "s": "S",
      "es": "Es mejor siempre mirar la hora en tu propio teléfono antes de salir de casa y calcular muy bien el tiempo del viaje.",
-     "ko": "집을 나서기 전에 늘 내 휴대폰으로 시각을 확인하고, 이동 시간을 잘 계산하는 게 좋아요."
+     "ko": "It's always better to check the time on your own phone before leaving the house and to calculate the travel time very carefully."
     },
     {
      "t": 1088.0,
      "s": "S",
      "es": "Y, por supuesto, mirar también el tiempo meteorológico, porque si llueve hay más tráfico y necesitas más tiempo.",
-     "ko": "그리고 물론 날씨도 확인하세요. 비가 오면 더 막히고 시간이 더 필요하니까요."
+     "ko": "And, of course, also check the weather, because if it rains there's more traffic and you need more time."
     }
    ]
   },
   {
-   "title": "어휘 정리 ③ hora punta · llegar a tiempo · perder el tiempo · retraso · a veces",
+   "title": "Vocabulary review ③ hora punta · llegar a tiempo · perder el tiempo · retraso · a veces",
    "lines": [
     {
      "t": 1096.0,
      "s": "S",
      "es": "Vamos a aprovechar este momento de calma para hacer nuestra pausa habitual y analizar algunas palabras clave que hemos utilizado en este bloque.",
-     "ko": "이 차분한 순간을 활용해서 늘 하는 '잠깐 멈춤'을 하고, 이 부분에서 쓴 핵심 단어들을 분석해 볼게요."
+     "ko": "Let's take advantage of this calm moment to do our usual pause and analyze some key words that we've used in this block."
     },
     {
      "t": 1105.0,
      "s": "S",
      "es": "Este ejercicio es vital para escuchar español y comprenderlo al cien por cien.",
-     "ko": "이 연습은 스페인어를 듣고 100% 이해하는 데 꼭 필요해요."
+     "ko": "This exercise is vital for listening to Spanish and understanding it one hundred percent."
     },
     {
      "t": 1110.0,
      "s": "S",
      "es": "Hora punta. Es el momento del día en el que hay más tráfico en las calles y más personas usando el transporte público.",
-     "ko": "hora punta(출퇴근 시간대, 러시아워). 하루 중 길에 차가 가장 많고 대중교통 이용자가 가장 많은 때예요."
+     "ko": "Hora punta. It's the time of day when there's the most traffic on the streets and the most people using public transport."
     },
     {
      "t": 1119.0,
      "s": "S",
      "es": "Normalmente esto ocurre por la mañana, cuando la gente va al trabajo, o cuando regresa a casa.",
-     "ko": "보통 사람들이 출근하는 아침이나 퇴근하는 때에 생겨요."
+     "ko": "Normally this happens in the morning, when people go to work, or when they return home."
     },
     {
      "t": 1125.0,
      "s": "S",
      "es": "Llegar a tiempo es una expresión muy útil. Significa llegar a un lugar en el momento correcto o antes de la hora en la que empieza una actividad, sin llegar tarde.",
-     "ko": "llegar a tiempo(제때 도착하다)는 아주 유용한 표현이에요. 늦지 않게, 알맞은 때나 활동이 시작하는 시각 전에 도착한다는 뜻이에요."
+     "ko": "Llegar a tiempo is a very useful expression. It means arriving at a place at the right moment or before the time an activity starts, without being late."
     },
     {
      "t": 1136.0,
      "s": "S",
      "es": "Por ejemplo, llegar a tiempo a una clase.",
-     "ko": "예: 수업에 제때 도착하다."
+     "ko": "For example, arriving on time for a class."
     },
     {
      "t": 1139.0,
      "s": "S",
      "es": "Perder el tiempo es no aprovechar los minutos o las horas.",
-     "ko": "perder el tiempo(시간을 낭비하다)는 분이나 시간을 제대로 쓰지 못하는 거예요."
+     "ko": "Perder el tiempo is not making the most of the minutes or the hours."
     },
     {
      "t": 1143.0,
      "s": "S",
      "es": "Si estás tres horas mirando cosas sin importancia en internet en lugar de estudiar, estás perdiendo el tiempo. Significa no ser productivo.",
-     "ko": "공부 대신 인터넷에서 별것 아닌 걸 세 시간 보고 있으면 시간을 낭비하는 거예요. 생산적이지 않다는 뜻이죠."
+     "ko": "If you spend three hours looking at unimportant things on the internet instead of studying, you're wasting time. It means not being productive."
     },
     {
      "t": 1154.0,
      "s": "S",
      "es": "Retraso significa que algo ocurre o llega más tarde de la hora oficial.",
-     "ko": "retraso(지연)는 무언가가 공식 시각보다 늦게 일어나거나 도착하는 거예요."
+     "ko": "Retraso means that something happens or arrives later than the official time."
     },
     {
      "t": 1159.0,
      "s": "S",
      "es": "Los trenes o los autobuses muchas veces tienen retraso cuando hace mal tiempo o hay accidentes.",
-     "ko": "날씨가 나쁘거나 사고가 나면 기차나 버스가 늦을 때가 많아요."
+     "ko": "Trains or buses are often delayed when the weather is bad or there are accidents."
     },
     {
      "t": 1165.0,
      "s": "S",
      "es": "A veces es una expresión de frecuencia que usamos muchísimo. Significa algunas veces sí y otras veces no. Ocurre de manera ocasional.",
-     "ko": "a veces(가끔)는 아주 많이 쓰는 빈도 표현이에요. 어떤 때는 그렇고 어떤 때는 아니라는 뜻이에요. 이따금 일어나죠."
+     "ko": "A veces is a frequency expression that we use a lot. It means sometimes yes and other times no. It happens occasionally."
     },
     {
      "t": 1176.0,
      "s": "S",
      "es": "Por ejemplo: \"A veces voy caminando, pero normalmente voy en coche.\"",
-     "ko": "예: \"가끔은 걸어가지만, 보통은 차로 가.\""
+     "ko": "For example: \"Sometimes I walk, but normally I go by car.\""
     }
    ]
   },
   {
-   "title": "주말 — pasar tiempo, quedar, la primera vez",
+   "title": "The weekend — pasar tiempo, quedar, la primera vez",
    "lines": [
     {
      "t": 1181.0,
      "s": "C",
      "es": "Me encantan estas explicaciones, Sofía. Son muy claras.",
-     "ko": "이 설명들 정말 좋아요, 소피아. 아주 명확해요."
+     "ko": "I love these explanations, Sofía. They're very clear."
     },
     {
      "t": 1184.0,
      "s": "C",
      "es": "Ahora me siento mucho más seguro cuando viajo al trabajo y tengo que explicar mi ruta en español.",
-     "ko": "이제 출근하면서 제 경로를 스페인어로 설명해야 할 때 훨씬 자신 있어요."
+     "ko": "Now I feel much more confident when I travel to work and have to explain my route in Spanish."
     },
     {
      "t": 1190.0,
      "s": "C",
      "es": "Ya sé diferenciar el tiempo del viaje, la hora de llegada y las veces que llego tarde a un sitio.",
-     "ko": "이동 시간(tiempo), 도착 시각(hora), 어딘가에 늦는 횟수(veces)를 구분할 줄 알게 됐어요."
+     "ko": "I can already tell apart the travel time, the arrival time, and the number of times I'm late to a place."
     },
     {
      "t": 1196.0,
      "s": "C",
      "es": "Pero la rutina de trabajo de lunes a viernes es una cosa, y el fin de semana es otra muy distinta.",
-     "ko": "그런데 월요일부터 금요일까지의 업무 일과와 주말은 완전히 다르잖아요."
+     "ko": "But the work routine from Monday to Friday is one thing, and the weekend is a very different one."
     },
     {
      "t": 1203.0,
      "s": "C",
      "es": "Cuando llega el sábado y el domingo, el ritmo de vida cambia totalmente. Ya no miramos tanto el reloj ni hay tanta prisa.",
-     "ko": "토요일과 일요일이 되면 생활 리듬이 완전히 바뀌어요. 시계를 그렇게 많이 보지도 않고, 그렇게 서두르지도 않죠."
+     "ko": "When Saturday and Sunday arrive, the pace of life changes completely. We no longer look at the clock so much, and there isn't so much rush."
     },
     {
      "t": 1211.0,
      "s": "C",
      "es": "¿Cómo usamos tiempo, hora y vez cuando hablamos de nuestras aficiones, los deportes, las salidas con amigos o las cosas que hacemos para divertirnos?",
-     "ko": "취미, 운동, 친구와의 외출, 즐기려고 하는 일들을 말할 때는 tiempo, hora, vez를 어떻게 써요?"
+     "ko": "How do we use tiempo, hora, and vez when we talk about our hobbies, sports, outings with friends, or the things we do to have fun?"
     },
     {
      "t": 1221.0,
      "s": "S",
      "es": "El fin de semana. Esa es, sin duda, la mejor parte de la semana, Carlos.",
-     "ko": "주말. 그건 확실히 일주일 중 최고의 부분이죠, 카를로스."
+     "ko": "The weekend. That is, without a doubt, the best part of the week, Carlos."
     },
     {
      "t": 1227.0,
      "s": "S",
      "es": "El ritmo cambia totalmente, y la forma de usar nuestras tres palabras también se vuelve más relajada.",
-     "ko": "리듬이 완전히 바뀌고, 세 단어를 쓰는 방식도 더 느긋해져요."
+     "ko": "The pace changes completely, and the way we use our three words also becomes more relaxed."
     },
     {
      "t": 1235.0,
      "s": "S",
      "es": "Cuando hablamos de nuestras aficiones y de relajarnos, la expresión más común es \"pasar tiempo\".",
-     "ko": "취미와 휴식을 이야기할 때 가장 흔한 표현은 'pasar tiempo(시간을 보내다)'예요."
+     "ko": "When we talk about our hobbies and relaxing, the most common expression is \"pasar tiempo.\""
     },
     {
      "t": 1243.0,
      "s": "S",
      "es": "Por ejemplo, el sábado me encanta pasar tiempo con mi familia o pasar tiempo al aire libre.",
-     "ko": "예를 들어 토요일에는 가족과 시간을 보내거나 야외에서 시간을 보내는 게 정말 좋아요."
+     "ko": "For example, on Saturday I love spending time with my family or spending time outdoors."
     },
     {
      "t": 1252.0,
      "s": "S",
      "es": "Aquí tiempo significa esos momentos preciosos que usamos para nosotros mismos.",
-     "ko": "여기서 tiempo는 우리 자신을 위해 쓰는 소중한 순간들을 뜻해요."
+     "ko": "Here tiempo means those precious moments that we use for ourselves."
     },
     {
      "t": 1259.0,
      "s": "C",
      "es": "Me encanta esa expresión. Pasar tiempo con amigos es lo mejor que hay.",
-     "ko": "그 표현 정말 좋아요. 친구들과 시간을 보내는 게 최고죠."
+     "ko": "I love that expression. Spending time with friends is the best thing there is."
     },
     {
      "t": 1264.0,
      "s": "C",
      "es": "Yo, por ejemplo, los fines de semana siempre intento tener mucho tiempo libre. Me gusta leer, caminar por el parque o simplemente descansar.",
-     "ko": "저는 예를 들어 주말엔 늘 자유 시간을 많이 가지려고 해요. 책 읽고, 공원을 걷거나, 그냥 쉬는 게 좋아요."
+     "ko": "I, for example, on weekends always try to have a lot of free time. I like to read, walk in the park, or simply rest."
     },
     {
      "t": 1274.0,
      "s": "C",
      "es": "Pero cuando quiero ver a mis amigos, siempre usamos el teléfono para organizar el plan. Yo siempre les pregunto: \"¿A qué hora nos vemos?\"",
-     "ko": "그런데 친구들을 만나고 싶을 땐 늘 휴대폰으로 약속을 잡아요. 늘 \"몇 시에 볼까?\"라고 물어요."
+     "ko": "But when I want to see my friends, we always use the phone to organize the plan. I always ask them: \"What time are we meeting?\""
     },
     {
      "t": 1283.0,
      "s": "S",
      "es": "Muy bien, ese es un uso perfecto para hablar como un español nativo.",
-     "ko": "아주 좋아요. 원어민처럼 말하는 완벽한 용법이에요."
+     "ko": "Very good, that's a perfect use for speaking like a native Spaniard."
     },
     {
      "t": 1288.0,
      "s": "S",
      "es": "Para encontrarnos con personas siempre fijamos una hora, y tenemos un verbo especial en español para esto: el verbo quedar.",
-     "ko": "사람을 만나려면 늘 시각을 정하는데, 스페인어에는 이걸 위한 특별한 동사가 있어요. quedar예요."
+     "ko": "To meet up with people we always set a time, and we have a special verb in Spanish for this: the verb quedar."
     },
     {
      "t": 1298.0,
      "s": "S",
      "es": "Quedar significa acordar una cita para ver a alguien.",
-     "ko": "quedar는 누군가를 만나려고 약속을 정한다는 뜻이에요."
+     "ko": "Quedar means to arrange an appointment to see someone."
     },
     {
      "t": 1303.0,
      "s": "S",
      "es": "Así que puedes decir: \"¿A qué hora quedamos para ir al cine?\" O: \"Hemos quedado a la hora de cenar.\"",
-     "ko": "그래서 \"영화 보러 몇 시에 만날까?\", \"저녁 먹을 시간에 만나기로 했어\"라고 할 수 있어요."
+     "ko": "So you can say: \"What time shall we meet to go to the movies?\" Or: \"We've arranged to meet at dinner time.\""
     },
     {
      "t": 1310.0,
      "s": "S",
      "es": "Es una de las frases en español más usadas los fines de semana.",
-     "ko": "주말에 가장 많이 쓰는 스페인어 표현 중 하나예요."
+     "ko": "It's one of the most used Spanish phrases on weekends."
     },
     {
      "t": 1316.0,
      "s": "C",
      "es": "Ah, el verbo quedar es muy útil. Entonces, si quiero ver un partido de fútbol con mis amigos, pregunto: \"¿A qué hora es el partido?\"",
-     "ko": "아, quedar 정말 유용하네요. 그럼 친구들이랑 축구 경기를 보고 싶으면 \"경기 몇 시야?\"라고 묻고,"
+     "ko": "Ah, the verb quedar is very useful. So, if I want to watch a soccer game with my friends, I ask: \"What time is the game?\""
     },
     {
      "t": 1325.0,
      "s": "C",
      "es": "Y luego pregunto: \"¿A qué hora quedamos en el bar?\"",
-     "ko": "그다음 \"바에서 몇 시에 만날까?\"라고 묻는 거죠."
+     "ko": "And then I ask: \"What time shall we meet at the bar?\""
     },
     {
      "t": 1329.0,
      "s": "C",
      "es": "Y, Sofía, ¿cómo usamos la palabra vez cuando hablamos de nuestros pasatiempos o deportes?",
-     "ko": "그리고 소피아, 취미나 운동을 이야기할 때 vez는 어떻게 써요?"
+     "ko": "And, Sofía, how do we use the word vez when we talk about our pastimes or sports?"
     },
     {
      "t": 1335.0,
      "s": "S",
      "es": "Pues la usamos exactamente igual que en la rutina, para indicar la frecuencia.",
-     "ko": "일과에서와 똑같이 빈도를 나타낼 때 써요."
+     "ko": "Well, we use it exactly the same as in the routine, to indicate frequency."
     },
     {
      "t": 1341.0,
      "s": "S",
      "es": "Si te gusta mucho jugar al tenis, puedes decir: \"Juego al tenis tres veces el fin de semana.\"",
-     "ko": "테니스를 아주 좋아하면 \"주말에 테니스를 세 번 쳐\"라고 할 수 있어요."
+     "ko": "If you really like playing tennis, you can say: \"I play tennis three times on the weekend.\""
     },
     {
      "t": 1348.0,
      "s": "S",
      "es": "Pero también la usamos para hablar de experiencias nuevas.",
-     "ko": "그런데 새로운 경험을 말할 때도 써요."
+     "ko": "But we also use it to talk about new experiences."
     },
     {
      "t": 1352.0,
      "s": "S",
      "es": "Por ejemplo, si vas a probar un restaurante nuevo el sábado por la noche, puedes decir: \"Es la primera vez que como en este lugar.\"",
-     "ko": "예를 들어 토요일 밤에 새 식당에 가 보면 \"여기서 먹는 건 처음이야\"라고 할 수 있어요."
+     "ko": "For example, if you're going to try a new restaurant on Saturday night, you can say: \"It's the first time I'm eating at this place.\""
     },
     {
      "t": 1362.0,
      "s": "S",
      "es": "Aprender español y hablar de tus experiencias pasadas es un gran ejercicio de Spanish comprehension practice.",
-     "ko": "스페인어를 배우면서 지난 경험을 이야기하는 건 아주 좋은 이해력 연습이에요."
+     "ko": "Learning Spanish and talking about your past experiences is a great Spanish comprehension practice exercise."
     },
     {
      "t": 1370.0,
      "s": "C",
      "es": "Claro, experiencias nuevas. Recuerdo que la primera vez que jugué al pádel fue un desastre total.",
-     "ko": "그렇죠, 새로운 경험. 처음 파델을 쳤을 때 완전 엉망이었던 게 기억나요."
+     "ko": "Right, new experiences. I remember that the first time I played padel it was a total disaster."
     },
     {
      "t": 1377.0,
      "s": "C",
      "es": "Me caí al suelo tres veces en una sola hora. Mis amigos se rieron mucho.",
-     "ko": "딱 한 시간 동안 세 번이나 넘어졌어요. 친구들이 엄청 웃었죠."
+     "ko": "I fell on the ground three times in a single hour. My friends laughed a lot."
     },
     {
      "t": 1382.0,
      "s": "C",
      "es": "Pero bueno, ahora juego mejor. Juego al menos una vez por semana.",
-     "ko": "그래도 지금은 더 잘 쳐요. 적어도 일주일에 한 번은 쳐요."
+     "ko": "But anyway, now I play better. I play at least once a week."
     },
     {
      "t": 1387.0,
      "s": "S",
      "es": "Oh, pobre Carlos. Todos tenemos pequeños accidentes cuando aprendemos algo nuevo, igual que cuando empezamos a hablar un nuevo idioma.",
-     "ko": "오, 불쌍한 카를로스. 새 언어를 말하기 시작할 때처럼, 뭔가 새로 배울 땐 누구나 작은 사고가 있죠."
+     "ko": "Oh, poor Carlos. We all have little accidents when we learn something new, just like when we start speaking a new language."
     },
     {
      "t": 1397.0,
      "s": "S",
      "es": "Lo importante es intentar las cosas muchas veces hasta mejorar.",
-     "ko": "중요한 건 나아질 때까지 여러 번 시도하는 거예요."
+     "ko": "The important thing is to try things many times until you improve."
     },
     {
      "t": 1402.0,
      "s": "S",
      "es": "Y hablando de mejorar, este es un momento perfecto para recordar a las personas que nos escuchan que, si quieren apoyar a Español Auténtico, pueden suscribirse al canal, dejar un me gusta, y si quieren ayudarnos aún más, pueden abonarse y hacerse miembros.",
-     "ko": "나아지는 얘기가 나온 김에, 듣고 계신 분들께 다시 알려 드릴게요. Español Auténtico를 응원하고 싶다면 구독과 좋아요를, 더 돕고 싶다면 멤버 가입을 해 주세요."
+     "ko": "And speaking of improving, this is a perfect moment to remind the people listening to us that, if they want to support Español Auténtico, they can subscribe to the channel, leave a like, and if they want to help us even more, they can subscribe to the membership and become members."
     },
     {
      "t": 1419.0,
      "s": "S",
      "es": "Es una gran forma de apoyo para que podamos seguir creando estas clases de español para todos.",
-     "ko": "저희가 모두를 위한 스페인어 수업을 계속 만들 수 있게 하는 큰 응원이에요."
+     "ko": "It's a great form of support so that we can keep creating these Spanish classes for everyone."
     },
     {
      "t": 1426.0,
      "s": "C",
      "es": "Sí, por favor, el apoyo de ustedes es lo que hace posible este podcast.",
-     "ko": "네, 꼭이요. 여러분의 응원이 이 팟캐스트를 가능하게 해요."
+     "ko": "Yes, please, your support is what makes this podcast possible."
     },
     {
      "t": 1432.0,
      "s": "C",
      "es": "Además, nos encanta leerlos. ¿Por qué no nos dejan un comentario abajo?",
-     "ko": "그리고 저희는 댓글 읽는 걸 정말 좋아해요. 아래에 댓글을 남겨 주시면 어떨까요?"
+     "ko": "Also, we love reading your comments. Why don't you leave us a comment below?"
     },
     {
      "t": 1436.0,
      "s": "C",
      "es": "Nos gustaría que escriban una frase usando la expresión pasar tiempo, llegar a tiempo, o diciendo cuántas veces a la semana practican su vocabulario español.",
-     "ko": "pasar tiempo, llegar a tiempo를 써서, 아니면 일주일에 몇 번 스페인어 어휘를 연습하는지 말하는 문장을 써 주세요."
+     "ko": "We'd like you to write a sentence using the expression pasar tiempo, llegar a tiempo, or saying how many times a week you practice your Spanish vocabulary."
     },
     {
      "t": 1447.0,
      "s": "C",
      "es": "Queremos leer sus rutinas y aficiones.",
-     "ko": "여러분의 일과와 취미를 읽고 싶어요."
+     "ko": "We want to read about your routines and hobbies."
     }
    ]
   },
   {
-   "title": "어휘 정리 ④ pasar tiempo · afición · quedar · desastre · relajado",
+   "title": "Vocabulary review ④ pasar tiempo · afición · quedar · desastre · relajado",
    "lines": [
     {
      "t": 1450.0,
      "s": "S",
      "es": "Es una idea fantástica, Carlos. Leer y escribir comentarios es genial para practicar.",
-     "ko": "아주 좋은 생각이에요, 카를로스. 댓글을 읽고 쓰는 건 연습하기에 최고예요."
+     "ko": "It's a fantastic idea, Carlos. Reading and writing comments is great for practicing."
     },
     {
      "t": 1456.0,
      "s": "S",
      "es": "Ahora, para ayudarles a escribir esos comentarios perfectos, vamos a hacer nuestra famosa pausa para explicar algunas palabras nuevas que han aparecido en esta conversación.",
-     "ko": "이제 그 완벽한 댓글 쓰기를 도와드리려고, 이 대화에 나온 새 단어들을 설명하는 그 유명한 '잠깐 멈춤'을 할게요."
+     "ko": "Now, to help you write those perfect comments, we're going to do our famous pause to explain some new words that have appeared in this conversation."
     },
     {
      "t": 1467.0,
      "s": "S",
      "es": "Pasar tiempo significa usar tus horas libres para estar con alguien o hacer una actividad.",
-     "ko": "pasar tiempo(시간을 보내다)는 자유 시간을 누군가와 함께하거나 어떤 활동을 하는 데 쓰는 거예요."
+     "ko": "Pasar tiempo means using your free hours to be with someone or do an activity."
     },
     {
      "t": 1474.0,
      "s": "S",
      "es": "Por ejemplo: \"Me gusta pasar tiempo con mi perro en el parque.\" Es una expresión muy positiva y común.",
-     "ko": "예: \"공원에서 강아지랑 시간 보내는 게 좋아.\" 아주 긍정적이고 흔한 표현이에요."
+     "ko": "For example: \"I like spending time with my dog in the park.\" It's a very positive and common expression."
     },
     {
      "t": 1481.0,
      "s": "S",
      "es": "Afición es una actividad que haces en tu tiempo libre porque te gusta mucho y te divierte.",
-     "ko": "afición(취미)은 아주 좋아하고 즐거워서 자유 시간에 하는 활동이에요."
+     "ko": "Afición is an activity that you do in your free time because you like it a lot and it entertains you."
     },
     {
      "t": 1488.0,
      "s": "S",
      "es": "Por ejemplo: tocar la guitarra, pintar, jugar al fútbol o aprender idiomas. Es lo mismo que un pasatiempo.",
-     "ko": "예: 기타 치기, 그림 그리기, 축구하기, 외국어 배우기. pasatiempo와 같은 뜻이에요."
+     "ko": "For example: playing the guitar, painting, playing soccer, or learning languages. It's the same as a pastime."
     },
     {
      "t": 1496.0,
      "s": "S",
      "es": "Quedar es un verbo fundamental en España y Latinoamérica.",
-     "ko": "quedar는 스페인과 중남미에서 아주 기본적인 동사예요."
+     "ko": "Quedar is a fundamental verb in Spain and Latin America."
     },
     {
      "t": 1501.0,
      "s": "S",
      "es": "Significa ponerse de acuerdo con otra persona para verse en un lugar y a una hora.",
-     "ko": "다른 사람과 어떤 장소, 어떤 시각에 만나기로 정한다는 뜻이에요."
+     "ko": "It means to agree with another person to see each other at a place and at a time."
     },
     {
      "t": 1507.0,
      "s": "S",
      "es": "Por ejemplo: \"He quedado con Marta a las cinco en la cafetería.\"",
-     "ko": "예: \"마르타랑 5시에 카페에서 만나기로 했어.\""
+     "ko": "For example: \"I've arranged to meet Marta at five at the café.\""
     },
     {
      "t": 1511.0,
      "s": "S",
      "es": "Desastre es una palabra que usamos cuando algo sale muy mal o hay mucho caos.",
-     "ko": "desastre(엉망, 재앙)는 일이 아주 잘못되거나 난장판일 때 쓰는 단어예요."
+     "ko": "Desastre is a word we use when something goes very badly or there's a lot of chaos."
     },
     {
      "t": 1517.0,
      "s": "C",
      "es": "Yo dije que mi primer partido de pádel fue un desastre porque no jugué nada bien y me caí muchas veces.",
-     "ko": "제가 첫 파델 경기가 엉망이었다고 했죠. 전혀 못 치고 여러 번 넘어졌으니까요."
+     "ko": "I said that my first padel match was a disaster because I didn't play well at all and I fell many times."
     },
     {
      "t": 1524.0,
      "s": "S",
      "es": "Relajado es un estado de tranquilidad cuando no tienes estrés ni prisa.",
-     "ko": "relajado(느긋한, 편안한)는 스트레스도 급함도 없는 평온한 상태예요."
+     "ko": "Relajado is a state of calm when you have no stress or rush."
     },
     {
      "t": 1530.0,
      "s": "S",
      "es": "El fin de semana suele ser un momento más relajado que el resto de los días de trabajo.",
-     "ko": "주말은 보통 나머지 일하는 날보다 더 느긋한 때예요."
+     "ko": "The weekend is usually a more relaxed time than the rest of the workdays."
     }
    ]
   },
   {
-   "title": "함정 — tener un buen tiempo? → pasarlo bien",
+   "title": "The trap — tener un buen tiempo? → pasarlo bien",
    "lines": [
     {
      "t": 1536.0,
      "s": "C",
      "es": "Hm, qué buen repaso de vocabulario. Cada vez me siento más seguro hablando sobre mi tiempo libre.",
-     "ko": "음, 정말 좋은 어휘 복습이네요. 자유 시간에 대해 말하는 게 점점 더 자신 있어요."
+     "ko": "Hm, what a good vocabulary review. I feel more and more confident talking about my free time."
     },
     {
      "t": 1543.0,
      "s": "C",
      "es": "Pero, Sofía, ahora me surge una duda muy interesante.",
-     "ko": "그런데 소피아, 지금 아주 흥미로운 궁금증이 생겼어요."
+     "ko": "But, Sofía, now a very interesting doubt comes up for me."
     },
     {
      "t": 1547.0,
      "s": "C",
      "es": "En inglés decimos \"to have a good time\" cuando nos divertimos en una fiesta o en un viaje.",
-     "ko": "영어로는 파티나 여행에서 즐거울 때 'to have a good time'이라고 하잖아요."
+     "ko": "In English we say \"to have a good time\" when we enjoy ourselves at a party or on a trip."
     },
     {
      "t": 1553.0,
      "s": "C",
      "es": "Si traduzco eso palabra por palabra al español, sería \"tener un buen tiempo\". ¿Es eso correcto?",
-     "ko": "그걸 스페인어로 한 단어씩 번역하면 'tener un buen tiempo'가 될 텐데, 맞아요?"
+     "ko": "If I translate that word for word into Spanish, it would be \"tener un buen tiempo.\" Is that correct?"
     },
     {
      "t": 1559.0,
      "s": "C",
      "es": "¿O los españoles dicen otra cosa cuando quieren expresar que se están divirtiendo mucho con sus amigos?",
-     "ko": "아니면 친구들과 아주 즐겁다고 말할 때 스페인 사람들은 다르게 말해요?"
+     "ko": "Or do Spaniards say something else when they want to express that they're having a lot of fun with their friends?"
     },
     {
      "t": 1567.0,
      "s": "S",
      "es": "Qué buena pregunta, Carlos. Y es un error supercomún en nuestras clases de español.",
-     "ko": "아주 좋은 질문이에요, 카를로스. 스페인어 수업에서 정말 흔한 실수예요."
+     "ko": "What a good question, Carlos. And it's a super common mistake in our Spanish classes."
     },
     {
      "t": 1573.0,
      "s": "S",
      "es": "Muchos estudiantes intentan traducir palabra por palabra desde el inglés, pero no.",
-     "ko": "많은 학생이 영어에서 한 단어씩 번역하려 하지만, 아니에요."
+     "ko": "Many students try to translate word for word from English, but no."
     },
     {
      "t": 1579.0,
      "s": "S",
      "es": "En España y en Latinoamérica no decimos \"tener un buen tiempo\".",
-     "ko": "스페인과 중남미에서는 'tener un buen tiempo'라고 하지 않아요."
+     "ko": "In Spain and Latin America we don't say \"tener un buen tiempo.\""
     },
     {
      "t": 1584.0,
      "s": "S",
      "es": "Si dices eso, un español nativo te va a entender, pero suena muy raro, muy poco natural.",
-     "ko": "그렇게 말하면 원어민이 알아듣기는 하지만, 아주 이상하고 부자연스럽게 들려요."
+     "ko": "If you say that, a native Spanish speaker will understand you, but it sounds very strange, very unnatural."
     },
     {
      "t": 1591.0,
      "s": "S",
      "es": "Nosotros usamos un verbo diferente para expresar esa idea.",
-     "ko": "그 생각을 표현할 때는 다른 동사를 써요."
+     "ko": "We use a different verb to express that idea."
     },
     {
      "t": 1596.0,
      "s": "C",
      "es": "Lo sabía, sabía que la traducción literal era una trampa. El español siempre tiene una forma más bonita de decir las cosas.",
-     "ko": "그럴 줄 알았어요. 직역은 함정일 줄 알았어요. 스페인어엔 늘 더 예쁘게 말하는 방법이 있죠."
+     "ko": "I knew it, I knew the literal translation was a trap. Spanish always has a nicer way of saying things."
     },
     {
      "t": 1605.0,
      "s": "C",
      "es": "Entonces, si estoy en una fiesta y quiero decir \"I'm having a good time\", ¿qué palabras debo usar para que mi conversación en español suene perfecta?",
-     "ko": "그럼 파티에서 'I'm having a good time'이라고 하고 싶으면, 스페인어가 완벽하게 들리려면 어떤 말을 써야 해요?"
+     "ko": "So, if I'm at a party and I want to say \"I'm having a good time,\" what words should I use so that my Spanish conversation sounds perfect?"
     },
     {
      "t": 1614.0,
      "s": "S",
      "es": "Es muy fácil. Nosotros usamos la expresión \"pasarlo bien\". Literalmente significa \"to pass it well\".",
-     "ko": "아주 쉬워요. 'pasarlo bien(즐겁게 보내다)'이라는 표현을 써요. 글자 그대로는 'to pass it well'이에요."
+     "ko": "It's very easy. We use the expression \"pasarlo bien.\" Literally it means \"to pass it well.\""
     },
     {
      "t": 1623.0,
      "s": "S",
      "es": "Entonces, si estás en una fiesta, dices: \"Lo estoy pasando bien\", o \"Me lo estoy pasando muy bien.\"",
-     "ko": "그래서 파티에 있으면 \"Lo estoy pasando bien(즐겁게 보내고 있어)\", \"Me lo estoy pasando muy bien(정말 즐거워)\"이라고 해요."
+     "ko": "So, if you're at a party, you say: \"I'm having a good time,\" or \"I'm having a really good time.\""
     },
     {
      "t": 1630.0,
      "s": "S",
      "es": "También puedes usar el verbo divertirse, que significa exactamente lo mismo. Puedes decir: \"Me estoy divirtiendo mucho.\"",
-     "ko": "divertirse(즐기다)라는 동사도 쓸 수 있어요. 뜻이 똑같아요. \"Me estoy divirtiendo mucho(정말 재밌어)\"라고 하면 돼요."
+     "ko": "You can also use the verb divertirse, which means exactly the same thing. You can say: \"I'm having a lot of fun.\""
     },
     {
      "t": 1639.0,
      "s": "S",
      "es": "Ambas opciones son perfectas para hablar español con fluidez.",
-     "ko": "둘 다 유창하게 말하기에 완벽해요."
+     "ko": "Both options are perfect for speaking Spanish fluently."
     },
     {
      "t": 1644.0,
      "s": "C",
      "es": "Pasarlo bien. Me gusta mucho esa expresión. Ayer fui al cine con mis amigos y lo pasamos muy bien. ¿Es correcto así, Sofía?",
-     "ko": "pasarlo bien. 그 표현 정말 좋아요. \"어제 친구들이랑 영화 보러 갔는데 정말 즐거웠어(lo pasamos muy bien).\" 이렇게 하면 맞아요, 소피아?"
+     "ko": "Pasarlo bien. I really like that expression. Yesterday I went to the movies with my friends and we had a really good time. Is it correct like that, Sofía?"
     },
     {
      "t": 1653.0,
      "s": "C",
      "es": "Creo que aprender español es mucho más fácil cuando aprendes estas frases completas en lugar de traducir palabra por palabra.",
-     "ko": "한 단어씩 번역하는 대신 이렇게 문장 통째로 배우면 스페인어가 훨씬 쉬운 것 같아요."
+     "ko": "I think learning Spanish is much easier when you learn these complete phrases instead of translating word for word."
     },
     {
      "t": 1663.0,
      "s": "S",
      "es": "Es cien por cien correcto, Carlos. Has construido la frase perfectamente y tienes mucha razón.",
-     "ko": "100% 맞아요, 카를로스. 문장을 완벽하게 만들었고, 말도 정말 맞아요."
+     "ko": "It's one hundred percent correct, Carlos. You've built the sentence perfectly and you're absolutely right."
     },
     {
      "t": 1669.0,
      "s": "S",
      "es": "La mejor estrategia para tu Spanish listening practice es escuchar y memorizar bloques enteros de palabras.",
-     "ko": "듣기 연습의 가장 좋은 전략은 단어 덩어리 전체를 듣고 외우는 거예요."
+     "ko": "The best strategy for your Spanish listening practice is to listen to and memorize whole blocks of words."
     }
    ]
   },
   {
-   "title": "총정리 — 세 가지 마법의 단어",
+   "title": "Wrap-up — three magic words",
    "lines": [
     {
      "t": 1677.0,
      "s": "S",
      "es": "Ahora vamos a hacer un pequeño resumen de las tres palabras mágicas de hoy para que todas las personas que nos escuchan puedan organizar sus apuntes.",
-     "ko": "이제 듣고 계신 모든 분이 노트를 정리할 수 있도록 오늘의 마법 같은 세 단어를 짧게 요약해 볼게요."
+     "ko": "Now we're going to do a short summary of today's three magic words so that everyone listening to us can organize their notes."
     },
     {
      "t": 1687.0,
      "s": "S",
      "es": "Primero, usamos tiempo para la duración general y para el clima.",
-     "ko": "먼저, tiempo는 일반적인 기간과 날씨에 써요."
+     "ko": "First, we use tiempo for general duration and for the weather."
     },
     {
      "t": 1692.0,
      "s": "C",
      "es": "Exacto. \"No tengo tiempo para estudiar\" o \"Hace muy mal tiempo hoy.\"",
-     "ko": "맞아요. \"공부할 시간이 없어\", \"오늘 날씨가 정말 나빠.\""
+     "ko": "Exactly. \"I don't have time to study\" or \"The weather is very bad today.\""
     },
     {
      "t": 1697.0,
      "s": "S",
      "es": "Luego, la segunda palabra es hora. Usamos hora para el reloj, para momentos exactos, como cuando decimos \"¿A qué hora es el examen?\" o \"Es hora de comer.\"",
-     "ko": "다음으로 두 번째 단어는 hora예요. 시계, 정확한 시각에 써요. \"시험이 몇 시야?\", \"밥 먹을 시간이야\"처럼요."
+     "ko": "Then, the second word is hora. We use hora for the clock, for exact moments, like when we say \"What time is the exam?\" or \"It's time to eat.\""
     },
     {
      "t": 1709.0,
      "s": "C",
      "es": "Perfecto. Y finalmente, la tercera palabra es vez, y su plural, veces.",
-     "ko": "완벽해요. 그리고 마지막 세 번째 단어는 vez, 복수형 veces예요."
+     "ko": "Perfect. And finally, the third word is vez, and its plural, veces."
     },
     {
      "t": 1715.0,
      "s": "S",
      "es": "La usamos para contar la frecuencia o las repeticiones de una acción.",
-     "ko": "어떤 행동의 빈도나 반복 횟수를 셀 때 써요."
+     "ko": "We use it to count the frequency or the repetitions of an action."
     },
     {
      "t": 1720.0,
      "s": "S",
      "es": "Por ejemplo: \"Fui a México una vez en mi vida\" o \"Estudio el vocabulario español tres veces por semana.\"",
-     "ko": "예: \"살면서 멕시코에 한 번 가 봤어\", \"일주일에 세 번 스페인어 어휘를 공부해.\""
+     "ko": "For example: \"I went to Mexico once in my life\" or \"I study Spanish vocabulary three times a week.\""
     },
     {
      "t": 1728.0,
      "s": "S",
      "es": "Si dominas estas tres diferencias, vas a dar un gran paso para comunicarte como un experto.",
-     "ko": "이 세 가지 차이를 익히면 전문가처럼 소통하는 데 큰 걸음을 내딛게 될 거예요."
+     "ko": "If you master these three differences, you're going to take a big step toward communicating like an expert."
     },
     {
      "t": 1735.0,
      "s": "C",
      "es": "Realmente me siento mucho más seguro ahora.",
-     "ko": "지금은 정말 훨씬 자신 있어요."
+     "ko": "I really feel much more confident now."
     },
     {
      "t": 1738.0,
      "s": "C",
      "es": "Antes me daba miedo hablar sobre mis horarios o mis experiencias pasadas porque no quería usar la palabra equivocada.",
-     "ko": "전에는 틀린 단어를 쓸까 봐 제 일정이나 지난 경험을 말하는 게 두려웠어요."
+     "ko": "Before, I was afraid to talk about my schedules or my past experiences because I didn't want to use the wrong word."
     },
     {
      "t": 1746.0,
      "s": "C",
      "es": "Pero, Sofía, ¿qué pasa si mañana hablo con un nativo, me pongo nervioso y confundo tiempo con hora? ¿Es muy grave hacer ese error?",
-     "ko": "그런데 소피아, 내일 원어민이랑 말하다가 긴장해서 tiempo와 hora를 헷갈리면요? 그 실수가 아주 심각해요?"
+     "ko": "But, Sofía, what happens if tomorrow I talk with a native speaker, I get nervous, and I mix up tiempo with hora? Is it very serious to make that mistake?"
     },
     {
      "t": 1756.0,
      "s": "S",
      "es": "Para nada, Carlos. Aprender un idioma es un proceso hermoso, y cometer errores es la mejor forma de avanzar.",
-     "ko": "전혀요, 카를로스. 언어를 배우는 건 아름다운 과정이고, 실수하는 게 앞으로 나아가는 가장 좋은 방법이에요."
+     "ko": "Not at all, Carlos. Learning a language is a beautiful process, and making mistakes is the best way to move forward."
     },
     {
      "t": 1765.0,
      "s": "S",
      "es": "Si te equivocas, la persona te va a entender por el contexto. Lo importante es intentar hablar.",
-     "ko": "틀려도 상대는 맥락으로 알아들을 거예요. 중요한 건 말해 보려고 하는 거예요."
+     "ko": "If you make a mistake, the person will understand you from the context. The important thing is to try to speak."
     },
     {
      "t": 1771.0,
      "s": "S",
      "es": "Nuestro objetivo en Español Auténtico es darte confianza, no buscar la perfección absoluta. Relájate y disfruta del viaje.",
-     "ko": "Español Auténtico의 목표는 완벽함을 좇는 게 아니라 여러분에게 자신감을 주는 거예요. 긴장 풀고 여정을 즐기세요."
+     "ko": "Our goal at Español Auténtico is to give you confidence, not to seek absolute perfection. Relax and enjoy the journey."
     }
    ]
   },
   {
-   "title": "어휘 정리 ⑤ pasarlo bien · divertirse · literalmente · trampa · fluidez",
+   "title": "Vocabulary review ⑤ pasarlo bien · divertirse · literalmente · trampa · fluidez",
    "lines": [
     {
      "t": 1780.0,
      "s": "S",
      "es": "Ahora, antes de despedirnos, vamos a repasar cinco expresiones clave de esta última parte en nuestro análisis del léxico.",
-     "ko": "이제 작별하기 전에, 마지막 부분의 핵심 표현 다섯 개를 어휘 분석으로 복습해 볼게요."
+     "ko": "Now, before we say goodbye, we're going to review five key expressions from this last part in our vocabulary analysis."
     },
     {
      "t": 1790.0,
      "s": "S",
      "es": "Pasarlo bien es la expresión que usamos en español para decir \"to have a good time\".",
-     "ko": "pasarlo bien(즐겁게 보내다)은 스페인어로 'to have a good time'을 말할 때 쓰는 표현이에요."
+     "ko": "Pasarlo bien is the expression we use in Spanish to say \"to have a good time.\""
     },
     {
      "t": 1796.0,
      "s": "S",
      "es": "Significa disfrutar de una experiencia, de una fiesta o de un momento con amigos.",
-     "ko": "어떤 경험, 파티, 친구들과의 순간을 즐긴다는 뜻이에요."
+     "ko": "It means to enjoy an experience, a party, or a moment with friends."
     },
     {
      "t": 1802.0,
      "s": "S",
      "es": "Divertirse es un verbo sinónimo de pasarlo bien. Significa entretenerse o sentir alegría haciendo algo.",
-     "ko": "divertirse(즐기다)는 pasarlo bien과 같은 뜻의 동사예요. 뭔가를 하며 즐거워하거나 기쁨을 느낀다는 뜻이에요."
+     "ko": "Divertirse is a verb that's a synonym of pasarlo bien. It means to entertain yourself or to feel joy while doing something."
     },
     {
      "t": 1810.0,
      "s": "S",
      "es": "Por ejemplo: \"Los niños se divierten mucho en el parque.\"",
-     "ko": "예: \"아이들은 공원에서 아주 즐겁게 놀아.\""
+     "ko": "For example: \"The children have a lot of fun in the park.\""
     },
     {
      "t": 1813.0,
      "s": "S",
      "es": "Literalmente es un adverbio. Lo usamos cuando queremos decir que algo significa exactamente lo que dicen las palabras, sin dobles sentidos ni interpretaciones libres.",
-     "ko": "literalmente(글자 그대로)는 부사예요. 다른 뜻이나 자유로운 해석 없이 말 그대로의 뜻이라는 걸 말할 때 써요."
+     "ko": "Literalmente is an adverb. We use it when we want to say that something means exactly what the words say, without double meanings or loose interpretations."
     },
     {
      "t": 1826.0,
      "s": "S",
      "es": "Trampa es algo que parece fácil o correcto, pero en realidad es un engaño o produce un error.",
-     "ko": "trampa(함정)는 쉬워 보이거나 맞아 보이지만, 사실은 속임수이거나 실수를 낳는 거예요."
+     "ko": "Trampa is something that seems easy or correct, but in reality it's a deception or produces an error."
     },
     {
      "t": 1833.0,
      "s": "S",
      "es": "Traducir palabra por palabra del inglés al español muchas veces es una trampa.",
-     "ko": "영어에서 스페인어로 한 단어씩 번역하는 건 함정일 때가 많아요."
+     "ko": "Translating word for word from English to Spanish is often a trap."
     },
     {
      "t": 1838.0,
      "s": "S",
      "es": "Fluidez es la capacidad de hablar un idioma de forma continua, rápida y natural, sin pararse a pensar demasiado en cada palabra.",
-     "ko": "fluidez(유창함)는 단어마다 너무 오래 멈춰 생각하지 않고, 끊김 없이 빠르고 자연스럽게 언어를 말하는 능력이에요."
+     "ko": "Fluidez is the ability to speak a language continuously, quickly, and naturally, without stopping to think too much about each word."
     },
     {
      "t": 1848.0,
      "s": "S",
      "es": "Es el objetivo final de todos nuestros estudiantes.",
-     "ko": "모든 학생의 최종 목표죠."
+     "ko": "It's the ultimate goal of all our students."
     }
    ]
   },
   {
-   "title": "마무리",
+   "title": "Closing",
    "lines": [
     {
      "t": 1852.0,
      "s": "C",
      "es": "¡Qué maravilla de episodio! Creo que hoy he aprendido muchísimo, y estoy seguro de que todos los que nos escuchan desde sus casas también.",
-     "ko": "정말 멋진 에피소드예요! 오늘 정말 많이 배운 것 같고, 집에서 듣고 계신 모든 분도 그럴 거라고 확신해요."
+     "ko": "What a wonderful episode! I think I've learned a great deal today, and I'm sure everyone listening to us from their homes has too."
     },
     {
      "t": 1861.0,
      "s": "C",
      "es": "Realmente este podcast es una herramienta increíble para nuestro Spanish comprehension practice.",
-     "ko": "이 팟캐스트는 정말 이해력 연습에 놀라운 도구예요."
+     "ko": "This podcast really is an incredible tool for our Spanish comprehension practice."
     },
     {
      "t": 1868.0,
      "s": "C",
      "es": "Sofía, antes de terminar, me gustaría recordar a nuestros oyentes cómo pueden ayudarnos. ¿Te parece?",
-     "ko": "소피아, 끝내기 전에 청취자분들께 저희를 돕는 방법을 다시 알려 드리고 싶은데, 괜찮아요?"
+     "ko": "Sofía, before we finish, I'd like to remind our listeners how they can help us. Is that okay with you?"
     },
     {
      "t": 1874.0,
      "s": "S",
      "es": "Claro que sí. Si este episodio les ha ayudado a entender mejor nuestro idioma, por favor, suscríbanse al canal. Es gratis y nos ayuda muchísimo a seguir creando contenido de calidad.",
-     "ko": "물론이죠. 이 에피소드가 스페인어를 더 잘 이해하는 데 도움이 됐다면 채널을 구독해 주세요. 무료이고, 좋은 콘텐츠를 계속 만드는 데 큰 도움이 돼요."
+     "ko": "Of course. If this episode has helped you understand our language better, please subscribe to the channel. It's free and it helps us a lot to keep creating quality content."
     },
     {
      "t": 1886.0,
      "s": "S",
      "es": "También dejen un me gusta en este video, y si quieren apoyarnos de verdad para que este proyecto continúe creciendo, háganse miembros y abónense al canal.",
-     "ko": "이 영상에 좋아요도 눌러 주시고, 이 프로젝트가 계속 성장하도록 정말 응원하고 싶다면 채널 멤버로 가입해 주세요."
+     "ko": "Also leave a like on this video, and if you want to truly support us so this project keeps growing, become members and subscribe to the channel's membership."
     },
     {
      "t": 1897.0,
      "s": "S",
      "es": "Su ayuda económica, por pequeña que sea, nos permite dedicar más tiempo a preparar las mejores clases de español para ustedes.",
-     "ko": "아무리 작은 금전적 도움이라도, 여러분을 위한 최고의 스페인어 수업을 준비하는 데 시간을 더 쓸 수 있게 해 줘요."
+     "ko": "Your financial support, however small, allows us to dedicate more time to preparing the best Spanish classes for you."
     },
     {
      "t": 1906.0,
      "s": "S",
      "es": "Y, por supuesto, no se olviden de los comentarios. Queremos leerlos.",
-     "ko": "그리고 물론 댓글도 잊지 마세요. 읽고 싶어요."
+     "ko": "And, of course, don't forget about the comments. We want to read them."
     },
     {
      "t": 1910.0,
      "s": "S",
      "es": "Escriban una frase en los comentarios usando la expresión \"pasarlo bien\", o contándonos a qué hora escuchan nuestro podcast.",
-     "ko": "'pasarlo bien'을 써서, 아니면 몇 시에 저희 팟캐스트를 듣는지 알려 주는 문장을 댓글로 써 주세요."
+     "ko": "Write a sentence in the comments using the expression \"pasarlo bien,\" or tell us what time you listen to our podcast."
     },
     {
      "t": 1918.0,
      "s": "S",
      "es": "Muchas gracias por acompañarnos, por pasar su tiempo con nosotros. Nos vemos la próxima vez, amigos. Adiós.",
-     "ko": "함께해 주시고, 저희와 시간을 보내 주셔서 정말 고마워요. 다음에 또 만나요, 여러분. 안녕."
+     "ko": "Thank you so much for joining us, for spending your time with us. See you next time, friends. Goodbye."
     }
    ]
   }

@@ -6,6 +6,7 @@
  "es": "Yo hablo español.",
  "emoji": "📗",
  "level": "A1",
+ "translation": "en",
  "channel": "독학 스페인어 첫걸음 (사용자 제공 음성·교정본)",
  "videoTitle": "본문 모든 문장 (Día 02–16)",
  "audio": "audio.m4a",
@@ -32,19 +33,19 @@
    "examples": [
     [
      "Mucho gusto. — Encantado / Encantada.",
-     "만나서 반가워요. (말하는 사람이 남자면 -o, 여자면 -a)"
+     "Nice to meet you. (a man says -o, a woman says -a)"
     ],
     [
      "Lo siento. — No importa.",
-     "미안해요. — 괜찮아요."
+     "I'm sorry. — It doesn't matter."
     ],
     [
      "Perdón. — No pasa nada.",
-     "죄송해요. — 별일 아니에요."
+     "Sorry. — No big deal."
     ],
     [
      "¡Buen provecho! — Estoy satisfecho/a.",
-     "맛있게 드세요! — 배불러요."
+     "Enjoy your meal! — I'm full."
     ]
    ],
    "tip": "스페인어 감탄문·의문문은 앞에 거꾸로 된 ¡ ¿를 붙여요."
@@ -54,7 +55,7 @@
    "lead": "동사원형 끝이 <b>-ar · -er · -ir</b>에 따라 어미가 바뀌어요. 주어 대명사는 자주 생략해요.",
    "table": {
     "head": [
-     "주어",
+     "subject",
      "hablar",
      "comer",
      "vivir"
@@ -101,31 +102,31 @@
    "examples": [
     [
      "Elena baila tango.",
-     "엘레나는 탱고를 춰요. (bailar)"
+     "Elena dances tango. (bailar)"
     ],
     [
      "Estudiamos inglés.",
-     "우리는 영어를 공부해요. (estudiar)"
+     "We study English. (estudiar)"
     ],
     [
      "¿Ellos preparan la comida?",
-     "그들이 음식을 준비해요? (preparar)"
+     "Are they preparing the food? (preparar)"
     ],
     [
      "Tú aprendes la historia coreana.",
-     "너는 한국 역사를 배워. (aprender)"
+     "You are learning Korean history. (aprender)"
     ],
     [
      "Ellos leen el libro de texto.",
-     "그들은 교과서를 읽어요. (leer)"
+     "They read the textbook. (leer)"
     ],
     [
      "¿Qué venden ellos? — Ellos venden libros.",
-     "그들은 뭘 팔아요? — 책을 팔아요. (vender)"
+     "What do they sell? — They sell books. (vender)"
     ],
     [
      "Yo hablo coreano. / Yo no hablo coreano.",
-     "나는 한국어를 해요. / 나는 한국어를 못 해요. (부정은 동사 앞에 no)"
+     "I speak Korean. / I don't speak Korean. (negate with no before the verb)"
     ]
    ]
   },
@@ -135,31 +136,31 @@
    "examples": [
     [
      "Yo soy Juan. / Tú eres dentista.",
-     "나는 후안이에요. / 너는 치과 의사야."
+     "I'm Juan. / You're a dentist."
     ],
     [
      "Nosotras somos profesoras.",
-     "우리(여자들)는 선생님이에요."
+     "We (women) are teachers."
     ],
     [
      "Él es amable. / Carlos es alto.",
-     "그는 친절해요. / 카를로스는 키가 커요."
+     "He is kind. / Carlos is tall."
     ],
     [
      "¿Dónde estudias tú? — Estudio en la biblioteca.",
-     "너는 어디서 공부해? — 도서관에서 공부해."
+     "Where do you study? — I study at the library."
     ],
     [
      "Soy de Corea. / Soy de Francia.",
-     "나는 한국 출신이에요. / 프랑스 출신이에요."
+     "I'm from Korea. / I'm from France."
     ],
     [
      "Es la una. / Es la una y diez. / Es la una y media.",
-     "1시예요. / 1시 10분이에요. / 1시 반이에요."
+     "It's one o'clock. / It's ten past one. / It's half past one."
     ],
     [
      "Son las dos. / Son las siete y cuarto. / Son las cinco en punto.",
-     "2시예요. / 7시 15분이에요. / 5시 정각이에요."
+     "It's two o'clock. / It's a quarter past seven. / It's five o'clock sharp."
     ]
    ],
    "tip": "형용사는 성·수를 맞춰요: mexicano/mexicana, bajo/baja. -e로 끝나는 것(amable, cantante)은 남녀 같은 꼴."
@@ -170,35 +171,35 @@
    "examples": [
     [
      "Estamos tristes.",
-     "우리는 슬퍼요."
+     "We are sad."
     ],
     [
      "Mi primo está enfermo.",
-     "내 사촌은 아파요."
+     "My cousin is sick."
     ],
     [
      "La casa está sucia.",
-     "집이 더러워요."
+     "The house is dirty."
     ],
     [
      "¿Dónde está Carlos? — Él está en la librería.",
-     "카를로스는 어디 있어요? — 서점에 있어요."
+     "Where is Carlos? — He is at the bookstore."
     ],
     [
      "Ellos viven lejos de la universidad.",
-     "그들은 대학에서 멀리 살아요."
+     "They live far from the university."
     ],
     [
      "El libro está sobre la mesa.",
-     "책은 탁자 위에 있어요."
+     "The book is on the table."
     ],
     [
      "¿Está Elena bien? / ¿Elena está bien? / Elena está bien, ¿verdad?",
-     "엘레나는 괜찮아요? (세 가지 묻는 방법)"
+     "Is Elena okay? (three ways to ask)"
     ],
     [
      "Juan es inteligente, ¿no?",
-     "후안은 똑똑하지? (ser = 성격)"
+     "Juan is smart, isn't he? (ser = character)"
     ]
    ],
    "tip": "ser vs estar: Juan es inteligente(본래 성질) / Juan está cansado(지금 상태)."
@@ -209,35 +210,35 @@
    "examples": [
     [
      "Hay un hospital en la calle.",
-     "그 거리에 병원이 하나 있어요. (불특정 → hay)"
+     "There is a hospital on the street. (non-specific → hay)"
     ],
     [
      "El hotel Hilton está en la calle.",
-     "힐튼 호텔은 그 거리에 있어요. (특정 → estar)"
+     "The Hilton hotel is on the street. (specific → estar)"
     ],
     [
      "¿Hay una blusa en el sofá?",
-     "소파 위에 블라우스가 있어요?"
+     "Is there a blouse on the sofa?"
     ],
     [
      "No hay dinero. / No hay boletos.",
-     "돈이 없어요. / 표가 없어요."
+     "There's no money. / There are no tickets."
     ],
     [
      "Aquí hay un libro. / Allí hay una tienda de ropa.",
-     "여기에 책이 있어요. / 저기에 옷 가게가 있어요."
+     "There is a book here. / There is a clothing store over there."
     ],
     [
      "Hay que desayunar.",
-     "아침을 먹어야 해요."
+     "You have to have breakfast."
     ],
     [
      "Hay que aprender lenguas extranjeras.",
-     "외국어를 배워야 해요."
+     "You have to learn foreign languages."
     ],
     [
      "Hay que llegar a tiempo. / Hay que respetar a los padres.",
-     "제시간에 도착해야 해요. / 부모님을 공경해야 해요."
+     "You have to arrive on time. / You have to respect your parents."
     ]
    ]
   },
@@ -247,31 +248,31 @@
    "examples": [
     [
      "¿Adónde va ella? — Ella va a la escuela.",
-     "그녀는 어디 가요? — 학교에 가요."
+     "Where is she going? — She is going to school."
     ],
     [
      "Comemos para vivir.",
-     "우리는 살기 위해 먹어요."
+     "We eat to live."
     ],
     [
      "Sara compra una novela para leer.",
-     "사라는 읽으려고 소설을 사요."
+     "Sara buys a novel to read."
     ],
     [
      "Voy a comprar una pluma y un cuaderno.",
-     "펜하고 공책을 살 거예요."
+     "I'm going to buy a pen and a notebook."
     ],
     [
      "Voy a cantar una canción.",
-     "노래를 한 곡 부를 거예요."
+     "I'm going to sing a song."
     ],
     [
      "Juan y Elena van a limpiar la casa.",
-     "후안과 엘레나는 집을 청소할 거예요."
+     "Juan and Elena are going to clean the house."
     ],
     [
      "¡Vamos a comer tacos! / ¡Vamos a descansar! / ¡Vamos a ir al museo!",
-     "타코 먹자! / 쉬자! / 박물관에 가자!"
+     "Let's eat tacos! / Let's rest! / Let's go to the museum!"
     ]
    ]
   },
@@ -281,39 +282,39 @@
    "examples": [
     [
      "¿Cuántos celulares hay en la mesa? — Hay tres.",
-     "탁자 위에 휴대폰이 몇 개 있어? — 세 개."
+     "How many cell phones are on the table? — Three."
     ],
     [
      "Tenemos un perro grande. / Elena tiene muchas preguntas.",
-     "우리는 큰 개가 있어요. / 엘레나는 질문이 많아요."
+     "We have a big dog. / Elena has a lot of questions."
     ],
     [
      "Tengo calor. / Tengo mucho frío. / Tengo sed. / Tengo sueño.",
-     "더워요. / 많이 추워요. / 목말라요. / 졸려요."
+     "I'm hot. / I'm very cold. / I'm thirsty. / I'm sleepy."
     ],
     [
      "Tengo miedo. / Tengo suerte. / Tengo prisa. / Tengo dolor de cabeza.",
-     "무서워요. / 운이 좋아요. / 급해요. / 머리가 아파요."
+     "I'm scared. / I'm lucky. / I'm in a hurry. / I have a headache."
     ],
     [
      "Tengo diez años.",
-     "나는 열 살이에요."
+     "I'm ten years old."
     ],
     [
      "Tengo que limpiar la casa. / Tengo que comprar una camisa.",
-     "집을 청소해야 해요. / 셔츠를 사야 해요."
+     "I have to clean the house. / I have to buy a shirt."
     ],
     [
      "Debo estar en casa. / Debemos llegar a tiempo.",
-     "나는 집에 있어야 해요. / 우리는 제시간에 도착해야 해요."
+     "I must be at home. / We must arrive on time."
     ],
     [
      "Conozco México. / Juan me conoce bien.",
-     "나는 멕시코에 가 봤어요. / 후안은 나를 잘 알아요."
+     "I have been to Mexico. / Juan knows me well."
     ],
     [
      "Juan sabe la dirección de la empresa. / ¿Sabes dónde viven ellos?",
-     "후안은 회사 주소를 알아요. / 그들이 어디 사는지 알아?"
+     "Juan knows the company's address. / Do you know where they live?"
     ]
    ]
   },
@@ -323,39 +324,39 @@
    "examples": [
     [
      "¿Puedes tocar la guitarra?",
-     "기타 칠 수 있어?"
+     "Can you play the guitar?"
     ],
     [
      "Duermo siete horas al día.",
-     "하루에 7시간 자요."
+     "I sleep seven hours a day."
     ],
     [
      "La clase empieza a las tres.",
-     "수업은 3시에 시작해요."
+     "The class starts at three."
     ],
     [
      "Ya te entiendo. / Te quiero mucho.",
-     "이제 네 말 이해해. / 너를 많이 사랑해."
+     "I understand you now. / I love you very much."
     ],
     [
      "Pido una ensalada. / Manuel repite las palabras.",
-     "샐러드를 주문해요. / 마누엘은 단어를 반복해요."
+     "I order a salad. / Manuel repeats the words."
     ],
     [
      "Julia viste a su hijo.",
-     "훌리아는 아들에게 옷을 입혀요."
+     "Julia dresses her son."
     ],
     [
      "Los coreanos comen arroz generalmente.",
-     "한국 사람들은 보통 밥을 먹어요. (general → generalmente)"
+     "Koreans generally eat rice. (general → generalmente)"
     ],
     [
      "Ellos hablan amablemente.",
-     "그들은 친절하게 말해요."
+     "They speak kindly."
     ],
     [
      "Juan va a ese restaurante con frecuencia. / Ellos bailan con alegría.",
-     "후안은 그 식당에 자주 가요. / 그들은 즐겁게 춤춰요. (con + 명사 = 부사)"
+     "Juan goes to that restaurant often. / They dance joyfully. (con + noun = adverb)"
     ]
    ]
   },
@@ -365,43 +366,43 @@
    "examples": [
     [
      "Me llamo Alicia.",
-     "내 이름은 알리시아예요."
+     "My name is Alicia."
     ],
     [
      "Juan tiene el diccionario. → Juan lo tiene.",
-     "후안이 사전을 가지고 있어요. → 후안이 그것을 가지고 있어요."
+     "Juan has the dictionary. → Juan has it."
     ],
     [
      "Elena toma las vitaminas. → Elena las toma.",
-     "엘레나는 비타민을 먹어요. → 그것들을 먹어요."
+     "Elena takes the vitamins. → Elena takes them."
     ],
     [
      "Mis padres miran la televisión. → Mis padres la miran.",
-     "부모님이 TV를 보세요. → 그것을 보세요."
+     "My parents watch TV. → My parents watch it."
     ],
     [
      "Ellos me escriben una carta. / El médico te da la medicina.",
-     "그들이 나에게 편지를 써요. / 의사가 너에게 약을 줘."
+     "They write me a letter. / The doctor gives you the medicine."
     ],
     [
      "Te doy este libro. / Te lo compro.",
-     "너에게 이 책을 줄게. / 너에게 그것을 사 줄게."
+     "I give you this book. / I'll buy it for you."
     ],
     [
      "Elena me regala dos libros. → Elena me los regala.",
-     "엘레나가 나에게 책 두 권을 선물해요. → 그것들을 선물해요."
+     "Elena gives me two books as a gift. → Elena gives them to me."
     ],
     [
      "Ella te la escribe.",
-     "그녀가 너에게 그것(편지)을 써 줘."
+     "She writes it (the letter) to you."
     ],
     [
      "Se lo presto. / Se la regalamos.",
-     "그(녀)에게 그것을 빌려줘요. / 우리가 그(녀)에게 그것을 선물해요. (le lo → se lo)"
+     "I lend it to him/her. / We give it to him/her as a gift. (le lo → se lo)"
     ],
     [
      "No se lo presto. / No se la regalamos.",
-     "부정은 대명사들 앞에 no."
+     "I don't lend it to him/her. / We don't give it to him/her. (in negatives, no goes before the pronouns)"
     ]
    ]
   },
@@ -411,35 +412,35 @@
    "examples": [
     [
      "Ella está hablando con Juan.",
-     "그녀는 후안과 이야기하고 있어요."
+     "She is talking with Juan."
     ],
     [
      "Julia y Josefina están corriendo.",
-     "훌리아와 호세피나는 달리고 있어요."
+     "Julia and Josefina are running."
     ],
     [
      "Ellos están cantando y bailando.",
-     "그들은 노래하고 춤추고 있어요."
+     "They are singing and dancing."
     ],
     [
      "Sara charla con ella comiendo paella.",
-     "사라는 파에야를 먹으면서 그녀와 수다를 떨어요."
+     "Sara chats with her while eating paella."
     ],
     [
      "Ellos bailan cantando una canción.",
-     "그들은 노래를 부르면서 춤춰요."
+     "They dance while singing a song."
     ],
     [
      "¡Qué interesante! / ¡Qué guapo! / ¡Qué guapa!",
-     "정말 재미있다! / 정말 잘생겼다! / 정말 예쁘다!"
+     "How interesting! / How handsome! / How pretty!"
     ],
     [
      "¡Qué delicioso! / ¡Qué grande! / ¡Qué frío! / ¡Qué calor!",
-     "정말 맛있다! / 정말 크다! / 정말 춥다! / 정말 덥다!"
+     "How delicious! / How big! / How cold! / How hot!"
     ],
     [
      "¡Qué pena! / ¡Qué alegría!",
-     "정말 안됐다! / 정말 기쁘다!"
+     "What a pity! / What joy!"
     ]
    ]
   },
@@ -449,39 +450,39 @@
    "examples": [
     [
      "Hace calor. / Hace fresco.",
-     "더워요. / 선선해요."
+     "It's hot. / It's cool."
     ],
     [
      "Hay cuatro estaciones en Corea.",
-     "한국에는 사계절이 있어요."
+     "There are four seasons in Korea."
     ],
     [
      "En primavera hace buen tiempo. / En verano llueve mucho.",
-     "봄에는 날씨가 좋아요. / 여름에는 비가 많이 와요."
+     "In spring the weather is nice. / In summer it rains a lot."
     ],
     [
      "En otoño hace fresco. / En invierno nieva.",
-     "가을에는 선선해요. / 겨울에는 눈이 와요."
+     "In autumn it's cool. / In winter it snows."
     ],
     [
      "Está despejado. / Hay nubes. / Hay niebla.",
-     "맑아요. / 구름이 있어요. / 안개가 꼈어요."
+     "It's clear. / There are clouds. / It's foggy."
     ],
     [
      "Hace cinco años que vivo en Estados Unidos.",
-     "미국에 산 지 5년 됐어요."
+     "I've lived in the United States for five years."
     ],
     [
      "Hace diez días que estoy a dieta. / Hace una hora que estoy aquí.",
-     "다이어트한 지 열흘 됐어요. / 여기 온 지 한 시간 됐어요."
+     "I've been on a diet for ten days. / I've been here for an hour."
     ],
     [
      "Hoy es 15 de agosto. / ¿Qué día es hoy? — Hoy es lunes.",
-     "오늘은 8월 15일이에요. / 오늘 무슨 요일이에요? — 월요일이에요."
+     "Today is August 15. / What day is it today? — Today is Monday."
     ],
     [
      "¿Qué es esto? / Tengo el libro que buscas.",
-     "이건 뭐예요? / 네가 찾는 책 나한테 있어. (que = 관계대명사)"
+     "What is this? / I have the book that you're looking for. (que = relative pronoun)"
     ]
    ]
   },
@@ -491,43 +492,43 @@
    "examples": [
     [
      "Me gusta la manzana. / Te gusta la manzana. / Le gusta la manzana.",
-     "나는 / 너는 / 그(녀)는 사과를 좋아해요."
+     "I / you / he or she like(s) apples."
     ],
     [
      "Me gustan todas las frutas.",
-     "나는 모든 과일을 좋아해요. (복수 → gustan)"
+     "I like all fruits. (plural → gustan)"
     ],
     [
      "Me gusta bailar. / Me gusta nadar y tomar el sol.",
-     "나는 춤추는 걸 / 수영하고 햇볕 쬐는 걸 좋아해요."
+     "I like dancing. / I like swimming and sunbathing."
     ],
     [
      "¿Te gusta la cerveza? — No, no me gusta la cerveza.",
-     "맥주 좋아해? — 아니, 안 좋아해."
+     "Do you like beer? — No, I don't like beer."
     ],
     [
      "A ti te gusta el café. / A Juan le gusta el café.",
-     "너는 / 후안은 커피를 좋아해."
+     "You like coffee. / Juan likes coffee."
     ],
     [
      "Me encanta el chocolate.",
-     "나는 초콜릿을 정말 좋아해요."
+     "I love chocolate."
     ],
     [
      "Me quedan cinco dólares.",
-     "나는 5달러가 남았어요."
+     "I have five dollars left."
     ],
     [
      "¿Qué te duele? — Me duele el estómago.",
-     "어디가 아파? — 배가 아파."
+     "What hurts? — My stomach hurts."
     ],
     [
      "Me molesta el ruido.",
-     "소음이 거슬려요."
+     "The noise bothers me."
     ],
     [
      "¿Qué te gusta hacer? — Me gusta ir al cine.",
-     "뭐 하는 걸 좋아해? — 영화 보러 가는 걸 좋아해."
+     "What do you like to do? — I like going to the movies."
     ]
    ]
   },
@@ -537,47 +538,47 @@
    "examples": [
     [
      "El correo electrónico está escrito en coreano.",
-     "그 이메일은 한국어로 쓰여 있어요."
+     "The email is written in Korean."
     ],
     [
      "La silla está rota.",
-     "의자가 부서져 있어요."
+     "The chair is broken."
     ],
     [
      "Elena es amada por su esposo.",
-     "엘레나는 남편에게 사랑받아요."
+     "Elena is loved by her husband."
     ],
     [
      "Felipe ama a Melisa. → Melisa es amada por Felipe.",
-     "펠리페는 멜리사를 사랑해요. → 멜리사는 펠리페에게 사랑받아요."
+     "Felipe loves Melisa. → Melisa is loved by Felipe."
     ],
     [
      "Josefina abre esta ventana. → Esta ventana es abierta por Josefina.",
-     "호세피나가 이 창문을 열어요. → 이 창문은 호세피나에 의해 열려요."
+     "Josefina opens this window. → This window is opened by Josefina."
     ],
     [
      "¿Has estado en Panamá? — Sí, he estado dos veces.",
-     "파나마에 가 봤어? — 응, 두 번 가 봤어."
+     "Have you been to Panama? — Yes, I've been twice."
     ],
     [
      "¿Has leído esta novela? — Sí, la he leído una vez.",
-     "이 소설 읽어 봤어? — 응, 한 번 읽어 봤어."
+     "Have you read this novel? — Yes, I've read it once."
     ],
     [
      "¿Habéis probado la paella? — Sí, una vez.",
-     "너희 파에야 먹어 봤어? — 응, 한 번."
+     "Have you (all) tried paella? — Yes, once."
     ],
     [
      "¿Has terminado la tarea? / Ya ha salido el tren.",
-     "숙제 끝냈어? / 기차가 벌써 떠났어요."
+     "Have you finished your homework? / The train has already left."
     ],
     [
      "Marisa se ha maquillado. / Ellos se han lavado la cara.",
-     "마리사는 화장을 했어요. / 그들은 세수를 했어요."
+     "Marisa has put on makeup. / They have washed their faces."
     ],
     [
      "Esta mañana me he levantado a las cinco. / Este año hemos estudiado mucho.",
-     "오늘 아침 5시에 일어났어요. / 올해 우리는 공부를 많이 했어요."
+     "I got up at five this morning. / This year we have studied a lot."
     ]
    ]
   },
@@ -587,43 +588,43 @@
    "examples": [
     [
      "Elena es más bonita que Daniela.",
-     "엘레나는 다니엘라보다 예뻐요."
+     "Elena is prettier than Daniela."
     ],
     [
      "Tú eres más inteligente que Juan. / Esta casa es más moderna que esa.",
-     "너는 후안보다 똑똑해. / 이 집은 그 집보다 현대적이에요."
+     "You are smarter than Juan. / This house is more modern than that one."
     ],
     [
      "Tengo más libros que tú. / Ricardo estudia más que yo.",
-     "나는 너보다 책이 많아. / 리카르도는 나보다 공부를 많이 해요."
+     "I have more books than you. / Ricardo studies more than I do."
     ],
     [
      "Ricardo es menos alto que Juan. / Juan come menos arroz que yo.",
-     "리카르도는 후안보다 키가 작아요. / 후안은 나보다 밥을 적게 먹어요."
+     "Ricardo is less tall than Juan. / Juan eats less rice than I do."
     ],
     [
      "Elena es tan bonita como Ana. / Este hotel es tan caro como aquel.",
-     "엘레나는 아나만큼 예뻐요. / 이 호텔은 저 호텔만큼 비싸요."
+     "Elena is as pretty as Ana. / This hotel is as expensive as that one."
     ],
     [
      "Tengo tantos libros como tú. / No tengo tanta experiencia como ella.",
-     "나는 너만큼 책이 많아. / 나는 그녀만큼 경험이 많지 않아."
+     "I have as many books as you. / I don't have as much experience as she does."
     ],
     [
      "Este violín es mejor que aquel. / Este dormitorio es peor que aquel.",
-     "이 바이올린이 저것보다 좋아요. / 이 침실이 저것보다 나빠요."
+     "This violin is better than that one. / This bedroom is worse than that one."
     ],
     [
      "Juan es mayor que Ana. / Isabel es menor que yo.",
-     "후안은 아나보다 나이가 많아요. / 이사벨은 나보다 어려요."
+     "Juan is older than Ana. / Isabel is younger than I am."
     ],
     [
      "Alejandro es el más alto de la clase. / Elena es la más inteligente del grupo.",
-     "알레한드로가 반에서 제일 키가 커요. / 엘레나가 그룹에서 제일 똑똑해요."
+     "Alejandro is the tallest in the class. / Elena is the smartest in the group."
     ],
     [
      "Alejandro es el menos alto de la clase.",
-     "알레한드로가 반에서 제일 키가 작아요."
+     "Alejandro is the least tall in the class."
     ]
    ]
   },
@@ -633,31 +634,31 @@
    "examples": [
     [
      "Come esto. / Vive aquí.",
-     "이거 먹어. / 여기 살아."
+     "Eat this. / Live here."
     ],
     [
      "Habla más despacio. / Hable más despacio.",
-     "더 천천히 말해. / 더 천천히 말씀하세요."
+     "Speak more slowly. / Speak more slowly. (formal)"
     ],
     [
      "Ven aquí. / Ten paciencia.",
-     "이리 와. / 참아."
+     "Come here. / Be patient."
     ],
     [
      "No comas mucho. / No comas dulces.",
-     "많이 먹지 마. / 단 거 먹지 마."
+     "Don't eat a lot. / Don't eat sweets."
     ],
     [
      "No llores. / No grites.",
-     "울지 마. / 소리 지르지 마."
+     "Don't cry. / Don't shout."
     ],
     [
      "Limpien la habitación.",
-     "(여러분) 방을 청소하세요."
+     "(All of you) clean the room."
     ],
     [
      "No se levante tarde. / No coman pan.",
-     "늦게 일어나지 마세요. / (여러분) 빵 먹지 마세요."
+     "Don't get up late. / (All of you) don't eat bread."
     ]
    ],
    "tip": "Pásame la sal = pasa + me + la sal (긍정 명령 + 대명사 → 붙여 쓰고 강세 표시)."
@@ -666,375 +667,375 @@
  "phrases": [
   [
    "¡Buen provecho!",
-   "맛있게 드세요!"
+   "Enjoy your meal!"
   ],
   [
    "No pasa nada.",
-   "괜찮아요, 별일 아니에요."
+   "It's okay, no big deal."
   ],
   [
    "Así, así.",
-   "그냥 그래."
+   "So-so."
   ],
   [
    "Si tienes tiempo, vamos a comer juntos.",
-   "시간 있으면 같이 먹으러 가자."
+   "If you have time, let's go eat together."
   ],
   [
    "¿Puedo pagar con tarjeta de crédito?",
-   "신용카드로 계산할 수 있어요?"
+   "Can I pay by credit card?"
   ],
   [
    "Te presento a mi amiga.",
-   "내 친구를 소개할게."
+   "Let me introduce my friend."
   ],
   [
    "Solo estoy mirando.",
-   "그냥 구경하고 있어요."
+   "I'm just looking."
   ],
   [
    "Te invito a comer.",
-   "내가 밥 살게."
+   "My treat."
   ],
   [
    "Pásame la sal, por favor.",
-   "소금 좀 건네줘."
+   "Pass me the salt, please."
   ],
   [
    "Toma.",
-   "여기 있어. (물건을 건넬 때)"
+   "Here you go. (when handing something over)"
   ]
  ],
  "vocab": [
   {
    "es": "satisfecho/a",
-   "ko": "배부른, 만족한",
+   "ko": "satisfied, full",
    "ex": "Estoy satisfecho.",
-   "exKo": "배불러요."
+   "exKo": "I'm full."
   },
   {
    "es": "estos días",
-   "ko": "요즘",
+   "ko": "these days",
    "ex": "Estos días estudio italiano.",
-   "exKo": "요즘 이탈리아어를 공부해."
+   "exKo": "These days I'm studying Italian."
   },
   {
    "es": "un poco",
-   "ko": "조금",
+   "ko": "a little",
    "ex": "Sí, un poco.",
-   "exKo": "응, 조금."
+   "exKo": "Yes, a little."
   },
   {
    "es": "el/la cantante",
-   "ko": "가수",
+   "ko": "singer",
    "ex": "Ella es cantante.",
-   "exKo": "그녀는 가수예요."
+   "exKo": "She is a singer."
   },
   {
    "es": "bajo/a · alto/a",
-   "ko": "키가 작은 · 큰",
+   "ko": "short · tall",
    "ex": "Soy baja.",
-   "exKo": "나는 키가 작아요."
+   "exKo": "I'm short."
   },
   {
    "es": "delgado/a",
-   "ko": "날씬한",
+   "ko": "slim",
    "ex": "Soy delgado.",
-   "exKo": "나는 날씬해요."
+   "exKo": "I'm slim."
   },
   {
    "es": "la biblioteca",
-   "ko": "도서관",
+   "ko": "library",
    "ex": "Juan está en la biblioteca.",
-   "exKo": "후안은 도서관에 있어요."
+   "exKo": "Juan is in the library."
   },
   {
    "es": "la librería",
-   "ko": "서점",
+   "ko": "bookstore",
    "ex": "Él está en la librería.",
-   "exKo": "그는 서점에 있어요."
+   "exKo": "He is at the bookstore."
   },
   {
    "es": "ocupado/a",
-   "ko": "바쁜",
+   "ko": "busy",
    "ex": "Estoy ocupado estos días.",
-   "exKo": "요즘 바빠요."
+   "exKo": "I'm busy these days."
   },
   {
    "es": "resfriado/a",
-   "ko": "감기에 걸린",
+   "ko": "having a cold",
    "ex": "Estoy resfriada.",
-   "exKo": "감기에 걸렸어요."
+   "exKo": "I have a cold."
   },
   {
    "es": "la parada de autobús",
-   "ko": "버스 정류장",
+   "ko": "bus stop",
    "ex": "Estoy en la parada de autobús.",
-   "exKo": "버스 정류장에 있어요."
+   "exKo": "I'm at the bus stop."
   },
   {
    "es": "la farmacia",
-   "ko": "약국",
+   "ko": "pharmacy",
    "ex": "¿Hay una farmacia cerca de aquí?",
-   "exKo": "이 근처에 약국 있어요?"
+   "exKo": "Is there a pharmacy near here?"
   },
   {
    "es": "enfrente de",
-   "ko": "~의 맞은편에",
+   "ko": "across from",
    "ex": "Hay una enfrente de mi casa.",
-   "exKo": "우리 집 맞은편에 하나 있어요."
+   "exKo": "There's one across from my house."
   },
   {
    "es": "la sala de estar",
-   "ko": "거실",
+   "ko": "living room",
    "ex": "Hay una caja en la sala de estar.",
-   "exKo": "거실에 상자가 있어요."
+   "exKo": "There's a box in the living room."
   },
   {
    "es": "el regalo",
-   "ko": "선물",
+   "ko": "gift",
    "ex": "En la caja hay un regalo.",
-   "exKo": "상자 안에 선물이 있어요."
+   "exKo": "There's a gift in the box."
   },
   {
    "es": "el cumpleaños",
-   "ko": "생일",
+   "ko": "birthday",
    "ex": "Hoy es el cumpleaños de tu madre.",
-   "exKo": "오늘은 너희 어머니 생신이야."
+   "exKo": "Today is your mother's birthday."
   },
   {
    "es": "la pluma",
-   "ko": "펜",
+   "ko": "pen",
    "ex": "Hay una pluma.",
-   "exKo": "펜이 하나 있어요."
+   "exKo": "There is a pen."
   },
   {
    "es": "el gimnasio",
-   "ko": "헬스장",
+   "ko": "gym",
    "ex": "Voy al gimnasio.",
-   "exKo": "헬스장에 가."
+   "exKo": "I'm going to the gym."
   },
   {
    "es": "el parque de atracciones",
-   "ko": "놀이공원",
+   "ko": "amusement park",
    "ex": "Voy al parque de atracciones.",
-   "exKo": "놀이공원에 가."
+   "exKo": "I'm going to the amusement park."
   },
   {
    "es": "el supermercado",
-   "ko": "슈퍼마켓",
+   "ko": "supermarket",
    "ex": "Vamos al supermercado.",
-   "exKo": "슈퍼마켓에 가요."
+   "exKo": "We're going to the supermarket."
   },
   {
    "es": "el dolor de estómago",
-   "ko": "복통",
+   "ko": "stomachache",
    "ex": "Tengo dolor de estómago.",
-   "exKo": "배가 아파요."
+   "exKo": "I have a stomachache."
   },
   {
    "es": "la dirección",
-   "ko": "주소",
+   "ko": "address",
    "ex": "Aquí tienes su dirección.",
-   "exKo": "여기 주소 있어."
+   "exKo": "Here's his address."
   },
   {
    "es": "cuidar a",
-   "ko": "~를 돌보다",
+   "ko": "to take care of",
    "ex": "Tienen que cuidar a los niños.",
-   "exKo": "아이들을 돌봐야 해요."
+   "exKo": "They have to take care of the children."
   },
   {
    "es": "tocar el piano",
-   "ko": "피아노를 치다",
+   "ko": "to play the piano",
    "ex": "Ellos saben tocar el piano.",
-   "exKo": "그들은 피아노를 칠 줄 알아요."
+   "exKo": "They know how to play the piano."
   },
   {
    "es": "llegar",
-   "ko": "도착하다",
+   "ko": "to arrive, to get to",
    "ex": "¿Cómo puedo llegar ahí?",
-   "exKo": "거기에 어떻게 가요?"
+   "exKo": "How can I get there?"
   },
   {
    "es": "la torta",
-   "ko": "케이크 (중남미)",
+   "ko": "cake (Latin America)",
    "ex": "Ellos piden más torta.",
-   "exKo": "그들은 케이크를 더 달라고 해요."
+   "exKo": "They ask for more cake."
   },
   {
    "es": "cerrar (e→ie)",
-   "ko": "닫다",
+   "ko": "to close",
    "ex": "Josefina cierra la puerta.",
-   "exKo": "호세피나가 문을 닫아요."
+   "exKo": "Josefina closes the door."
   },
   {
    "es": "el vestido",
-   "ko": "원피스, 드레스",
+   "ko": "dress",
    "ex": "Quiero comprar un vestido.",
-   "exKo": "원피스를 사고 싶어요."
+   "exKo": "I want to buy a dress."
   },
   {
    "es": "costar (o→ue)",
-   "ko": "(값이) 나가다",
+   "ko": "to cost",
    "ex": "¿Cuánto cuesta este vestido?",
-   "exKo": "이 원피스 얼마예요?"
+   "exKo": "How much does this dress cost?"
   },
   {
    "es": "preferir (e→ie)",
-   "ko": "더 좋아하다",
+   "ko": "to prefer",
    "ex": "Prefiero el café.",
-   "exKo": "커피가 더 좋아요."
+   "exKo": "I prefer coffee."
   },
   {
    "es": "pedir (e→i)",
-   "ko": "주문하다, 요청하다",
+   "ko": "to order, to ask for",
    "ex": "Él pide una ensalada.",
-   "exKo": "그는 샐러드를 주문해요."
+   "exKo": "He orders a salad."
   },
   {
    "es": "presentar",
-   "ko": "소개하다",
+   "ko": "to introduce",
    "ex": "Te presento a mi amiga.",
-   "exKo": "내 친구를 소개할게."
+   "exKo": "Let me introduce my friend."
   },
   {
    "es": "afeitarse",
-   "ko": "면도하다",
+   "ko": "to shave",
    "ex": "Me afeito a veces.",
-   "exKo": "가끔 면도해요."
+   "exKo": "I shave sometimes."
   },
   {
    "es": "cepillarse los dientes",
-   "ko": "이를 닦다",
+   "ko": "to brush one's teeth",
    "ex": "Me cepillo los dientes.",
-   "exKo": "이를 닦아요."
+   "exKo": "I brush my teeth."
   },
   {
    "es": "ducharse",
-   "ko": "샤워하다",
+   "ko": "to take a shower",
    "ex": "No me ducho por la mañana.",
-   "exKo": "아침에 샤워 안 해요."
+   "exKo": "I don't shower in the morning."
   },
   {
    "es": "buscar",
-   "ko": "찾다",
+   "ko": "to look for",
    "ex": "¿Qué estás buscando?",
-   "exKo": "뭘 찾고 있어?"
+   "exKo": "What are you looking for?"
   },
   {
    "es": "mirar",
-   "ko": "보다, 구경하다",
+   "ko": "to look at, to browse",
    "ex": "Solo estoy mirando.",
-   "exKo": "그냥 구경하고 있어요."
+   "exKo": "I'm just looking."
   },
   {
    "es": "tomar el sol",
-   "ko": "햇볕을 쬐다",
+   "ko": "to sunbathe",
    "ex": "Descanso tomando el sol.",
-   "exKo": "햇볕을 쬐면서 쉬어요."
+   "exKo": "I rest while sunbathing."
   },
   {
    "es": "el tiempo",
-   "ko": "날씨; 시간",
+   "ko": "weather; time",
    "ex": "¿Qué tiempo hace hoy?",
-   "exKo": "오늘 날씨 어때요?"
+   "exKo": "What's the weather like today?"
   },
   {
    "es": "nublado/a",
-   "ko": "흐린",
+   "ko": "cloudy",
    "ex": "Está nublado.",
-   "exKo": "흐려요."
+   "exKo": "It's cloudy."
   },
   {
    "es": "la fecha",
-   "ko": "날짜",
+   "ko": "date",
    "ex": "¿Qué fecha es hoy?",
-   "exKo": "오늘 며칠이에요?"
+   "exKo": "What's the date today?"
   },
   {
    "es": "el tiempo libre",
-   "ko": "여가 시간",
+   "ko": "free time",
    "ex": "¿Qué te gusta hacer en tu tiempo libre?",
-   "exKo": "시간 날 때 뭐 하는 걸 좋아해?"
+   "exKo": "What do you like to do in your free time?"
   },
   {
    "es": "las lenguas extranjeras",
-   "ko": "외국어",
+   "ko": "foreign languages",
    "ex": "Me gustan las lenguas extranjeras.",
-   "exKo": "외국어를 좋아해요."
+   "exKo": "I like foreign languages."
   },
   {
    "es": "ir de compras",
-   "ko": "쇼핑하러 가다",
+   "ko": "to go shopping",
    "ex": "No me gusta ir de compras.",
-   "exKo": "쇼핑하러 가는 걸 안 좋아해요."
+   "exKo": "I don't like going shopping."
   },
   {
    "es": "montar en bicicleta",
-   "ko": "자전거를 타다",
+   "ko": "to ride a bike",
    "ex": "No me gusta montar en bicicleta.",
-   "exKo": "자전거 타는 걸 안 좋아해요."
+   "exKo": "I don't like riding a bike."
   },
   {
    "es": "conducir",
-   "ko": "운전하다",
+   "ko": "to drive",
    "ex": "¿Te gusta conducir?",
-   "exKo": "운전하는 거 좋아해?"
+   "exKo": "Do you like driving?"
   },
   {
    "es": "divertido/a",
-   "ko": "재미있는",
+   "ko": "fun",
    "ex": "José es un estudiante divertido.",
-   "exKo": "호세는 재미있는 학생이에요."
+   "exKo": "José is a fun student."
   },
   {
    "es": "cerrado/a",
-   "ko": "닫힌",
+   "ko": "closed",
    "ex": "La tienda ya está cerrada.",
-   "exKo": "가게가 벌써 닫혔어요."
+   "exKo": "The store is already closed."
   },
   {
    "es": "probar (o→ue)",
-   "ko": "맛보다, 먹어 보다",
+   "ko": "to taste, to try",
    "ex": "¿Has probado churros?",
-   "exKo": "추로스 먹어 봤어?"
+   "exKo": "Have you tried churros?"
   },
   {
    "es": "la carnicería",
-   "ko": "정육점",
+   "ko": "butcher shop",
    "ex": "La carnicería está cerrada.",
-   "exKo": "정육점이 닫혀 있어요."
+   "exKo": "The butcher shop is closed."
   },
   {
    "es": "el pollo asado",
-   "ko": "통닭구이",
+   "ko": "roast chicken",
    "ex": "Hoy he comido un pollo asado.",
-   "exKo": "오늘 통닭구이를 먹었어요."
+   "exKo": "Today I ate a roast chicken."
   },
   {
    "es": "hermoso/a",
-   "ko": "아름다운",
+   "ko": "beautiful",
    "ex": "Esta flor es la más hermosa de todas.",
-   "exKo": "이 꽃이 가장 아름다워요."
+   "exKo": "This flower is the most beautiful of all."
   },
   {
    "es": "el refrigerador",
-   "ko": "냉장고",
+   "ko": "refrigerator",
    "ex": "Este refrigerador es menos caro.",
-   "exKo": "이 냉장고가 덜 비싸요."
+   "exKo": "This refrigerator is less expensive."
   },
   {
    "es": "el refresco",
-   "ko": "탄산음료",
+   "ko": "soft drink, soda",
    "ex": "No beba mucho refresco.",
-   "exKo": "탄산음료를 많이 드시지 마세요."
+   "exKo": "Don't drink a lot of soda."
   },
   {
    "es": "hacer la cama",
-   "ko": "침대를 정리하다",
+   "ko": "to make the bed",
    "ex": "¡Haz la cama!",
-   "exKo": "침대 정리해!"
+   "exKo": "Make the bed!"
   }
  ],
  "quiz": [
@@ -1206,904 +1207,904 @@
  ],
  "sections": [
   {
-   "title": "Día 02 · 인사 표현 — ¡Hola! ¡Buenos días!",
+   "title": "Día 02 · Greetings — ¡Hola! ¡Buenos días!",
    "lines": [
     {
      "t": 1.8,
      "s": "S",
      "es": "¡Hola!",
-     "ko": "안녕!"
+     "ko": "Hi!"
     },
     {
      "t": 3.6,
      "s": "S",
      "es": "¡Hola!",
-     "ko": "안녕!"
+     "ko": "Hi!"
     },
     {
      "t": 7.0,
      "s": "S",
      "es": "¡Buenos días!",
-     "ko": "좋은 아침이에요! (오전 인사)"
+     "ko": "Good morning! (morning greeting)"
     },
     {
      "t": 8.6,
      "s": "S",
      "es": "¡Buenos días!",
-     "ko": "좋은 아침이에요!"
+     "ko": "Good morning!"
     },
     {
      "t": 12.1,
      "s": "S",
      "es": "¡Buenas tardes!",
-     "ko": "안녕하세요! (오후 인사)"
+     "ko": "Good afternoon! (afternoon greeting)"
     },
     {
      "t": 13.7,
      "s": "S",
      "es": "¡Buenas tardes!",
-     "ko": "안녕하세요!"
+     "ko": "Good afternoon!"
     },
     {
      "t": 17.2,
      "s": "S",
      "es": "¡Buenas noches!",
-     "ko": "안녕하세요! (저녁·밤 인사)"
+     "ko": "Good evening! (evening/night greeting)"
     },
     {
      "t": 19.1,
      "s": "S",
      "es": "¡Buenas noches!",
-     "ko": "안녕하세요!"
+     "ko": "Good evening!"
     },
     {
      "t": 22.8,
      "s": "S",
      "es": "Mucho gusto.",
-     "ko": "만나서 반가워요."
+     "ko": "Nice to meet you."
     },
     {
      "t": 24.6,
      "s": "S",
      "es": "Encantada.",
-     "ko": "반가워요. (여자가 말할 때, 남자는 Encantado)"
+     "ko": "Nice to meet you. (said by a woman; a man says Encantado)"
     },
     {
      "t": 27.7,
      "s": "S",
      "es": "¡Chao!",
-     "ko": "안녕! (헤어질 때)"
+     "ko": "Bye! (when parting)"
     },
     {
      "t": 29.0,
      "s": "S",
      "es": "¡Adiós!",
-     "ko": "잘 가요!"
+     "ko": "Goodbye!"
     },
     {
      "t": 30.4,
      "s": "S",
      "es": "¡Hasta luego!",
-     "ko": "나중에 봐요!"
+     "ko": "See you later!"
     },
     {
      "t": 34.3,
      "s": "S",
      "es": "¡Buenas noches!",
-     "ko": "안녕히 주무세요! (헤어질 때의 밤 인사)"
+     "ko": "Good night! (night greeting when parting)"
     },
     {
      "t": 36.0,
      "s": "S",
      "es": "¡Buenas noches!",
-     "ko": "안녕히 주무세요!"
+     "ko": "Good night!"
     },
     {
      "t": 39.3,
      "s": "S",
      "es": "¡Felicidades!",
-     "ko": "축하해요!"
+     "ko": "Congratulations!"
     },
     {
      "t": 41.6,
      "s": "S",
      "es": "Gracias.",
-     "ko": "고마워요."
+     "ko": "Thank you."
     },
     {
      "t": 45.9,
      "s": "S",
      "es": "¡Muchas gracias!",
-     "ko": "정말 고마워요!"
+     "ko": "Thank you very much!"
     },
     {
      "t": 47.5,
      "s": "S",
      "es": "De nada.",
-     "ko": "천만에요."
+     "ko": "You're welcome."
     },
     {
      "t": 51.6,
      "s": "S",
      "es": "Lo siento.",
-     "ko": "미안해요."
+     "ko": "I'm sorry."
     },
     {
      "t": 53.1,
      "s": "S",
      "es": "No importa.",
-     "ko": "괜찮아요."
+     "ko": "It doesn't matter."
     },
     {
      "t": 56.8,
      "s": "S",
      "es": "Perdón.",
-     "ko": "죄송해요. / 실례합니다."
+     "ko": "Sorry. / Excuse me."
     },
     {
      "t": 58.0,
      "s": "S",
      "es": "No pasa nada.",
-     "ko": "괜찮아요, 별일 아니에요."
+     "ko": "It's okay, no big deal."
     },
     {
      "t": 61.4,
      "s": "S",
      "es": "¡Buen provecho!",
-     "ko": "맛있게 드세요!"
+     "ko": "Enjoy your meal!"
     },
     {
      "t": 63.5,
      "s": "S",
      "es": "Estoy satisfecho.",
-     "ko": "배불러요. (여자는 satisfecha)"
+     "ko": "I'm full. (a woman says satisfecha)"
     }
    ]
   },
   {
-   "title": "Día 03 · 현재형 규칙 동사 (-ar · -er · -ir) — Yo hablo español.",
+   "title": "Día 03 · Regular present-tense verbs (-ar · -er · -ir) — Yo hablo español.",
    "lines": [
     {
      "t": 67.5,
      "s": "N",
      "es": "Día 3.",
-     "ko": "3일차."
+     "ko": "Day 3."
     },
     {
      "t": 69.3,
      "s": "S",
      "es": "Yo hablo español.",
-     "ko": "나는 스페인어를 말해요."
+     "ko": "I speak Spanish."
     },
     {
      "t": 72.2,
      "s": "S",
      "es": "Yo hablo español.",
-     "ko": "나는 스페인어를 말해요."
+     "ko": "I speak Spanish."
     },
     {
      "t": 77.2,
      "s": "S",
      "es": "¿Hablas tú español?",
-     "ko": "너는 스페인어를 하니?"
+     "ko": "Do you speak Spanish?"
     },
     {
      "t": 81.5,
      "s": "S",
      "es": "Él come una hamburguesa.",
-     "ko": "그는 햄버거를 먹어요."
+     "ko": "He eats a hamburger."
     },
     {
      "t": 86.3,
      "s": "S",
      "es": "Yo no vivo en Seúl.",
-     "ko": "나는 서울에 살지 않아요."
+     "ko": "I don't live in Seoul."
     }
    ]
   },
   {
-   "title": "Día 03 · 회화 — 요즘 이탈리아어 공부해",
+   "title": "Día 03 · Dialogue — These days I'm studying Italian",
    "lines": [
     {
      "t": 91.4,
      "s": "A",
      "es": "Hola, buenos días, Ana.",
-     "ko": "안녕, 좋은 아침이야, 아나."
+     "ko": "Hi, good morning, Ana."
     },
     {
      "t": 93.5,
      "s": "A",
      "es": "¿Qué tal?",
-     "ko": "잘 지내?"
+     "ko": "How are you?"
     },
     {
      "t": 94.8,
      "s": "B",
      "es": "Bien.",
-     "ko": "잘 지내."
+     "ko": "Fine."
     },
     {
      "t": 95.7,
      "s": "B",
      "es": "¿Y tú?",
-     "ko": "너는?"
+     "ko": "And you?"
     },
     {
      "t": 97.1,
      "s": "A",
      "es": "Muy bien.",
-     "ko": "아주 잘 지내."
+     "ko": "Very well."
     },
     {
      "t": 100.3,
      "s": "A",
      "es": "Estos días estudio italiano.",
-     "ko": "요즘 이탈리아어를 공부해."
+     "ko": "These days I'm studying Italian."
     },
     {
      "t": 104.2,
      "s": "B",
      "es": "Ah, ¿hablas tú italiano?",
-     "ko": "아, 너 이탈리아어 해?"
+     "ko": "Oh, do you speak Italian?"
     },
     {
      "t": 106.8,
      "s": "A",
      "es": "Sí, un poco.",
-     "ko": "응, 조금."
+     "ko": "Yes, a little."
     }
    ]
   },
   {
-   "title": "Día 03 · 연습",
+   "title": "Día 03 · Practice",
    "lines": [
     {
      "t": 111.5,
      "s": "S",
      "es": "Yo hablo español.",
-     "ko": "나는 스페인어를 말해요."
+     "ko": "I speak Spanish."
     },
     {
      "t": 113.7,
      "s": "S",
      "es": "Nosotros hablamos chino.",
-     "ko": "우리는 중국어를 말해요."
+     "ko": "We speak Chinese."
     },
     {
      "t": 117.8,
      "s": "S",
      "es": "Ella habla ruso.",
-     "ko": "그녀는 러시아어를 말해요."
+     "ko": "She speaks Russian."
     },
     {
      "t": 120.5,
      "s": "S",
      "es": "Tú comes una hamburguesa.",
-     "ko": "너는 햄버거를 먹어."
+     "ko": "You eat a hamburger."
     },
     {
      "t": 124.0,
      "s": "S",
      "es": "Los coreanos comen arroz.",
-     "ko": "한국 사람들은 밥을 먹어요."
+     "ko": "Koreans eat rice."
     },
     {
      "t": 126.9,
      "s": "S",
      "es": "Comemos pizza.",
-     "ko": "우리는 피자를 먹어요."
+     "ko": "We eat pizza."
     },
     {
      "t": 129.8,
      "s": "S",
      "es": "Vivo en Seúl.",
-     "ko": "나는 서울에 살아요."
+     "ko": "I live in Seoul."
     },
     {
      "t": 131.5,
      "s": "S",
      "es": "Usted vive en Daegu.",
-     "ko": "당신은 대구에 살아요."
+     "ko": "You live in Daegu."
     },
     {
      "t": 134.7,
      "s": "S",
      "es": "Viven en Uruguay.",
-     "ko": "그들은 우루과이에 살아요."
+     "ko": "They live in Uruguay."
     }
    ]
   },
   {
-   "title": "Día 04 · ser 동사 · 시간 말하기 — Yo soy coreano.",
+   "title": "Día 04 · The verb ser · telling time — Yo soy coreano.",
    "lines": [
     {
      "t": 139.2,
      "s": "N",
      "es": "Día 4.",
-     "ko": "4일차."
+     "ko": "Day 4."
     },
     {
      "t": 141.2,
      "s": "S",
      "es": "Yo soy coreano.",
-     "ko": "나는 한국 사람이에요."
+     "ko": "I am Korean."
     },
     {
      "t": 142.8,
      "s": "S",
      "es": "Yo soy coreano.",
-     "ko": "나는 한국 사람이에요."
+     "ko": "I am Korean."
     },
     {
      "t": 148.0,
      "s": "S",
      "es": "¿De dónde eres tú?",
-     "ko": "너는 어디 출신이야?"
+     "ko": "Where are you from?"
     },
     {
      "t": 152.8,
      "s": "S",
      "es": "Este libro es grande.",
-     "ko": "이 책은 커요."
+     "ko": "This book is big."
     },
     {
      "t": 157.4,
      "s": "S",
      "es": "¿Qué hora es?",
-     "ko": "몇 시예요?"
+     "ko": "What time is it?"
     }
    ]
   },
   {
-   "title": "Día 04 · 회화 — 너 학생이야?",
+   "title": "Día 04 · Dialogue — Are you a student?",
    "lines": [
     {
      "t": 161.0,
      "s": "A",
      "es": "¿Eres tú estudiante?",
-     "ko": "너 학생이야?"
+     "ko": "Are you a student?"
     },
     {
      "t": 163.1,
      "s": "B",
      "es": "Sí, soy estudiante.",
-     "ko": "응, 학생이야."
+     "ko": "Yes, I'm a student."
     },
     {
      "t": 165.8,
      "s": "A",
      "es": "¿Es Elena profesora?",
-     "ko": "엘레나는 선생님이야?"
+     "ko": "Is Elena a teacher?"
     },
     {
      "t": 168.1,
      "s": "B",
      "es": "No, no es profesora.",
-     "ko": "아니, 선생님 아니야."
+     "ko": "No, she's not a teacher."
     },
     {
      "t": 171.1,
      "s": "B",
      "es": "Ella es cantante.",
-     "ko": "그녀는 가수야."
+     "ko": "She's a singer."
     }
    ]
   },
   {
-   "title": "Día 04 · 연습 — 남성형 / 여성형",
+   "title": "Día 04 · Practice — masculine / feminine",
    "lines": [
     {
      "t": 175.2,
      "s": "S",
      "es": "Soy mexicano.",
-     "ko": "나는 멕시코 사람이에요. (남)"
+     "ko": "I'm Mexican. (male)"
     },
     {
      "t": 177.7,
      "s": "S",
      "es": "Soy mexicana.",
-     "ko": "나는 멕시코 사람이에요. (여)"
+     "ko": "I'm Mexican. (female)"
     },
     {
      "t": 180.3,
      "s": "S",
      "es": "Soy chino.",
-     "ko": "나는 중국 사람이에요. (남)"
+     "ko": "I'm Chinese. (male)"
     },
     {
      "t": 182.0,
      "s": "S",
      "es": "Soy china.",
-     "ko": "나는 중국 사람이에요. (여)"
+     "ko": "I'm Chinese. (female)"
     },
     {
      "t": 184.0,
      "s": "S",
      "es": "Soy estudiante.",
-     "ko": "나는 학생이에요."
+     "ko": "I'm a student."
     },
     {
      "t": 186.3,
      "s": "S",
      "es": "Soy cantante.",
-     "ko": "나는 가수예요."
+     "ko": "I'm a singer."
     },
     {
      "t": 188.9,
      "s": "S",
      "es": "Soy amable.",
-     "ko": "나는 친절해요."
+     "ko": "I'm kind."
     },
     {
      "t": 189.8,
      "s": "S",
      "es": "Soy bajo.",
-     "ko": "나는 키가 작아요. (남)"
+     "ko": "I'm short. (male)"
     },
     {
      "t": 192.7,
      "s": "S",
      "es": "Soy baja.",
-     "ko": "나는 키가 작아요. (여)"
+     "ko": "I'm short. (female)"
     },
     {
      "t": 195.2,
      "s": "S",
      "es": "Soy delgado.",
-     "ko": "나는 날씬해요. (남)"
+     "ko": "I'm slim. (male)"
     },
     {
      "t": 197.0,
      "s": "S",
      "es": "Soy delgada.",
-     "ko": "나는 날씬해요. (여)"
+     "ko": "I'm slim. (female)"
     },
     {
      "t": 199.2,
      "s": "S",
      "es": "Soy activo.",
-     "ko": "나는 활발해요. (남)"
+     "ko": "I'm active. (male)"
     },
     {
      "t": 201.1,
      "s": "S",
      "es": "Soy activa.",
-     "ko": "나는 활발해요. (여)"
+     "ko": "I'm active. (female)"
     }
    ]
   },
   {
-   "title": "Día 05 · estar 동사 — 위치와 상태",
+   "title": "Día 05 · The verb estar — location and state",
    "lines": [
     {
      "t": 205.0,
      "s": "N",
      "es": "Día 5.",
-     "ko": "5일차."
+     "ko": "Day 5."
     },
     {
      "t": 206.8,
      "s": "S",
      "es": "Juan está en la biblioteca.",
-     "ko": "후안은 도서관에 있어요."
+     "ko": "Juan is in the library."
     },
     {
      "t": 210.4,
      "s": "S",
      "es": "¿Dónde está Juan?",
-     "ko": "후안은 어디 있어요?"
+     "ko": "Where is Juan?"
     },
     {
      "t": 214.3,
      "s": "S",
      "es": "Juan está en la biblioteca.",
-     "ko": "후안은 도서관에 있어요."
+     "ko": "Juan is in the library."
     },
     {
      "t": 219.3,
      "s": "S",
      "es": "¿Cómo está tu profesor?",
-     "ko": "너희 선생님은 어떠셔?"
+     "ko": "How is your teacher?"
     },
     {
      "t": 223.3,
      "s": "S",
      "es": "Mi profesor está muy bien.",
-     "ko": "우리 선생님은 아주 잘 지내셔."
+     "ko": "My teacher is doing very well."
     }
    ]
   },
   {
-   "title": "Día 05 · 회화 — 요즘 바빠",
+   "title": "Día 05 · Dialogue — I've been busy lately",
    "lines": [
     {
      "t": 225.8,
      "s": "A",
      "es": "Hola, Ana.",
-     "ko": "안녕, 아나."
+     "ko": "Hi, Ana."
     },
     {
      "t": 229.6,
      "s": "A",
      "es": "¿Cómo estás?",
-     "ko": "어떻게 지내?"
+     "ko": "How are you?"
     },
     {
      "t": 231.4,
      "s": "B",
      "es": "Así, así.",
-     "ko": "그냥 그래."
+     "ko": "So-so."
     },
     {
      "t": 232.8,
      "s": "B",
      "es": "¿Y tú?",
-     "ko": "너는?"
+     "ko": "And you?"
     },
     {
      "t": 234.0,
      "s": "A",
      "es": "Bien, pero estoy ocupado estos días.",
-     "ko": "잘 지내. 그런데 요즘 바빠."
+     "ko": "Good, but I'm busy these days."
     },
     {
      "t": 238.1,
      "s": "B",
      "es": "Yo también estoy muy ocupada.",
-     "ko": "나도 아주 바빠."
+     "ko": "I'm very busy too."
     }
    ]
   },
   {
-   "title": "Día 05 · 연습",
+   "title": "Día 05 · Practice",
    "lines": [
     {
      "t": 243.8,
      "s": "S",
      "es": "Estoy en la escuela.",
-     "ko": "나는 학교에 있어요."
+     "ko": "I'm at school."
     },
     {
      "t": 246.6,
      "s": "S",
      "es": "Estoy en el metro.",
-     "ko": "나는 지하철에 있어요."
+     "ko": "I'm on the subway."
     },
     {
      "t": 249.6,
      "s": "S",
      "es": "Estoy en la parada de autobús.",
-     "ko": "나는 버스 정류장에 있어요."
+     "ko": "I'm at the bus stop."
     },
     {
      "t": 253.0,
      "s": "S",
      "es": "Estoy en la habitación.",
-     "ko": "나는 방에 있어요."
+     "ko": "I'm in the room."
     },
     {
      "t": 256.7,
      "s": "S",
      "es": "Estoy triste.",
-     "ko": "나는 슬퍼요."
+     "ko": "I'm sad."
     },
     {
      "t": 257.6,
      "s": "S",
      "es": "Estoy alegre.",
-     "ko": "나는 기뻐요."
+     "ko": "I'm happy."
     },
     {
      "t": 260.8,
      "s": "S",
      "es": "Estoy cansado.",
-     "ko": "나는 피곤해요. (남)"
+     "ko": "I'm tired. (male)"
     },
     {
      "t": 262.9,
      "s": "S",
      "es": "Estoy cansada.",
-     "ko": "나는 피곤해요. (여)"
+     "ko": "I'm tired. (female)"
     },
     {
      "t": 265.1,
      "s": "S",
      "es": "Estoy resfriado.",
-     "ko": "나는 감기에 걸렸어요. (남)"
+     "ko": "I have a cold. (male)"
     },
     {
      "t": 267.2,
      "s": "S",
      "es": "Estoy resfriada.",
-     "ko": "나는 감기에 걸렸어요. (여)"
+     "ko": "I have a cold. (female)"
     }
    ]
   },
   {
-   "title": "Día 06 · hay — 있다 / hay que — ~해야 한다",
+   "title": "Día 06 · hay — there is / hay que — one has to",
    "lines": [
     {
      "t": 271.4,
      "s": "N",
      "es": "Día 6.",
-     "ko": "6일차."
+     "ko": "Day 6."
     },
     {
      "t": 273.6,
      "s": "S",
      "es": "¿Hay una farmacia cerca de aquí?",
-     "ko": "이 근처에 약국이 있어요?"
+     "ko": "Is there a pharmacy near here?"
     },
     {
      "t": 277.6,
      "s": "S",
      "es": "Hay un libro en la cama.",
-     "ko": "침대 위에 책이 한 권 있어요."
+     "ko": "There is a book on the bed."
     },
     {
      "t": 283.5,
      "s": "S",
      "es": "¿Hay una farmacia cerca de aquí?",
-     "ko": "이 근처에 약국이 있어요?"
+     "ko": "Is there a pharmacy near here?"
     },
     {
      "t": 289.7,
      "s": "S",
      "es": "Sí, hay una enfrente de mi casa.",
-     "ko": "네, 우리 집 맞은편에 하나 있어요."
+     "ko": "Yes, there is one across from my house."
     },
     {
      "t": 295.0,
      "s": "S",
      "es": "Hay que estudiar mucho.",
-     "ko": "공부를 많이 해야 해요."
+     "ko": "You have to study a lot."
     }
    ]
   },
   {
-   "title": "Día 06 · 회화 — 상자 안에 뭐가 있어?",
+   "title": "Día 06 · Dialogue — What's in the box?",
    "lines": [
     {
      "t": 300.6,
      "s": "A",
      "es": "Hay una caja en la sala de estar.",
-     "ko": "거실에 상자가 하나 있어."
+     "ko": "There's a box in the living room."
     },
     {
      "t": 303.8,
      "s": "B",
      "es": "¿Qué hay en la caja?",
-     "ko": "상자 안에 뭐가 있어?"
+     "ko": "What's in the box?"
     },
     {
      "t": 306.1,
      "s": "A",
      "es": "En la caja hay un regalo.",
-     "ko": "상자 안에 선물이 있어."
+     "ko": "There's a gift in the box."
     },
     {
      "t": 309.1,
      "s": "B",
      "es": "Ah, hoy es el cumpleaños de tu madre.",
-     "ko": "아, 오늘 너희 어머니 생신이구나."
+     "ko": "Ah, today is your mother's birthday."
     }
    ]
   },
   {
-   "title": "Día 06 · 연습",
+   "title": "Día 06 · Practice",
    "lines": [
     {
      "t": 315.3,
      "s": "S",
      "es": "Hay un sombrero.",
-     "ko": "모자가 하나 있어요."
+     "ko": "There is a hat."
     },
     {
      "t": 317.7,
      "s": "S",
      "es": "Hay una pluma.",
-     "ko": "펜이 하나 있어요."
+     "ko": "There is a pen."
     },
     {
      "t": 320.1,
      "s": "S",
      "es": "Hay diez muchachos.",
-     "ko": "남자아이가 열 명 있어요."
+     "ko": "There are ten boys."
     },
     {
      "t": 323.0,
      "s": "S",
      "es": "¿Hay un piano?",
-     "ko": "피아노가 있어요?"
+     "ko": "Is there a piano?"
     },
     {
      "t": 325.2,
      "s": "S",
      "es": "¿Hay una silla?",
-     "ko": "의자가 있어요?"
+     "ko": "Is there a chair?"
     },
     {
      "t": 326.5,
      "s": "S",
      "es": "¿Hay música?",
-     "ko": "음악이 있어요?"
+     "ko": "Is there any music?"
     },
     {
      "t": 329.6,
      "s": "S",
      "es": "Hay que dormir bien.",
-     "ko": "잠을 잘 자야 해요."
+     "ko": "You have to sleep well."
     },
     {
      "t": 332.2,
      "s": "S",
      "es": "Hay que bailar.",
-     "ko": "춤을 춰야 해요."
+     "ko": "You have to dance."
     },
     {
      "t": 334.5,
      "s": "S",
      "es": "Hay que limpiar la casa.",
-     "ko": "집을 청소해야 해요."
+     "ko": "You have to clean the house."
     }
    ]
   },
   {
-   "title": "Día 07 · ir 동사 · ir a + 동사원형 · para — ¿Adónde vas?",
+   "title": "Día 07 · ir · ir a + infinitive · para — ¿Adónde vas?",
    "lines": [
     {
      "t": 338.8,
      "s": "N",
      "es": "Día 7.",
-     "ko": "7일차."
+     "ko": "Day 7."
     },
     {
      "t": 340.8,
      "s": "S",
      "es": "¿Adónde vas?",
-     "ko": "어디 가?"
+     "ko": "Where are you going?"
     },
     {
      "t": 343.4,
      "s": "S",
      "es": "¿Adónde vas?",
-     "ko": "어디 가?"
+     "ko": "Where are you going?"
     },
     {
      "t": 347.3,
      "s": "S",
      "es": "Voy a la oficina para trabajar.",
-     "ko": "일하러 사무실에 가요."
+     "ko": "I go to the office to work."
     },
     {
      "t": 352.8,
      "s": "S",
      "es": "¿Qué vas a comprar?",
-     "ko": "뭘 살 거야?"
+     "ko": "What are you going to buy?"
     },
     {
      "t": 356.7,
      "s": "S",
      "es": "¡Vamos a ir al hotel!",
-     "ko": "호텔에 가자!"
+     "ko": "Let's go to the hotel!"
     }
    ]
   },
   {
-   "title": "Día 07 · 회화 — 어디 가?",
+   "title": "Día 07 · Dialogue — Where are you going?",
    "lines": [
     {
      "t": 360.7,
      "s": "A",
      "es": "¡Hola, Ana!",
-     "ko": "안녕, 아나!"
+     "ko": "Hi, Ana!"
     },
     {
      "t": 362.3,
      "s": "A",
      "es": "¿Adónde vas?",
-     "ko": "어디 가?"
+     "ko": "Where are you going?"
     },
     {
      "t": 363.9,
      "s": "B",
      "es": "Voy al gimnasio.",
-     "ko": "헬스장에 가."
+     "ko": "I'm going to the gym."
     },
     {
      "t": 365.9,
      "s": "B",
      "es": "¿Y tú?",
-     "ko": "너는?"
+     "ko": "And you?"
     },
     {
      "t": 366.8,
      "s": "B",
      "es": "¿Adónde vas?",
-     "ko": "너는 어디 가?"
+     "ko": "Where are you going?"
     },
     {
      "t": 368.4,
      "s": "A",
      "es": "Voy al parque de atracciones.",
-     "ko": "나는 놀이공원에 가."
+     "ko": "I'm going to the amusement park."
     },
     {
      "t": 371.5,
      "s": "B",
      "es": "Hasta luego.",
-     "ko": "나중에 봐."
+     "ko": "See you later."
     },
     {
      "t": 373.2,
      "s": "A",
      "es": "Chao.",
-     "ko": "안녕."
+     "ko": "Bye."
     }
    ]
   },
   {
-   "title": "Día 07 · 연습",
+   "title": "Día 07 · Practice",
    "lines": [
     {
      "t": 376.5,
      "s": "S",
      "es": "¿Adónde vas?",
-     "ko": "너는 어디 가?"
+     "ko": "Where are you going?"
     },
     {
      "t": 378.1,
      "s": "S",
      "es": "¿Adónde va Elena?",
-     "ko": "엘레나는 어디 가요?"
+     "ko": "Where is Elena going?"
     },
     {
      "t": 380.4,
      "s": "S",
      "es": "¿Adónde van los profesores?",
-     "ko": "선생님들은 어디 가세요?"
+     "ko": "Where are the teachers going?"
     },
     {
      "t": 382.9,
      "s": "S",
      "es": "¿Adónde vais?",
-     "ko": "너희는 어디 가?"
+     "ko": "Where are you (all) going?"
     },
     {
      "t": 386.2,
      "s": "S",
      "es": "Él va a la oficina para trabajar.",
-     "ko": "그는 일하러 사무실에 가요."
+     "ko": "He goes to the office to work."
     },
     {
      "t": 388.8,
      "s": "S",
      "es": "Nosotros vamos al supermercado para comprar comida.",
-     "ko": "우리는 음식을 사러 슈퍼마켓에 가요."
+     "ko": "We go to the supermarket to buy food."
     },
     {
      "t": 395.6,
      "s": "S",
      "es": "Ellos van a la biblioteca para estudiar.",
-     "ko": "그들은 공부하러 도서관에 가요."
+     "ko": "They go to the library to study."
     },
     {
      "t": 399.5,
      "s": "S",
      "es": "¡Vamos a bailar!",
-     "ko": "춤추자!"
+     "ko": "Let's dance!"
     },
     {
      "t": 402.3,
      "s": "S",
      "es": "¡Vamos a ir al aeropuerto!",
-     "ko": "공항에 가자!"
+     "ko": "Let's go to the airport!"
     },
     {
      "t": 405.1,
      "s": "S",
      "es": "¡Vamos a comer comida coreana!",
-     "ko": "한국 음식 먹자!"
+     "ko": "Let's eat Korean food!"
     }
    ]
   },
@@ -2114,1259 +2115,1259 @@
      "t": 412.5,
      "s": "N",
      "es": "Día 8.",
-     "ko": "8일차."
+     "ko": "Day 8."
     },
     {
      "t": 414.3,
      "s": "S",
      "es": "Tengo un hermano.",
-     "ko": "나는 형(남동생)이 한 명 있어요."
+     "ko": "I have a brother."
     },
     {
      "t": 417.0,
      "s": "S",
      "es": "¿Cuántos hermanos tienes?",
-     "ko": "형제가 몇 명이야?"
+     "ko": "How many siblings do you have?"
     },
     {
      "t": 421.9,
      "s": "S",
      "es": "Tengo dolor de estómago.",
-     "ko": "배가 아파요."
+     "ko": "I have a stomachache."
     },
     {
      "t": 426.2,
      "s": "S",
      "es": "Tengo que ver la película.",
-     "ko": "그 영화를 봐야 해요."
+     "ko": "I have to watch the movie."
     },
     {
      "t": 431.8,
      "s": "S",
      "es": "Conozco un buen restaurante.",
-     "ko": "좋은 식당을 하나 알아요."
+     "ko": "I know a good restaurant."
     }
    ]
   },
   {
-   "title": "Día 08 · 회화 — 돈키호테 식당 알아?",
+   "title": "Día 08 · Dialogue — Do you know the Don Quijote restaurant?",
    "lines": [
     {
      "t": 437.4,
      "s": "A",
      "es": "¿Sabes dónde está el restaurante Don Quijote?",
-     "ko": "돈키호테 식당이 어디 있는지 알아?"
+     "ko": "Do you know where the Don Quijote restaurant is?"
     },
     {
      "t": 441.0,
      "s": "B",
      "es": "Sí, aquí tienes su dirección.",
-     "ko": "응, 여기 주소 있어."
+     "ko": "Yes, here's its address."
     },
     {
      "t": 444.9,
      "s": "A",
      "es": "Gracias.",
-     "ko": "고마워."
+     "ko": "Thanks."
     },
     {
      "t": 445.9,
      "s": "A",
      "es": "Si tienes tiempo, vamos a comer juntos.",
-     "ko": "시간 있으면 같이 먹으러 가자."
+     "ko": "If you have time, let's go eat together."
     },
     {
      "t": 449.8,
      "s": "B",
      "es": "¡Qué bien!",
-     "ko": "좋아!"
+     "ko": "Great!"
     },
     {
      "t": 451.0,
      "s": "B",
      "es": "¡Vamos!",
-     "ko": "가자!"
+     "ko": "Let's go!"
     }
    ]
   },
   {
-   "title": "Día 08 · 연습",
+   "title": "Día 08 · Practice",
    "lines": [
     {
      "t": 454.1,
      "s": "S",
      "es": "Tenemos un libro francés.",
-     "ko": "우리는 프랑스어 책이 한 권 있어요."
+     "ko": "We have a French book."
     },
     {
      "t": 457.4,
      "s": "S",
      "es": "Ellos tienen muchos hijos.",
-     "ko": "그들은 자녀가 많아요."
+     "ko": "They have many children."
     },
     {
      "t": 459.5,
      "s": "S",
      "es": "Julio tiene una computadora blanca.",
-     "ko": "훌리오는 하얀 컴퓨터가 있어요."
+     "ko": "Julio has a white computer."
     },
     {
      "t": 464.4,
      "s": "S",
      "es": "Tú tienes que comer mucho.",
-     "ko": "너는 많이 먹어야 해."
+     "ko": "You have to eat a lot."
     },
     {
      "t": 467.7,
      "s": "S",
      "es": "Tengo que esperar diez minutos.",
-     "ko": "나는 10분 기다려야 해요."
+     "ko": "I have to wait ten minutes."
     },
     {
      "t": 471.0,
      "s": "S",
      "es": "Ellos tienen que cuidar a los niños.",
-     "ko": "그들은 아이들을 돌봐야 해요."
+     "ko": "They have to take care of the children."
     },
     {
      "t": 474.9,
      "s": "S",
      "es": "Sabemos bailar y cantar.",
-     "ko": "우리는 춤추고 노래할 줄 알아요."
+     "ko": "We know how to dance and sing."
     },
     {
      "t": 478.2,
      "s": "S",
      "es": "Usted sabe enseñar historia.",
-     "ko": "당신은 역사를 가르칠 줄 알아요."
+     "ko": "You know how to teach history."
     },
     {
      "t": 481.3,
      "s": "S",
      "es": "Ellos saben tocar el piano.",
-     "ko": "그들은 피아노를 칠 줄 알아요."
+     "ko": "They know how to play the piano."
     }
    ]
   },
   {
-   "title": "Día 09 · 어간 변화 동사 · -mente 부사 — ¿Cómo puedo llegar ahí?",
+   "title": "Día 09 · Stem-changing verbs · -mente adverbs — ¿Cómo puedo llegar ahí?",
    "lines": [
     {
      "t": 486.4,
      "s": "N",
      "es": "Día 9.",
-     "ko": "9일차."
+     "ko": "Day 9."
     },
     {
      "t": 487.9,
      "s": "S",
      "es": "¿Cómo puedo llegar ahí?",
-     "ko": "거기에 어떻게 갈 수 있어요?"
+     "ko": "How can I get there?"
     },
     {
      "t": 490.2,
      "s": "S",
      "es": "¿Cómo puedo llegar ahí?",
-     "ko": "거기에 어떻게 갈 수 있어요?"
+     "ko": "How can I get there?"
     },
     {
      "t": 496.0,
      "s": "S",
      "es": "¿A qué hora empieza la película?",
-     "ko": "영화는 몇 시에 시작해요?"
+     "ko": "What time does the movie start?"
     },
     {
      "t": 501.4,
      "s": "S",
      "es": "Ellos piden más torta.",
-     "ko": "그들은 케이크를 더 달라고 해요."
+     "ko": "They ask for more cake."
     },
     {
      "t": 506.5,
      "s": "S",
      "es": "Josefina cierra la puerta rápidamente.",
-     "ko": "호세피나는 문을 빨리 닫아요."
+     "ko": "Josefina closes the door quickly."
     }
    ]
   },
   {
-   "title": "Día 09 · 회화 — 옷 가게에서",
+   "title": "Día 09 · Dialogue — At a clothing store",
    "lines": [
     {
      "t": 513.3,
      "s": "A",
      "es": "Buenas tardes.",
-     "ko": "안녕하세요."
+     "ko": "Good afternoon."
     },
     {
      "t": 514.6,
      "s": "A",
      "es": "¿Qué desea usted?",
-     "ko": "무엇을 찾으세요?"
+     "ko": "What would you like?"
     },
     {
      "t": 516.7,
      "s": "B",
      "es": "Buenas tardes.",
-     "ko": "안녕하세요."
+     "ko": "Good afternoon."
     },
     {
      "t": 518.4,
      "s": "B",
      "es": "Quiero comprar un vestido.",
-     "ko": "원피스를 사고 싶어요."
+     "ko": "I want to buy a dress."
     },
     {
      "t": 520.9,
      "s": "B",
      "es": "¿Cuánto cuesta este vestido?",
-     "ko": "이 원피스 얼마예요?"
+     "ko": "How much does this dress cost?"
     },
     {
      "t": 524.1,
      "s": "A",
      "es": "Cuesta cincuenta euros.",
-     "ko": "50유로예요."
+     "ko": "It costs fifty euros."
     },
     {
      "t": 526.2,
      "s": "B",
      "es": "¿Puedo pagar con tarjeta de crédito?",
-     "ko": "신용카드로 계산할 수 있어요?"
+     "ko": "Can I pay by credit card?"
     },
     {
      "t": 530.8,
      "s": "A",
      "es": "Por supuesto.",
-     "ko": "물론이죠."
+     "ko": "Of course."
     }
    ]
   },
   {
-   "title": "Día 09 · 연습",
+   "title": "Día 09 · Practice",
    "lines": [
     {
      "t": 535.4,
      "s": "S",
      "es": "¿Puedes hablar español?",
-     "ko": "너 스페인어 할 수 있어?"
+     "ko": "Can you speak Spanish?"
     },
     {
      "t": 537.9,
      "s": "S",
      "es": "Puedes escribir una novela.",
-     "ko": "너는 소설을 쓸 수 있어."
+     "ko": "You can write a novel."
     },
     {
      "t": 541.5,
      "s": "S",
      "es": "¿Puedes cantar una canción?",
-     "ko": "노래 한 곡 불러 줄 수 있어?"
+     "ko": "Can you sing a song?"
     },
     {
      "t": 545.4,
      "s": "S",
      "es": "Prefiero el café.",
-     "ko": "나는 커피가 더 좋아요."
+     "ko": "I prefer coffee."
     },
     {
      "t": 547.6,
      "s": "S",
      "es": "Prefiero la fruta.",
-     "ko": "나는 과일이 더 좋아요."
+     "ko": "I prefer fruit."
     },
     {
      "t": 550.3,
      "s": "S",
      "es": "Prefiero la música coreana.",
-     "ko": "나는 한국 음악이 더 좋아요."
+     "ko": "I prefer Korean music."
     },
     {
      "t": 553.1,
      "s": "S",
      "es": "Él pide una hamburguesa de queso.",
-     "ko": "그는 치즈버거를 주문해요."
+     "ko": "He orders a cheeseburger."
     },
     {
      "t": 557.5,
      "s": "S",
      "es": "Él pide una sopa de verduras.",
-     "ko": "그는 채소 수프를 주문해요."
+     "ko": "He orders a vegetable soup."
     },
     {
      "t": 561.2,
      "s": "S",
      "es": "Él pide una ensalada.",
-     "ko": "그는 샐러드를 주문해요."
+     "ko": "He orders a salad."
     }
    ]
   },
   {
-   "title": "Día 10 · 재귀동사 · 목적격 대명사 — ¿Cómo te llamas?",
+   "title": "Día 10 · Reflexive verbs · object pronouns — ¿Cómo te llamas?",
    "lines": [
     {
      "t": 567.2,
      "s": "N",
      "es": "Día 10.",
-     "ko": "10일차."
+     "ko": "Day 10."
     },
     {
      "t": 569.0,
      "s": "S",
      "es": "¿Cómo te llamas?",
-     "ko": "이름이 뭐야?"
+     "ko": "What's your name?"
     },
     {
      "t": 571.1,
      "s": "S",
      "es": "¿Cómo te llamas?",
-     "ko": "이름이 뭐야?"
+     "ko": "What's your name?"
     },
     {
      "t": 574.9,
      "s": "S",
      "es": "Ellos lo compran.",
-     "ko": "그들이 그것을 사요."
+     "ko": "They buy it."
     },
     {
      "t": 579.2,
      "s": "S",
      "es": "Mi madre me prepara la cena.",
-     "ko": "엄마가 나에게 저녁을 차려 줘요."
+     "ko": "My mother makes dinner for me."
     },
     {
      "t": 584.6,
      "s": "S",
      "es": "Josefina me lo compra.",
-     "ko": "호세피나가 나에게 그것을 사 줘요."
+     "ko": "Josefina buys it for me."
     }
    ]
   },
   {
-   "title": "Día 10 · 회화 — 내 친구를 소개할게",
+   "title": "Día 10 · Dialogue — Let me introduce my friend",
    "lines": [
     {
      "t": 588.5,
      "s": "A",
      "es": "Hola, Felipe. Te presento a mi amiga.",
-     "ko": "안녕, 펠리페. 내 친구를 소개할게."
+     "ko": "Hi, Felipe. Let me introduce my friend."
     },
     {
      "t": 593.3,
      "s": "B",
      "es": "Mucho gusto.",
-     "ko": "만나서 반가워."
+     "ko": "Nice to meet you."
     },
     {
      "t": 594.9,
      "s": "C",
      "es": "Encantada.",
-     "ko": "반가워."
+     "ko": "Nice to meet you."
     },
     {
      "t": 596.5,
      "s": "B",
      "es": "Me llamo Felipe.",
-     "ko": "나는 펠리페야."
+     "ko": "My name is Felipe."
     },
     {
      "t": 598.2,
      "s": "B",
      "es": "¿Cómo te llamas?",
-     "ko": "너는 이름이 뭐야?"
+     "ko": "What's your name?"
     },
     {
      "t": 599.9,
      "s": "C",
      "es": "Me llamo Ana.",
-     "ko": "나는 아나야."
+     "ko": "My name is Ana."
     }
    ]
   },
   {
-   "title": "Día 10 · 연습",
+   "title": "Día 10 · Practice",
    "lines": [
     {
      "t": 604.2,
      "s": "S",
      "es": "Me llamo Felipe.",
-     "ko": "내 이름은 펠리페예요."
+     "ko": "My name is Felipe."
     },
     {
      "t": 606.7,
      "s": "S",
      "es": "Él se llama Andrés.",
-     "ko": "그의 이름은 안드레스예요."
+     "ko": "His name is Andrés."
     },
     {
      "t": 609.8,
      "s": "S",
      "es": "Usted se llama Pablo.",
-     "ko": "당신의 이름은 파블로예요."
+     "ko": "Your name is Pablo."
     },
     {
      "t": 613.0,
      "s": "S",
      "es": "Me lavo la cara todos los días.",
-     "ko": "나는 매일 세수해요."
+     "ko": "I wash my face every day."
     },
     {
      "t": 616.6,
      "s": "S",
      "es": "Me afeito a veces.",
-     "ko": "나는 가끔 면도해요."
+     "ko": "I shave sometimes."
     },
     {
      "t": 618.2,
      "s": "S",
      "es": "Me cepillo los dientes.",
-     "ko": "나는 이를 닦아요."
+     "ko": "I brush my teeth."
     },
     {
      "t": 622.5,
      "s": "S",
      "es": "No me levanto temprano.",
-     "ko": "나는 일찍 일어나지 않아요."
+     "ko": "I don't get up early."
     },
     {
      "t": 625.6,
      "s": "S",
      "es": "No me lavo la cara.",
-     "ko": "나는 세수하지 않아요."
+     "ko": "I don't wash my face."
     },
     {
      "t": 628.0,
      "s": "S",
      "es": "No me ducho por la mañana.",
-     "ko": "나는 아침에 샤워하지 않아요."
+     "ko": "I don't shower in the morning."
     }
    ]
   },
   {
-   "title": "Día 11 · 현재진행형 · ¡Qué…! 감탄문 — Estoy tocando el piano.",
+   "title": "Día 11 · Present progressive · ¡Qué…! exclamations — Estoy tocando el piano.",
    "lines": [
     {
      "t": 633.5,
      "s": "N",
      "es": "Día 11.",
-     "ko": "11일차."
+     "ko": "Day 11."
     },
     {
      "t": 635.7,
      "s": "S",
      "es": "Estoy tocando el piano.",
-     "ko": "나는 피아노를 치고 있어요."
+     "ko": "I'm playing the piano."
     },
     {
      "t": 639.1,
      "s": "S",
      "es": "¿Qué estás haciendo ahora?",
-     "ko": "지금 뭐 하고 있어?"
+     "ko": "What are you doing now?"
     },
     {
      "t": 643.2,
      "s": "S",
      "es": "Estoy estudiando la cultura mexicana.",
-     "ko": "멕시코 문화를 공부하고 있어요."
+     "ko": "I'm studying Mexican culture."
     },
     {
      "t": 648.9,
      "s": "S",
      "es": "Marisa es mi vieja amiga.",
-     "ko": "마리사는 내 오랜 친구예요."
+     "ko": "Marisa is my old friend."
     },
     {
      "t": 652.9,
      "s": "S",
      "es": "¡Qué bueno!",
-     "ko": "정말 좋다!"
+     "ko": "How nice!"
     }
    ]
   },
   {
-   "title": "Día 11 · 회화 — 뭐 하고 있어?",
+   "title": "Día 11 · Dialogue — What are you doing?",
    "lines": [
     {
      "t": 657.2,
      "s": "A",
      "es": "Hola, amiga, ¿qué estás haciendo?",
-     "ko": "안녕, 친구야. 뭐 하고 있어?"
+     "ko": "Hi, friend, what are you doing?"
     },
     {
      "t": 660.5,
      "s": "B",
      "es": "Estoy comprando un vestido nuevo.",
-     "ko": "새 원피스를 사고 있어."
+     "ko": "I'm buying a new dress."
     },
     {
      "t": 664.0,
      "s": "A",
      "es": "¡Qué bonito!",
-     "ko": "정말 예쁘다!"
+     "ko": "How pretty!"
     },
     {
      "t": 665.9,
      "s": "A",
      "es": "¿Qué estás buscando?",
-     "ko": "뭘 찾고 있어?"
+     "ko": "What are you looking for?"
     },
     {
      "t": 668.5,
      "s": "B",
      "es": "Solo estoy mirando.",
-     "ko": "그냥 구경하고 있어."
+     "ko": "I'm just looking."
     }
    ]
   },
   {
-   "title": "Día 11 · 연습",
+   "title": "Día 11 · Practice",
    "lines": [
     {
      "t": 673.2,
      "s": "S",
      "es": "Estoy comiendo tacos.",
-     "ko": "타코를 먹고 있어요."
+     "ko": "I'm eating tacos."
     },
     {
      "t": 676.0,
      "s": "S",
      "es": "Estoy bailando.",
-     "ko": "춤추고 있어요."
+     "ko": "I'm dancing."
     },
     {
      "t": 678.7,
      "s": "S",
      "es": "Estoy leyendo la Biblia.",
-     "ko": "성경을 읽고 있어요."
+     "ko": "I'm reading the Bible."
     },
     {
      "t": 681.8,
      "s": "S",
      "es": "Vienen tomando helado.",
-     "ko": "그들은 아이스크림을 먹으면서 와요."
+     "ko": "They come eating ice cream."
     },
     {
      "t": 683.8,
      "s": "S",
      "es": "Juan trabaja escuchando música.",
-     "ko": "후안은 음악을 들으면서 일해요."
+     "ko": "Juan works while listening to music."
     },
     {
      "t": 688.5,
      "s": "S",
      "es": "Descanso tomando el sol.",
-     "ko": "나는 햇볕을 쬐면서 쉬어요."
+     "ko": "I rest while sunbathing."
     },
     {
      "t": 692.4,
      "s": "S",
      "es": "¿Qué estás comiendo?",
-     "ko": "뭘 먹고 있어?"
+     "ko": "What are you eating?"
     },
     {
      "t": 694.4,
      "s": "S",
      "es": "¿Qué estás mirando?",
-     "ko": "뭘 보고 있어?"
+     "ko": "What are you looking at?"
     },
     {
      "t": 697.0,
      "s": "S",
      "es": "¿Qué estás haciendo?",
-     "ko": "뭐 하고 있어?"
+     "ko": "What are you doing?"
     }
    ]
   },
   {
-   "title": "Día 12 · 날씨 · 날짜 · hace … que — Hace buen tiempo.",
+   "title": "Día 12 · Weather · dates · hace … que — Hace buen tiempo.",
    "lines": [
     {
      "t": 702.3,
      "s": "N",
      "es": "Día 12.",
-     "ko": "12일차."
+     "ko": "Day 12."
     },
     {
      "t": 704.7,
      "s": "S",
      "es": "Hace buen tiempo.",
-     "ko": "날씨가 좋아요."
+     "ko": "The weather is nice."
     },
     {
      "t": 707.2,
      "s": "S",
      "es": "¿Qué tiempo hace hoy?",
-     "ko": "오늘 날씨 어때요?"
+     "ko": "What's the weather like today?"
     },
     {
      "t": 709.6,
      "s": "S",
      "es": "Hace buen tiempo.",
-     "ko": "날씨가 좋아요."
+     "ko": "The weather is nice."
     },
     {
      "t": 714.1,
      "s": "S",
      "es": "Está nublado.",
-     "ko": "흐려요."
+     "ko": "It's cloudy."
     },
     {
      "t": 717.4,
      "s": "S",
      "es": "Hace un mes que estudio español.",
-     "ko": "스페인어를 공부한 지 한 달 됐어요."
+     "ko": "I've been studying Spanish for a month."
     },
     {
      "t": 723.3,
      "s": "S",
      "es": "¿Qué fecha es hoy?",
-     "ko": "오늘 며칠이에요?"
+     "ko": "What's the date today?"
     },
     {
      "t": 725.5,
      "s": "S",
      "es": "Hoy es 7 de noviembre.",
-     "ko": "오늘은 11월 7일이에요."
+     "ko": "Today is November 7."
     },
     {
      "t": 731.1,
      "s": "S",
      "es": "Hoy hace buen tiempo.",
-     "ko": "오늘은 날씨가 좋아요."
+     "ko": "The weather is nice today."
     },
     {
      "t": 734.3,
      "s": "S",
      "es": "Siempre hace sol en España.",
-     "ko": "스페인은 늘 화창해요."
+     "ko": "It's always sunny in Spain."
     }
    ]
   },
   {
-   "title": "Día 12 · 회화 — 내일이 호세피나 생일이네",
+   "title": "Día 12 · Dialogue — Tomorrow is Josefina's birthday",
    "lines": [
     {
      "t": 737.6,
      "s": "A",
      "es": "¿Qué fecha es hoy?",
-     "ko": "오늘 며칠이야?"
+     "ko": "What's the date today?"
     },
     {
      "t": 740.4,
      "s": "B",
      "es": "Hoy es 5 de septiembre.",
-     "ko": "오늘은 9월 5일이야."
+     "ko": "Today is September 5."
     },
     {
      "t": 743.8,
      "s": "A",
      "es": "Ah, entonces mañana es el cumpleaños de Josefina.",
-     "ko": "아, 그럼 내일이 호세피나 생일이네."
+     "ko": "Ah, then tomorrow is Josefina's birthday."
     }
    ]
   },
   {
-   "title": "Día 12 · 연습",
+   "title": "Día 12 · Practice",
    "lines": [
     {
      "t": 750.1,
      "s": "S",
      "es": "Hace buen tiempo.",
-     "ko": "날씨가 좋아요."
+     "ko": "The weather is nice."
     },
     {
      "t": 753.8,
      "s": "S",
      "es": "Hace mal tiempo.",
-     "ko": "날씨가 나빠요."
+     "ko": "The weather is bad."
     },
     {
      "t": 756.4,
      "s": "S",
      "es": "Hace sol.",
-     "ko": "해가 났어요. / 화창해요."
+     "ko": "It's sunny. / It's a sunny day."
     },
     {
      "t": 758.4,
      "s": "S",
      "es": "Hace viento.",
-     "ko": "바람이 불어요."
+     "ko": "It's windy."
     },
     {
      "t": 760.8,
      "s": "S",
      "es": "Hoy es lunes.",
-     "ko": "오늘은 월요일이에요."
+     "ko": "Today is Monday."
     },
     {
      "t": 763.1,
      "s": "S",
      "es": "Hoy es 12 de abril.",
-     "ko": "오늘은 4월 12일이에요."
+     "ko": "Today is April 12."
     },
     {
      "t": 766.0,
      "s": "S",
      "es": "Hoy es el cumpleaños de mi primo.",
-     "ko": "오늘은 내 사촌의 생일이에요."
+     "ko": "Today is my cousin's birthday."
     },
     {
      "t": 769.6,
      "s": "S",
      "es": "Hoy es un día especial.",
-     "ko": "오늘은 특별한 날이에요."
+     "ko": "Today is a special day."
     },
     {
      "t": 773.1,
      "s": "S",
      "es": "Hace diez días que estudio italiano.",
-     "ko": "이탈리아어를 공부한 지 열흘 됐어요."
+     "ko": "I've been studying Italian for ten days."
     },
     {
      "t": 776.2,
      "s": "S",
      "es": "Hace una semana que leo la revista.",
-     "ko": "그 잡지를 읽은 지 일주일 됐어요."
+     "ko": "I've been reading the magazine for a week."
     },
     {
      "t": 781.5,
      "s": "S",
      "es": "Hace un mes que viajo por España.",
-     "ko": "스페인을 여행한 지 한 달 됐어요."
+     "ko": "I've been traveling around Spain for a month."
     }
    ]
   },
   {
-   "title": "Día 13 · gustar 동사 — Me gusta la manzana.",
+   "title": "Día 13 · The verb gustar — Me gusta la manzana.",
    "lines": [
     {
      "t": 787.0,
      "s": "N",
      "es": "Día 13.",
-     "ko": "13일차."
+     "ko": "Day 13."
     },
     {
      "t": 789.2,
      "s": "S",
      "es": "Me gusta la manzana.",
-     "ko": "나는 사과를 좋아해요."
+     "ko": "I like apples."
     },
     {
      "t": 792.0,
      "s": "S",
      "es": "Me gusta la manzana.",
-     "ko": "나는 사과를 좋아해요."
+     "ko": "I like apples."
     },
     {
      "t": 797.0,
      "s": "S",
      "es": "Me gusta cantar.",
-     "ko": "나는 노래하는 걸 좋아해요."
+     "ko": "I like singing."
     },
     {
      "t": 801.5,
      "s": "S",
      "es": "A mí me gusta el chocolate.",
-     "ko": "나는 초콜릿을 좋아해요."
+     "ko": "I like chocolate."
     },
     {
      "t": 805.9,
      "s": "S",
      "es": "¿Qué te gusta hacer en tu tiempo libre?",
-     "ko": "시간 날 때 뭐 하는 걸 좋아해?"
+     "ko": "What do you like to do in your free time?"
     }
    ]
   },
   {
-   "title": "Día 13 · 회화 — 시간 날 때 뭐 해?",
+   "title": "Día 13 · Dialogue — What do you do in your free time?",
    "lines": [
     {
      "t": 810.9,
      "s": "A",
      "es": "¿Te gusta bailar?",
-     "ko": "춤추는 거 좋아해?"
+     "ko": "Do you like dancing?"
     },
     {
      "t": 813.9,
      "s": "B",
      "es": "Sí, me gusta bailar y cantar.",
-     "ko": "응, 춤추고 노래하는 거 좋아해."
+     "ko": "Yes, I like dancing and singing."
     },
     {
      "t": 818.0,
      "s": "B",
      "es": "¿Qué te gusta hacer en tu tiempo libre?",
-     "ko": "너는 시간 날 때 뭐 하는 걸 좋아해?"
+     "ko": "What do you like to do in your free time?"
     },
     {
      "t": 821.2,
      "s": "A",
      "es": "Me gusta leer libros y dormir.",
-     "ko": "나는 책 읽고 자는 걸 좋아해."
+     "ko": "I like reading books and sleeping."
     },
     {
      "t": 824.6,
      "s": "B",
      "es": "A mí también.",
-     "ko": "나도."
+     "ko": "Me too."
     }
    ]
   },
   {
-   "title": "Día 13 · 연습",
+   "title": "Día 13 · Practice",
    "lines": [
     {
      "t": 829.9,
      "s": "S",
      "es": "Me gusta la computadora.",
-     "ko": "나는 컴퓨터를 좋아해요."
+     "ko": "I like computers."
     },
     {
      "t": 833.0,
      "s": "S",
      "es": "Me gustan las lenguas extranjeras.",
-     "ko": "나는 외국어를 좋아해요."
+     "ko": "I like foreign languages."
     },
     {
      "t": 836.7,
      "s": "S",
      "es": "Me gustan los parques naturales.",
-     "ko": "나는 자연공원을 좋아해요."
+     "ko": "I like nature parks."
     },
     {
      "t": 840.5,
      "s": "S",
      "es": "Me gusta pintar.",
-     "ko": "나는 그림 그리는 걸 좋아해요."
+     "ko": "I like painting."
     },
     {
      "t": 842.3,
      "s": "S",
      "es": "Me gusta jugar al fútbol.",
-     "ko": "나는 축구하는 걸 좋아해요."
+     "ko": "I like playing soccer."
     },
     {
      "t": 846.2,
      "s": "S",
      "es": "No me gusta ir de compras.",
-     "ko": "나는 쇼핑하러 가는 걸 좋아하지 않아요."
+     "ko": "I don't like going shopping."
     },
     {
      "t": 849.3,
      "s": "S",
      "es": "No me gusta montar en bicicleta.",
-     "ko": "나는 자전거 타는 걸 좋아하지 않아요."
+     "ko": "I don't like riding a bike."
     },
     {
      "t": 853.1,
      "s": "S",
      "es": "¿Te gusta jugar al baloncesto?",
-     "ko": "농구하는 거 좋아해?"
+     "ko": "Do you like playing basketball?"
     },
     {
      "t": 856.1,
      "s": "S",
      "es": "¿Te gusta cocinar?",
-     "ko": "요리하는 거 좋아해?"
+     "ko": "Do you like cooking?"
     },
     {
      "t": 858.4,
      "s": "S",
      "es": "¿Te gusta conducir?",
-     "ko": "운전하는 거 좋아해?"
+     "ko": "Do you like driving?"
     }
    ]
   },
   {
-   "title": "Día 14 · 과거분사 · 현재완료 — He estado en Inglaterra.",
+   "title": "Día 14 · Past participle · present perfect — He estado en Inglaterra.",
    "lines": [
     {
      "t": 863.2,
      "s": "N",
      "es": "Día 14.",
-     "ko": "14일차."
+     "ko": "Day 14."
     },
     {
      "t": 865.7,
      "s": "S",
      "es": "José es un estudiante divertido.",
-     "ko": "호세는 재미있는 학생이에요."
+     "ko": "José is a fun student."
     },
     {
      "t": 869.8,
      "s": "S",
      "es": "José es un estudiante divertido.",
-     "ko": "호세는 재미있는 학생이에요."
+     "ko": "José is a fun student."
     },
     {
      "t": 874.7,
      "s": "S",
      "es": "La tienda ya está cerrada.",
-     "ko": "가게는 벌써 닫혔어요."
+     "ko": "The store is already closed."
     },
     {
      "t": 880.5,
      "s": "S",
      "es": "He estado en Inglaterra.",
-     "ko": "나는 영국에 가 본 적이 있어요."
+     "ko": "I have been to England."
     },
     {
      "t": 884.8,
      "s": "S",
      "es": "Hoy me he levantado tarde.",
-     "ko": "오늘 나는 늦게 일어났어요."
+     "ko": "I got up late today."
     }
    ]
   },
   {
-   "title": "Día 14 · 회화 — 추로스 먹어 봤어?",
+   "title": "Día 14 · Dialogue — Have you tried churros?",
    "lines": [
     {
      "t": 890.0,
      "s": "A",
      "es": "¿Has probado churros?",
-     "ko": "추로스 먹어 봤어?"
+     "ko": "Have you tried churros?"
     },
     {
      "t": 892.4,
      "s": "B",
      "es": "Todavía no.",
-     "ko": "아직."
+     "ko": "Not yet."
     },
     {
      "t": 894.3,
      "s": "A",
      "es": "Te invito a comer.",
-     "ko": "내가 사 줄게."
+     "ko": "My treat, let's go eat."
     },
     {
      "t": 896.6,
      "s": "B",
      "es": "Gracias, pero no he terminado la tarea.",
-     "ko": "고마워, 그런데 아직 숙제를 못 끝냈어."
+     "ko": "Thanks, but I haven't finished my homework."
     },
     {
      "t": 900.4,
      "s": "A",
      "es": "Bueno. Pues, vamos a comerlos la semana próxima.",
-     "ko": "좋아. 그럼 다음 주에 먹으러 가자."
+     "ko": "Okay. Then let's go eat them next week."
     }
    ]
   },
   {
-   "title": "Día 14 · 연습",
+   "title": "Día 14 · Practice",
    "lines": [
     {
      "t": 905.7,
      "s": "S",
      "es": "La tienda está cerrada.",
-     "ko": "가게가 닫혀 있어요."
+     "ko": "The store is closed."
     },
     {
      "t": 909.4,
      "s": "S",
      "es": "El centro está cerrado.",
-     "ko": "센터가 닫혀 있어요."
+     "ko": "The center is closed."
     },
     {
      "t": 912.6,
      "s": "S",
      "es": "La carnicería está cerrada.",
-     "ko": "정육점이 닫혀 있어요."
+     "ko": "The butcher shop is closed."
     },
     {
      "t": 916.3,
      "s": "S",
      "es": "He estado en Japón.",
-     "ko": "나는 일본에 가 본 적이 있어요."
+     "ko": "I have been to Japan."
     },
     {
      "t": 919.3,
      "s": "S",
      "es": "He estado en esa iglesia.",
-     "ko": "나는 그 성당에 가 본 적이 있어요."
+     "ko": "I have been to that church."
     },
     {
      "t": 922.4,
      "s": "S",
      "es": "He estado en aquel hotel.",
-     "ko": "나는 저 호텔에 가 본 적이 있어요."
+     "ko": "I have been to that hotel."
     },
     {
      "t": 925.7,
      "s": "S",
      "es": "Hoy he ido a la escuela.",
-     "ko": "오늘 나는 학교에 갔어요."
+     "ko": "Today I went to school."
     },
     {
      "t": 928.8,
      "s": "S",
      "es": "Hoy he comido un pollo asado.",
-     "ko": "오늘 나는 통닭구이를 먹었어요."
+     "ko": "Today I ate a roast chicken."
     },
     {
      "t": 931.4,
      "s": "S",
      "es": "Hoy he terminado la tarea.",
-     "ko": "오늘 나는 숙제를 끝냈어요."
+     "ko": "Today I finished my homework."
     }
    ]
   },
   {
-   "title": "Día 15 · 비교급 · 최상급 — Juan es más alto que Daniela.",
+   "title": "Día 15 · Comparatives · superlatives — Juan es más alto que Daniela.",
    "lines": [
     {
      "t": 937.5,
      "s": "N",
      "es": "Día 15.",
-     "ko": "15일차."
+     "ko": "Day 15."
     },
     {
      "t": 939.6,
      "s": "S",
      "es": "Juan es más alto que Daniela.",
-     "ko": "후안은 다니엘라보다 키가 커요."
+     "ko": "Juan is taller than Daniela."
     },
     {
      "t": 944.0,
      "s": "S",
      "es": "Juan es más alto que Daniela.",
-     "ko": "후안은 다니엘라보다 키가 커요."
+     "ko": "Juan is taller than Daniela."
     },
     {
      "t": 949.7,
      "s": "S",
      "es": "Eduardo es tan alto como Juan.",
-     "ko": "에두아르도는 후안만큼 키가 커요."
+     "ko": "Eduardo is as tall as Juan."
     },
     {
      "t": 955.1,
      "s": "S",
      "es": "Este violín es mejor que aquel.",
-     "ko": "이 바이올린이 저것보다 좋아요."
+     "ko": "This violin is better than that one."
     },
     {
      "t": 960.9,
      "s": "S",
      "es": "Esta flor es la más hermosa de todas.",
-     "ko": "이 꽃이 모든 꽃 중에서 가장 아름다워요."
+     "ko": "This flower is the most beautiful of all."
     }
    ]
   },
   {
-   "title": "Día 15 · 회화 — 반에서 누가 제일 똑똑해?",
+   "title": "Día 15 · Dialogue — Who's the smartest in the class?",
    "lines": [
     {
      "t": 966.3,
      "s": "A",
      "es": "Elena es más delgada que Juan.",
-     "ko": "엘레나는 후안보다 날씬해."
+     "ko": "Elena is slimmer than Juan."
     },
     {
      "t": 971.3,
      "s": "B",
      "es": "Sí, pero ella es menos alta que Juan.",
-     "ko": "응, 하지만 후안보다 키는 작아."
+     "ko": "Yes, but she's shorter than Juan."
     },
     {
      "t": 975.8,
      "s": "A",
      "es": "¿Quién es el más inteligente de la clase?",
-     "ko": "반에서 누가 제일 똑똑해?"
+     "ko": "Who is the smartest in the class?"
     },
     {
      "t": 979.3,
      "s": "B",
      "es": "Eduardo es el más inteligente de la clase.",
-     "ko": "에두아르도가 반에서 제일 똑똑해."
+     "ko": "Eduardo is the smartest in the class."
     }
    ]
   },
   {
-   "title": "Día 15 · 연습",
+   "title": "Día 15 · Practice",
    "lines": [
     {
      "t": 985.3,
      "s": "S",
      "es": "Juan es más fuerte que Andrea.",
-     "ko": "후안은 안드레아보다 힘이 세요."
+     "ko": "Juan is stronger than Andrea."
     },
     {
      "t": 989.8,
      "s": "S",
      "es": "Este refrigerador es menos caro que aquel.",
-     "ko": "이 냉장고는 저것보다 덜 비싸요."
+     "ko": "This refrigerator is less expensive than that one."
     },
     {
      "t": 993.5,
      "s": "S",
      "es": "Mi primo es menos simpático que Juan.",
-     "ko": "내 사촌은 후안보다 덜 상냥해요."
+     "ko": "My cousin is less friendly than Juan."
     },
     {
      "t": 999.0,
      "s": "S",
      "es": "Tú eres tan inteligente como mi tío.",
-     "ko": "너는 우리 삼촌만큼 똑똑해."
+     "ko": "You are as smart as my uncle."
     },
     {
      "t": 1003.4,
      "s": "S",
      "es": "Esta flor es tan hermosa como esa.",
-     "ko": "이 꽃은 그 꽃만큼 아름다워요."
+     "ko": "This flower is as beautiful as that one."
     },
     {
      "t": 1008.3,
      "s": "S",
      "es": "Luis corre tan rápido como ellos.",
-     "ko": "루이스는 그들만큼 빨리 달려요."
+     "ko": "Luis runs as fast as they do."
     },
     {
      "t": 1012.7,
      "s": "S",
      "es": "Juan es el más bajo del grupo.",
-     "ko": "후안이 그룹에서 키가 제일 작아요."
+     "ko": "Juan is the shortest in the group."
     },
     {
      "t": 1016.9,
      "s": "S",
      "es": "Juan es el menos amable de la clase.",
-     "ko": "후안이 반에서 제일 덜 친절해요."
+     "ko": "Juan is the least kind in the class."
     },
     {
      "t": 1020.3,
      "s": "S",
      "es": "Esta ciudad es la más hermosa del mundo.",
-     "ko": "이 도시가 세상에서 가장 아름다워요."
+     "ko": "This city is the most beautiful in the world."
     }
    ]
   },
   {
-   "title": "Día 16 · 명령형 — Abre la ventana.",
+   "title": "Día 16 · Imperatives — Abre la ventana.",
    "lines": [
     {
      "t": 1028.9,
      "s": "N",
      "es": "Día 16.",
-     "ko": "16일차."
+     "ko": "Day 16."
     },
     {
      "t": 1031.5,
      "s": "S",
      "es": "Abre la ventana.",
-     "ko": "창문 열어."
+     "ko": "Open the window."
     },
     {
      "t": 1034.0,
      "s": "S",
      "es": "Abre la ventana.",
-     "ko": "창문 열어."
+     "ko": "Open the window."
     },
     {
      "t": 1038.4,
      "s": "S",
      "es": "No uses ese teléfono.",
-     "ko": "그 전화기 쓰지 마."
+     "ko": "Don't use that phone."
     },
     {
      "t": 1043.5,
      "s": "S",
      "es": "Coma frutas.",
-     "ko": "과일을 드세요."
+     "ko": "Eat fruit. (formal)"
     },
     {
      "t": 1047.6,
      "s": "S",
      "es": "No beba mucho refresco.",
-     "ko": "탄산음료를 많이 드시지 마세요."
+     "ko": "Don't drink a lot of soda. (formal)"
     }
    ]
   },
   {
-   "title": "Día 16 · 회화 — 소금 좀 건네줘",
+   "title": "Día 16 · Dialogue — Pass me the salt",
    "lines": [
     {
      "t": 1052.8,
      "s": "A",
      "es": "Come esto, está delicioso.",
-     "ko": "이거 먹어 봐, 맛있어."
+     "ko": "Eat this, it's delicious."
     },
     {
      "t": 1055.3,
      "s": "B",
      "es": "Gracias.",
-     "ko": "고마워."
+     "ko": "Thanks."
     },
     {
      "t": 1057.3,
      "s": "B",
      "es": "Está muy rico.",
-     "ko": "정말 맛있다."
+     "ko": "It's really tasty."
     },
     {
      "t": 1059.6,
      "s": "B",
      "es": "Pásame la sal, por favor.",
-     "ko": "소금 좀 건네줘."
+     "ko": "Pass me the salt, please."
     },
     {
      "t": 1062.2,
      "s": "A",
      "es": "Toma.",
-     "ko": "여기 있어."
+     "ko": "Here you go."
     }
    ]
   },
   {
-   "title": "Día 16 · 연습 — tú / usted 긍정·부정 명령",
+   "title": "Día 16 · Practice — tú / usted affirmative and negative commands",
    "lines": [
     {
      "t": 1065.1,
      "s": "S",
      "es": "¡Haz la tarea!",
-     "ko": "숙제해! (tú)"
+     "ko": "Do your homework! (tú)"
     },
     {
      "t": 1067.5,
      "s": "S",
      "es": "¡Haz la cama!",
-     "ko": "침대 정리해! (tú)"
+     "ko": "Make the bed! (tú)"
     },
     {
      "t": 1069.8,
      "s": "S",
      "es": "¡No hagas la tarea!",
-     "ko": "숙제하지 마! (tú)"
+     "ko": "Don't do your homework! (tú)"
     },
     {
      "t": 1072.5,
      "s": "S",
      "es": "¡No hagas la cama!",
-     "ko": "침대 정리하지 마! (tú)"
+     "ko": "Don't make the bed! (tú)"
     },
     {
      "t": 1075.1,
      "s": "S",
      "es": "¡Haga la tarea!",
-     "ko": "숙제하세요! (usted)"
+     "ko": "Do your homework! (usted)"
     },
     {
      "t": 1077.5,
      "s": "S",
      "es": "¡Haga la cama!",
-     "ko": "침대 정리하세요! (usted)"
+     "ko": "Make the bed! (usted)"
     },
     {
      "t": 1079.3,
      "s": "S",
      "es": "¡No haga la tarea!",
-     "ko": "숙제하지 마세요! (usted)"
+     "ko": "Don't do your homework! (usted)"
     },
     {
      "t": 1081.3,
      "s": "S",
      "es": "¡No haga la cama!",
-     "ko": "침대 정리하지 마세요! (usted)"
+     "ko": "Don't make the bed! (usted)"
     }
    ]
   }

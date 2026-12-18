@@ -1,356 +1,357 @@
-# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 한국어
+# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 영어 번역
 # 화자: S = Sofía, M = Mateo.  END = 영상 끝 시각
 # 원본: 유튜브 스페인어 자막(es-ES). 붙어 버린 문장을 나누고 Sí tengo tiempo→Si tengo tiempo, sobre mí mañana→sobre mi mañana, sumo→zumo, lavabajillas→lavavajillas, ¿Cómo? Con mis compañeros→Como con mis compañeros 등을 바로잡았어요.
 # 시각은 자막 구간 시각을 글자 위치로 나눠 구한 문장별 시작 시각이에요.
+# 번역: 사용자 요청으로 한국어 대신 영어 번역을 달았어요 (2026-12-19).
 END 20:55
 
-## 인사 — 오늘의 주제는 하루 일과
+## Greetings — today's topic is daily routines
 [00:00.40]
-S | Bienvenidos a Easy Spanish Podcast. | 이지 스패니시 팟캐스트에 오신 걸 환영해요.
+S | Bienvenidos a Easy Spanish Podcast. | Welcome to Easy Spanish Podcast.
 [00:04.92]
-S | Hola a todos, bienvenidos a Easy Spanish Podcast, su podcast favorito para aprender español. | 여러분 안녕하세요, 스페인어를 배우는 여러분의 최애 팟캐스트, 이지 스패니시 팟캐스트에 오신 걸 환영해요.
+S | Hola a todos, bienvenidos a Easy Spanish Podcast, su podcast favorito para aprender español. | Hello everyone, welcome to Easy Spanish Podcast, your favorite podcast for learning Spanish.
 [00:16.30]
-M | Hola, Sofía. Hola, oyentes, estoy muy contento de estar aquí hoy. | 안녕, 소피아. 청취자 여러분 안녕하세요, 오늘 여기 있게 되어 정말 기뻐요.
+M | Hola, Sofía. Hola, oyentes, estoy muy contento de estar aquí hoy. | Hi, Sofía. Hello, listeners, I'm really happy to be here today.
 [00:23.39]
-S | Yo también, Mateo. | 나도야, 마테오.
+S | Yo también, Mateo. | Me too, Mateo.
 [00:25.34]
-S | Hoy tenemos un tema muy interesante y muy útil para la vida diaria. | 오늘은 아주 흥미롭고 일상생활에 아주 유용한 주제가 있어요.
+S | Hoy tenemos un tema muy interesante y muy útil para la vida diaria. | Today we have a very interesting topic that's very useful for everyday life.
 [00:33.22]
-M | Sí, Sofía, vamos a hablar de nuestras rutinas diarias. | 응, 소피아, 우리 하루 일과에 대해 이야기할 거예요.
+M | Sí, Sofía, vamos a hablar de nuestras rutinas diarias. | Yes, Sofía, we're going to talk about our daily routines.
 [00:40.14]
-M | ¿Qué hacemos cada día? | 우리는 매일 무엇을 할까요?
+M | ¿Qué hacemos cada día? | What do we do every day?
 [00:42.88]
-S | Exacto. Es una excelente manera de practicar el presente de los verbos y aprender vocabulario nuevo. | 맞아요. 동사의 현재형을 연습하고 새 어휘를 배우기에 아주 좋은 방법이에요.
+S | Exacto. Es una excelente manera de practicar el presente de los verbos y aprender vocabulario nuevo. | Exactly. It's a great way to practice the present tense of verbs and learn new vocabulary.
 [00:54.38]
-M | Sí. Y también de comparar nuestras vidas. | 응. 그리고 우리 삶을 비교해 보기에도요.
-## 소피아의 아침 — 6시 반에 일어나요
+M | Sí. Y también de comparar nuestras vidas. | Yes. And also to compare our lives.
+## Sofía's morning — up at 6:30
 [00:58.70]
-M | Empezamos contigo, Sofía. ¿Cómo es tu mañana típica? | 너부터 시작하자, 소피아. 너의 평소 아침은 어때?
+M | Empezamos contigo, Sofía. ¿Cómo es tu mañana típica? | Let's start with you, Sofía. What's your typical morning like?
 [01:05.31]
-S | Claro que sí. Mi mañana empieza bastante temprano. | 물론이지. 내 아침은 꽤 일찍 시작해.
+S | Claro que sí. Mi mañana empieza bastante temprano. | Sure. My morning starts pretty early.
 [01:12.72]
-S | De lunes a viernes me levanto a las seis y media de la mañana. | 월요일부터 금요일까지 나는 아침 6시 반에 일어나.
+S | De lunes a viernes me levanto a las seis y media de la mañana. | From Monday to Friday I get up at six thirty in the morning.
 [01:18.89]
-M | Wow, eso es muy temprano. ¿Por qué te levantas tan pronto? | 와, 그거 엄청 이르다. 왜 그렇게 일찍 일어나?
+M | Wow, eso es muy temprano. ¿Por qué te levantas tan pronto? | Wow, that's very early. Why do you get up so early?
 [01:25.92]
-S | Me levanto temprano porque me gusta tener tiempo. | 시간 여유를 갖는 게 좋아서 일찍 일어나.
+S | Me levanto temprano porque me gusta tener tiempo. | I get up early because I like having time.
 [01:33.04]
-S | Me gusta disfrutar la mañana sin prisas. No me gusta correr. | 서두르지 않고 아침을 즐기는 게 좋아. 허둥대는 건 싫어.
+S | Me gusta disfrutar la mañana sin prisas. No me gusta correr. | I like to enjoy the morning without rushing. I don't like to run around.
 [01:40.84]
-M | Entiendo. Es bueno tener tiempo para ti. | 이해해. 자기만의 시간을 갖는 건 좋지.
+M | Entiendo. Es bueno tener tiempo para ti. | I understand. It's good to have time for yourself.
 [01:45.70]
-M | ¿Y qué haces primero cuando te levantas? | 그럼 일어나면 제일 먼저 뭘 해?
+M | ¿Y qué haces primero cuando te levantas? | And what do you do first when you get up?
 [01:50.69]
-S | Lo primero que hago es levantarme de la cama, por supuesto. | 제일 먼저 하는 건 당연히 침대에서 일어나는 거지.
+S | Lo primero que hago es levantarme de la cama, por supuesto. | The first thing I do is get out of bed, of course.
 [01:58.42]
-S | Luego voy al baño, me lavo la cara con agua fría… ¡me despierta! | 그다음 화장실에 가서 찬물로 세수를 해… 그러면 잠이 깨!
+S | Luego voy al baño, me lavo la cara con agua fría… ¡me despierta! | Then I go to the bathroom and wash my face with cold water... it wakes me up!
 [02:06.76]
-M | Sí, el agua fría es buena para despertar. Yo también lo hago a veces. | 응, 찬물은 잠 깨는 데 좋아. 나도 가끔 그렇게 해.
+M | Sí, el agua fría es buena para despertar. Yo también lo hago a veces. | Yes, cold water is good for waking up. I do it too sometimes.
 [02:15.15]
-M | ¿Y después de lavarte la cara? | 그럼 세수하고 나서는?
+M | ¿Y después de lavarte la cara? | And after washing your face?
 [02:18.12]
-S | Después de lavarme la cara, me cepillo los dientes. Siempre lo hago. | 세수하고 나서 이를 닦아. 항상 그렇게 해.
+S | Después de lavarme la cara, me cepillo los dientes. Siempre lo hago. | After washing my face, I brush my teeth. I always do.
 [02:26.57]
-S | Es muy importante para la salud. Luego me peino el pelo. | 건강에 아주 중요하잖아. 그다음 머리를 빗어.
+S | Es muy importante para la salud. Luego me peino el pelo. | It's very important for your health. Then I comb my hair.
 [02:34.28]
-M | Muy bien. Son pasos importantes. | 아주 좋아. 중요한 단계들이네.
+M | Muy bien. Son pasos importantes. | Very good. Those are important steps.
 [02:38.54]
-M | ¿Y te duchas por la mañana o por la noche? | 그리고 샤워는 아침에 해, 밤에 해?
+M | ¿Y te duchas por la mañana o por la noche? | And do you shower in the morning or at night?
 [02:43.61]
-S | Normalmente me ducho por la mañana. | 보통 아침에 샤워해.
+S | Normalmente me ducho por la mañana. | I usually shower in the morning.
 [02:48.47]
-S | Me gusta empezar el día sintiéndome limpia y fresca. Me ducho con agua tibia. | 깨끗하고 상쾌한 기분으로 하루를 시작하는 게 좋아. 미지근한 물로 샤워해.
+S | Me gusta empezar el día sintiéndome limpia y fresca. Me ducho con agua tibia. | I like to start the day feeling clean and fresh. I shower with lukewarm water.
 [02:59.61]
-M | Ah, entiendo. Es una buena forma de empezar el día. | 아, 그렇구나. 하루를 시작하기에 좋은 방법이네.
+M | Ah, entiendo. Es una buena forma de empezar el día. | Ah, I see. It's a good way to start the day.
 [03:04.56]
-M | ¿Y qué ropa te pones? ¿Preparas tu ropa la noche anterior? | 그리고 옷은 뭘 입어? 전날 밤에 옷을 준비해 둬?
+M | ¿Y qué ropa te pones? ¿Preparas tu ropa la noche anterior? | And what do you wear? Do you get your clothes ready the night before?
 [03:10.28]
-S | A veces preparo mi ropa la noche anterior, si tengo tiempo. | 시간이 있으면 가끔 전날 밤에 옷을 준비해 둬.
+S | A veces preparo mi ropa la noche anterior, si tengo tiempo. | Sometimes I get my clothes ready the night before, if I have time.
 [03:17.58]
-S | Pero la mayoría de las veces elijo mi ropa por la mañana. Me visto rápido. | 하지만 대부분은 아침에 옷을 골라. 옷은 빨리 입어.
+S | Pero la mayoría de las veces elijo mi ropa por la mañana. Me visto rápido. | But most of the time I pick my clothes in the morning. I get dressed quickly.
 [03:25.78]
-M | Y después de vestirte, ¿qué viene después en tu rutina matutina? | 그럼 옷을 입고 나서, 아침 일과에서 다음은 뭐야?
+M | Y después de vestirte, ¿qué viene después en tu rutina matutina? | And after getting dressed, what comes next in your morning routine?
 [03:33.30]
-S | Después de vestirme, voy a la cocina. Es mi parte favorita. | 옷을 입고 나서 부엌에 가. 내가 제일 좋아하는 부분이야.
+S | Después de vestirme, voy a la cocina. Es mi parte favorita. | After getting dressed, I go to the kitchen. It's my favorite part.
 [03:40.91]
-S | Preparo mi desayuno. | 아침을 준비해.
+S | Preparo mi desayuno. | I make my breakfast.
 [03:43.90]
-M | Ah, el desayuno. ¿Qué desayunas normalmente, Sofía? | 아, 아침 식사. 보통 아침으로 뭘 먹어, 소피아?
+M | Ah, el desayuno. ¿Qué desayunas normalmente, Sofía? | Ah, breakfast. What do you usually have for breakfast, Sofía?
 [03:51.39]
-S | Mi desayuno es simple. Bebo un café con leche. | 내 아침은 간단해. 카페라테를 마셔.
+S | Mi desayuno es simple. Bebo un café con leche. | My breakfast is simple. I drink a coffee with milk.
 [03:58.47]
-S | Me encanta el café. Y como una tostada con aguacate y tomate. | 커피를 정말 좋아하거든. 그리고 아보카도와 토마토를 올린 토스트를 먹어.
+S | Me encanta el café. Y como una tostada con aguacate y tomate. | I love coffee. And I eat a slice of toast with avocado and tomato.
 [04:08.36]
-S | A veces como fruta también. | 가끔 과일도 먹고.
+S | A veces como fruta también. | Sometimes I have fruit too.
 [04:11.80]
-M | Eso suena muy saludable y delicioso. A mí también me gusta el aguacate. | 그거 아주 건강하고 맛있게 들린다. 나도 아보카도 좋아해.
+M | Eso suena muy saludable y delicioso. A mí también me gusta el aguacate. | That sounds very healthy and delicious. I like avocado too.
 [04:19.64]
-M | ¿Desayunas en casa? | 아침은 집에서 먹어?
+M | ¿Desayunas en casa? | Do you have breakfast at home?
 [04:21.95]
-S | Sí. Siempre desayuno en casa. | 응. 항상 집에서 아침을 먹어.
+S | Sí. Siempre desayuno en casa. | Yes. I always have breakfast at home.
 [04:25.50]
-S | Me gusta sentarme tranquila y leer las noticias en mi teléfono. Es mi momento de paz. | 편하게 앉아서 휴대폰으로 뉴스를 읽는 게 좋아. 나만의 평화로운 시간이야.
+S | Me gusta sentarme tranquila y leer las noticias en mi teléfono. Es mi momento de paz. | I like to sit down calmly and read the news on my phone. It's my moment of peace.
 [04:35.78]
-M | Qué bien. Yo también valoro mucho el momento del desayuno. | 좋다. 나도 아침 먹는 시간을 아주 소중하게 여겨.
+M | Qué bien. Yo también valoro mucho el momento del desayuno. | How nice. I really value breakfast time too.
 [04:42.82]
-M | ¿Y después del desayuno, qué haces? | 그럼 아침 먹고 나서는 뭐 해?
+M | ¿Y después del desayuno, qué haces? | And what do you do after breakfast?
 [04:47.08]
-S | Después del desayuno, recojo un poco la cocina. Lavo mi taza y mi plato. | 아침 먹고 나서 부엌을 조금 정리해. 내 컵과 접시를 씻어.
+S | Después del desayuno, recojo un poco la cocina. Lavo mi taza y mi plato. | After breakfast, I tidy up the kitchen a bit. I wash my cup and my plate.
 [04:56.08]
-S | Luego me preparo para salir. Me pongo los zapatos, cojo mi bolso y mis llaves. | 그다음 나갈 준비를 해. 신발을 신고, 가방과 열쇠를 챙겨.
+S | Luego me preparo para salir. Me pongo los zapatos, cojo mi bolso y mis llaves. | Then I get ready to go out. I put on my shoes, grab my bag and my keys.
 [05:06.63]
-M | ¿Y a qué hora sales de casa para ir al trabajo? | 그럼 출근하러 몇 시에 집에서 나가?
+M | ¿Y a qué hora sales de casa para ir al trabajo? | And what time do you leave home to go to work?
 [05:14.71]
-S | Salgo de casa alrededor de las ocho y cuarto. Voy al trabajo en autobús. | 8시 15분쯤 집에서 나가. 버스로 출근해.
+S | Salgo de casa alrededor de las ocho y cuarto. Voy al trabajo en autobús. | I leave home at around quarter past eight. I go to work by bus.
 [05:23.67]
-S | Mi trabajo está un poco lejos. | 직장이 좀 멀거든.
+S | Mi trabajo está un poco lejos. | My work is a bit far.
 [05:27.32]
-M | Entiendo. ¿Cuánto tiempo tardas en llegar al trabajo? | 그렇구나. 직장까지 가는 데 얼마나 걸려?
+M | Entiendo. ¿Cuánto tiempo tardas en llegar al trabajo? | I see. How long does it take you to get to work?
 [05:34.35]
-S | Tardo unos treinta minutos en llegar al trabajo en autobús. | 버스로 직장까지 30분쯤 걸려.
+S | Tardo unos treinta minutos en llegar al trabajo en autobús. | It takes me about thirty minutes to get to work by bus.
 [05:43.05]
-S | A veces leo un libro en el autobús. A veces escucho música. | 가끔 버스에서 책을 읽어. 가끔은 음악을 듣고.
+S | A veces leo un libro en el autobús. A veces escucho música. | Sometimes I read a book on the bus. Sometimes I listen to music.
 [05:52.74]
-M | Es un buen tiempo para leer. Bueno, esa es tu mañana. | 책 읽기 좋은 시간이네. 자, 이게 너의 아침이구나.
-## 마테오의 아침 — 7시 반, 그리고 자전거 출근
+M | Es un buen tiempo para leer. Bueno, esa es tu mañana. | It's a good time to read. Well, that's your morning.
+## Mateo's morning — 7:30, and cycling to work
 [06:01.27]
-M | Ahora, Sofía, ¿quieres saber sobre mi mañana? | 이제 소피아, 내 아침에 대해 알고 싶어?
+M | Ahora, Sofía, ¿quieres saber sobre mi mañana? | Now, Sofía, do you want to hear about my morning?
 [06:06.59]
-S | Sí, por favor, Mateo. Estoy muy interesada. | 응, 부탁해, 마테오. 정말 궁금해.
+S | Sí, por favor, Mateo. Estoy muy interesada. | Yes, please, Mateo. I'm very interested.
 [06:10.81]
-S | ¿Es muy diferente a la mía? | 내 아침이랑 많이 달라?
+S | ¿Es muy diferente a la mía? | Is it very different from mine?
 [06:13.62]
-M | Bueno, hay algunas diferencias. Yo no me levanto tan temprano como tú. | 음, 몇 가지 차이가 있어. 나는 너만큼 일찍 일어나지 않아.
+M | Bueno, hay algunas diferencias. Yo no me levanto tan temprano como tú. | Well, there are some differences. I don't get up as early as you.
 [06:23.18]
-M | Normalmente me levanto a las siete y media. | 보통 7시 반에 일어나.
+M | Normalmente me levanto a las siete y media. | I usually get up at seven thirty.
 [06:28.29]
-S | Eso es una hora más tarde que yo. ¡Qué suerte! | 나보다 한 시간 늦네. 좋겠다!
+S | Eso es una hora más tarde que yo. ¡Qué suerte! | That's an hour later than me. Lucky you!
 [06:37.23]
-M | Sí, me gusta dormir un poco más. | 응, 조금 더 자는 게 좋아.
+M | Sí, me gusta dormir un poco más. | Yes, I like to sleep a little more.
 [06:40.85]
-M | Cuando me levanto, lo primero que hago es estirar un poco mi cuerpo. Me estiro en la cama. | 일어나면 제일 먼저 몸을 조금 스트레칭해. 침대에서 기지개를 켜.
+M | Cuando me levanto, lo primero que hago es estirar un poco mi cuerpo. Me estiro en la cama. | When I get up, the first thing I do is stretch my body a little. I stretch in bed.
 [06:52.42]
-S | Oh, eso es una buena idea. ¿Y luego qué haces? | 오, 좋은 생각이다. 그다음엔 뭐 해?
+S | Oh, eso es una buena idea. ¿Y luego qué haces? | Oh, that's a good idea. And then what do you do?
 [06:58.96]
-M | Después de estirarme, voy al baño, me lavo la cara como tú, me cepillo los dientes y me ducho. | 스트레칭하고 나서 화장실에 가서 너처럼 세수하고, 이를 닦고, 샤워해.
+M | Después de estirarme, voy al baño, me lavo la cara como tú, me cepillo los dientes y me ducho. | After stretching, I go to the bathroom, wash my face like you, brush my teeth, and shower.
 [07:17.42]
-M | Yo también prefiero ducharme por la mañana. | 나도 아침에 샤워하는 게 더 좋아.
+M | Yo también prefiero ducharme por la mañana. | I also prefer to shower in the morning.
 [07:23.62]
-S | Coincidimos en eso. ¿Y qué comes en el desayuno? ¿Es diferente al mío? | 그건 우리 같네. 그럼 아침으로는 뭘 먹어? 나랑 달라?
+S | Coincidimos en eso. ¿Y qué comes en el desayuno? ¿Es diferente al mío? | We agree on that. And what do you eat for breakfast? Is it different from mine?
 [07:32.88]
-M | Sí, un poco. Yo bebo un vaso de zumo de naranja y me gusta comer cereales con leche. | 응, 조금. 나는 오렌지 주스 한 잔을 마시고, 우유에 시리얼 먹는 걸 좋아해.
+M | Sí, un poco. Yo bebo un vaso de zumo de naranja y me gusta comer cereales con leche. | Yes, a little. I drink a glass of orange juice and I like to eat cereal with milk.
 [07:44.44]
-M | A veces como una pieza de fruta, como un plátano. | 가끔 바나나 같은 과일 하나를 먹고.
+M | A veces como una pieza de fruta, como un plátano. | Sometimes I eat a piece of fruit, like a banana.
 [07:51.43]
-S | Zumo de naranja y cereales. Es un desayuno clásico. | 오렌지 주스와 시리얼. 클래식한 아침이네.
+S | Zumo de naranja y cereales. Es un desayuno clásico. | Orange juice and cereal. It's a classic breakfast.
 [07:59.00]
-S | ¿Y dónde desayunas? | 그럼 어디서 아침을 먹어?
+S | ¿Y dónde desayunas? | And where do you have breakfast?
 [08:01.79]
-M | Siempre desayuno en la cocina, como tú. | 항상 부엌에서 먹어, 너처럼.
+M | Siempre desayuno en la cocina, como tú. | I always have breakfast in the kitchen, like you.
 [08:07.55]
-M | Mientras desayuno, escucho la radio para las noticias. Me gusta estar informado. | 아침 먹는 동안 라디오로 뉴스를 들어. 소식을 알고 있는 게 좋거든.
+M | Mientras desayuno, escucho la radio para las noticias. Me gusta estar informado. | While I eat breakfast, I listen to the radio for the news. I like to stay informed.
 [08:18.85]
-S | Eso es bueno. ¿Y después de desayunar, qué haces antes de salir? | 그거 좋다. 그럼 아침 먹고 나서 나가기 전에 뭘 해?
+S | Eso es bueno. ¿Y después de desayunar, qué haces antes de salir? | That's good. And after breakfast, what do you do before leaving?
 [08:26.63]
-M | Después de desayunar, me visto. No preparo mi ropa la noche anterior. | 아침 먹고 나서 옷을 입어. 전날 밤에 옷을 준비하지는 않아.
+M | Después de desayunar, me visto. No preparo mi ropa la noche anterior. | After breakfast, I get dressed. I don't get my clothes ready the night before.
 [08:35.12]
-M | Elijo mi ropa por la mañana. | 아침에 옷을 골라.
+M | Elijo mi ropa por la mañana. | I pick my clothes in the morning.
 [08:38.93]
-M | Luego recojo mis cosas: mi portátil, mi cartera, mi móvil. | 그다음 내 물건을 챙겨. 노트북, 지갑, 휴대폰.
+M | Luego recojo mis cosas: mi portátil, mi cartera, mi móvil. | Then I gather my things: my laptop, my wallet, my phone.
 [08:47.17]
-S | ¿Y a qué hora sales de casa? ¿Cómo vas al trabajo? | 그럼 몇 시에 집에서 나가? 직장엔 어떻게 가?
+S | ¿Y a qué hora sales de casa? ¿Cómo vas al trabajo? | And what time do you leave home? How do you get to work?
 [08:55.65]
-M | Salgo de casa sobre las nueve menos cuarto. Voy al trabajo en bicicleta. | 9시 15분 전쯤 집에서 나가. 자전거로 출근해.
+M | Salgo de casa sobre las nueve menos cuarto. Voy al trabajo en bicicleta. | I leave home at around quarter to nine. I go to work by bike.
 [09:03.73]
-M | Me gusta mucho ir en bicicleta. Es ejercicio y es bueno para el medio ambiente. | 자전거 타는 걸 아주 좋아해. 운동도 되고 환경에도 좋아.
+M | Me gusta mucho ir en bicicleta. Es ejercicio y es bueno para el medio ambiente. | I really like riding my bike. It's exercise and it's good for the environment.
 [09:13.69]
-S | Qué bien. Eso es muy saludable. ¿Cuánto tiempo tardas en bicicleta? | 좋다. 아주 건강하네. 자전거로 얼마나 걸려?
+S | Qué bien. Eso es muy saludable. ¿Cuánto tiempo tardas en bicicleta? | How nice. That's very healthy. How long does it take you by bike?
 [09:22.50]
-M | Tardo unos veinte minutos en llegar. Es más rápido que el autobús. | 도착하는 데 20분쯤 걸려. 버스보다 빨라.
+M | Tardo unos veinte minutos en llegar. Es más rápido que el autobús. | It takes me about twenty minutes to get there. It's faster than the bus.
 [09:30.33]
-M | Para mí es una buena rutina matutina. | 나한테는 좋은 아침 일과야.
-## 일하는 시간 — 프로그래머와 선생님
+M | Para mí es una buena rutina matutina. | For me, it's a good morning routine.
+## Working hours — programmer and teacher
 [09:35.34]
-S | Ahora hablemos de nuestro día de trabajo. ¿Qué haces en el trabajo, Mateo? | 이제 우리 일하는 하루에 대해 이야기하자. 직장에서는 뭘 해, 마테오?
+S | Ahora hablemos de nuestro día de trabajo. ¿Qué haces en el trabajo, Mateo? | Now let's talk about our workday. What do you do at work, Mateo?
 [09:44.20]
-M | En el trabajo, soy programador. Llego a la oficina sobre las nueve o las diez. | 직장에서 나는 프로그래머야. 9시나 10시쯤 사무실에 도착해.
+M | En el trabajo, soy programador. Llego a la oficina sobre las nueve o las diez. | At work, I'm a programmer. I get to the office at around nine or ten.
 [09:51.74]
-M | Lo primero que hago es encender mi ordenador. Reviso mis correos electrónicos. | 제일 먼저 컴퓨터를 켜. 이메일을 확인해.
+M | Lo primero que hago es encender mi ordenador. Reviso mis correos electrónicos. | The first thing I do is turn on my computer. I check my emails.
 [10:02.51]
-S | Claro, es importante revisar los correos. Y luego, ¿qué tipo de cosas programas? | 그렇지, 이메일 확인은 중요하지. 그다음엔 어떤 걸 프로그래밍해?
+S | Claro, es importante revisar los correos. Y luego, ¿qué tipo de cosas programas? | Of course, it's important to check your emails. And then, what kind of things do you program?
 [10:12.76]
-M | Luego empiezo a trabajar en mis proyectos. Escribo código. | 그다음 내 프로젝트 작업을 시작해. 코드를 짜.
+M | Luego empiezo a trabajar en mis proyectos. Escribo código. | Then I start working on my projects. I write code.
 [10:21.58]
-M | A veces tengo reuniones con mi equipo. Hablamos de los proyectos. | 가끔 팀과 회의를 해. 프로젝트에 대해 이야기하지.
+M | A veces tengo reuniones con mi equipo. Hablamos de los proyectos. | Sometimes I have meetings with my team. We talk about the projects.
 [10:32.78]
-M | Trabajo hasta la una y media. Y a la una y media es la hora de comer. | 1시 반까지 일해. 그리고 1시 반이 점심시간이야.
+M | Trabajo hasta la una y media. Y a la una y media es la hora de comer. | I work until one thirty. And at one thirty it's lunchtime.
 [10:41.02]
-S | Sí, es la hora de la comida. | 응, 밥 먹을 시간이지.
+S | Sí, es la hora de la comida. | Yes, it's lunchtime.
 [10:43.95]
-M | Como con mis compañeros de trabajo en la cafetería de la oficina. | 회사 구내식당에서 동료들이랑 먹어.
+M | Como con mis compañeros de trabajo en la cafetería de la oficina. | I eat with my coworkers in the office cafeteria.
 [10:51.11]
-M | ¿Y tú, Sofía? ¿Qué haces en el trabajo? | 너는, 소피아? 직장에서 뭘 해?
+M | ¿Y tú, Sofía? ¿Qué haces en el trabajo? | And you, Sofía? What do you do at work?
 [10:57.15]
-S | Yo soy profesora. Llego a la escuela sobre las nueve menos cuarto. | 나는 선생님이야. 9시 15분 전쯤 학교에 도착해.
+S | Yo soy profesora. Llego a la escuela sobre las nueve menos cuarto. | I'm a teacher. I get to school at around quarter to nine.
 [11:05.84]
-S | Preparo mis clases. Empiezo a dar clase a las nueve en punto. | 수업을 준비해. 9시 정각에 수업을 시작해.
+S | Preparo mis clases. Empiezo a dar clase a las nueve en punto. | I prepare my lessons. I start teaching at nine o'clock sharp.
 [11:13.39]
-M | Qué interesante. ¿Qué asignaturas enseñas? | 흥미롭다. 무슨 과목을 가르쳐?
+M | Qué interesante. ¿Qué asignaturas enseñas? | How interesting. What subjects do you teach?
 [11:18.95]
-S | Enseño español a estudiantes extranjeros. Me encanta mi trabajo. | 외국인 학생들에게 스페인어를 가르쳐. 내 일이 정말 좋아.
+S | Enseño español a estudiantes extranjeros. Me encanta mi trabajo. | I teach Spanish to foreign students. I love my job.
 [11:27.69]
-S | Tengo varias clases por la mañana. | 오전에 수업이 여러 개 있어.
+S | Tengo varias clases por la mañana. | I have several classes in the morning.
 [11:32.49]
-S | Hago una pausa pequeña para tomar un café a las once. | 11시에 커피 한잔하려고 잠깐 쉬어.
+S | Hago una pausa pequeña para tomar un café a las once. | I take a short break to have a coffee at eleven.
 [11:39.13]
-M | Una pausa para el café es importante. ¿Y cuándo comes? | 커피 타임은 중요하지. 그럼 점심은 언제 먹어?
+M | Una pausa para el café es importante. ¿Y cuándo comes? | A coffee break is important. And when do you eat?
 [11:47.68]
-S | Mi hora de comer es a las dos de la tarde. Normalmente llevo mi comida de casa. | 내 점심시간은 오후 2시야. 보통 집에서 도시락을 싸 가.
+S | Mi hora de comer es a las dos de la tarde. Normalmente llevo mi comida de casa. | My lunchtime is at two in the afternoon. I usually bring my food from home.
 [11:59.26]
-S | Como en la sala de profesores con mis colegas. | 교무실에서 동료들이랑 먹어.
+S | Como en la sala de profesores con mis colegas. | I eat in the teachers' lounge with my colleagues.
 [12:06.57]
-M | Ah, entonces tú comes más tarde que yo. ¿Y qué haces después de comer? | 아, 그럼 너는 나보다 늦게 먹는구나. 그럼 점심 먹고 나서는 뭐 해?
+M | Ah, entonces tú comes más tarde que yo. ¿Y qué haces después de comer? | Ah, so you eat later than I do. And what do you do after lunch?
 [12:15.06]
-S | Después de comer, tengo más clases. Termino de trabajar sobre las cinco de la tarde. | 점심 먹고 나서 수업이 더 있어. 오후 5시쯤 일을 마쳐.
+S | Después de comer, tengo más clases. Termino de trabajar sobre las cinco de la tarde. | After lunch, I have more classes. I finish work at around five in the afternoon.
 [12:25.02]
-S | A veces me quedo un poco más para corregir ejercicios. | 가끔은 과제를 채점하려고 조금 더 남아.
+S | A veces me quedo un poco más para corregir ejercicios. | Sometimes I stay a little longer to grade exercises.
 [12:32.27]
-M | Entiendo. | 그렇구나.
+M | Entiendo. | I see.
 [12:33.67]
-S | Y tú, Mateo, ¿qué haces después de tu comida? ¿Terminas a la misma hora? | 너는, 마테오, 점심 먹고 나서 뭐 해? 같은 시간에 끝나?
+S | Y tú, Mateo, ¿qué haces después de tu comida? ¿Terminas a la misma hora? | And you, Mateo, what do you do after your lunch? Do you finish at the same time?
 [12:42.96]
-M | Después de comer, vuelvo a mi trabajo. Tengo reuniones o sigo programando. | 점심 먹고 나서 다시 일해. 회의를 하거나 계속 프로그래밍을 해.
+M | Después de comer, vuelvo a mi trabajo. Tengo reuniones o sigo programando. | After lunch, I go back to work. I have meetings or I keep programming.
 [12:53.53]
-M | Termino de trabajar sobre las seis de la tarde. | 오후 6시쯤 일을 마쳐.
-## 퇴근 후 — 헬스장, 소파, 저녁 준비
+M | Termino de trabajar sobre las seis de la tarde. | I finish work at around six in the evening.
+## After work — gym, sofa, making dinner
 [12:58.74]
-S | ¿Y qué haces cuando terminas de trabajar? ¿Vas directamente a casa? | 그럼 일 끝나면 뭐 해? 바로 집에 가?
+S | ¿Y qué haces cuando terminas de trabajar? ¿Vas directamente a casa? | And what do you do when you finish work? Do you go straight home?
 [13:06.61]
-M | No siempre. A veces voy al gimnasio. | 항상 그렇진 않아. 가끔 헬스장에 가.
+M | No siempre. A veces voy al gimnasio. | Not always. Sometimes I go to the gym.
 [13:11.79]
-M | Hago ejercicio dos o tres veces por semana después del trabajo. Me gusta mantenerme en forma. | 퇴근 후에 일주일에 두세 번 운동해. 몸매를 유지하는 게 좋거든.
+M | Hago ejercicio dos o tres veces por semana después del trabajo. Me gusta mantenerme en forma. | I work out two or three times a week after work. I like to stay in shape.
 [13:25.19]
-S | Eso es muy bueno. ¿Qué tipo de ejercicio haces? | 그거 아주 좋다. 어떤 운동을 해?
+S | Eso es muy bueno. ¿Qué tipo de ejercicio haces? | That's very good. What kind of exercise do you do?
 [13:31.08]
-M | Corro en la cinta, levanto pesas y a veces hago clases de spinning. Me ayuda a relajarme. | 러닝머신에서 뛰고, 웨이트를 들고, 가끔 스피닝 수업을 들어. 긴장을 푸는 데 도움이 돼.
+M | Corro en la cinta, levanto pesas y a veces hago clases de spinning. Me ayuda a relajarme. | I run on the treadmill, lift weights, and sometimes I take spinning classes. It helps me relax.
 [13:44.15]
-S | Sí, el ejercicio es un buen antiestrés. ¿Y los días que no vas al gimnasio? | 응, 운동은 좋은 스트레스 해소법이지. 그럼 헬스장에 안 가는 날은?
+S | Sí, el ejercicio es un buen antiestrés. ¿Y los días que no vas al gimnasio? | Yes, exercise is a good stress reliever. And on the days you don't go to the gym?
 [13:52.98]
-M | Los días que no voy al gimnasio, vuelvo a casa en bicicleta. Tardo veinte minutos. | 헬스장에 안 가는 날은 자전거로 집에 와. 20분 걸려.
+M | Los días que no voy al gimnasio, vuelvo a casa en bicicleta. Tardo veinte minutos. | On the days I don't go to the gym, I go home by bike. It takes me twenty minutes.
 [14:04.72]
-M | Llego a casa sobre las seis y media o las siete. | 6시 반이나 7시쯤 집에 도착해.
+M | Llego a casa sobre las seis y media o las siete. | I get home at around six thirty or seven.
 [14:08.84]
-S | Entiendo. Mi tarde es un poco diferente. | 그렇구나. 내 오후는 좀 달라.
+S | Entiendo. Mi tarde es un poco diferente. | I see. My evening is a bit different.
 [14:13.47]
-S | Cuando salgo del trabajo, vuelvo a casa en autobús. Llego a casa sobre las cinco y media. | 퇴근하면 버스로 집에 와. 5시 반쯤 집에 도착해.
+S | Cuando salgo del trabajo, vuelvo a casa en autobús. Llego a casa sobre las cinco y media. | When I leave work, I go home by bus. I get home at around five thirty.
 [14:23.18]
-M | ¿Y qué haces al llegar a casa? ¿Descansas un poco? | 그럼 집에 도착하면 뭐 해? 좀 쉬어?
+M | ¿Y qué haces al llegar a casa? ¿Descansas un poco? | And what do you do when you get home? Do you rest a bit?
 [14:31.87]
-S | Sí, un poco. Me quito los zapatos, me pongo ropa cómoda y me siento en el sofá por unos quince minutos. | 응, 조금. 신발을 벗고, 편한 옷으로 갈아입고, 15분쯤 소파에 앉아.
+S | Sí, un poco. Me quito los zapatos, me pongo ropa cómoda y me siento en el sofá por unos quince minutos. | Yes, a little. I take off my shoes, put on comfortable clothes, and sit on the sofa for about fifteen minutes.
 [14:46.10]
-S | Reviso mis mensajes. | 메시지를 확인해.
+S | Reviso mis mensajes. | I check my messages.
 [14:49.24]
-M | Es un buen momento para desconectar. ¿Y después de ese pequeño descanso? | 머리를 식히기 좋은 시간이네. 그럼 그 짧은 휴식 다음에는?
+M | Es un buen momento para desconectar. ¿Y después de ese pequeño descanso? | It's a good time to disconnect. And after that little rest?
 [14:57.72]
-S | Después preparo la cena. Me gusta cocinar. | 그다음 저녁을 준비해. 요리하는 걸 좋아해.
+S | Después preparo la cena. Me gusta cocinar. | Then I make dinner. I like to cook.
 [15:03.40]
-S | Normalmente cocino verduras, pollo o pescado. Algo saludable. | 보통 채소나 닭고기, 생선을 요리해. 건강한 걸로.
+S | Normalmente cocino verduras, pollo o pescado. Algo saludable. | I usually cook vegetables, chicken, or fish. Something healthy.
 [15:13.44]
-M | Qué bien. ¿Cenas sola o con alguien? | 좋다. 저녁은 혼자 먹어, 누구랑 먹어?
+M | Qué bien. ¿Cenas sola o con alguien? | How nice. Do you eat dinner alone or with someone?
 [15:18.61]
-S | Ceno sola entre semana. A veces llamo a mi familia mientras ceno. | 평일엔 혼자 먹어. 가끔 저녁 먹으면서 가족에게 전화해.
+S | Ceno sola entre semana. A veces llamo a mi familia mientras ceno. | I eat dinner alone on weekdays. Sometimes I call my family while I eat.
 [15:28.36]
-S | ¿Y tú, Mateo? ¿Quién cocina en tu casa? | 너는, 마테오? 너희 집에선 누가 요리해?
+S | ¿Y tú, Mateo? ¿Quién cocina en tu casa? | And you, Mateo? Who cooks at your place?
 [15:32.72]
-M | Yo cocino la mayoría de las veces. Me gusta cocinar también. | 대부분 내가 요리해. 나도 요리하는 거 좋아해.
+M | Yo cocino la mayoría de las veces. Me gusta cocinar también. | I cook most of the time. I like cooking too.
 [15:40.32]
-M | Ceno sobre las ocho de la noche. | 저녁 8시쯤 저녁을 먹어.
+M | Ceno sobre las ocho de la noche. | I have dinner at around eight at night.
 [15:43.76]
-M | A veces ceno con amigos, pero la mayoría de las noches ceno solo. | 가끔 친구들이랑 먹지만, 대부분의 밤엔 혼자 먹어.
-## 밤 일과 — 설거지, 책, 그리고 잠자리
+M | A veces ceno con amigos, pero la mayoría de las noches ceno solo. | Sometimes I have dinner with friends, but most nights I eat alone.
+## Night routine — dishes, books, and bedtime
 [15:52.12]
-S | Entiendo. ¿Y qué haces después de cenar? ¿Cómo es tu rutina nocturna? | 그렇구나. 그럼 저녁 먹고 나서는 뭐 해? 밤 일과는 어때?
+S | Entiendo. ¿Y qué haces después de cenar? ¿Cómo es tu rutina nocturna? | I see. And what do you do after dinner? What's your night routine like?
 [16:01.00]
-M | Después de cenar, lavo los platos o los pongo en el lavavajillas. | 저녁 먹고 나서 설거지를 하거나 식기세척기에 넣어.
+M | Después de cenar, lavo los platos o los pongo en el lavavajillas. | After dinner, I wash the dishes or put them in the dishwasher.
 [16:10.08]
-M | Luego me relajo en el sofá, veo una serie en la televisión o leo un libro. | 그다음 소파에서 쉬면서 TV로 드라마를 보거나 책을 읽어.
+M | Luego me relajo en el sofá, veo una serie en la televisión o leo un libro. | Then I relax on the sofa, watch a series on TV, or read a book.
 [16:19.97]
-S | Yo hago algo parecido. Después de cenar, limpio la cocina. | 나도 비슷해. 저녁 먹고 나서 부엌을 치워.
+S | Yo hago algo parecido. Después de cenar, limpio la cocina. | I do something similar. After dinner, I clean the kitchen.
 [16:26.88]
-S | Luego me gusta leer un poco. Leo novelas. | 그다음 책을 조금 읽는 게 좋아. 소설을 읽어.
+S | Luego me gusta leer un poco. Leo novelas. | Then I like to read a little. I read novels.
 [16:32.69]
-M | ¿Hasta qué hora lees? ¿A qué hora te vas a la cama? | 몇 시까지 읽어? 몇 시에 잠자리에 들어?
+M | ¿Hasta qué hora lees? ¿A qué hora te vas a la cama? | Until what time do you read? What time do you go to bed?
 [16:40.37]
-S | Leo hasta las diez y media. Luego me preparo para dormir. | 10시 반까지 읽어. 그다음 잘 준비를 해.
+S | Leo hasta las diez y media. Luego me preparo para dormir. | I read until ten thirty. Then I get ready for bed.
 [16:47.22]
-S | Me lavo la cara otra vez, me cepillo los dientes y me pongo el pijama. | 다시 세수하고, 이를 닦고, 잠옷을 입어.
+S | Me lavo la cara otra vez, me cepillo los dientes y me pongo el pijama. | I wash my face again, brush my teeth, and put on my pajamas.
 [16:57.36]
-S | Me acuesto a las once. | 11시에 잠자리에 들어.
+S | Me acuesto a las once. | I go to bed at eleven.
 [17:00.29]
-M | Entonces te acuestas a las once. Yo me acuesto un poco más tarde. | 그럼 너는 11시에 자는구나. 나는 조금 더 늦게 자.
+M | Entonces te acuestas a las once. Yo me acuesto un poco más tarde. | So you go to bed at eleven. I go to bed a little later.
 [17:10.88]
-M | Normalmente me acuesto a las once y media, o a veces a las doce. | 보통 11시 반에, 가끔은 12시에 자.
+M | Normalmente me acuesto a las once y media, o a veces a las doce. | I usually go to bed at eleven thirty, or sometimes at twelve.
 [17:18.15]
-S | Eso es porque te levantas más tarde. | 그건 네가 더 늦게 일어나니까 그렇지.
+S | Eso es porque te levantas más tarde. | That's because you get up later.
 [17:23.93]
-S | ¿Y qué haces antes de dormir? ¿Revisas tu teléfono? | 그럼 자기 전에는 뭐 해? 휴대폰 확인해?
+S | ¿Y qué haces antes de dormir? ¿Revisas tu teléfono? | And what do you do before going to sleep? Do you check your phone?
 [17:30.50]
-M | Sí, a veces reviso mi teléfono, pero intento no hacerlo mucho tiempo. | 응, 가끔 휴대폰을 확인하는데, 오래 하지 않으려고 해.
+M | Sí, a veces reviso mi teléfono, pero intento no hacerlo mucho tiempo. | Yes, sometimes I check my phone, but I try not to do it for too long.
 [17:38.76]
-M | Prefiero leer un poco o escuchar música tranquila. Me ayuda a relajarme. | 책을 조금 읽거나 잔잔한 음악을 듣는 게 더 좋아. 긴장을 푸는 데 도움이 돼.
+M | Prefiero leer un poco o escuchar música tranquila. Me ayuda a relajarme. | I prefer to read a little or listen to quiet music. It helps me relax.
 [17:47.31]
-S | Sí, es mejor para dormir. | 응, 잠자는 데 그게 더 좋지.
-## 주말 — 자명종 없는 아침과 여가
+S | Sí, es mejor para dormir. | Yes, that's better for sleeping.
+## Weekend — mornings without an alarm, and free time
 [17:50.23]
-S | Entonces, esas son nuestras rutinas de lunes a viernes. | 그러니까 이게 월요일부터 금요일까지 우리의 일과네.
+S | Entonces, esas son nuestras rutinas de lunes a viernes. | So, those are our routines from Monday to Friday.
 [17:57.17]
-M | ¿Y los fines de semana? ¿Cambian mucho tus hábitos? | 그럼 주말엔? 습관이 많이 바뀌어?
+M | ¿Y los fines de semana? ¿Cambian mucho tus hábitos? | And on weekends? Do your habits change much?
 [18:02.59]
-S | Oh, sí. Los fines de semana son muy diferentes. No tengo despertador. | 오, 응. 주말은 완전히 달라. 자명종이 없어.
+S | Oh, sí. Los fines de semana son muy diferentes. No tengo despertador. | Oh, yes. Weekends are very different. I don't have an alarm clock.
 [18:09.44]
-S | Me levanto más tarde, a las nueve o diez de la mañana. | 더 늦게, 아침 9시나 10시에 일어나.
+S | Me levanto más tarde, a las nueve o diez de la mañana. | I get up later, at nine or ten in the morning.
 [18:15.44]
-M | Qué lujo. Yo también. Los sábados y domingos me levanto a las ocho o nueve, no tan tarde como tú. | 호사네. 나도 그래. 토요일과 일요일엔 8시나 9시에 일어나. 너만큼 늦진 않아.
+M | Qué lujo. Yo también. Los sábados y domingos me levanto a las ocho o nueve, no tan tarde como tú. | What a luxury. Me too. On Saturdays and Sundays I get up at eight or nine, not as late as you.
 [18:27.25]
-S | Los fines de semana, mi desayuno es diferente. | 주말엔 아침 식사도 달라.
+S | Los fines de semana, mi desayuno es diferente. | On weekends, my breakfast is different.
 [18:33.72]
-S | A veces voy a una cafetería y tomo un brunch, o cocino tortitas en casa. Me encanta el brunch. | 가끔 카페에 가서 브런치를 먹거나, 집에서 팬케이크를 만들어. 브런치 정말 좋아해.
+S | A veces voy a una cafetería y tomo un brunch, o cocino tortitas en casa. Me encanta el brunch. | Sometimes I go to a café and have brunch, or I make pancakes at home. I love brunch.
 [18:44.72]
-M | Yo a veces también lo hago, o preparo un desayuno más grande en casa con huevos y zumo. | 나도 가끔 그렇게 해. 아니면 집에서 달걀과 주스로 더 푸짐한 아침을 차려.
+M | Yo a veces también lo hago, o preparo un desayuno más grande en casa con huevos y zumo. | Sometimes I do that too, or I make a bigger breakfast at home with eggs and juice.
 [18:54.03]
-M | Y por la tarde, los fines de semana, salgo con mis amigos. | 그리고 주말 오후엔 친구들이랑 나가.
+M | Y por la tarde, los fines de semana, salgo con mis amigos. | And in the afternoon, on weekends, I go out with my friends.
 [19:01.66]
-M | Vamos al parque, o vamos al cine, o visitamos un museo. | 공원에 가거나, 영화관에 가거나, 박물관에 가.
+M | Vamos al parque, o vamos al cine, o visitamos un museo. | We go to the park, or to the movies, or visit a museum.
 [19:09.18]
-S | Sí, los fines de semana son para el ocio. | 응, 주말은 여가를 위한 거지.
+S | Sí, los fines de semana son para el ocio. | Yes, weekends are for leisure.
 [19:14.86]
-S | Yo visito a mi familia, o voy de compras, o hago excursiones a la montaña. | 나는 가족을 만나러 가거나, 쇼핑을 하거나, 산으로 하이킹을 가.
+S | Yo visito a mi familia, o voy de compras, o hago excursiones a la montaña. | I visit my family, or go shopping, or go on hikes in the mountains.
 [19:24.35]
-M | Es genial tener tiempo libre. | 자유 시간이 있다는 건 정말 좋아.
+M | Es genial tener tiempo libre. | It's great to have free time.
 [19:28.24]
-M | Y por la noche, los sábados, a veces salgo a cenar o voy a un concierto. | 그리고 토요일 밤엔 가끔 저녁을 먹으러 나가거나 콘서트에 가.
+M | Y por la noche, los sábados, a veces salgo a cenar o voy a un concierto. | And at night, on Saturdays, sometimes I go out to dinner or go to a concert.
 [19:37.72]
-S | Yo también. O ceno con amigos en casa. | 나도. 아니면 집에서 친구들이랑 저녁을 먹어.
+S | Yo también. O ceno con amigos en casa. | Me too. Or I have dinner with friends at home.
 [19:43.07]
-S | Y me acuesto más tarde los fines de semana, a la una o las dos de la mañana. | 그리고 주말엔 새벽 1시나 2시에, 더 늦게 자.
+S | Y me acuesto más tarde los fines de semana, a la una o las dos de la mañana. | And I go to bed later on weekends, at one or two in the morning.
 [19:53.56]
-M | Yo también me acuesto más tarde, pero siempre intento dormir lo suficiente. | 나도 더 늦게 자지만, 항상 충분히 자려고 해.
+M | Yo también me acuesto más tarde, pero siempre intento dormir lo suficiente. | I go to bed later too, but I always try to get enough sleep.
 [20:01.43]
-M | Es importante para la salud. | 건강에 중요하니까.
+M | Es importante para la salud. | It's important for your health.
 [20:04.28]
-S | Absolutamente. Dormir es muy importante. | 당연하지. 잠은 정말 중요해.
-## 마무리 — 현재형 동사로 내 일과 말하기
+S | Absolutamente. Dormir es muy importante. | Absolutely. Sleeping is very important.
+## Wrap-up — talking about my routine in the present tense
 [20:10.06]
-S | Mateo, esta conversación ha sido muy útil para nuestros oyentes. | 마테오, 이번 대화는 청취자분들께 아주 유용했을 거야.
+S | Mateo, esta conversación ha sido muy útil para nuestros oyentes. | Mateo, this conversation has been very useful for our listeners.
 [20:18.42]
-M | Sí, Sofía. Hemos usado muchos verbos en presente y hemos hablado de actividades diarias. | 응, 소피아. 현재형 동사를 많이 썼고 일상 활동에 대해 이야기했지.
+M | Sí, Sofía. Hemos usado muchos verbos en presente y hemos hablado de actividades diarias. | Yes, Sofía. We've used lots of verbs in the present tense and talked about daily activities.
 [20:27.99]
-S | Espero que les haya gustado. | 마음에 드셨길 바라요.
+S | Espero que les haya gustado. | I hope you liked it.
 [20:30.84]
-M | Esperamos que sí. Practiquen estas frases y hablen de sus propias rutinas. | 그랬길 바라요. 이 문장들을 연습하고 여러분 자신의 일과에 대해 말해 보세요.
+M | Esperamos que sí. Practiquen estas frases y hablen de sus propias rutinas. | We hope so. Practice these phrases and talk about your own routines.
 [20:38.47]
-M | Es la mejor forma de aprender. | 그게 가장 좋은 공부 방법이에요.
+M | Es la mejor forma de aprender. | It's the best way to learn.
 [20:41.53]
-S | Muchas gracias por escucharnos. Nos vemos en el próximo episodio de Easy Spanish Podcast. | 들어 주셔서 정말 고마워요. 이지 스패니시 팟캐스트 다음 에피소드에서 만나요.
+S | Muchas gracias por escucharnos. Nos vemos en el próximo episodio de Easy Spanish Podcast. | Thank you very much for listening. See you in the next episode of Easy Spanish Podcast.
 [20:51.51]
-M | Hasta la próxima, amigos. Adiós. | 다음에 또 만나요, 여러분. 안녕.
+M | Hasta la próxima, amigos. Adiós. | See you next time, friends. Goodbye.

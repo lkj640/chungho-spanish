@@ -6,6 +6,7 @@
  "es": "La vida simple es una buena vida",
  "emoji": "🌿",
  "level": "A2–B1",
+ "translation": "en",
  "channel": "Deep Dive 오디오",
  "videoTitle": "Cuatro reglas para una vida más fácil",
  "audio": "audio.m4a",
@@ -30,11 +31,11 @@
    "examples": [
     [
      "Ella quiere que su esposo lave esos platos.",
-     "그녀는 남편이 그 접시를 씻어 줬으면 해요."
+     "She wants her husband to wash those dishes."
     ],
     [
      "La sociedad quiere que hagamos las cosas de la manera difícil.",
-     "사회는 우리가 어려운 방식으로 하기를 원해요."
+     "Society wants us to do things the hard way."
     ]
    ]
   },
@@ -44,11 +45,11 @@
    "examples": [
     [
      "Como si supiera todo sin que tú hables.",
-     "말하지 않아도 모든 걸 아는 것처럼요."
+     "As if you knew everything without anyone speaking."
     ],
     [
      "Como si la gente tuviera magia.",
-     "사람들이 마법이라도 가진 것처럼요."
+     "As if people had magic."
     ]
    ]
   },
@@ -58,11 +59,11 @@
    "examples": [
     [
      "Si queremos algo, debemos pedirlo con palabras claras.",
-     "원하는 게 있으면 분명한 말로 부탁해야 해요."
+     "If we want something, we should ask for it in clear words."
     ],
     [
      "Si haces las cosas al 80%, tu casa se ve limpia.",
-     "일을 80%로 하면 집은 깨끗해 보여요."
+     "If you do things at 80%, your house looks clean."
     ]
    ]
   },
@@ -72,11 +73,11 @@
    "examples": [
     [
      "Si ella intentara hacer todo 100% perfecto, se cansaría muy rápido.",
-     "만약 모든 걸 100% 완벽하게 하려고 했다면 금방 지쳤을 거예요."
+     "If she tried to do everything 100% perfectly, she would get tired very quickly."
     ],
     [
      "¿Qué pasaría si usamos la regla del 80% en todo?",
-     "80% 규칙을 모든 것에 쓰면 어떻게 될까요? (구어에서는 si 뒤에 현재형도 써요)"
+     "What would happen if we used the 80% rule for everything? (In speech, the present tense is also used after si.)"
     ]
    ]
   },
@@ -86,11 +87,11 @@
    "examples": [
     [
      "Las redes sociales hacen que comparemos nuestra vida con la de otras personas.",
-     "SNS는 우리 삶을 다른 사람의 삶과 비교하게 만들어요."
+     "Social media makes us compare our lives with other people's."
     ],
     [
      "Nos hace pensar que nuestra vida es aburrida.",
-     "우리 삶이 지루하다고 생각하게 만들어요."
+     "It makes us think our life is boring."
     ]
    ]
   },
@@ -100,15 +101,15 @@
    "examples": [
     [
      "Hay que cambiar la forma en que pensamos.",
-     "생각하는 방식을 바꿔야 해요."
+     "We have to change the way we think."
     ],
     [
      "No hay que ser perfectos en todo lo que hacemos.",
-     "하는 모든 일에서 완벽할 필요는 없어요."
+     "We don't have to be perfect in everything we do."
     ],
     [
      "No es necesario limpiar cada ventana.",
-     "창문 하나하나를 다 닦을 필요는 없어요."
+     "It's not necessary to clean every window."
     ]
    ]
   },
@@ -118,11 +119,11 @@
    "examples": [
     [
      "Dejar de buscar ser perfectos.",
-     "완벽해지려고 하는 걸 그만두기."
+     "To stop trying to be perfect."
     ],
     [
      "Dejar el teléfono y leer un buen libro.",
-     "휴대폰을 내려놓고 좋은 책 읽기."
+     "To put down the phone and read a good book."
     ]
    ]
   }
@@ -130,349 +131,349 @@
  "phrases": [
   [
    "Nadie puede leer la mente.",
-   "누구도 마음을 읽을 수는 없어요."
+   "Nobody can read minds."
   ],
   [
    "¿Puedes lavar los platos, por favor?",
-   "접시 좀 씻어 줄래?"
+   "Can you wash the dishes, please?"
   ],
   [
    "Ya lo pidió y ya está.",
-   "이미 부탁했으니 그걸로 끝이에요."
+   "She already asked, and that's that."
   ],
   [
    "Es mejor decir que no.",
-   "거절하는 게 나아요."
+   "It's better to say no."
   ],
   [
    "Puede vivir a su manera.",
-   "자기 방식대로 살아도 돼요."
+   "He/She can live his/her own way."
   ],
   [
    "Hacer las cosas al 80% es suficiente.",
-   "일을 80%로 하면 충분해요."
+   "Doing things at 80% is enough."
   ],
   [
    "Esta es la clave de la constancia.",
-   "이게 꾸준함의 비결이에요."
+   "This is the key to consistency."
   ],
   [
    "El teléfono controla a la persona.",
-   "휴대폰이 사람을 조종해요."
+   "The phone controls the person."
   ],
   [
    "Nadie es 100% feliz siempre.",
-   "누구도 늘 100% 행복하지 않아요."
+   "Nobody is 100% happy all the time."
   ],
   [
    "Hay que ser buenos con nosotros mismos.",
-   "우리 자신에게 너그러워야 해요."
+   "We have to be kind to ourselves."
   ],
   [
    "La vida simple es una buena vida.",
-   "단순한 삶이 좋은 삶이에요."
+   "A simple life is a good life."
   ]
  ],
  "vocab": [
   {
    "es": "el análisis detallado",
-   "ko": "자세한 분석",
+   "ko": "detailed analysis",
    "ex": "Hola y bienvenidos a este análisis detallado.",
-   "exKo": "안녕하세요, 이번 자세한 분석에 오신 걸 환영해요."
+   "exKo": "Hello and welcome to this detailed analysis."
   },
   {
    "es": "la creadora",
-   "ko": "(여성) 제작자",
+   "ko": "(female) creator",
    "ex": "La creadora de este video comparte cuatro ideas muy simples.",
-   "exKo": "이 영상을 만든 사람은 아주 간단한 생각 네 가지를 나눠 줘요."
+   "exKo": "The creator of this video shares four very simple ideas."
   },
   {
    "es": "emocionado/a",
-   "ko": "설레는, 신이 난",
+   "ko": "excited, thrilled",
    "ex": "Estoy muy emocionado de hablar de esto hoy.",
-   "exKo": "오늘 이 이야기를 하게 돼서 정말 설레요."
+   "exKo": "I'm really excited to talk about this today."
   },
   {
    "es": "tranquilo/a",
-   "ko": "편안한, 차분한",
+   "ko": "calm, relaxed",
    "ex": "¿Cómo podemos vivir más felices y tranquilos?",
-   "exKo": "어떻게 하면 더 행복하고 편안하게 살 수 있을까요?"
+   "exKo": "How can we live happier and calmer lives?"
   },
   {
    "es": "ser clave",
-   "ko": "핵심이다",
+   "ko": "to be key",
    "ex": "Sí, eso es clave.",
-   "exKo": "네, 그게 핵심이에요."
+   "exKo": "Yes, that's key."
   },
   {
    "es": "las relaciones con los demás",
-   "ko": "다른 사람과의 관계",
+   "ko": "relationships with other people",
    "ex": "Las relaciones con los demás.",
-   "exKo": "다른 사람과의 관계요."
+   "exKo": "Our relationships with other people."
   },
   {
    "es": "los platos sucios",
-   "ko": "더러운 접시, 설거짓거리",
+   "ko": "dirty dishes",
    "ex": "Ve los platos sucios.",
-   "exKo": "더러운 접시들을 봐요."
+   "exKo": "She sees the dirty dishes."
   },
   {
    "es": "lavar los platos",
-   "ko": "설거지하다",
+   "ko": "to wash the dishes",
    "ex": "Quiere que su esposo lave esos platos sucios.",
-   "exKo": "남편이 그 더러운 접시를 씻어 줬으면 해요."
+   "exKo": "She wants her husband to wash those dirty dishes."
   },
   {
    "es": "en lugar de + 동사원형",
-   "ko": "~하는 대신",
+   "ko": "instead of (doing)",
    "ex": "En lugar de decir algo, no dice nada.",
-   "exKo": "뭔가 말하는 대신 아무 말도 안 해요."
+   "exKo": "Instead of saying something, she says nothing."
   },
   {
    "es": "quedarse callado/a",
-   "ko": "조용히 있다, 입을 다물다",
+   "ko": "to stay quiet, to keep silent",
    "ex": "Solo se queda callada y espera.",
-   "exKo": "그냥 조용히 있으면서 기다려요."
+   "exKo": "She just stays quiet and waits."
   },
   {
    "es": "enojarse",
-   "ko": "화가 나다",
+   "ko": "to get angry",
    "ex": "Si ella no dice nada, se enoja mucho.",
-   "exKo": "아무 말도 안 하니까 엄청 화가 나요."
+   "exKo": "If she says nothing, she gets really angry."
   },
   {
    "es": "por dentro",
-   "ko": "속으로",
+   "ko": "inside, deep down",
    "ex": "Ella se siente muy, muy mal por dentro.",
-   "exKo": "그녀는 속으로 아주아주 기분이 나빠져요."
+   "exKo": "She feels really, really bad inside."
   },
   {
    "es": "leer la mente",
-   "ko": "마음을 읽다",
+   "ko": "to read minds",
    "ex": "Nadie puede leer la mente.",
-   "exKo": "누구도 마음을 읽을 수 없어요."
+   "exKo": "Nobody can read minds."
   },
   {
    "es": "pedir con palabras claras",
-   "ko": "분명한 말로 부탁하다",
+   "ko": "to ask in clear words",
    "ex": "Si queremos algo, debemos pedirlo con palabras claras.",
-   "exKo": "원하는 게 있으면 분명한 말로 부탁해야 해요."
+   "exKo": "If we want something, we should ask for it in clear words."
   },
   {
    "es": "el enojo",
-   "ko": "화, 분노",
+   "ko": "anger",
    "ex": "Sentimos mucho estrés y mucho enojo.",
-   "exKo": "스트레스와 화를 많이 느껴요."
+   "exKo": "We feel a lot of stress and a lot of anger."
   },
   {
    "es": "desaparecer",
-   "ko": "사라지다",
+   "ko": "to disappear",
    "ex": "Si usamos palabras claras, este problema desaparece rápido.",
-   "exKo": "분명한 말을 쓰면 이 문제는 금방 사라져요."
+   "exKo": "If we use clear words, this problem disappears quickly."
   },
   {
    "es": "y ya está / y ya",
-   "ko": "그걸로 끝, 그만이야",
+   "ko": "and that's that",
    "ex": "Ya lo pidió y ya está.",
-   "exKo": "이미 부탁했으니 그걸로 끝이에요."
+   "exKo": "She already asked, and that's that."
   },
   {
    "es": "el favor",
-   "ko": "호의, 부탁",
+   "ko": "favor",
    "ex": "Si haces un favor, no debes esperar las gracias.",
-   "exKo": "호의를 베풀면 고맙다는 말을 기대하면 안 돼요."
+   "exKo": "If you do a favor, you shouldn't expect thanks."
   },
   {
    "es": "a cambio",
-   "ko": "그 대가로, 답례로",
+   "ko": "in return",
    "ex": "No debes esperar un regalo a cambio.",
-   "exKo": "답례 선물을 기대하면 안 돼요."
+   "exKo": "You shouldn't expect a gift in return."
   },
   {
    "es": "la boda",
-   "ko": "결혼식",
+   "ko": "wedding",
    "ex": "Es sobre ir a una boda.",
-   "exKo": "결혼식에 가는 거에 관한 거예요."
+   "exKo": "It's about going to a wedding."
   },
   {
    "es": "sentirse obligado/a",
-   "ko": "의무감을 느끼다",
+   "ko": "to feel obligated",
    "ex": "Voy solo porque me siento obligada.",
-   "exKo": "의무감 때문에 가는 거예요."
+   "exKo": "I only go because I feel obligated."
   },
   {
    "es": "tener razón",
-   "ko": "옳다, 맞는 말이다",
+   "ko": "to be right",
    "ex": "Y tiene mucha razón.",
-   "exKo": "그리고 그 말이 정말 맞아요."
+   "exKo": "And she's absolutely right."
   },
   {
    "es": "de corazón",
-   "ko": "진심으로",
+   "ko": "from the heart, sincerely",
    "ex": "Es mejor decir no si no quieres hacerlo de corazón.",
-   "exKo": "진심으로 하고 싶지 않으면 거절하는 게 나아요."
+   "exKo": "It's better to say no if you don't want to do it from the heart."
   },
   {
    "es": "la presión",
-   "ko": "압박, 부담",
+   "ko": "pressure",
    "ex": "Sí, es una presión muy grande.",
-   "exKo": "네, 아주 큰 압박이에요."
+   "exKo": "Yes, it's a huge pressure."
   },
   {
    "es": "a tiempo completo",
-   "ko": "정규직의, 풀타임",
+   "ko": "full-time",
    "ex": "Necesito encontrar un buen trabajo a tiempo completo.",
-   "exKo": "좋은 정규직 일자리를 찾아야 해."
+   "exKo": "I need to find a good full-time job."
   },
   {
    "es": "los ahorros",
-   "ko": "저금, 저축",
+   "ko": "savings",
    "ex": "No tienen ahorros en el banco.",
-   "exKo": "은행에 저금이 없어요."
+   "exKo": "They have no savings in the bank."
   },
   {
    "es": "no importar",
-   "ko": "상관없다, 중요하지 않다",
+   "ko": "to not matter, to not care",
    "ex": "No les importa lo que piensan otras personas.",
-   "exKo": "다른 사람들이 어떻게 생각하든 신경 쓰지 않아요."
+   "exKo": "They don't care what other people think."
   },
   {
    "es": "recordar",
-   "ko": "일깨우다, 기억하다",
+   "ko": "to remind",
    "ex": "Le recuerda algo muy simple pero importante.",
-   "exKo": "아주 간단하지만 중요한 걸 일깨워 줘요."
+   "exKo": "It reminds her of something very simple but important."
   },
   {
    "es": "quitarse un peso de encima",
-   "ko": "어깨의 짐을 내려놓다",
+   "ko": "to have a weight lifted off one's shoulders",
    "ex": "¡Qué peso tan grande se quita de encima!",
-   "exKo": "어깨에서 큰 짐을 내려놓은 거네요!"
+   "exKo": "What a huge weight off her shoulders!"
   },
   {
    "es": "darse cuenta de",
-   "ko": "깨닫다, 알아차리다",
+   "ko": "to realize",
    "ex": "Se da cuenta de que puede vivir a su manera.",
-   "exKo": "자기 방식대로 살아도 된다는 걸 깨달아요."
+   "exKo": "She realizes she can live her own way."
   },
   {
    "es": "a su manera",
-   "ko": "자기 방식대로",
+   "ko": "her own way",
    "ex": "Puede vivir a su manera.",
-   "exKo": "자기 방식대로 살 수 있어요."
+   "exKo": "She can live her own way."
   },
   {
    "es": "el polvo",
-   "ko": "먼지",
+   "ko": "dust",
    "ex": "Ni buscar cada pequeña parte de polvo en el piso.",
-   "exKo": "바닥의 작은 먼지 하나하나를 찾을 필요도 없어요."
+   "exKo": "Or to look for every tiny bit of dust on the floor."
   },
   {
    "es": "sobrar",
-   "ko": "남다",
+   "ko": "to be left over",
    "ex": "A ti te sobra mucho tiempo libre.",
-   "exKo": "자유 시간이 많이 남아요."
+   "exKo": "You have plenty of free time left over."
   },
   {
    "es": "tener sentido",
-   "ko": "말이 되다, 일리가 있다",
+   "ko": "to make sense",
    "ex": "Sí, eso tiene mucho sentido.",
-   "exKo": "네, 그거 정말 말이 되네요."
+   "exKo": "Yes, that makes a lot of sense."
   },
   {
    "es": "la carrera",
-   "ko": "경주, 달리기",
+   "ko": "race",
    "ex": "Es como correr una carrera muy larga.",
-   "exKo": "아주 긴 경주를 달리는 것 같아요."
+   "exKo": "It's like running a very long race."
   },
   {
    "es": "tardar (días) en + 동사원형",
-   "ko": "~하는 데 (며칠) 걸리다",
+   "ko": "to take (days) to do something",
    "ex": "Muchas personas tardan días en hacer un video.",
-   "exKo": "많은 사람이 영상 하나 만드는 데 며칠이 걸려요."
+   "exKo": "Many people take days to make one video."
   },
   {
    "es": "el maquillaje",
-   "ko": "화장",
+   "ko": "makeup",
    "ex": "Usa maquillaje muy fácil y rápido.",
-   "exKo": "아주 쉽고 빠른 화장을 해요."
+   "exKo": "She uses very quick and easy makeup."
   },
   {
    "es": "editar / la edición",
-   "ko": "편집하다 / 편집",
+   "ko": "to edit / editing",
    "ex": "Casi no edita el video.",
-   "exKo": "영상을 거의 편집하지 않아요."
+   "exKo": "She hardly edits the video."
   },
   {
    "es": "grabar",
-   "ko": "녹화하다",
+   "ko": "to record",
    "ex": "Empezar a grabar le toma solo un minuto.",
-   "exKo": "녹화를 시작하기까지 1분밖에 안 걸려요."
+   "exKo": "Starting to record takes her only a minute."
   },
   {
    "es": "la constancia",
-   "ko": "꾸준함",
+   "ko": "consistency",
    "ex": "Esta es la clave de la constancia.",
-   "exKo": "이게 꾸준함의 비결이에요."
+   "exKo": "This is the key to consistency."
   },
   {
    "es": "abandonar",
-   "ko": "포기하다, 그만두다",
+   "ko": "to give up, to quit",
    "ex": "Ayuda a no abandonar el trabajo.",
-   "exKo": "일을 포기하지 않는 데 도움이 돼요."
+   "exKo": "It helps you not give up on the work."
   },
   {
    "es": "el teléfono inteligente",
-   "ko": "스마트폰",
+   "ko": "smartphone",
    "ex": "La cuarta regla es usar menos el teléfono inteligente.",
-   "exKo": "네 번째 규칙은 스마트폰을 덜 쓰는 거예요."
+   "exKo": "The fourth rule is to use the smartphone less."
   },
   {
    "es": "a continuación",
-   "ko": "다음에, 이어서",
+   "ko": "next, afterward",
    "ex": "La aplicación decide qué vas a ver a continuación.",
-   "exKo": "다음에 뭘 볼지 앱이 정해요."
+   "exKo": "The app decides what you're going to watch next."
   },
   {
    "es": "el pasajero",
-   "ko": "승객",
+   "ko": "passenger",
    "ex": "Eres como un pasajero.",
-   "exKo": "승객 같은 거예요."
+   "exKo": "You're like a passenger."
   },
   {
    "es": "borrar las cuentas",
-   "ko": "계정을 지우다",
+   "ko": "to delete accounts",
    "ex": "Ella literal borró todas sus cuentas.",
-   "exKo": "그녀는 말 그대로 계정을 전부 지웠어요."
+   "exKo": "She literally deleted all her accounts."
   },
   {
    "es": "las redes sociales",
-   "ko": "SNS",
+   "ko": "social media",
    "ex": "Las redes sociales hacen que comparemos nuestra vida con la de otras personas.",
-   "exKo": "SNS는 우리 삶을 다른 사람의 삶과 비교하게 만들어요."
+   "exKo": "Social media makes us compare our lives with other people's."
   },
   {
    "es": "aburrido/a",
-   "ko": "지루한",
+   "ko": "boring",
    "ex": "Nos hace pensar que nuestra vida es aburrida.",
-   "exKo": "우리 삶이 지루하다고 생각하게 만들어요."
+   "exKo": "It makes us think our life is boring."
   },
   {
    "es": "el tiempo vuela",
-   "ko": "시간이 금방 간다",
+   "ko": "time flies",
    "ex": "Bueno, el tiempo vuela.",
-   "exKo": "자, 시간이 금방 가네요."
+   "exKo": "Well, time flies."
   },
   {
    "es": "las malas costumbres",
-   "ko": "나쁜 습관",
+   "ko": "bad habits",
    "ex": "Para no caer en las malas costumbres de antes.",
-   "exKo": "예전의 나쁜 습관으로 돌아가지 않기 위해서요."
+   "exKo": "So we don't fall back into our old bad habits."
   },
   {
    "es": "fallar",
-   "ko": "실패하다",
+   "ko": "to fail, to slip up",
    "ex": "Si fallas un día, no importa.",
-   "exKo": "하루 실패해도 괜찮아요."
+   "exKo": "If you slip up one day, it doesn't matter."
   }
  ],
  "quiz": [
@@ -611,1555 +612,1555 @@
  ],
  "sections": [
   {
-   "title": "도입 — 우리는 왜 삶을 어렵게 만들까?",
+   "title": "Introduction — Why do we make life so hard?",
    "lines": [
     {
      "t": 0.0,
      "s": "H",
      "es": "Hola y bienvenidos a este análisis detallado.",
-     "ko": "안녕하세요, 이번 자세한 분석에 오신 걸 환영해요."
+     "ko": "Hello and welcome to this detailed analysis."
     },
     {
      "t": 2.8,
      "s": "H",
      "es": "Hoy tenemos una misión muy interesante y muy bonita.",
-     "ko": "오늘은 아주 흥미롭고 아주 멋진 임무가 있어요."
+     "ko": "Today we have a very interesting and very lovely mission."
     },
     {
      "t": 5.4,
      "s": "H",
      "es": "Vamos a hablar de un video de YouTube muy famoso.",
-     "ko": "아주 유명한 유튜브 영상에 대해 이야기할 거예요."
+     "ko": "We're going to talk about a very famous YouTube video."
     },
     {
      "t": 8.0,
      "s": "H",
      "es": "El canal se llama Bite Size Japanese.",
-     "ko": "채널 이름은 Bite Size Japanese예요."
+     "ko": "The channel is called Bite Size Japanese."
     },
     {
      "t": 10.7,
      "s": "H",
      "es": "Y la creadora de este video, una mujer que se llama Layla, comparte cuatro ideas muy, pero muy simples para hacer la vida más fácil.",
-     "ko": "그리고 이 영상을 만든 레이라라는 여성이 삶을 더 편하게 만드는 아주아주 간단한 생각 네 가지를 나눠 줘요."
+     "ko": "And the creator of this video, a woman named Layla, shares four very, very simple ideas for making life easier."
     },
     {
      "t": 18.7,
      "s": "H",
      "es": "Y la verdad estoy muy emocionado de hablar de esto hoy.",
-     "ko": "솔직히 오늘 이 이야기를 하게 돼서 정말 설레요."
+     "ko": "And honestly, I'm really excited to talk about this today."
     },
     {
      "t": 20.9,
      "s": "M",
      "es": "Sí, es un tema súper interesante.",
-     "ko": "네, 정말 흥미로운 주제예요."
+     "ko": "Yes, it's a super interesting topic."
     },
     {
      "t": 23.3,
      "s": "M",
      "es": "Layla explica cosas muy fáciles de entender, pero que cambian todo.",
-     "ko": "레이라는 이해하기 아주 쉬운데도 모든 걸 바꾸는 것들을 설명해요."
+     "ko": "Layla explains things that are very easy to understand but that change everything."
     },
     {
      "t": 26.9,
      "s": "M",
      "es": "Nos enseña por qué nuestra mente se siente tan cansada todos los días.",
-     "ko": "왜 우리 마음이 매일 그렇게 지치는지 알려 줘요."
+     "ko": "She teaches us why our mind feels so tired every day."
     },
     {
      "t": 32.1,
      "s": "M",
      "es": "Y lo más importante, cómo podemos vivir más felices y tranquilos.",
-     "ko": "그리고 가장 중요한 건, 어떻게 하면 더 행복하고 편안하게 살 수 있는지예요."
+     "ko": "And most importantly, how we can live happier and calmer lives."
     },
     {
      "t": 35.6,
      "s": "H",
      "es": "Exacto. Y para las personas que nos escuchan, creo que esto es genial.",
-     "ko": "맞아요. 그리고 듣고 계신 분들께 이건 정말 좋은 내용이라고 생각해요."
+     "ko": "Exactly. And for the people listening, I think this is great."
     },
     {
      "t": 38.9,
      "s": "H",
      "es": "Porque a veces hacemos la vida muy difícil, ¿verdad?",
-     "ko": "왜냐하면 우리는 가끔 삶을 아주 어렵게 만들잖아요, 그렇죠?"
+     "ko": "Because sometimes we make life very hard, right?"
     },
     {
      "t": 42.3,
      "s": "M",
      "es": "Claro. Nosotros mismos hacemos los problemas más grandes de lo que son.",
-     "ko": "그럼요. 우리 스스로 문제를 실제보다 더 크게 만들어요."
+     "ko": "Of course. We ourselves make our problems bigger than they really are."
     },
     {
      "t": 46.2,
      "s": "H",
      "es": "Pues sí. Entonces, la gran pregunta para empezar es, ¿por qué hacemos la vida tan difícil?",
-     "ko": "그렇죠. 그럼 시작하면서 던질 큰 질문은, 우리는 왜 삶을 그렇게 어렵게 만들까요?"
+     "ko": "Well, yes. So the big question to start with is, why do we make life so hard?"
     },
     {
      "t": 51.5,
      "s": "H",
      "es": "Y quiero saber, de verdad, ¿son estas cuatro reglas fáciles de usar en la vida normal?",
-     "ko": "그리고 정말 궁금해요, 이 네 가지 규칙을 평범한 일상에서 쓰기 쉬울까요?"
+     "ko": "And I really want to know, are these four rules easy to use in normal life?"
     },
     {
      "t": 57.4,
      "s": "M",
      "es": "Bueno, yo digo que sí son fáciles.",
-     "ko": "음, 저는 쉽다고 생각해요."
+     "ko": "Well, I say they are easy."
     },
     {
      "t": 59.7,
      "s": "M",
      "es": "Pero hay que cambiar la forma en que pensamos.",
-     "ko": "하지만 생각하는 방식을 바꿔야 해요."
+     "ko": "But we have to change the way we think."
     }
    ]
   },
   {
-   "title": "① 남에게 기대하지 않기 — 분명한 말로 부탁하기",
+   "title": "① Don't expect things from others — ask in clear words",
    "lines": [
     {
      "t": 62.5,
      "s": "H",
      "es": "Entiendo. Bueno, la primera regla me encanta.",
-     "ko": "알겠어요. 자, 첫 번째 규칙이 정말 마음에 들어요."
+     "ko": "I see. Well, I love the first rule."
     },
     {
      "t": 65.1,
      "s": "H",
      "es": "Dice que para hacer la vida más fácil, primero tenemos que mirar cómo hablamos con otras personas.",
-     "ko": "삶을 더 편하게 하려면 먼저 다른 사람과 어떻게 이야기하는지를 봐야 한대요."
+     "ko": "It says that to make life easier, we first have to look at how we talk with other people."
     },
     {
      "t": 70.1,
      "s": "M",
      "es": "Sí, eso es clave.",
-     "ko": "네, 그게 핵심이에요."
+     "ko": "Yes, that's key."
     },
     {
      "t": 71.8,
      "s": "M",
      "es": "Es el primer gran problema en nuestras vidas.",
-     "ko": "우리 삶의 첫 번째 큰 문제예요."
+     "ko": "It's the first big problem in our lives."
     },
     {
      "t": 74.2,
      "s": "M",
      "es": "Las relaciones con los demás.",
-     "ko": "다른 사람과의 관계요."
+     "ko": "Our relationships with other people."
     },
     {
      "t": 75.8,
      "s": "H",
      "es": "Sí. Y Layla en su video da un ejemplo muy bueno y muy normal que pasa en muchas casas.",
-     "ko": "네. 그리고 레이라는 영상에서 많은 집에서 일어나는 아주 좋고 평범한 예를 들어요."
+     "ko": "Yes. And in her video, Layla gives a very good, very ordinary example that happens in many homes."
     },
     {
      "t": 80.9,
      "s": "H",
      "es": "Ella está en su cocina.",
-     "ko": "그녀가 부엌에 있어요."
+     "ko": "She's in her kitchen."
     },
     {
      "t": 82.4,
      "s": "H",
      "es": "Ve los platos sucios.",
-     "ko": "더러운 접시들을 봐요."
+     "ko": "She sees the dirty dishes."
     },
     {
      "t": 84.3,
      "s": "H",
      "es": "Y ella, pues, quiere que su esposo lave esos platos sucios.",
-     "ko": "그리고 음, 남편이 그 더러운 접시를 씻어 줬으면 해요."
+     "ko": "And she, well, wants her husband to wash those dirty dishes."
     },
     {
      "t": 87.1,
      "s": "M",
      "es": "Un clásico, la verdad.",
-     "ko": "솔직히 전형적인 장면이죠."
+     "ko": "A classic, honestly."
     },
     {
      "t": 88.5,
      "s": "H",
      "es": "Pero en lugar de decir algo, no dice nada.",
-     "ko": "그런데 뭔가 말하는 대신, 아무 말도 안 해요."
+     "ko": "But instead of saying something, she says nothing."
     },
     {
      "t": 91.0,
      "s": "H",
      "es": "Solo se queda callada y espera.",
-     "ko": "그냥 조용히 있으면서 기다려요."
+     "ko": "She just stays quiet and waits."
     },
     {
      "t": 93.2,
      "s": "M",
      "es": "¡Uy sí! Ese es un gran error.",
-     "ko": "아이고, 맞아요! 그건 큰 실수예요."
+     "ko": "Oh yes! That's a big mistake."
     },
     {
      "t": 95.5,
      "s": "M",
      "es": "Es muy común.",
-     "ko": "아주 흔해요."
+     "ko": "It's very common."
     },
     {
      "t": 96.5,
      "s": "M",
      "es": "O sea, todos hacemos eso a veces.",
-     "ko": "그러니까, 우리 모두 가끔 그렇게 하잖아요."
+     "ko": "I mean, we all do that sometimes."
     },
     {
      "t": 98.0,
      "s": "H",
      "es": "Y claro, si ella no dice nada, se enoja mucho.",
-     "ko": "그리고 당연히, 아무 말도 안 하니까 엄청 화가 나요."
+     "ko": "And of course, if she says nothing, she gets really angry."
     },
     {
      "t": 100.9,
      "s": "H",
      "es": "Pasan los minutos, ella mira los platos, los platos siguen ahí, sucios, y ella se siente muy, muy mal por dentro.",
-     "ko": "몇 분이 지나고, 그녀는 접시를 보고, 접시는 여전히 거기 더러운 채로 있고, 그녀는 속으로 아주아주 기분이 나빠져요."
+     "ko": "The minutes go by, she looks at the dishes, the dishes are still there, dirty, and she feels really, really bad inside."
     },
     {
      "t": 107.5,
      "s": "M",
      "es": "Es que el problema aquí es esperar cosas en silencio.",
-     "ko": "여기서 문제는 조용히 뭔가를 기대하는 거예요."
+     "ko": "The problem here is waiting for things in silence."
     },
     {
      "t": 110.8,
      "s": "M",
      "es": "Muchas personas piensan que si alguien te quiere de verdad, esa persona debe leer tu mente.",
-     "ko": "많은 사람이 누군가 나를 정말 사랑한다면 그 사람이 내 마음을 읽어야 한다고 생각해요."
+     "ko": "Many people think that if someone truly loves you, that person should read your mind."
     },
     {
      "t": 115.8,
      "s": "M",
      "es": "Como si supiera todo sin que tú hables.",
-     "ko": "내가 말하지 않아도 모든 걸 아는 것처럼요."
+     "ko": "As if they knew everything without you speaking."
     },
     {
      "t": 117.9,
      "s": "H",
      "es": "Sí, como si la gente tuviera magia o algo así.",
-     "ko": "네, 사람들이 마법이라도 가진 것처럼요."
+     "ko": "Yes, as if people had magic or something like that."
     },
     {
      "t": 120.6,
      "s": "M",
      "es": "Exacto. Pero bueno, nadie puede leer la mente.",
-     "ko": "맞아요. 하지만 누구도 마음을 읽을 수는 없어요."
+     "ko": "Exactly. But well, nobody can read minds."
     },
     {
      "t": 123.3,
      "s": "M",
      "es": "Si queremos algo, debemos pedirlo con palabras claras.",
-     "ko": "뭔가를 원하면 분명한 말로 부탁해야 해요."
+     "ko": "If we want something, we should ask for it in clear words."
     },
     {
      "t": 127.2,
      "s": "M",
      "es": "Es decir, decir algo simple como «Por favor, ¿puedes lavar los platos?»",
-     "ko": "그러니까 \"부탁인데, 접시 좀 씻어 줄래?\" 같은 간단한 말을 하는 거죠."
+     "ko": "That is, say something simple like \"Please, can you wash the dishes?\""
     },
     {
      "t": 131.8,
      "s": "H",
      "es": "Suena muy fácil, la verdad.",
-     "ko": "솔직히 아주 쉽게 들리네요."
+     "ko": "It sounds very easy, honestly."
     },
     {
      "t": 133.2,
      "s": "M",
      "es": "Lo es. Pero en la mente, cuando esperamos algo en silencio y no pasa, sentimos mucho estrés y mucho enojo.",
-     "ko": "쉬워요. 그런데 마음속에서는, 조용히 뭔가를 기대했는데 그게 안 일어나면 스트레스와 화를 많이 느껴요."
+     "ko": "It is. But in our minds, when we wait for something in silence and it doesn't happen, we feel a lot of stress and a lot of anger."
     },
     {
      "t": 139.5,
      "s": "M",
      "es": "Si usamos palabras claras, este problema desaparece rápido.",
-     "ko": "분명한 말을 쓰면 이 문제는 금방 사라져요."
+     "ko": "If we use clear words, this problem disappears quickly."
     },
     {
      "t": 143.2,
      "s": "H",
      "es": "¿Ves? Así es como se piden las cosas sin enojarse.",
-     "ko": "봐요, 이게 화내지 않고 부탁하는 방법이에요."
+     "ko": "See? That's how you ask for things without getting angry."
     },
     {
      "t": 146.6,
      "s": "H",
      "es": "Si ella le dice al esposo que lave los platos y él dice que no puede ahora, ella no se enoja.",
-     "ko": "그녀가 남편에게 접시를 씻어 달라고 했는데 남편이 지금은 못 한다고 하면, 그녀는 화내지 않아요."
+     "ko": "If she tells her husband to wash the dishes and he says he can't right now, she doesn't get angry."
     },
     {
      "t": 151.4,
      "s": "M",
      "es": "Ya lo pidió y ya está.",
-     "ko": "이미 부탁했으니 그걸로 끝이에요."
+     "ko": "She already asked, and that's that."
     },
     {
      "t": 153.1,
      "s": "M",
      "es": "Exactamente. Ella no gasta su energía pensando.",
-     "ko": "바로 그거예요. 생각하느라 에너지를 쓰지 않아요."
+     "ko": "Exactly. She doesn't waste her energy thinking about it."
     }
    ]
   },
   {
-   "title": "①-2 답례를 바라지 않기 · 가기 싫은 결혼식은 거절",
+   "title": "①-2 Don't expect anything in return · say no to the wedding you don't want to attend",
    "lines": [
     {
      "t": 156.1,
      "s": "M",
      "es": "Además, esto también pasa con los favores o con los regalos.",
-     "ko": "게다가 이건 부탁(호의)이나 선물에서도 일어나요."
+     "ko": "Besides, this also happens with favors and with gifts."
     },
     {
      "t": 159.8,
      "s": "M",
      "es": "Es otra cosa muy interesante que Layla explica.",
-     "ko": "레이라가 설명하는 또 하나의 아주 흥미로운 부분이에요."
+     "ko": "It's another very interesting thing that Layla explains."
     },
     {
      "t": 162.2,
      "s": "M",
      "es": "No, sí, sí, recuerdo mucho esa parte del video.",
-     "ko": "아, 네네, 영상의 그 부분 잘 기억나요."
+     "ko": "No, yes, yes, I remember that part of the video very well."
     },
     {
      "t": 164.2,
      "s": "H",
      "es": "Es como, por ejemplo, dar un regalo de cumpleaños a un amigo, pero solo para recibir un regalo después.",
-     "ko": "예를 들면 친구에게 생일 선물을 주는데, 나중에 선물을 받으려고만 주는 거예요."
+     "ko": "It's like, for example, giving a friend a birthday present, but only to get a present back later."
     },
     {
      "t": 169.0,
      "s": "M",
      "es": "Totalmente. Y si haces eso, no es un regalo de verdad.",
-     "ko": "완전히요. 그렇게 하면 그건 진짜 선물이 아니에요."
+     "ko": "Totally. And if you do that, it isn't a real gift."
     },
     {
      "t": 172.3,
      "s": "M",
      "es": "Es como comprar algo y esperar que la persona te pague.",
-     "ko": "뭔가를 사 주고 그 사람이 돈을 갚기를 기다리는 것과 같아요."
+     "ko": "It's like buying something and expecting the person to pay you back."
     },
     {
      "t": 175.0,
      "s": "H",
      "es": "Y eso da mucho estrés.",
-     "ko": "그리고 그건 스트레스를 많이 줘요."
+     "ko": "And that causes a lot of stress."
     },
     {
      "t": 176.4,
      "s": "M",
      "es": "Da demasiado estrés, sí.",
-     "ko": "너무 많은 스트레스를 주죠, 네."
+     "ko": "It causes way too much stress, yes."
     },
     {
      "t": 178.3,
      "s": "M",
      "es": "Si haces un favor o das un regalo, no debes esperar las gracias ni un regalo a cambio.",
-     "ko": "호의를 베풀거나 선물을 주면 고맙다는 말도, 답례 선물도 기대하면 안 돼요."
+     "ko": "If you do someone a favor or give a gift, you shouldn't expect thanks or a gift in return."
     },
     {
      "t": 184.2,
      "s": "M",
      "es": "Lo haces porque quieres ser bueno y ya.",
-     "ko": "좋은 사람이고 싶어서 하는 거고, 그걸로 끝이에요."
+     "ko": "You do it because you want to be kind, and that's all."
     },
     {
      "t": 185.8,
      "s": "H",
      "es": "Hay otro ejemplo en el video sobre esto que me pareció muy bueno.",
-     "ko": "영상에 이것에 관한 다른 예가 있는데 아주 좋았어요."
+     "ko": "There's another example in the video about this that I thought was really good."
     },
     {
      "t": 188.5,
      "s": "H",
      "es": "Es sobre ir a una boda.",
-     "ko": "결혼식에 가는 거에 관한 거예요."
+     "ko": "It's about going to a wedding."
     },
     {
      "t": 189.9,
      "s": "M",
      "es": "Ah, sí, la boda de un amigo lejano.",
-     "ko": "아, 맞아요, 별로 안 친한 친구의 결혼식이요."
+     "ko": "Ah, yes, the wedding of a distant friend."
     },
     {
      "t": 191.8,
      "s": "M",
      "es": "Eso pasa mucho.",
-     "ko": "그런 일 많죠."
+     "ko": "That happens a lot."
     },
     {
      "t": 192.8,
      "s": "H",
      "es": "Sí, un amigo la invita a su boda, pero ella piensa: «Bueno, si no quiero ir de verdad y voy solo porque me siento obligada, voy a estar triste y enojada después».",
-     "ko": "네, 친구가 결혼식에 초대하는데 그녀는 생각해요. \"음, 정말로 가고 싶지 않은데 의무감 때문에 가면, 나중에 슬프고 화가 날 거야.\""
+     "ko": "Yes, a friend invites her to their wedding, but she thinks: \"Well, if I don't really want to go and I only go because I feel obligated, I'll be sad and angry afterward.\""
     },
     {
      "t": 201.5,
      "s": "H",
      "es": "Ella sentirá que perdió su tiempo.",
-     "ko": "시간을 낭비했다고 느낄 거예요."
+     "ko": "She'll feel that she wasted her time."
     },
     {
      "t": 203.2,
      "s": "M",
      "es": "Y tiene mucha razón.",
-     "ko": "그리고 그 말이 정말 맞아요."
+     "ko": "And she's absolutely right."
     },
     {
      "t": 204.5,
      "s": "M",
      "es": "Cuando vas a un lugar sin querer ir, de verdad te sientes muy mal.",
-     "ko": "가고 싶지 않은데 어떤 곳에 가면 정말 기분이 안 좋아요."
+     "ko": "When you go somewhere you don't want to go, you really feel awful."
     },
     {
      "t": 208.8,
      "s": "M",
      "es": "Haces algo que tu cuerpo y tu mente no quieren hacer.",
-     "ko": "몸도 마음도 원하지 않는 걸 하는 거니까요."
+     "ko": "You're doing something your body and your mind don't want to do."
     },
     {
      "t": 211.4,
      "s": "M",
      "es": "Por eso, en el video, ella decide simplemente decir que no.",
-     "ko": "그래서 영상에서 그녀는 그냥 거절하기로 해요."
+     "ko": "That's why, in the video, she simply decides to say no."
     },
     {
      "t": 214.6,
      "s": "M",
      "es": "Sí, es mejor decir que no.",
-     "ko": "네, 거절하는 게 나아요."
+     "ko": "Yes, it's better to say no."
     },
     {
      "t": 216.5,
      "s": "M",
      "es": "Exacto. Es mucho mejor decir no si no quieres hacerlo de corazón.",
-     "ko": "맞아요. 진심으로 하고 싶지 않으면 '아니'라고 말하는 게 훨씬 나아요."
+     "ko": "Exactly. It's much better to say no if you don't want to do it from the heart."
     },
     {
      "t": 220.0,
      "s": "M",
      "es": "Así cuidas tu energía y estás más feliz con tu vida.",
-     "ko": "그렇게 하면 에너지를 지키고 삶에 더 만족하게 돼요."
+     "ko": "That way you take care of your energy and you're happier with your life."
     }
    ]
   },
   {
-   "title": "② 사회의 기준 대신 나답게 — 저금 없는 행복한 노부부",
+   "title": "② Be yourself instead of following society's standards — the happy old couple with no savings",
    "lines": [
     {
      "t": 223.2,
      "s": "H",
      "es": "Bueno, eso de no esperar cosas de la familia y amigos es el primer paso.",
-     "ko": "자, 가족과 친구에게 뭔가를 기대하지 않는 것, 이게 첫걸음이에요."
+     "ko": "Well, not expecting things from family and friends is the first step."
     },
     {
      "t": 228.2,
      "s": "H",
      "es": "Pero luego empezamos a mirar nuestra propia vida y a veces las ideas de la sociedad nos dan mucho estrés.",
-     "ko": "그런데 그다음 우리 자신의 삶을 보기 시작하면, 가끔 사회의 생각들이 우리에게 큰 스트레스를 줘요."
+     "ko": "But then we start looking at our own lives, and sometimes society's ideas stress us out a lot."
     },
     {
      "t": 234.4,
      "s": "M",
      "es": "Uf, muchísimo estrés.",
-     "ko": "휴, 엄청난 스트레스죠."
+     "ko": "Ugh, so much stress."
     },
     {
      "t": 236.3,
      "s": "M",
      "es": "La sociedad siempre nos dice todos los días qué debemos hacer para ser buenos.",
-     "ko": "사회는 늘, 매일, 좋은 사람이 되려면 뭘 해야 하는지 말하잖아요."
+     "ko": "Society is always telling us every day what we should do to be good."
     },
     {
      "t": 242.0,
      "s": "H",
      "es": "Sí, claro. En el video, Layla cuenta que estaba muy, muy preocupada por esto.",
-     "ko": "네, 그럼요. 영상에서 레이라는 이것 때문에 아주아주 걱정했다고 말해요."
+     "ko": "Yes, of course. In the video, Layla says she was very, very worried about this."
     },
     {
      "t": 246.8,
      "s": "H",
      "es": "Ella tenía mucho miedo y pensaba cosas muy malas sobre ella misma.",
-     "ko": "겁이 많이 났고 자기 자신에 대해 아주 나쁜 생각을 했어요."
+     "ko": "She was very afraid and thought really bad things about herself."
     },
     {
      "t": 250.6,
      "s": "M",
      "es": "Ajá, tenía una crisis muy fuerte de estrés.",
-     "ko": "아하, 아주 심한 스트레스 위기였군요."
+     "ko": "Right, she was having a very serious stress crisis."
     },
     {
      "t": 253.0,
      "s": "H",
      "es": "Sí. Ella pensaba: «Mi inglés es muy malo, no puedo hablar bien».",
-     "ko": "네. 그녀는 생각했어요. \"내 영어는 너무 못해. 말을 잘 못 해.\""
+     "ko": "Yes. She thought: \"My English is really bad, I can't speak well.\""
     },
     {
      "t": 257.4,
      "s": "H",
      "es": "Y también pensaba: «Necesito encontrar un buen trabajo a tiempo completo para ganar más dinero».",
-     "ko": "그리고 또 생각했어요. \"돈을 더 벌려면 좋은 정규직 일자리를 찾아야 해.\""
+     "ko": "And she also thought: \"I need to find a good full-time job to earn more money.\""
     },
     {
      "t": 262.9,
      "s": "H",
      "es": "Ella sentía que no era buena persona si no hacía eso.",
-     "ko": "그걸 하지 않으면 좋은 사람이 아니라고 느꼈어요."
+     "ko": "She felt that she wasn't a good person if she didn't do that."
     },
     {
      "t": 265.8,
      "s": "M",
      "es": "Y eso es porque la sociedad nos dice que ser importante es tener mucho dinero, un gran trabajo y hablar idiomas de manera perfecta.",
-     "ko": "그건 사회가 우리에게, 중요한 사람이 된다는 건 돈이 많고, 좋은 직장이 있고, 외국어를 완벽하게 하는 거라고 말하기 때문이에요."
+     "ko": "And that's because society tells us that being important means having lots of money, a great job, and speaking languages perfectly."
     },
     {
      "t": 273.9,
      "s": "H",
      "es": "Sí, es una presión muy grande.",
-     "ko": "네, 아주 큰 압박이에요."
+     "ko": "Yes, it's a huge pressure."
     },
     {
      "t": 275.6,
      "s": "H",
      "es": "Es como llevar una piedra pesada.",
-     "ko": "무거운 돌을 지고 다니는 것 같아요."
+     "ko": "It's like carrying a heavy stone."
     },
     {
      "t": 277.7,
      "s": "M",
      "es": "Es una presión enorme.",
-     "ko": "엄청난 압박이죠."
+     "ko": "It's enormous pressure."
     },
     {
      "t": 279.8,
      "s": "H",
      "es": "Cuando sentimos que no hacemos lo que la sociedad pide, nuestro cerebro piensa que estamos en peligro.",
-     "ko": "사회가 요구하는 걸 하지 못하고 있다고 느끼면, 뇌는 우리가 위험에 처했다고 생각해요."
+     "ko": "When we feel we're not doing what society asks, our brain thinks we're in danger."
     },
     {
      "t": 285.0,
      "s": "H",
      "es": "Nos sentimos mal.",
-     "ko": "기분이 나빠지죠."
+     "ko": "We feel bad."
     },
     {
      "t": 286.7,
      "s": "H",
      "es": "Pero ella encuentra una solución muy bonita en un libro.",
-     "ko": "하지만 그녀는 한 책에서 아주 멋진 해결책을 찾아요."
+     "ko": "But she finds a very beautiful solution in a book."
     },
     {
      "t": 289.9,
      "s": "M",
      "es": "Ah, sí. El libro sobre los abuelos en Japón.",
-     "ko": "아, 네. 일본의 할아버지 할머니에 관한 책이요."
+     "ko": "Ah, yes. The book about the grandparents in Japan."
     },
     {
      "t": 292.3,
      "s": "M",
      "es": "Me encantó esa historia.",
-     "ko": "그 이야기 정말 좋았어요."
+     "ko": "I loved that story."
     },
     {
      "t": 293.8,
      "s": "M",
      "es": "Ese mismo. Ella lee un libro sobre un abuelo y una abuela que viven juntos en Japón.",
-     "ko": "바로 그거요. 그녀는 일본에서 함께 사는 할아버지와 할머니에 관한 책을 읽어요."
+     "ko": "That's the one. She reads a book about a grandfather and a grandmother who live together in Japan."
     },
     {
      "t": 299.3,
      "s": "M",
      "es": "Y bueno, ellos no tienen mucho dinero.",
-     "ko": "그런데, 그분들은 돈이 많지 않아요."
+     "ko": "And, well, they don't have much money."
     },
     {
      "t": 301.5,
      "s": "M",
      "es": "No tienen ahorros en el banco.",
-     "ko": "은행에 저금이 없어요."
+     "ko": "They have no savings in the bank."
     },
     {
      "t": 303.4,
      "s": "H",
      "es": "¿De verdad no tienen dinero en el banco?",
-     "ko": "정말 은행에 돈이 없어요?"
+     "ko": "They really have no money in the bank?"
     },
     {
      "t": 305.1,
      "s": "M",
      "es": "No, casi nada.",
-     "ko": "네, 거의 없어요."
+     "ko": "No, almost nothing."
     },
     {
      "t": 306.7,
      "s": "M",
      "es": "Y lo más interesante es que no les importa lo que piensan otras personas.",
-     "ko": "그리고 가장 흥미로운 건 다른 사람들이 어떻게 생각하든 신경 쓰지 않는다는 거예요."
+     "ko": "And the most interesting thing is that they don't care what other people think."
     },
     {
      "t": 311.0,
      "s": "M",
      "es": "No buscan tener un auto nuevo o ropa cara.",
-     "ko": "새 차나 비싼 옷을 찾지 않아요."
+     "ko": "They don't look for a new car or expensive clothes."
     },
     {
      "t": 314.0,
      "s": "M",
      "es": "Pero son muy felices.",
-     "ko": "그런데 아주 행복해요."
+     "ko": "But they are very happy."
     },
     {
      "t": 316.1,
      "s": "H",
      "es": "Viven tranquilos. Eso es increíble.",
-     "ko": "편안하게 살아요. 정말 놀라워요."
+     "ko": "They live peacefully. That's incredible."
     },
     {
      "t": 319.1,
      "s": "H",
      "es": "Entonces, yo me pregunto, y creo que muchas personas que nos escuchan también se preguntan, ¿por qué este libro ayuda tanto a la creadora del video?",
-     "ko": "그래서 궁금한데, 듣고 계신 많은 분들도 궁금해하실 것 같아요. 왜 이 책이 영상 제작자에게 그렇게 큰 도움이 됐을까요?"
+     "ko": "So I wonder, and I think many people listening wonder too, why does this book help the creator of the video so much?"
     },
     {
      "t": 326.7,
      "s": "M",
      "es": "Porque le recuerda algo muy simple pero importante.",
-     "ko": "아주 간단하지만 중요한 걸 일깨워 주니까요."
+     "ko": "Because it reminds her of something very simple but important."
     },
     {
      "t": 330.2,
      "s": "M",
      "es": "El tiempo es corto.",
-     "ko": "시간은 짧다는 거요."
+     "ko": "Time is short."
     },
     {
      "t": 332.1,
      "s": "M",
      "es": "Y el libro le enseña que debe vivir para el hoy.",
-     "ko": "그리고 그 책은 그녀에게 '오늘'을 위해 살아야 한다고 가르쳐 줘요."
+     "ko": "And the book teaches her that she should live for today."
     },
     {
      "t": 335.3,
      "s": "M",
      "es": "Para este día.",
-     "ko": "바로 이날을 위해서요."
+     "ko": "For this day."
     },
     {
      "t": 336.5,
      "s": "M",
      "es": "Y no solo para ganar dinero para el futuro.",
-     "ko": "미래를 위해 돈을 버는 것만을 위해서가 아니라요."
+     "ko": "And not only to earn money for the future."
     },
     {
      "t": 339.1,
      "s": "H",
      "es": "O sea, disfrutar el día de hoy con lo que tienes.",
-     "ko": "그러니까, 가진 것으로 오늘을 즐기는 거죠."
+     "ko": "In other words, enjoy today with what you have."
     },
     {
      "t": 341.5,
      "s": "M",
      "es": "Exacto. Ella entiende que si su familia tiene lo necesario para comer, para dormir y estar bien hoy, eso es suficiente.",
-     "ko": "맞아요. 그녀는 가족이 오늘 먹고, 자고, 잘 지내는 데 필요한 것을 가지고 있다면 그걸로 충분하다는 걸 깨달아요."
+     "ko": "Exactly. She understands that if her family has what they need to eat, to sleep, and to be well today, that's enough."
     },
     {
      "t": 349.5,
      "s": "M",
      "es": "No importa si su inglés no es 100% perfecto.",
-     "ko": "영어가 100% 완벽하지 않아도 괜찮아요."
+     "ko": "It doesn't matter if her English isn't 100% perfect."
     },
     {
      "t": 352.9,
      "s": "H",
      "es": "¡Qué peso tan grande se quita de encima!",
-     "ko": "어깨에서 큰 짐을 내려놓은 거네요."
+     "ko": "What a huge weight off her shoulders!"
     },
     {
      "t": 354.9,
      "s": "H",
      "es": "La verdad, se siente mucha paz.",
-     "ko": "정말, 큰 평화가 느껴져요."
+     "ko": "Honestly, you feel a lot of peace."
     },
     {
      "t": 357.1,
      "s": "M",
      "es": "Sí. Se da cuenta de que puede vivir a su manera.",
-     "ko": "네. 자기 방식대로 살아도 된다는 걸 깨달아요."
+     "ko": "Yes. She realizes she can live her own way."
     },
     {
      "t": 360.8,
      "s": "M",
      "es": "No tiene que hacer lo que la gente rica o la sociedad dice.",
-     "ko": "부자들이나 사회가 말하는 대로 하지 않아도 돼요."
+     "ko": "She doesn't have to do what rich people or society say."
     }
    ]
   },
   {
-   "title": "③ 80% 규칙 — 완벽하지 않아도 충분해",
+   "title": "③ The 80% rule — it doesn't have to be perfect to be enough",
    "lines": [
     {
      "t": 364.5,
      "s": "H",
      "es": "Y esto me lleva a algo muy conectado con esa idea.",
-     "ko": "그리고 이건 그 생각과 아주 이어진 이야기로 저를 이끌어요."
+     "ko": "And this leads me to something closely connected to that idea."
     },
     {
      "t": 367.4,
      "s": "H",
      "es": "Si aprendemos a vivir para el hoy, entendemos que no debemos trabajar hasta morir.",
-     "ko": "오늘을 위해 사는 법을 배우면, 죽도록 일하면 안 된다는 걸 알게 돼요."
+     "ko": "If we learn to live for today, we understand that we shouldn't work until we drop."
     },
     {
      "t": 371.3,
      "s": "H",
      "es": "No hay que ser perfectos en todo lo que hacemos.",
-     "ko": "하는 모든 일에서 완벽할 필요가 없어요."
+     "ko": "We don't have to be perfect in everything we do."
     },
     {
      "t": 374.6,
      "s": "H",
      "es": "Y esta es la tercera regla del video.",
-     "ko": "그리고 이게 영상의 세 번째 규칙이에요."
+     "ko": "And this is the third rule in the video."
     },
     {
      "t": 377.7,
      "s": "M",
      "es": "Ajá. La famosa regla del 80%.",
-     "ko": "아하. 그 유명한 80% 규칙이요."
+     "ko": "Right. The famous 80% rule."
     },
     {
      "t": 380.1,
      "s": "M",
      "es": "Es mi regla favorita, la verdad.",
-     "ko": "솔직히 제가 제일 좋아하는 규칙이에요."
+     "ko": "It's my favorite rule, honestly."
     },
     {
      "t": 381.9,
      "s": "H",
      "es": "Sí, es muy buena.",
-     "ko": "네, 아주 좋아요."
+     "ko": "Yes, it's a really good one."
     },
     {
      "t": 383.4,
      "s": "H",
      "es": "La idea es no hacer todo perfecto.",
-     "ko": "모든 걸 완벽하게 하지 않는다는 생각이에요."
+     "ko": "The idea is not to do everything perfectly."
     },
     {
      "t": 385.6,
      "s": "H",
      "es": "Hacer las cosas al 80% es suficiente.",
-     "ko": "일을 80%로 하면 충분해요."
+     "ko": "Doing things at 80% is enough."
     },
     {
      "t": 387.8,
      "s": "H",
      "es": "Por ejemplo, al limpiar la casa o al cocinar la comida.",
-     "ko": "예를 들어 집을 청소하거나 음식을 만들 때요."
+     "ko": "For example, when cleaning the house or cooking a meal."
     },
     {
      "t": 390.6,
      "s": "M",
      "es": "Claro, limpiar la casa es el mejor ejemplo para entender esto.",
-     "ko": "그럼요, 집 청소가 이걸 이해하기 가장 좋은 예예요."
+     "ko": "Of course, cleaning the house is the best example to understand this."
     },
     {
      "t": 394.1,
      "s": "H",
      "es": "En el video dice que no es necesario limpiar cada ventana.",
-     "ko": "영상에서는 창문 하나하나를 다 닦을 필요는 없다고 해요."
+     "ko": "In the video she says it's not necessary to clean every window."
     },
     {
      "t": 396.8,
      "s": "H",
      "es": "Ni buscar cada pequeña parte de polvo en el piso.",
-     "ko": "바닥의 작은 먼지 하나하나를 찾을 필요도 없고요."
+     "ko": "Or to look for every tiny bit of dust on the floor."
     },
     {
      "t": 400.2,
      "s": "H",
      "es": "Porque eso toma mucho tiempo y cansa mucho.",
-     "ko": "그건 시간이 많이 걸리고 아주 피곤하니까요."
+     "ko": "Because that takes a lot of time and is very tiring."
     },
     {
      "t": 403.7,
      "s": "M",
      "es": "Muchísimo. Querer hacer todo perfecto gasta mucha, mucha energía.",
-     "ko": "엄청나죠. 모든 걸 완벽하게 하려고 하면 에너지를 정말 많이 써요."
+     "ko": "Very much so. Wanting to do everything perfectly uses up a lot, a lot of energy."
     },
     {
      "t": 408.3,
      "s": "M",
      "es": "Si haces las cosas al 80%, tu casa se ve limpia, huele bien, se ve bonita y a ti te sobra mucho tiempo libre.",
-     "ko": "일을 80%로 하면 집은 깨끗해 보이고, 좋은 냄새가 나고, 예뻐 보이고, 자유 시간도 많이 남아요."
+     "ko": "If you do things at 80%, your house looks clean, smells good, looks nice, and you have plenty of free time left over."
     },
     {
      "t": 415.8,
      "s": "M",
      "es": "Sí, eso tiene mucho sentido.",
-     "ko": "네, 그거 정말 말이 되네요."
+     "ko": "Yes, that makes a lot of sense."
     },
     {
      "t": 417.6,
      "s": "H",
      "es": "¿Sabes? Es como correr una carrera muy larga.",
-     "ko": "있잖아요? 아주 긴 경주를 달리는 것 같아요."
+     "ko": "You know? It's like running a very long race."
     },
     {
      "t": 420.4,
      "s": "M",
      "es": "A ver, cuéntanos.",
-     "ko": "어디 한번 말해 봐요."
+     "ko": "Go on, tell us."
     },
     {
      "t": 421.5,
      "s": "H",
      "es": "Sí, es que correr la mayor parte de la carrera es difícil.",
-     "ko": "네, 경주의 대부분을 달리는 것도 힘들어요."
+     "ko": "Yes, it's that running most of the race is hard."
     },
     {
      "t": 424.6,
      "s": "H",
      "es": "Pero el último 20% gasta casi toda tu energía.",
-     "ko": "그런데 마지막 20%가 에너지를 거의 다 써 버려요."
+     "ko": "But the last 20% uses up almost all your energy."
     },
     {
      "t": 427.7,
      "s": "H",
      "es": "Te deja muy, muy cansado.",
-     "ko": "아주아주 지치게 만들어요."
+     "ko": "It leaves you really, really tired."
     },
     {
      "t": 429.4,
      "s": "H",
      "es": "Sin fuerza para hacer nada más en todo el día.",
-     "ko": "하루 종일 다른 걸 할 힘이 없어요."
+     "ko": "With no strength to do anything else for the whole day."
     },
     {
      "t": 432.2,
      "s": "M",
      "es": "Exactamente. Limpiar al 100% es como limpiar por tres horas más solo para que nadie note la diferencia.",
-     "ko": "바로 그거예요. 100%로 청소하는 건 아무도 차이를 못 알아채는데 세 시간을 더 청소하는 것과 같아요."
+     "ko": "Exactly. Cleaning at 100% is like cleaning for three more hours just so that nobody notices the difference."
     },
     {
      "t": 438.3,
      "s": "M",
      "es": "Si haces el 80%, tienes más energía para cosas más importantes como hablar con tu familia o descansar.",
-     "ko": "80%만 하면 가족과 이야기하거나 쉬는 것처럼 더 중요한 일에 쓸 에너지가 생겨요."
+     "ko": "If you do 80%, you have more energy for more important things like talking with your family or resting."
     },
     {
      "t": 445.6,
      "s": "H",
      "es": "Me gusta mucho esto.",
-     "ko": "이거 정말 좋아요."
+     "ko": "I really like this."
     },
     {
      "t": 447.0,
      "s": "H",
      "es": "Y Layla también usa esta idea para hacer sus videos.",
-     "ko": "그리고 레이라는 이 생각을 영상을 만들 때도 써요."
+     "ko": "And Layla also uses this idea to make her videos."
     },
     {
      "t": 449.7,
      "s": "H",
      "es": "Eso me sorprendió mucho.",
-     "ko": "그건 정말 놀라웠어요."
+     "ko": "That surprised me a lot."
     },
     {
      "t": 451.4,
      "s": "M",
      "es": "Sí, ella es muy inteligente al hacer esto en su trabajo.",
-     "ko": "네, 일에서 이렇게 하는 건 아주 영리해요."
+     "ko": "Yes, she's very smart to do this in her work."
     },
     {
      "t": 454.7,
      "s": "H",
      "es": "Es que, mira, ella hace videos para YouTube.",
-     "ko": "보세요, 그녀는 유튜브 영상을 만들어요."
+     "ko": "Well, look, she makes videos for YouTube."
     },
     {
      "t": 457.0,
      "s": "H",
      "es": "Muchas personas tardan días en hacer un video.",
-     "ko": "많은 사람이 영상 하나 만드는 데 며칠이 걸려요."
+     "ko": "Many people take days to make one video."
     },
     {
      "t": 459.9,
      "s": "H",
      "es": "Pero ella dice que usa maquillaje muy fácil y rápido.",
-     "ko": "하지만 그녀는 아주 쉽고 빠른 화장을 한대요."
+     "ko": "But she says she uses very quick and easy makeup."
     },
     {
      "t": 462.8,
      "s": "H",
      "es": "Y deja el micrófono así, nada más en la mesa.",
-     "ko": "그리고 마이크는 그냥 그렇게 책상 위에 둬요."
+     "ko": "And she just leaves the microphone out on the table, nothing more."
     },
     {
      "t": 465.3,
      "s": "M",
      "es": "No usa cosas caras ni difíciles.",
-     "ko": "비싸거나 어려운 걸 쓰지 않아요."
+     "ko": "She doesn't use expensive or complicated things."
     },
     {
      "t": 467.7,
      "s": "H",
      "es": "Exacto. Y casi no edita el video.",
-     "ko": "맞아요. 그리고 영상을 거의 편집하지 않아요."
+     "ko": "Exactly. And she hardly edits the video."
     },
     {
      "t": 469.5,
      "s": "H",
      "es": "No pone muchas cosas en la computadora.",
-     "ko": "컴퓨터로 이것저것 많이 넣지 않아요."
+     "ko": "She doesn't put lots of things into the computer."
     },
     {
      "t": 471.7,
      "s": "H",
      "es": "Todo el trabajo para sentarse y empezar a grabar le toma solo un minuto.",
-     "ko": "앉아서 녹화를 시작하기까지 모든 준비가 1분밖에 안 걸려요."
+     "ko": "All the work of sitting down and starting to record takes her only a minute."
     },
     {
      "t": 475.7,
      "s": "M",
      "es": "Y por eso ella puede hacer muchos videos.",
-     "ko": "그래서 영상을 많이 만들 수 있어요."
+     "ko": "And that's why she can make so many videos."
     },
     {
      "t": 477.9,
      "s": "M",
      "es": "Esta es la clave de la constancia.",
-     "ko": "이게 꾸준함의 비결이에요."
+     "ko": "This is the key to consistency."
     },
     {
      "t": 479.8,
      "s": "M",
      "es": "Hacer las cosas siempre, sin cansarse.",
-     "ko": "지치지 않고 늘 하는 거요."
+     "ko": "Doing things all the time without getting tired."
     },
     {
      "t": 482.8,
      "s": "H",
      "es": "O sea, no cansarse y dejar de trabajar al tercer día.",
-     "ko": "그러니까, 지쳐서 사흘째에 일을 그만두지 않는 거죠."
+     "ko": "In other words, not getting tired and quitting work on the third day."
     },
     {
      "t": 486.5,
      "s": "M",
      "es": "Exacto. Si ella intentara hacer todo 100% perfecto, con luces muy caras y edición de cine, se cansaría muy rápido.",
-     "ko": "맞아요. 아주 비싼 조명에 영화 같은 편집까지 모든 걸 100% 완벽하게 하려고 했다면 금방 지쳤을 거예요."
+     "ko": "Exactly. If she tried to do everything 100% perfectly, with very expensive lights and movie-quality editing, she would get tired very quickly."
     },
     {
      "t": 494.6,
      "s": "M",
      "es": "Sentiría mucho estrés.",
-     "ko": "스트레스도 많이 받았겠죠."
+     "ko": "She would feel a lot of stress."
     },
     {
      "t": 496.5,
      "s": "M",
      "es": "Hacer las cosas simples y al 80% ayuda a no abandonar el trabajo.",
-     "ko": "일을 단순하게, 80%로 하면 일을 포기하지 않는 데 도움이 돼요."
+     "ko": "Doing things simply and at 80% helps you not give up on the work."
     },
     {
      "t": 502.1,
      "s": "M",
      "es": "Y su mensaje llega muy bien a la gente.",
-     "ko": "그리고 그녀의 메시지는 사람들에게 아주 잘 전달돼요."
+     "ko": "And her message reaches people very well."
     },
     {
      "t": 503.8,
      "s": "H",
      "es": "No necesita ser perfecto.",
-     "ko": "완벽할 필요가 없어요."
+     "ko": "It doesn't need to be perfect."
     },
     {
      "t": 505.0,
      "s": "H",
      "es": "Solo necesita ser real y honesto.",
-     "ko": "진짜이고 솔직하기만 하면 돼요."
+     "ko": "It just needs to be real and honest."
     },
     {
      "t": 507.5,
      "s": "M",
      "es": "Así es. Y eso aplica para cualquier trabajo.",
-     "ko": "그렇죠. 그리고 그건 어떤 일에도 적용돼요."
+     "ko": "That's right. And that applies to any job."
     },
     {
      "t": 510.6,
      "s": "M",
      "es": "Ser bueno es mejor que intentar ser perfecto y terminar muy cansado o triste y enojado.",
-     "ko": "잘하는 게 완벽하려고 애쓰다가 지치거나 슬프고 화나는 것보다 나아요."
+     "ko": "Being good is better than trying to be perfect and ending up very tired, or sad and angry."
     },
     {
      "t": 516.4,
      "s": "H",
      "es": "Totalmente de acuerdo.",
-     "ko": "완전히 동의해요."
+     "ko": "Totally agree."
     }
    ]
   },
   {
-   "title": "④ 스마트폰 줄이기 — 짧은 영상은 머리를 지치게 해",
+   "title": "④ Cut back on the smartphone — short videos wear out your mind",
    "lines": [
     {
      "t": 517.6,
      "s": "H",
      "es": "Bueno, si ahorramos mucha energía y mucho tiempo haciendo las cosas al 80%, entonces tenemos un problema bueno.",
-     "ko": "자, 일을 80%로 해서 에너지와 시간을 많이 아끼면, 좋은 문제가 하나 생겨요."
+     "ko": "Well, if we save lots of energy and time by doing things at 80%, then we have a good problem."
     },
     {
      "t": 524.4,
      "s": "M",
      "es": "¿Un problema bueno?",
-     "ko": "좋은 문제요?"
+     "ko": "A good problem?"
     },
     {
      "t": 525.6,
      "s": "H",
      "es": "Sí. ¿Qué hacemos con todo ese tiempo libre?",
-     "ko": "네. 그 많은 자유 시간에 뭘 하죠?"
+     "ko": "Yes. What do we do with all that free time?"
     },
     {
      "t": 528.3,
      "s": "M",
      "es": "Uy, esa es la parte más difícil hoy en día.",
-     "ko": "아이고, 요즘 그게 제일 어려운 부분이죠."
+     "ko": "Oh, that's the hardest part these days."
     },
     {
      "t": 531.3,
      "s": "H",
      "es": "Sí. Porque la última regla nos da la respuesta.",
-     "ko": "네. 마지막 규칙이 그 답을 주거든요."
+     "ko": "Yes. Because the last rule gives us the answer."
     },
     {
      "t": 533.7,
      "s": "H",
      "es": "Y tiene que ver con el teléfono.",
-     "ko": "그리고 휴대폰과 관련이 있어요."
+     "ko": "And it has to do with the phone."
     },
     {
      "t": 536.3,
      "s": "H",
      "es": "La cuarta regla es usar menos el teléfono inteligente.",
-     "ko": "네 번째 규칙은 스마트폰을 덜 쓰는 거예요."
+     "ko": "The fourth rule is to use the smartphone less."
     },
     {
      "t": 539.2,
      "s": "H",
      "es": "Especialmente no ver videos cortos sin un objetivo.",
-     "ko": "특히 목적 없이 짧은 영상을 보지 않는 거요."
+     "ko": "Especially, not watching short videos without a purpose."
     },
     {
      "t": 542.3,
      "s": "M",
      "es": "Los videos cortos en el teléfono son un peligro muy, muy grande para nuestra mente.",
-     "ko": "휴대폰의 짧은 영상은 우리 마음에 아주아주 큰 위험이에요."
+     "ko": "Short videos on the phone are a very, very big danger to our minds."
     },
     {
      "t": 548.1,
      "s": "H",
      "es": "¿Por qué? Yo creo que mucha gente los ve solo para descansar después de trabajar.",
-     "ko": "왜요? 많은 사람이 일 끝나고 쉬려고 보는 것 같은데요."
+     "ko": "Why? I think many people watch them just to rest after work."
     },
     {
      "t": 551.7,
      "s": "M",
      "es": "Sí. Se siente como descansar.",
-     "ko": "네. 쉬는 것처럼 느껴지죠."
+     "ko": "Yes. It feels like resting."
     },
     {
      "t": 554.1,
      "s": "M",
      "es": "Tu cuerpo está en la silla.",
-     "ko": "몸은 의자에 있어요."
+     "ko": "Your body is in the chair."
     },
     {
      "t": 555.4,
      "s": "M",
      "es": "No te mueves.",
-     "ko": "움직이지 않아요."
+     "ko": "You're not moving."
     },
     {
      "t": 556.8,
      "s": "M",
      "es": "Pero ver videos cortos quita mucha energía de la cabeza.",
-     "ko": "하지만 짧은 영상을 보면 머리의 에너지를 많이 빼앗겨요."
+     "ko": "But watching short videos drains a lot of energy from your head."
     },
     {
      "t": 560.5,
      "s": "M",
      "es": "Tu cerebro ve cosas muy diferentes cada diez segundos.",
-     "ko": "뇌는 10초마다 아주 다른 것을 봐요."
+     "ko": "Your brain sees very different things every ten seconds."
     },
     {
      "t": 563.8,
      "s": "M",
      "es": "Primero ves un perro gracioso.",
-     "ko": "처음엔 웃긴 강아지를 봐요."
+     "ko": "First you see a funny dog."
     },
     {
      "t": 565.5,
      "s": "M",
      "es": "Luego ves una noticia muy triste.",
-     "ko": "그다음엔 아주 슬픈 뉴스를 봐요."
+     "ko": "Then you see a very sad news story."
     },
     {
      "t": 567.3,
      "s": "M",
      "es": "Y luego comida rica.",
-     "ko": "그리고 그다음엔 맛있는 음식이요."
+     "ko": "And then delicious food."
     },
     {
      "t": 568.8,
      "s": "H",
      "es": "Oh, claro. El cerebro trabaja mucho ahí cambiando de emoción.",
-     "ko": "아, 그렇네요. 뇌가 감정을 바꾸느라 거기서 일을 많이 해요."
+     "ko": "Oh, of course. The brain works hard there, switching emotions."
     },
     {
      "t": 572.0,
      "s": "M",
      "es": "Trabaja demasiado rápido.",
-     "ko": "너무 빠르게 일해요."
+     "ko": "It works way too fast."
     },
     {
      "t": 574.2,
      "s": "M",
      "es": "Y lo peor de todo es que no es una decisión tuya.",
-     "ko": "그리고 무엇보다 최악은, 그게 당신의 결정이 아니라는 거예요."
+     "ko": "And the worst part is that it isn't your decision."
     },
     {
      "t": 577.4,
      "s": "M",
      "es": "El teléfono controla a la persona.",
-     "ko": "휴대폰이 사람을 조종해요."
+     "ko": "The phone controls the person."
     },
     {
      "t": 579.7,
      "s": "M",
      "es": "La aplicación decide qué vas a ver a continuación.",
-     "ko": "다음에 뭘 볼지 앱이 정해요."
+     "ko": "The app decides what you're going to watch next."
     },
     {
      "t": 582.4,
      "s": "H",
      "es": "O sea, no estás eligiendo tú de verdad.",
-     "ko": "그러니까, 정말로 내가 고르고 있는 게 아니네요."
+     "ko": "In other words, you're not really the one choosing."
     },
     {
      "t": 584.4,
      "s": "H",
      "es": "Eres como un pasajero.",
-     "ko": "승객 같은 거예요."
+     "ko": "You're like a passenger."
     },
     {
      "t": 586.5,
      "s": "M",
      "es": "Exacto. Por eso, Layla nota que si ve el teléfono por mucho tiempo en la mañana, su mente se siente cansada y lenta todo el día.",
-     "ko": "맞아요. 그래서 레이라는 아침에 휴대폰을 오래 보면 하루 종일 머리가 피곤하고 느리다는 걸 알아차려요."
+     "ko": "Exactly. That's why Layla noticed that if she looks at her phone for a long time in the morning, her mind feels tired and slow all day."
     },
     {
      "t": 594.1,
      "s": "M",
      "es": "Por eso dice que leer un buen libro o ver una película completa es mucho mejor.",
-     "ko": "그래서 좋은 책을 읽거나 영화 한 편을 끝까지 보는 게 훨씬 낫다고 해요."
+     "ko": "That's why she says reading a good book or watching a whole movie is much better."
     },
     {
      "t": 598.8,
      "s": "H",
      "es": "¿Porque la persona elige qué ver o qué leer?",
-     "ko": "사람이 뭘 보고 뭘 읽을지 직접 고르니까요?"
+     "ko": "Because the person chooses what to watch or what to read?"
     },
     {
      "t": 601.3,
      "s": "M",
      "es": "Sí. Cuando lees un libro,",
-     "ko": "네. 책을 읽을 때는,"
+     "ko": "Yes. When you read a book,"
     },
     {
      "t": 603.8,
      "s": "M",
      "es": "tú tienes el control de todo.",
-     "ko": "모든 걸 내가 통제해요."
+     "ko": "you're in control of everything."
     },
     {
      "t": 605.5,
      "s": "M",
      "es": "Tú decides pasar la página.",
-     "ko": "페이지를 넘기는 것도 내가 정해요."
+     "ko": "You decide when to turn the page."
     },
     {
      "t": 607.7,
      "s": "M",
      "es": "Tu mente se concentra en una sola cosa, tranquila.",
-     "ko": "마음이 한 가지에만 차분하게 집중해요."
+     "ko": "Your mind focuses on just one thing, calmly."
     },
     {
      "t": 611.1,
      "s": "M",
      "es": "Y cuando terminas, de verdad te sientes descansado.",
-     "ko": "그리고 다 읽으면 정말로 쉬었다고 느껴요."
+     "ko": "And when you finish, you really feel rested."
     },
     {
      "t": 614.6,
      "s": "M",
      "es": "No te sientes mal.",
-     "ko": "기분이 나쁘지 않아요."
+     "ko": "You don't feel bad."
     },
     {
      "t": 615.7,
      "s": "H",
      "es": "Pero, a ver, tengo una pregunta aquí porque a veces es bueno usar las redes sociales para ver a los amigos y a la familia.",
-     "ko": "그런데, 저기, 여기서 질문이 하나 있어요. 가끔은 친구나 가족을 보려고 SNS를 쓰는 게 좋기도 하잖아요."
+     "ko": "But hold on, I have a question here, because sometimes it's good to use social media to see friends and family."
     },
     {
      "t": 622.4,
      "s": "H",
      "es": "El video dice que ella literal borró todas sus cuentas.",
-     "ko": "영상에서 그녀는 말 그대로 계정을 전부 지웠대요."
+     "ko": "The video says she literally deleted all her accounts."
     },
     {
      "t": 625.5,
      "s": "M",
      "es": "Borró todo de su teléfono, sí.",
-     "ko": "휴대폰에서 전부 지웠어요, 네."
+     "ko": "She deleted everything from her phone, yes."
     },
     {
      "t": 627.8,
      "s": "H",
      "es": "Es una medida muy fuerte.",
-     "ko": "아주 강력한 조치네요."
+     "ko": "That's a very drastic measure."
     },
     {
      "t": 629.4,
      "s": "M",
      "es": "Sí, muy fuerte.",
-     "ko": "네, 아주 강력하죠."
+     "ko": "Yes, very drastic."
     },
     {
      "t": 630.3,
      "s": "H",
      "es": "Especialmente ahora que todos viven en Internet y se hablan por ahí.",
-     "ko": "특히 지금은 모두 인터넷에서 살고 거기서 이야기하잖아요."
+     "ko": "Especially now that everyone lives on the internet and talks to each other there."
     },
     {
      "t": 633.9,
      "s": "M",
      "es": "Es cierto. Pero las redes sociales hacen que comparemos nuestra vida con la de otras personas.",
-     "ko": "맞아요. 하지만 SNS는 우리 삶을 다른 사람의 삶과 비교하게 만들어요."
+     "ko": "That's true. But social media makes us compare our lives with other people's."
     },
     {
      "t": 639.7,
      "s": "M",
      "es": "Y casi siempre las otras personas solo muestran cosas perfectas en Internet.",
-     "ko": "그리고 거의 항상 다른 사람들은 인터넷에 완벽한 것만 보여 줘요."
+     "ko": "And almost always, other people only show perfect things online."
     },
     {
      "t": 644.4,
      "s": "M",
      "es": "Viajes a lugares bonitos, ropa nueva, fiestas increíbles.",
-     "ko": "멋진 곳으로 간 여행, 새 옷, 굉장한 파티."
+     "ko": "Trips to beautiful places, new clothes, amazing parties."
     },
     {
      "t": 648.8,
      "s": "H",
      "es": "Y nosotros en casa en pijama tomando un café normal.",
-     "ko": "그리고 우리는 집에서 잠옷 차림으로 평범한 커피를 마시고 있죠."
+     "ko": "And there we are at home in our pajamas having an ordinary coffee."
     },
     {
      "t": 651.6,
      "s": "M",
      "es": "Exacto. Y eso trae mucha tristeza y mucho estrés.",
-     "ko": "맞아요. 그리고 그건 큰 슬픔과 스트레스를 가져와요."
+     "ko": "Exactly. And that brings a lot of sadness and a lot of stress."
     },
     {
      "t": 655.7,
      "s": "M",
      "es": "Nos hace pensar que nuestra vida es aburrida o mala.",
-     "ko": "우리 삶이 지루하거나 나쁘다고 생각하게 만들어요."
+     "ko": "It makes us think our life is boring or bad."
     },
     {
      "t": 658.7,
      "s": "M",
      "es": "Y que nosotros somos malos porque no estamos en una fiesta.",
-     "ko": "그리고 파티에 있지 않으니까 우리가 못난 사람이라고요."
+     "ko": "And that we're bad because we're not at a party."
     },
     {
      "t": 662.3,
      "s": "H",
      "es": "O que no somos felices de verdad.",
-     "ko": "아니면 우리가 정말 행복하지 않다고요."
+     "ko": "Or that we're not truly happy."
     },
     {
      "t": 664.2,
      "s": "M",
      "es": "Ajá. Y eso no es verdad.",
-     "ko": "아하. 그리고 그건 사실이 아니에요."
+     "ko": "Right. And that isn't true."
     },
     {
      "t": 666.5,
      "s": "M",
      "es": "Nadie es 100% feliz siempre.",
-     "ko": "누구도 늘 100% 행복하지 않아요."
+     "ko": "Nobody is 100% happy all the time."
     },
     {
      "t": 669.4,
      "s": "M",
      "es": "Por eso, borrar las aplicaciones que no nos gustan o que nos hacen sentir mal, trae mucha paz mental.",
-     "ko": "그래서 마음에 들지 않거나 기분을 나쁘게 만드는 앱을 지우면 마음이 아주 평화로워져요."
+     "ko": "That's why deleting the apps we don't like or that make us feel bad brings a lot of peace of mind."
     },
     {
      "t": 675.4,
      "s": "M",
      "es": "Y si quieres hablar con un amigo de verdad, lo llamas por teléfono y hablan.",
-     "ko": "그리고 친구와 정말 이야기하고 싶으면 전화를 걸어서 이야기하면 돼요."
+     "ko": "And if you want to talk to a real friend, you call them on the phone and you talk."
     },
     {
      "t": 679.2,
      "s": "H",
      "es": "Claro. No necesitas ver sus fotos de vacaciones todos los días para ser su amigo.",
-     "ko": "그럼요. 친구가 되려고 매일 친구의 휴가 사진을 볼 필요는 없어요."
+     "ko": "Of course. You don't need to see their vacation photos every day to be their friend."
     },
     {
      "t": 683.6,
      "s": "H",
      "es": "¡Qué buena idea, la verdad!",
-     "ko": "정말 좋은 생각이네요."
+     "ko": "What a great idea, honestly!"
     },
     {
      "t": 685.2,
      "s": "M",
      "es": "Ayuda a vivir la vida de uno mismo, no la de otros.",
-     "ko": "다른 사람의 삶이 아니라 자기 삶을 사는 데 도움이 돼요."
+     "ko": "It helps you live your own life, not other people's."
     },
     {
      "t": 687.9,
      "s": "M",
      "es": "Así es. Borrar eso te ayuda a ver las cosas bonitas de tu propia vida.",
-     "ko": "그렇죠. 그걸 지우면 내 삶의 아름다운 것들을 보는 데 도움이 돼요."
+     "ko": "That's right. Deleting that helps you see the beautiful things in your own life."
     }
    ]
   },
   {
-   "title": "정리 — 네 가지 규칙과 마지막 질문",
+   "title": "Summary — the four rules and a final question",
    "lines": [
     {
      "t": 693.8,
      "s": "H",
      "es": "Bueno, el tiempo vuela.",
-     "ko": "자, 시간이 금방 가네요."
+     "ko": "Well, time flies."
     },
     {
      "t": 695.3,
      "s": "H",
      "es": "Vamos a hacer un pequeño resumen de estas cuatro ideas.",
-     "ko": "이 네 가지 생각을 짧게 정리해 볼게요."
+     "ko": "Let's do a short summary of these four ideas."
     },
     {
      "t": 698.2,
      "s": "H",
      "es": "De manera rápida y fácil.",
-     "ko": "빠르고 쉽게요."
+     "ko": "Quick and easy."
     },
     {
      "t": 699.7,
      "s": "H",
      "es": "Número uno. Pedir con palabras claras y no esperar en silencio.",
-     "ko": "첫째. 분명한 말로 부탁하고, 조용히 기대하지 않기."
+     "ko": "Number one. Ask in clear words and don't wait in silence."
     },
     {
      "t": 703.6,
      "s": "M",
      "es": "Muy importante para no enojarse.",
-     "ko": "화내지 않으려면 아주 중요해요."
+     "ko": "Very important to avoid getting angry."
     },
     {
      "t": 705.6,
      "s": "H",
      "es": "Número dos. Vivir a tu manera, sin importar lo que dice la sociedad.",
-     "ko": "둘째. 사회가 뭐라고 하든 내 방식대로 살기."
+     "ko": "Number two. Live your own way, no matter what society says."
     },
     {
      "t": 709.6,
      "s": "H",
      "es": "Ser como esos abuelos felices y tranquilos en Japón.",
-     "ko": "일본의 그 행복하고 편안한 할아버지 할머니처럼요."
+     "ko": "Be like those happy, peaceful grandparents in Japan."
     },
     {
      "t": 712.2,
      "s": "M",
      "es": "Vivir para el hoy, sí.",
-     "ko": "오늘을 위해 살기, 네."
+     "ko": "Living for today, yes."
     },
     {
      "t": 714.0,
      "s": "H",
      "es": "Así es. Número tres.",
-     "ko": "그렇죠. 셋째."
+     "ko": "That's right. Number three."
     },
     {
      "t": 715.8,
      "s": "H",
      "es": "Hacer las cosas al 80%.",
-     "ko": "일을 80%로 하기."
+     "ko": "Doing things at 80%."
     },
     {
      "t": 717.7,
      "s": "M",
      "es": "No trabajar demasiado en cosas que no importan tanto.",
-     "ko": "별로 중요하지 않은 일에 너무 애쓰지 않기."
+     "ko": "Not working too hard on things that don't matter that much."
     },
     {
      "t": 720.6,
      "s": "H",
      "es": "Como limpiar cada esquina de la casa.",
-     "ko": "집의 구석구석을 다 청소하는 것처럼요."
+     "ko": "Like cleaning every corner of the house."
     },
     {
      "t": 722.4,
      "s": "M",
      "es": "Dejar de buscar ser perfectos.",
-     "ko": "완벽해지려고 하는 걸 그만두기."
+     "ko": "Giving up the search for perfection."
     },
     {
      "t": 724.4,
      "s": "H",
      "es": "Y finalmente, número cuatro.",
-     "ko": "그리고 마지막으로, 넷째."
+     "ko": "And finally, number four."
     },
     {
      "t": 726.4,
      "s": "H",
      "es": "Dejar el teléfono, apagar los videos cortos y leer un buen libro para descansar de verdad la mente.",
-     "ko": "휴대폰을 내려놓고, 짧은 영상을 끄고, 좋은 책을 읽으며 정말로 머리를 쉬게 하기."
+     "ko": "Put down the phone, turn off the short videos, and read a good book to truly rest your mind."
     },
     {
      "t": 732.1,
      "s": "M",
      "es": "Suenan muy fáciles, pero la verdad son cosas fáciles de decir y muy difíciles de hacer todos los días.",
-     "ko": "아주 쉽게 들리지만, 솔직히 말하기는 쉽고 매일 실천하기는 아주 어려운 것들이에요."
+     "ko": "They sound very easy, but honestly they're easy to say and very hard to do every day."
     },
     {
      "t": 739.5,
      "s": "M",
      "es": "Necesitamos recordar nuestras metas todo el tiempo.",
-     "ko": "우리의 목표를 늘 기억해야 해요."
+     "ko": "We need to remember our goals all the time."
     },
     {
      "t": 742.3,
      "s": "M",
      "es": "La sociedad y el mundo siempre quieren que hagamos las cosas de la manera difícil.",
-     "ko": "사회와 세상은 늘 우리가 어려운 방식으로 하기를 원하니까요."
+     "ko": "Society and the world always want us to do things the hard way."
     },
     {
      "t": 745.9,
      "s": "H",
      "es": "Sí, es como un trabajo de todos los días para no caer en las malas costumbres de antes.",
-     "ko": "네, 예전의 나쁜 습관으로 돌아가지 않기 위한 매일의 일 같은 거예요."
+     "ko": "Yes, it's like a daily job to avoid falling back into our old bad habits."
     },
     {
      "t": 751.6,
      "s": "M",
      "es": "Exacto. Pero si fallas un día y miras el teléfono por una hora, no importa.",
-     "ko": "맞아요. 하지만 하루 실패해서 한 시간 동안 휴대폰을 봐도 괜찮아요."
+     "ko": "Exactly. But if you slip up one day and look at your phone for an hour, it doesn't matter."
     },
     {
      "t": 756.7,
      "s": "M",
      "es": "Al día siguiente lo intentas de nuevo y ya.",
-     "ko": "다음 날 다시 해 보면 그걸로 돼요."
+     "ko": "The next day you try again, and that's it."
     },
     {
      "t": 758.7,
      "s": "M",
      "es": "No hay que sentirse mal.",
-     "ko": "기분 나빠할 필요 없어요."
+     "ko": "You don't have to feel bad."
     },
     {
      "t": 759.8,
      "s": "H",
      "es": "Eso es muy cierto.",
-     "ko": "정말 맞는 말이에요."
+     "ko": "That's very true."
     },
     {
      "t": 760.8,
      "s": "H",
      "es": "Hay que ser buenos con nosotros mismos.",
-     "ko": "우리 자신에게 너그러워야 해요."
+     "ko": "We have to be kind to ourselves."
     },
     {
      "t": 762.8,
      "s": "H",
      "es": "Y bueno, para terminar, quiero dejar una pregunta provocativa para pensar después de escuchar este programa.",
-     "ko": "자, 마지막으로, 이 방송을 듣고 나서 생각해 볼 도발적인 질문 하나를 남기고 싶어요."
+     "ko": "And well, to finish, I want to leave a thought-provoking question to think about after listening to this show."
     },
     {
      "t": 767.7,
      "s": "H",
      "es": "A ver, cuéntanos.",
-     "ko": "어디 들어 봐요."
+     "ko": "Go on, tell us."
     },
     {
      "t": 768.9,
      "s": "H",
      "es": "¿Qué pasaría si usamos la regla del 80% en todo?",
-     "ko": "80% 규칙을 모든 것에 쓰면 어떻게 될까요?"
+     "ko": "What would happen if we used the 80% rule for everything?"
     },
     {
      "t": 772.8,
      "s": "H",
      "es": "Incluso en nuestras relaciones o en las cosas que nos gusta hacer.",
-     "ko": "인간관계나 우리가 좋아하는 일에까지요."
+     "ko": "Even in our relationships or in the things we enjoy doing."
     },
     {
      "t": 775.3,
      "s": "H",
      "es": "Quizá la vida no necesita ser 100% perfecta para ser 100% hermosa.",
-     "ko": "어쩌면 삶은 100% 아름답기 위해 100% 완벽할 필요가 없을지도 몰라요."
+     "ko": "Maybe life doesn't need to be 100% perfect to be 100% beautiful."
     },
     {
      "t": 781.1,
      "s": "H",
      "es": "Piénselo. Ser felices con lo que tenemos hoy es lo mejor que podemos hacer.",
-     "ko": "생각해 보세요. 오늘 가진 것으로 행복한 것, 그게 우리가 할 수 있는 최선이에요."
+     "ko": "Think about it. Being happy with what we have today is the best thing we can do."
     },
     {
      "t": 785.2,
      "s": "M",
      "es": "Es un pensamiento muy hermoso y muy real.",
-     "ko": "아주 아름답고 아주 현실적인 생각이네요."
+     "ko": "It's a very beautiful and very real thought."
     },
     {
      "t": 788.1,
      "s": "H",
      "es": "Pues sí. Muchas gracias a todos los que nos escuchan por acompañarnos en este análisis detallado sobre cómo vivir mejor.",
-     "ko": "그렇죠. 더 잘 사는 법에 대한 이 자세한 분석에 함께해 주신 모든 청취자분들께 정말 감사드려요."
+     "ko": "Well, yes. Thank you very much to everyone listening for joining us in this detailed analysis about how to live better."
     },
     {
      "t": 793.9,
      "s": "H",
      "es": "Ha sido un placer estar aquí.",
-     "ko": "여기 함께해서 즐거웠어요."
+     "ko": "It has been a pleasure to be here."
     },
     {
      "t": 795.5,
      "s": "M",
      "es": "Muchas gracias. Y recuerden, la vida simple es una buena vida.",
-     "ko": "정말 고마워요. 그리고 기억하세요, 단순한 삶이 좋은 삶이에요."
+     "ko": "Thank you very much. And remember, a simple life is a good life."
     },
     {
      "t": 798.9,
      "s": "M",
      "es": "Hasta pronto.",
-     "ko": "또 만나요."
+     "ko": "See you soon."
     }
    ]
   }

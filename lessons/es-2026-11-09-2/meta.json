@@ -5,6 +5,7 @@
  "es": "Español para la vida diaria",
  "emoji": "📘",
  "level": "A1–A2",
+ "translation": "en",
  "channel": "EBS 생활 스페인어 회화 시즌 1",
  "videoTitle": "생활 스페인어 회화 · 1–52강 대화문 (스페인 억양)",
  "audio": "audio.m4a",
@@ -36,28 +37,28 @@
    "table": {
     "head": [
      "",
-     "usted (존칭)",
-     "tú (친한 사이)"
+     "usted (formal)",
+     "tú (informal)"
     ],
     "rows": [
      [
-      "사는 곳",
-      "¿Dónde vive usted? (6강)",
-      "¿Dónde vives? (6강)"
+      "where you live",
+      "¿Dónde vive usted? (Lesson 6)",
+      "¿Dónde vives? (Lesson 6)"
      ],
      [
-      "안부",
-      "¿Cómo está usted? (4강)",
-      "¿Cómo estás? / ¿Qué tal estás? (5강)"
+      "how are you",
+      "¿Cómo está usted? (Lesson 4)",
+      "¿Cómo estás? / ¿Qué tal estás? (Lesson 5)"
      ],
      [
-      "이름",
-      "¿Cómo se llama usted? (2강)",
+      "name",
+      "¿Cómo se llama usted? (Lesson 2)",
       "¿Cómo te llamas?"
      ],
      [
-      "직업",
-      "¿A qué se dedica usted? (11강)",
+      "job",
+      "¿A qué se dedica usted? (Lesson 11)",
       "¿A qué te dedicas?"
      ]
     ]
@@ -69,19 +70,19 @@
    "examples": [
     [
      "Me llamo Dong-su Kim. / Mi nombre es María Jiménez.",
-     "제 이름은 김동수입니다. / 제 이름은 마리아 히메네스예요."
+     "My name is Dong-su Kim. / My name is María Jiménez."
     ],
     [
      "Soy de Corea. — ¿De qué ciudad es usted? — Soy de Seúl.",
-     "한국 출신이에요. — 어느 도시 출신이세요? — 서울이요."
+     "I'm from Korea. — What city are you from? — I'm from Seoul."
     ],
     [
      "Soy estudiante. Estudio ciencias empresariales.",
-     "학생이에요. 경영학을 공부해요."
+     "I'm a student. I study business administration."
     ],
     [
      "Trabajo en una tienda de ropa.",
-     "옷 가게에서 일해요."
+     "I work in a clothing store."
     ]
    ]
   },
@@ -89,40 +90,40 @@
    "title": "③ 공항 · 교통 — 입국부터 택시까지",
    "table": {
     "head": [
-     "상황",
-     "스페인어",
-     "뜻"
+     "situation",
+     "Spanish",
+     "meaning"
     ],
     "rows": [
      [
-      "입국 심사",
+      "immigration",
       "¿Cuál es el motivo de su viaje? — Turismo.",
-      "여행 목적이 뭐예요? — 관광이요."
+      "What is the purpose of your trip? — Tourism."
      ],
      [
-      "세관",
+      "customs",
       "No tengo nada de declarar.",
-      "신고할 게 없어요."
+      "I have nothing to declare."
      ],
      [
-      "교통편",
+      "transportation",
       "¿Cómo se puede ir al centro? — Se puede ir en taxi, autobús y metro.",
-      "시내에 어떻게 가요? — 택시, 버스, 지하철로 갈 수 있어요."
+      "How can I get downtown? — You can go by taxi, bus, and metro."
      ],
      [
-      "표 사기",
+      "buying a ticket",
       "Quería un billete para Sevilla. — ¿Ventanilla o pasillo?",
-      "세비야행 표를 사고 싶은데요. — 창가요, 복도요?"
+      "I'd like a ticket to Seville. — Window or aisle?"
      ],
      [
-      "택시",
+      "taxi",
       "Vamos al hotel Princesa. — ¿Cuánto cuesta llegar allí?",
-      "프린세사 호텔로 가 주세요. — 거기까지 얼마예요?"
+      "Take us to the Hotel Princesa. — How much does it cost to get there?"
      ],
      [
-      "탑승",
+      "boarding",
       "¿Tiene algún equipaje? — Sólo tengo esta maleta.",
-      "부칠 짐 있으세요? — 이 가방 하나요."
+      "Do you have any luggage? — I only have this suitcase."
      ]
     ]
    }
@@ -133,19 +134,19 @@
    "examples": [
     [
      "Quería un billete para Sevilla.",
-     "세비야행 표를 한 장 사고 싶은데요."
+     "I'd like a ticket to Seville."
     ],
     [
      "Quería reservar una mesa para cuatro personas.",
-     "4인 테이블을 예약하고 싶은데요."
+     "I'd like to reserve a table for four people."
     ],
     [
      "Quiero reservar una habitación doble con baño.",
-     "욕실 딸린 더블룸을 예약하고 싶어요."
+     "I'd like to book a double room with a bathroom."
     ],
     [
      "¿Podría traerme la carta de comidas?",
-     "메뉴판 좀 가져다주시겠어요?"
+     "Could you bring me the menu?"
     ]
    ]
   },
@@ -153,40 +154,40 @@
    "title": "⑤ 호텔 · 식당 표현",
    "table": {
     "head": [
-     "상황",
-     "스페인어",
-     "뜻"
+     "situation",
+     "Spanish",
+     "meaning"
     ],
     "rows": [
      [
-      "체크인",
+      "check-in",
       "Tengo una reserva de habitación.",
-      "방을 예약했어요."
+      "I have a room reservation."
      ],
      [
-      "빈방",
+      "vacancy",
       "¿Hay una habitación libre? — ¿individual o doble?",
-      "빈방 있어요? — 싱글이요, 더블이요?"
+      "Is there a room available? — Single or double?"
      ],
      [
-      "요금",
+      "rate",
       "¿Está incluido el desayuno?",
-      "조식 포함인가요?"
+      "Is breakfast included?"
      ],
      [
-      "주문",
+      "ordering",
       "¿Qué plato me recomienda? — Pruebe el pollo asado.",
-      "어떤 요리를 추천하세요? — 통닭구이를 드셔 보세요."
+      "What dish do you recommend? — Try the roast chicken."
      ],
      [
-      "후식",
+      "dessert",
       "¿Qué quiere tomar de postre? — Quiero tomar helado.",
-      "후식은 뭐로 하시겠어요? — 아이스크림이요."
+      "What would you like for dessert? — I'd like ice cream."
      ],
      [
-      "계산",
+      "paying",
       "La cuenta, por favor. / Quédese con el cambio.",
-      "계산서 주세요. / 거스름돈은 가지세요."
+      "The check, please. / Keep the change."
      ]
     ]
    }
@@ -197,23 +198,23 @@
    "examples": [
     [
      "¿Qué talla tiene? — Calzo 240 milímetros.",
-     "사이즈가 어떻게 되세요? — 신발은 240 신어요."
+     "What size are you? — I wear 240 millimeters."
     ],
     [
      "¿Le gustan estos pantalones? Le sientan bien.",
-     "이 바지 마음에 드세요? 잘 어울리세요."
+     "Do you like these pants? They look good on you."
     ],
     [
      "Esta blusa me queda muy bien. ¿Cuánto es? — Son 67 euros.",
-     "이 블라우스 저한테 잘 맞네요. 얼마예요? — 67유로예요."
+     "This blouse fits me very well. How much is it? — It's 67 euros."
     ],
     [
      "¿Puedo pagar con tarjeta de crédito? — Por supuesto que sí.",
-     "신용카드로 계산해도 돼요? — 물론이죠."
+     "Can I pay by credit card? — Of course."
     ],
     [
      "¡Qué bien! Me la llevo.",
-     "잘됐네요! 이걸로 할게요."
+     "Great! I'll take it."
     ]
    ]
   },
@@ -221,33 +222,33 @@
    "title": "⑦ 시각 표현 — y media, y cuarto, menos cuarto",
    "table": {
     "head": [
-     "스페인어",
-     "뜻"
+     "Spanish",
+     "meaning"
     ],
     "rows": [
      [
       "Son casi las seis.",
-      "거의 6시예요."
+      "It's almost six o'clock."
      ],
      [
       "A las seis y media.",
-      "6시 반에."
+      "At six thirty."
      ],
      [
       "Hay uno a las 5 y cuarto.",
-      "5시 15분에 한 대 있어요."
+      "There's one at a quarter past five."
      ],
      [
       "Sobre las seis y media.",
-      "6시 반쯤."
+      "Around six thirty."
      ],
      [
       "antes de las once y media",
-      "11시 반 전에"
+      "before eleven thirty"
      ],
      [
       "de 9 de la mañana a 8 de la tarde",
-      "오전 9시부터 오후 8시까지"
+      "from 9 in the morning to 8 in the evening"
      ]
     ]
    },
@@ -259,19 +260,19 @@
    "examples": [
     [
      "Tengo dolor de cabeza y fiebre.",
-     "머리가 아프고 열이 나요."
+     "I have a headache and a fever."
     ],
     [
      "Tengo fiebre y tos. — Parece que está resfriado.",
-     "열이 나고 기침해요. — 감기 걸리신 것 같네요."
+     "I have a fever and a cough. — It looks like you have a cold."
     ],
     [
      "Me duele todo el cuerpo. / Me duele mucho la garganta.",
-     "온몸이 아파요. / 목이 많이 아파요."
+     "My whole body hurts. / My throat hurts a lot."
     ],
     [
      "Tómela 30 minutos después de comer.",
-     "식후 30분에 드세요."
+     "Take it 30 minutes after eating."
     ]
    ]
   },
@@ -281,19 +282,19 @@
    "examples": [
     [
      "¡Que tenga un buen viaje! / ¡Que tenga éxito!",
-     "좋은 여행 되세요! / 성공하세요!"
+     "Have a good trip! / Good luck!"
     ],
     [
      "¡Que pase bien esta noche! / ¡Que la disfrute!",
-     "오늘 밤 즐겁게 보내세요! / 잘 쓰세요!"
+     "Have a nice evening! / Enjoy it!"
     ],
     [
      "Pruébese éstos, por favor. / Pruebe el pollo asado.",
-     "이걸 신어 보세요. / 통닭구이를 드셔 보세요."
+     "Try these on, please. / Try the roast chicken."
     ],
     [
      "Ponga la maleta sobre la cinta. / ¡Ayúdeme, por favor!",
-     "가방을 벨트 위에 올려 주세요. / 도와주세요!"
+     "Put the suitcase on the belt. / Help me, please!"
     ]
    ]
   }
@@ -301,459 +302,459 @@
  "phrases": [
   [
    "¡Hace mucho tiempo que no nos vemos!",
-   "정말 오랜만이에요!"
+   "It's been such a long time!"
   ],
   [
    "Me alegro mucho de verte.",
-   "만나서 정말 반가워."
+   "I'm so glad to see you."
   ],
   [
    "¿Cómo se dice esto en español?",
-   "이걸 스페인어로 뭐라고 해요?"
+   "How do you say this in Spanish?"
   ],
   [
    "No lo sabía. ¡Qué rico!",
-   "몰랐어요. 맛있네요!"
+   "I didn't know that. How delicious!"
   ],
   [
    "Por si acaso…",
-   "혹시나 해서…"
+   "Just in case…"
   ],
   [
    "¡Tengo poca suerte!",
-   "운이 없네요!"
+   "I'm out of luck!"
   ],
   [
    "Perdóname por haber llegado tarde. — No pasa nada.",
-   "늦어서 미안해. — 괜찮아."
+   "Sorry for arriving late. — Don't worry about it."
   ],
   [
    "Ahora mismo se las traigo.",
-   "지금 바로 가져다드릴게요."
+   "I'll bring them to you right away."
   ],
   [
    "Gracias por el consejo.",
-   "조언 고마워요."
+   "Thanks for the advice."
   ],
   [
    "Póngame en la lista de espera, por favor.",
-   "대기자 명단에 올려 주세요."
+   "Put me on the waiting list, please."
   ]
  ],
  "vocab": [
   {
    "es": "señor / señora (Sr. / Sra.)",
-   "ko": "~씨, 선생님 / 부인, 여사님",
+   "ko": "Mr./Mrs. (Sr./Sra.), sir/madam",
    "ex": "¡Buenas tardes, señora Castro!",
-   "exKo": "안녕하세요, 카스트로 여사님!"
+   "exKo": "Good afternoon, Mrs. Castro!"
   },
   {
    "es": "¿Perdón?",
-   "ko": "네? 뭐라고요?",
+   "ko": "Pardon? What did you say?",
    "ex": "¿Perdón? ¿Cómo se llama usted?",
-   "exKo": "네? 성함이 어떻게 되시죠?"
+   "exKo": "Pardon? What is your name?"
   },
   {
    "es": "cansado/a",
-   "ko": "피곤한",
+   "ko": "tired",
    "ex": "Estoy un poco cansado.",
-   "exKo": "좀 피곤해요."
+   "exKo": "I'm a little tired."
   },
   {
    "es": "¿Qué le pasa?",
-   "ko": "무슨 일 있으세요?",
+   "ko": "What's the matter?",
    "ex": "¿Qué le pasa? — Tengo mucho trabajo que hacer.",
-   "exKo": "무슨 일이세요? — 할 일이 많아요."
+   "exKo": "What's the matter? — I have a lot of work to do."
   },
   {
    "es": "el móvil",
-   "ko": "휴대폰",
+   "ko": "cell phone",
    "ex": "¿Cuál es su número de móvil?",
-   "exKo": "휴대폰 번호가 뭐예요?"
+   "exKo": "What is your mobile number?"
   },
   {
    "es": "el ordenador portátil",
-   "ko": "노트북 컴퓨터",
+   "ko": "laptop computer",
    "ex": "Esto es un ordenador portátil.",
-   "exKo": "이건 노트북이에요."
+   "exKo": "This is a laptop."
   },
   {
    "es": "llevar + 시간 + -ndo",
-   "ko": "~한 지 (시간)째다",
+   "ko": "to have been doing something for (a period of time)",
    "ex": "Llevo unos días viajando.",
-   "exKo": "여행한 지 며칠 됐어요."
+   "exKo": "I've been traveling for a few days."
   },
   {
    "es": "el chorizo",
-   "ko": "초리소(돼지고기 소시지)",
+   "ko": "chorizo (pork sausage)",
    "ex": "Esto es chorizo.",
-   "exKo": "이건 초리소예요."
+   "exKo": "This is chorizo."
   },
   {
    "es": "dedicarse a",
-   "ko": "~에 종사하다",
+   "ko": "to work in / to be engaged in",
    "ex": "¿A qué se dedica usted?",
-   "exKo": "무슨 일을 하세요?"
+   "exKo": "What do you do for a living?"
   },
   {
    "es": "el/la camarero/a",
-   "ko": "웨이터 / 웨이트리스",
+   "ko": "waiter / waitress",
    "ex": "Soy camarera de un restaurante.",
-   "exKo": "식당 종업원이에요."
+   "exKo": "I'm a waitress at a restaurant."
   },
   {
    "es": "las ciencias empresariales",
-   "ko": "경영학",
+   "ko": "business administration",
    "ex": "Estudio ciencias empresariales.",
-   "exKo": "경영학을 공부해요."
+   "exKo": "I study business administration."
   },
   {
    "es": "el centro comercial",
-   "ko": "쇼핑센터",
+   "ko": "shopping center",
    "ex": "Está en el centro comercial Alcampo.",
-   "exKo": "알캄포 쇼핑센터에 있어요."
+   "exKo": "It's in the Alcampo shopping center."
   },
   {
    "es": "el pasaporte",
-   "ko": "여권",
+   "ko": "passport",
    "ex": "Su pasaporte, por favor.",
-   "exKo": "여권 보여 주세요."
+   "exKo": "Your passport, please."
   },
   {
    "es": "el motivo",
-   "ko": "이유, 목적",
+   "ko": "reason, purpose",
    "ex": "¿Cuál es el motivo de su viaje?",
-   "exKo": "여행 목적이 뭐예요?"
+   "exKo": "What is the purpose of your trip?"
   },
   {
    "es": "declarar",
-   "ko": "신고하다",
+   "ko": "to declare",
    "ex": "No tengo nada de declarar.",
-   "exKo": "신고할 게 없어요."
+   "exKo": "I have nothing to declare."
   },
   {
    "es": "la maleta",
-   "ko": "여행 가방",
+   "ko": "suitcase",
    "ex": "¿Puede abrir la maleta?",
-   "exKo": "가방을 열어 주시겠어요?"
+   "exKo": "Can you open the suitcase?"
   },
   {
    "es": "coger un taxi",
-   "ko": "택시를 잡다(스페인)",
+   "ko": "to take/catch a taxi (Spain)",
    "ex": "¿Dónde se puede coger un taxi?",
-   "exKo": "택시는 어디서 탈 수 있어요?"
+   "exKo": "Where can I get a taxi?"
   },
   {
    "es": "ir andando",
-   "ko": "걸어가다",
+   "ko": "to go on foot, to walk",
    "ex": "Puede ir andando.",
-   "exKo": "걸어갈 수 있어요."
+   "exKo": "You can walk."
   },
   {
    "es": "la ventanilla / el pasillo",
-   "ko": "창가 / 복도(좌석)",
+   "ko": "window / aisle (seat)",
    "ex": "¿Ventanilla o pasillo?",
-   "exKo": "창가요, 복도요?"
+   "exKo": "Window or aisle?"
   },
   {
    "es": "el céntimo",
-   "ko": "센트",
+   "ko": "cent",
    "ex": "Son 20 euros con 50 céntimos.",
-   "exKo": "20유로 50센트예요."
+   "exKo": "It's 20 euros and 50 cents."
   },
   {
    "es": "la reserva",
-   "ko": "예약",
+   "ko": "reservation",
    "ex": "Tengo una reserva de habitación.",
-   "exKo": "방을 예약했어요."
+   "exKo": "I have a room reservation."
   },
   {
    "es": "la llave",
-   "ko": "열쇠",
+   "ko": "key",
    "ex": "Aquí tiene la llave.",
-   "exKo": "여기 열쇠요."
+   "exKo": "Here is the key."
   },
   {
    "es": "quedarse",
-   "ko": "머무르다",
+   "ko": "to stay",
    "ex": "¿Cuántas noches va a quedarse?",
-   "exKo": "몇 박 하실 거예요?"
+   "exKo": "How many nights are you going to stay?"
   },
   {
    "es": "la vista",
-   "ko": "전망",
+   "ko": "view",
    "ex": "¿Hay una habitación con buena vista?",
-   "exKo": "전망 좋은 방 있어요?"
+   "exKo": "Is there a room with a nice view?"
   },
   {
    "es": "el huésped",
-   "ko": "투숙객",
+   "ko": "guest (of a hotel)",
    "ex": "Servimos a los huéspedes un buen bufé de desayuno.",
-   "exKo": "투숙객에게 좋은 조식 뷔페를 드려요."
+   "exKo": "We serve our guests a good breakfast buffet."
   },
   {
    "es": "el clima",
-   "ko": "기후",
+   "ko": "climate",
    "ex": "¿Cómo es el clima de Corea en otoño?",
-   "exKo": "한국의 가을 기후는 어때요?"
+   "exKo": "What is the climate like in Korea in autumn?"
   },
   {
    "es": "hacer una excursión",
-   "ko": "소풍(나들이) 가다",
+   "ko": "to go on an outing (picnic)",
    "ex": "Hoy vamos a hacer una excursión al lago.",
-   "exKo": "오늘 호수로 나들이 가요."
+   "exKo": "Today we're going on an outing to the lake."
   },
   {
    "es": "el abrigo",
-   "ko": "외투",
+   "ko": "coat",
    "ex": "Sería mejor llevar el abrigo.",
-   "exKo": "외투를 가져가는 게 좋겠어요."
+   "exKo": "It would be better to take the coat."
   },
   {
    "es": "el termómetro marca…",
-   "ko": "온도계가 ~를 가리키다",
+   "ko": "the thermometer reads…",
    "ex": "El termómetro marca sólo 10 grados.",
-   "exKo": "기온이 10도밖에 안 돼요."
+   "exKo": "The thermometer reads only 10 degrees."
   },
   {
    "es": "la talla",
-   "ko": "사이즈",
+   "ko": "size",
    "ex": "¿Qué talla tiene?",
-   "exKo": "사이즈가 어떻게 되세요?"
+   "exKo": "What size are you?"
   },
   {
    "es": "calzar",
-   "ko": "(신발 사이즈를) 신다",
+   "ko": "to wear (a shoe size)",
    "ex": "Calzo 240 milímetros.",
-   "exKo": "240 신어요."
+   "exKo": "I wear 240 millimeters."
   },
   {
    "es": "equivaler a",
-   "ko": "~에 해당하다",
+   "ko": "to be equivalent to",
    "ex": "Equivale a la talla 37.",
-   "exKo": "37 사이즈에 해당해요."
+   "exKo": "It's equivalent to a size 37."
   },
   {
    "es": "probarse",
-   "ko": "입어(신어) 보다",
+   "ko": "to try on",
    "ex": "Voy a probarme.",
-   "exKo": "입어 볼게요."
+   "exKo": "I'm going to try them on."
   },
   {
    "es": "sentar bien / quedar bien",
-   "ko": "잘 어울리다, 잘 맞다",
+   "ko": "to suit / to fit well",
    "ex": "¡Me sientan muy bien!",
-   "exKo": "저한테 아주 잘 어울려요!"
+   "exKo": "They fit me very well!"
   },
   {
    "es": "estrecho/a",
-   "ko": "꽉 끼는, 좁은",
+   "ko": "tight, narrow",
    "ex": "Son un poco estrechos.",
-   "exKo": "좀 끼어요."
+   "exKo": "They're a bit tight."
   },
   {
    "es": "el descuento",
-   "ko": "할인",
+   "ko": "discount",
    "ex": "Es un precio de descuento.",
-   "exKo": "할인 가격이에요."
+   "exKo": "It's a discounted price."
   },
   {
    "es": "llevarse",
-   "ko": "사 가다",
+   "ko": "to take (buy and take away)",
    "ex": "Me la llevo.",
-   "exKo": "이걸로 할게요(살게요)."
+   "exKo": "I'll take it."
   },
   {
    "es": "la caja",
-   "ko": "계산대",
+   "ko": "cashier's counter, checkout",
    "ex": "Vamos a la caja.",
-   "exKo": "계산대로 가요."
+   "exKo": "Let's go to the cashier."
   },
   {
    "es": "firmar",
-   "ko": "서명하다",
+   "ko": "to sign",
    "ex": "¿Puede firmar aquí?",
-   "exKo": "여기 서명해 주시겠어요?"
+   "exKo": "Could you sign here?"
   },
   {
    "es": "el recibo",
-   "ko": "영수증",
+   "ko": "receipt",
    "ex": "¿Tiene el recibo?",
-   "exKo": "영수증 있으세요?"
+   "exKo": "Do you have the receipt?"
   },
   {
    "es": "funcionar",
-   "ko": "작동하다",
+   "ko": "to work, to function",
    "ex": "No funciona bien.",
-   "exKo": "제대로 작동하지 않아요."
+   "exKo": "It doesn't work properly."
   },
   {
    "es": "cambiar A por B",
-   "ko": "A를 B로 바꾸다",
+   "ko": "to exchange A for B",
    "ex": "Se la voy a cambiar por otra.",
-   "exKo": "다른 걸로 바꿔 드릴게요."
+   "exKo": "I'm going to exchange it for another one."
   },
   {
    "es": "darse prisa",
-   "ko": "서두르다",
+   "ko": "to hurry",
    "ex": "Tiene que darse prisa.",
-   "exKo": "서두르셔야겠어요."
+   "exKo": "He has to hurry."
   },
   {
    "es": "el horario",
-   "ko": "시간표",
+   "ko": "schedule, timetable",
    "ex": "aquí está el horario de autobuses",
-   "exKo": "여기 버스 시간표가 있어요"
+   "exKo": "here is the bus schedule"
   },
   {
    "es": "durar",
-   "ko": "(시간이) 걸리다, 지속되다",
+   "ko": "to last, to take (time)",
    "ex": "¿Cuánto tiempo dura el espectáculo?",
-   "exKo": "공연은 얼마나 해요?"
+   "exKo": "How long does the show last?"
   },
   {
    "es": "el intermedio",
-   "ko": "휴식 시간, 막간",
+   "ko": "intermission, break",
    "ex": "En el intermedio hay veinte minutos de descanso.",
-   "exKo": "중간에 20분 휴식이 있어요."
+   "exKo": "At the intermission there is a twenty-minute break."
   },
   {
    "es": "ocupado/a",
-   "ko": "사용 중인, 차 있는",
+   "ko": "occupied, taken",
    "ex": "No. Está ocupada.",
-   "exKo": "아뇨, 자리 있어요."
+   "exKo": "No. It's taken."
   },
   {
    "es": "invitar",
-   "ko": "초대하다",
+   "ko": "to invite",
    "ex": "Le quiero invitar a mi casa.",
-   "exKo": "당신을 우리 집에 초대하고 싶어요."
+   "exKo": "I'd like to invite you to my house."
   },
   {
    "es": "el vecino",
-   "ko": "이웃",
+   "ko": "neighbor",
    "ex": "Los vecinos van a venir con sus niños.",
-   "exKo": "이웃들이 아이들과 올 거예요."
+   "exKo": "The neighbors are coming with their children."
   },
   {
    "es": "la carta",
-   "ko": "메뉴판",
+   "ko": "menu",
    "ex": "¿Podría traerme la carta de comidas?",
-   "exKo": "메뉴판 좀 가져다주시겠어요?"
+   "exKo": "Could you bring me the menu?"
   },
   {
    "es": "el postre",
-   "ko": "후식",
+   "ko": "dessert",
    "ex": "¿Qué quiere tomar de postre?",
-   "exKo": "후식은 뭐로 하시겠어요?"
+   "exKo": "What would you like for dessert?"
   },
   {
    "es": "un cortado",
-   "ko": "코르타도(우유를 조금 넣은 에스프레소)",
+   "ko": "a cortado (espresso with a little milk)",
    "ex": "Deme un cortado, por favor.",
-   "exKo": "코르타도 한 잔 주세요."
+   "exKo": "A cortado, please."
   },
   {
    "es": "la cuenta",
-   "ko": "계산서",
+   "ko": "the check, the bill",
    "ex": "La cuenta, por favor.",
-   "exKo": "계산서 주세요."
+   "exKo": "The check, please."
   },
   {
    "es": "el cambio",
-   "ko": "거스름돈",
+   "ko": "change (money back)",
    "ex": "Quédese con el cambio.",
-   "exKo": "거스름돈은 가지세요."
+   "exKo": "Keep the change."
   },
   {
    "es": "recoger",
-   "ko": "데리러 가다",
+   "ko": "to pick up",
    "ex": "Te voy a recoger el viernes por la noche.",
-   "exKo": "금요일 밤에 데리러 갈게."
+   "exKo": "I'll pick you up on Friday night."
   },
   {
    "es": "tener interés en",
-   "ko": "~에 관심이 있다",
+   "ko": "to be interested in",
    "ex": "Tengo interés en el arte.",
-   "exKo": "예술에 관심이 있어요."
+   "exKo": "I'm interested in art."
   },
   {
    "es": "a menudo",
-   "ko": "자주",
+   "ko": "often",
    "ex": "A menudo voy a la exposición.",
-   "exKo": "전시회에 자주 가요."
+   "exKo": "I often go to the exhibition."
   },
   {
    "es": "recorrer",
-   "ko": "돌아다니다, 순회하다",
+   "ko": "to tour, to go around",
    "ex": "autobuses turísticos que recorren Madrid",
-   "exKo": "마드리드를 도는 관광버스"
+   "exKo": "tourist buses that tour Madrid"
   },
   {
    "es": "la entrada",
-   "ko": "입장권",
+   "ko": "ticket (admission)",
    "ex": "¿Cuánto cuesta la entrada?",
-   "exKo": "입장료가 얼마예요?"
+   "exKo": "How much does the ticket cost?"
   },
   {
    "es": "tener mala cara",
-   "ko": "안색이 안 좋다",
+   "ko": "to look unwell",
    "ex": "Parece que hoy tiene mala cara.",
-   "exKo": "오늘 안색이 안 좋아 보여요."
+   "exKo": "You look unwell today."
   },
   {
    "es": "la fiebre · la tos",
-   "ko": "열 · 기침",
+   "ko": "fever · cough",
    "ex": "Tengo fiebre y tos.",
-   "exKo": "열이 나고 기침해요."
+   "exKo": "I have a fever and a cough."
   },
   {
    "es": "la gripe",
-   "ko": "독감",
+   "ko": "the flu",
    "ex": "Tiene gripe.",
-   "exKo": "독감이네요."
+   "exKo": "You have the flu."
   },
   {
    "es": "recetar",
-   "ko": "처방하다",
+   "ko": "to prescribe",
    "ex": "Le voy a recetar medicinas.",
-   "exKo": "약을 처방해 드릴게요."
+   "exKo": "I'm going to prescribe you some medicine."
   },
   {
    "es": "perderse (se me ha perdido)",
-   "ko": "잃어버리다",
+   "ko": "to lose (I've lost…)",
    "ex": "Se me han perdido el pasaporte y la cartera.",
-   "exKo": "여권과 지갑을 잃어버렸어요."
+   "exKo": "I've lost my passport and my wallet."
   },
   {
    "es": "robar",
-   "ko": "훔치다",
+   "ko": "to steal",
    "ex": "Me los robaron en el metro.",
-   "exKo": "지하철에서 도둑맞았어요."
+   "exKo": "They stole them from me on the metro."
   },
   {
    "es": "herido/a",
-   "ko": "다친",
+   "ko": "hurt, injured",
    "ex": "Mi compañero está muy herido.",
-   "exKo": "동료가 많이 다쳤어요."
+   "exKo": "My companion is badly hurt."
   },
   {
    "es": "la lista de espera",
-   "ko": "대기자 명단",
+   "ko": "waiting list",
    "ex": "Póngame en la lista de espera.",
-   "exKo": "대기자 명단에 올려 주세요."
+   "exKo": "Put me on the waiting list."
   },
   {
    "es": "la tarjeta de embarque",
-   "ko": "탑승권",
+   "ko": "boarding pass",
    "ex": "Aquí está la tarjeta de embarque.",
-   "exKo": "여기 탑승권이요."
+   "exKo": "Here is the boarding pass."
   },
   {
    "es": "la puerta de embarque",
-   "ko": "탑승구",
+   "ko": "boarding gate",
    "ex": "El número de la puerta de embarque es el A 40.",
-   "exKo": "탑승구는 A40이에요."
+   "exKo": "The boarding gate number is A 40."
   }
  ],
  "quiz": [

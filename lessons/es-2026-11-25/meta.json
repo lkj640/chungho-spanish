@@ -5,6 +5,7 @@
  "es": "Escuchar activamente construye confianza.",
  "emoji": "🗣️",
  "level": "B1",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "Talking about Communications skills (B1) | Learn español with Podcast | episode 71 | Easy Spanish",
  "youtube": "tphmZwZF96k",
@@ -31,11 +32,11 @@
    "examples": [
     [
      "Ya sea que estés en una entrevista de trabajo, la forma en que te comunicas importa.",
-     "면접 자리에 있든, 소통하는 방식은 중요해요."
+     "If you're in a job interview, how you communicate matters."
     ],
     [
      "Ya sea que hables con un amigo o pidas café, sé claro.",
-     "친구와 이야기하든 커피를 주문하든 분명하게 말하세요."
+     "Whether you talk with a friend or order coffee, be clear."
     ]
    ],
    "tip": "estés는 estar의 tú 접속법 현재(estar → estés). 나열할 때는 현재분사(presentando, hablando)를 이어 써도 돼요."
@@ -45,9 +46,9 @@
    "lead": "조언·지시는 tú 명령형으로 해요. 긍정은 직설법 3인칭 형태(usa, sé, ve), 부정은 <b>no + 접속법</b>(no des, no tengas).",
    "table": {
     "head": [
-     "동사",
-     "긍정 명령 (tú)",
-     "부정 명령 (tú)"
+     "verb",
+     "affirmative command (tú)",
+     "negative command (tú)"
     ],
     "rows": [
      [
@@ -90,11 +91,11 @@
    "examples": [
     [
      "Pienso en cuántos problemas se podrían evitar si todos practicáramos la escucha activa.",
-     "모두가 적극적 경청을 연습한다면 얼마나 많은 문제를 피할 수 있을지 생각해요."
+     "I think about how many problems could be avoided if everyone practiced active listening."
     ],
     [
      "Si practicáramos más, hablaríamos con más claridad.",
-     "더 연습한다면 더 분명하게 말할 텐데요."
+     "If we practiced more, we would speak more clearly."
     ]
    ],
    "tip": "practicar → practicáramos (nosotros). se podrían evitar = 수동의 se + 조건법."
@@ -105,15 +106,15 @@
    "examples": [
     [
      "Lo primero es organizar tus pensamientos antes de hablar.",
-     "먼저 할 일은 말하기 전에 생각을 정리하는 거예요."
+     "The first thing to do is organize your thoughts before speaking."
     ],
     [
      "Lo primero es hacer contacto visual.",
-     "첫 번째는 눈을 맞추는 거예요."
+     "The first thing is to make eye contact."
     ],
     [
      "Parafrasea para asegurarte de que has entendido bien.",
-     "제대로 이해했는지 확인하려고 바꿔 말하세요."
+     "Paraphrase to make sure you've understood correctly."
     ]
    ]
   },
@@ -123,15 +124,15 @@
    "examples": [
     [
      "No solo estás escuchando los hechos, sino también cómo se siente esa persona.",
-     "사실만이 아니라 그 사람이 어떻게 느끼는지도 듣는 거예요."
+     "You're not just listening to the facts, but also to how that person feels."
     ],
     [
      "No solo ayuda a la otra persona, sino que también te ayuda a ti.",
-     "상대뿐 아니라 나에게도 도움이 돼요. (뒤에 절이 오면 sino que)"
+     "It helps not only the other person but also you. (When a clause follows, use sino que.)"
     ],
     [
      "No es solo qué dices, sino cómo lo dices.",
-     "무엇을 말하느냐뿐 아니라 어떻게 말하느냐도 중요해요."
+     "It's not just what you say, but how you say it."
     ]
    ]
   },
@@ -140,29 +141,29 @@
    "lead": "감정 상태는 <b>sentirse + 형용사</b>. 수동적 느낌은 과거분사(valorado, escuchado, ignorado)로 나타내요.",
    "table": {
     "head": [
-     "표현",
-     "뜻"
+     "expression",
+     "meaning"
     ],
     "rows": [
      [
       "me siento estresado",
-      "스트레스를 받아요"
+      "I feel stressed"
      ],
      [
       "me siento valorado / no me siento valorado",
-      "인정받는 느낌이에요 / 인정받지 못해요"
+      "I feel valued / I don't feel valued"
      ],
      [
       "me siento ignorado",
-      "무시당하는 기분이에요"
+      "I feel ignored"
      ],
      [
       "se siente escuchado",
-      "경청받는다고 느껴요"
+      "he/she feels heard"
      ],
      [
       "no te sientas atacado",
-      "공격받는다고 느끼지 마"
+      "don't feel attacked"
      ]
     ]
    }
@@ -173,15 +174,15 @@
    "examples": [
     [
      "Entiendo lo que dices. Mi perspectiva es un poco diferente.",
-     "네 말은 이해해. 내 관점은 조금 달라."
+     "I understand what you're saying. My perspective is a little different."
     ],
     [
      "Eso suena mucho mejor que «estás equivocado».",
-     "그건 '너 틀렸어'보다 훨씬 낫게 들려요."
+     "That sounds much better than \"you're wrong.\""
     ],
     [
      "Es natural sentirse frustrado en esa situación.",
-     "그런 상황에서 좌절하는 건 자연스러워요."
+     "It's natural to feel frustrated in that situation."
     ]
    ],
    "tip": "Es natural + 원형 / Entiendo por qué + 직설법: 감정을 인정해 주는 틀이에요."
@@ -190,391 +191,391 @@
  "phrases": [
   [
    "Ya sea que estés en una entrevista de trabajo…",
-   "면접 자리에 있든…"
+   "Whether you're in a job interview…"
   ],
   [
    "Marcar una gran diferencia",
-   "큰 차이를 만들다"
+   "To make a big difference"
   ],
   [
    "Es un proceso de doble vía.",
-   "쌍방향 과정이에요."
+   "It's a two-way process."
   ],
   [
    "Ve al grano.",
-   "요점으로 바로 가세요."
+   "Get to the point."
   ],
   [
    "No des vueltas.",
-   "빙빙 돌리지 마세요."
+   "Don't beat around the bush."
   ],
   [
    "Ponerse en los zapatos del otro",
-   "상대의 입장이 되어 보다"
+   "To put yourself in someone else's shoes"
   ],
   [
    "Leer entre líneas",
-   "행간을 읽다"
+   "To read between the lines"
   ],
   [
    "Entiendo lo que dices, pero mi perspectiva es un poco diferente.",
-   "네 말은 이해하지만 내 관점은 조금 달라요."
+   "I understand what you're saying, but my perspective is a little different."
   ]
  ],
  "vocab": [
   {
    "es": "las habilidades de comunicación",
-   "ko": "의사소통 기술",
+   "ko": "communication skills",
    "ex": "Hoy vamos a hablar de las habilidades de comunicación.",
-   "exKo": "오늘은 의사소통 기술에 대해 이야기할 거예요."
+   "exKo": "Today we're going to talk about communication skills."
   },
   {
    "es": "la escucha activa",
-   "ko": "적극적 경청",
+   "ko": "active listening",
    "ex": "La escucha activa construye confianza.",
-   "exKo": "적극적 경청은 신뢰를 쌓아요."
+   "exKo": "Active listening builds trust."
   },
   {
    "es": "elocuente",
-   "ko": "말을 잘하는",
+   "ko": "eloquent",
    "ex": "No es solo ser elocuente.",
-   "exKo": "말을 잘하는 것만이 전부는 아니에요."
+   "exKo": "It's not just about being eloquent."
   },
   {
    "es": "expresar",
-   "ko": "표현하다",
+   "ko": "to express",
    "ex": "Hay que expresar tus ideas claramente.",
-   "exKo": "생각을 분명히 표현해야 해요."
+   "exKo": "You have to express your ideas clearly."
   },
   {
    "es": "el lenguaje no verbal",
-   "ko": "비언어적 표현",
+   "ko": "nonverbal language",
    "ex": "Aprende a leer el lenguaje no verbal.",
-   "exKo": "비언어적 표현을 읽는 법을 배우세요."
+   "exKo": "Learn to read nonverbal language."
   },
   {
    "es": "el receptor",
-   "ko": "수신자, 받는 사람",
+   "ko": "receiver, the person receiving",
    "ex": "El receptor debe sentirse escuchado.",
-   "exKo": "받는 사람은 경청받는다고 느껴야 해요."
+   "exKo": "The receiver must feel heard."
   },
   {
    "es": "el hablante",
-   "ko": "말하는 사람",
+   "ko": "speaker, the person speaking",
    "ex": "Los gestos no interrumpen al hablante.",
-   "exKo": "몸짓은 말하는 사람을 방해하지 않아요."
+   "exKo": "Gestures don't interrupt the speaker."
   },
   {
    "es": "prestar atención",
-   "ko": "주의를 기울이다",
+   "ko": "to pay attention",
    "ex": "Presta toda tu atención a la persona.",
-   "exKo": "그 사람에게 온 신경을 기울이세요."
+   "exKo": "Give the person your full attention."
   },
   {
    "es": "la intención",
-   "ko": "의도",
+   "ko": "intention",
    "ex": "Entiende la intención detrás de las palabras.",
-   "exKo": "말 뒤의 의도를 이해하세요."
+   "exKo": "Understand the intention behind the words."
   },
   {
    "es": "la raíz del problema",
-   "ko": "문제의 뿌리",
+   "ko": "root of the problem",
    "ex": "Das una solución sin entender la raíz del problema.",
-   "exKo": "문제의 뿌리를 이해하지 못한 채 해결책을 주네요."
+   "exKo": "You give a solution without understanding the root of the problem."
   },
   {
    "es": "validado",
-   "ko": "인정받은",
+   "ko": "validated",
    "ex": "Tu amigo se siente validado.",
-   "exKo": "친구는 인정받는다고 느껴요."
+   "exKo": "Your friend feels validated."
   },
   {
    "es": "fortalecer",
-   "ko": "강화하다",
+   "ko": "to strengthen",
    "ex": "Fortalecemos nuestras relaciones.",
-   "exKo": "우리는 관계를 단단히 해요."
+   "exKo": "We strengthen our relationships."
   },
   {
    "es": "la técnica",
-   "ko": "기술, 방법",
+   "ko": "technique, method",
    "ex": "¿Qué técnicas hay para escuchar mejor?",
-   "exKo": "더 잘 듣기 위한 방법에는 뭐가 있나요?"
+   "exKo": "What techniques are there for listening better?"
   },
   {
    "es": "interrumpir",
-   "ko": "끼어들다, 방해하다",
+   "ko": "to interrupt",
    "ex": "Evita interrumpir a la otra persona.",
-   "exKo": "상대 말에 끼어들지 마세요."
+   "exKo": "Avoid interrupting the other person."
   },
   {
    "es": "asentir con la cabeza",
-   "ko": "고개를 끄덕이다",
+   "ko": "to nod",
    "ex": "Asiente con la cabeza para mostrar atención.",
-   "exKo": "관심을 보이려고 고개를 끄덕여요."
+   "exKo": "Nod your head to show you're paying attention."
   },
   {
    "es": "parafrasear",
-   "ko": "바꿔 말하다",
+   "ko": "to paraphrase",
    "ex": "Es útil parafrasear lo que dijo.",
-   "exKo": "상대 말을 바꿔 말하는 게 유용해요."
+   "exKo": "It's useful to paraphrase what they said."
   },
   {
    "es": "sentirse valorado",
-   "ko": "인정받는다고 느끼다",
+   "ko": "to feel valued",
    "ex": "No me siento valorado en mi equipo.",
-   "exKo": "나는 팀에서 인정받지 못해요."
+   "exKo": "I don't feel valued on my team."
   },
   {
    "es": "el malentendido",
-   "ko": "오해",
+   "ko": "misunderstanding",
    "ex": "Evitamos malentendidos si escuchamos bien.",
-   "exKo": "잘 들으면 오해를 피할 수 있어요."
+   "exKo": "We avoid misunderstandings if we listen well."
   },
   {
    "es": "la discusión",
-   "ko": "다툼, 논쟁",
+   "ko": "argument, discussion",
    "ex": "Menos discusiones y más comprensión.",
-   "exKo": "다툼은 줄고 이해는 늘어요."
+   "exKo": "Fewer arguments and more understanding."
   },
   {
    "es": "conciso",
-   "ko": "간결한",
+   "ko": "concise",
    "ex": "Sé claro y conciso.",
-   "exKo": "분명하고 간결하게 하세요."
+   "exKo": "Be clear and concise."
   },
   {
    "es": "claro",
-   "ko": "분명한",
+   "ko": "clear",
    "ex": "Usa un lenguaje claro y directo.",
-   "exKo": "분명하고 직접적인 말을 쓰세요."
+   "exKo": "Use clear, direct language."
   },
   {
    "es": "el desastre",
-   "ko": "엉망, 재앙",
+   "ko": "mess, disaster",
    "ex": "La explicación fue un desastre confuso.",
-   "exKo": "설명이 혼란스러운 엉망이었어요."
+   "exKo": "The explanation was a confusing mess."
   },
   {
    "es": "enredarse",
-   "ko": "엉키다",
+   "ko": "to get tangled",
    "ex": "Las palabras se enredan al salir.",
-   "exKo": "말이 나오면서 엉켜요."
+   "exKo": "The words get tangled on the way out."
   },
   {
    "es": "organizar los pensamientos",
-   "ko": "생각을 정리하다",
+   "ko": "to organize one's thoughts",
    "ex": "Organiza tus pensamientos antes de hablar.",
-   "exKo": "말하기 전에 생각을 정리하세요."
+   "exKo": "Organize your thoughts before speaking."
   },
   {
    "es": "el punto clave",
-   "ko": "핵심 포인트",
+   "ko": "key point",
    "ex": "Piensa en los puntos clave.",
-   "exKo": "핵심 포인트를 생각하세요."
+   "exKo": "Think about the key points."
   },
   {
    "es": "el esquema",
-   "ko": "개요",
+   "ko": "outline",
    "ex": "Haz un pequeño esquema mental.",
-   "exKo": "머릿속에 작은 개요를 만드세요."
+   "exKo": "Make a little mental outline."
   },
   {
    "es": "la jerga",
-   "ko": "전문 용어, 속어",
+   "ko": "jargon, slang",
    "ex": "Evita la jerga técnica.",
-   "exKo": "전문 용어는 피하세요."
+   "exKo": "Avoid technical jargon."
   },
   {
    "es": "la barrera",
-   "ko": "장벽",
+   "ko": "barrier",
    "ex": "Las palabras complicadas crean una barrera.",
-   "exKo": "복잡한 단어는 장벽을 만들어요."
+   "exKo": "Complicated words create a barrier."
   },
   {
    "es": "ir al grano",
-   "ko": "요점으로 가다",
+   "ko": "to get to the point",
    "ex": "Ve al grano, por favor.",
-   "exKo": "요점으로 바로 가 주세요."
+   "exKo": "Get to the point, please."
   },
   {
    "es": "divagar",
-   "ko": "옆길로 새다",
+   "ko": "to ramble",
    "ex": "A veces tiendo a divagar.",
-   "exKo": "가끔 말이 옆길로 새곤 해요."
+   "exKo": "Sometimes I tend to ramble."
   },
   {
    "es": "abrumar",
-   "ko": "압도하다",
+   "ko": "to overwhelm",
    "ex": "No quiero abrumar a nadie con información.",
-   "exKo": "누구도 정보로 압도하고 싶지 않아요."
+   "exKo": "I don't want to overwhelm anyone with information."
   },
   {
    "es": "destilar",
-   "ko": "추려 내다, 증류하다",
+   "ko": "to distill, to boil down",
    "ex": "Debes destilar la esencia del mensaje.",
-   "exKo": "메시지의 본질을 추려 내야 해요."
+   "exKo": "You have to distill the essence of the message."
   },
   {
    "es": "tangible",
-   "ko": "손에 잡히는",
+   "ko": "tangible",
    "ex": "Los ejemplos hacen los conceptos más tangibles.",
-   "exKo": "예시는 개념을 더 손에 잡히게 해요."
+   "exKo": "Examples make concepts more tangible."
   },
   {
    "es": "fluido",
-   "ko": "유창한",
+   "ko": "fluent, smooth",
    "ex": "Tu expresión será más fluida.",
-   "exKo": "표현이 더 유창해질 거예요."
+   "exKo": "Your expression will be smoother."
   },
   {
    "es": "la postura",
-   "ko": "자세",
+   "ko": "posture",
    "ex": "Tu postura dice mucho de ti.",
-   "exKo": "자세는 당신에 대해 많은 걸 말해요."
+   "exKo": "Your posture says a lot about you."
   },
   {
    "es": "el gesto",
-   "ko": "몸짓",
+   "ko": "gesture",
    "ex": "Los gestos refuerzan las palabras.",
-   "exKo": "몸짓은 말을 강화해요."
+   "exKo": "Gestures reinforce words."
   },
   {
    "es": "accesible",
-   "ko": "다가가기 쉬운",
+   "ko": "approachable",
    "ex": "Una postura abierta te hace parecer accesible.",
-   "exKo": "열린 자세는 다가가기 쉬워 보이게 해요."
+   "exKo": "An open posture makes you look approachable."
   },
   {
    "es": "mirar fijamente",
-   "ko": "빤히 쳐다보다",
+   "ko": "to stare",
    "ex": "No hace falta mirar fijamente.",
-   "exKo": "빤히 쳐다볼 필요는 없어요."
+   "exKo": "There's no need to stare."
   },
   {
    "es": "la falta de respeto",
-   "ko": "무례",
+   "ko": "disrespect, rudeness",
    "ex": "Puede considerarse una falta de respeto.",
-   "exKo": "무례로 여겨질 수 있어요."
+   "exKo": "It can be considered disrespectful."
   },
   {
    "es": "el tono de voz",
-   "ko": "목소리 톤",
+   "ko": "tone of voice",
    "ex": "El tono de voz expresa emociones.",
-   "exKo": "목소리 톤은 감정을 표현해요."
+   "exKo": "Tone of voice expresses emotions."
   },
   {
    "es": "el ritmo",
-   "ko": "속도, 리듬",
+   "ko": "pace, rhythm",
    "ex": "Si el ritmo es muy rápido, pareces nervioso.",
-   "exKo": "속도가 너무 빠르면 초조해 보여요."
+   "exKo": "If your pace is too fast, you seem nervous."
   },
   {
    "es": "el sarcasmo",
-   "ko": "빈정거림",
+   "ko": "sarcasm",
    "ex": "Se nota el sarcasmo en el tono.",
-   "exKo": "톤에서 빈정거림이 느껴져요."
+   "exKo": "You can hear the sarcasm in the tone."
   },
   {
    "es": "el delator",
-   "ko": "고자질쟁이, 폭로하는 것",
+   "ko": "giveaway, something that gives you away",
    "ex": "El lenguaje corporal es un delator.",
-   "exKo": "몸짓 언어는 속마음을 폭로해요."
+   "exKo": "Body language is a giveaway."
   },
   {
    "es": "la empatía",
-   "ko": "공감",
+   "ko": "empathy",
    "ex": "La empatía crea una conexión genuina.",
-   "exKo": "공감은 진정한 연결을 만들어요."
+   "exKo": "Empathy creates a genuine connection."
   },
   {
    "es": "la perspectiva",
-   "ko": "관점",
+   "ko": "perspective",
    "ex": "Entender su perspectiva es clave.",
-   "exKo": "그 사람의 관점을 이해하는 게 핵심이에요."
+   "exKo": "Understanding their perspective is key."
   },
   {
    "es": "genuino",
-   "ko": "진정한",
+   "ko": "genuine",
    "ex": "Es una conexión genuina.",
-   "exKo": "진정한 연결이에요."
+   "exKo": "It's a genuine connection."
   },
   {
    "es": "la pregunta abierta",
-   "ko": "열린 질문",
+   "ko": "open question",
    "ex": "Haz preguntas abiertas.",
-   "exKo": "열린 질문을 하세요."
+   "exKo": "Ask open questions."
   },
   {
    "es": "molesto",
-   "ko": "속상한, 짜증 난",
+   "ko": "upset, annoyed",
    "ex": "Parece que estás molesto.",
-   "exKo": "속상해 보여요."
+   "exKo": "It seems like you're upset."
   },
   {
    "es": "frustrado",
-   "ko": "좌절한",
+   "ko": "frustrated",
    "ex": "Es natural sentirse frustrado.",
-   "exKo": "좌절하는 건 자연스러워요."
+   "exKo": "It's natural to feel frustrated."
   },
   {
    "es": "exagerar",
-   "ko": "과장하다",
+   "ko": "to exaggerate",
    "ex": "No estás exagerando.",
-   "exKo": "네가 과장하는 게 아니야."
+   "exKo": "You're not exaggerating."
   },
   {
    "es": "considerado",
-   "ko": "배려 깊은",
+   "ko": "considerate",
    "ex": "Responde de una manera más considerada.",
-   "exKo": "더 배려 깊게 대답하세요."
+   "exKo": "Respond in a more considerate way."
   },
   {
    "es": "el desacuerdo",
-   "ko": "의견 충돌",
+   "ko": "disagreement",
    "ex": "Manejamos los desacuerdos con respeto.",
-   "exKo": "의견 충돌을 존중하며 다뤄요."
+   "exKo": "We handle disagreements with respect."
   },
   {
    "es": "la acusación",
-   "ko": "비난",
+   "ko": "accusation",
    "ex": "«Tú siempre…» suena a acusación.",
-   "exKo": "'넌 항상…'은 비난처럼 들려요."
+   "exKo": "\"You always...\" sounds like an accusation."
   },
   {
    "es": "sentirse atacado",
-   "ko": "공격받는다고 느끼다",
+   "ko": "to feel attacked",
    "ex": "La otra persona no se siente atacada.",
-   "exKo": "상대가 공격받는다고 느끼지 않아요."
+   "exKo": "The other person doesn't feel attacked."
   },
   {
    "es": "la validez",
-   "ko": "타당성",
+   "ko": "validity",
    "ex": "Reconoce la validez de su punto de vista.",
-   "exKo": "상대 관점의 타당성을 인정하세요."
+   "exKo": "Acknowledge the validity of their point of view."
   },
   {
    "es": "equivocado",
-   "ko": "틀린",
+   "ko": "wrong, mistaken",
    "ex": "«Estás equivocado» suena agresivo.",
-   "exKo": "'너 틀렸어'는 공격적으로 들려요."
+   "exKo": "\"You're wrong\" sounds aggressive."
   },
   {
    "es": "abrupto",
-   "ko": "퉁명스러운",
+   "ko": "abrupt, curt",
    "ex": "Un mensaje corto puede sonar abrupto.",
-   "exKo": "짧은 메시지는 퉁명스럽게 들릴 수 있어요."
+   "exKo": "A short message can sound abrupt."
   },
   {
    "es": "los signos de puntuación",
-   "ko": "문장부호",
+   "ko": "punctuation marks",
    "ex": "Usa los signos de puntuación correctamente.",
-   "exKo": "문장부호를 정확히 쓰세요."
+   "exKo": "Use punctuation marks correctly."
   },
   {
    "es": "la despedida",
-   "ko": "맺음말, 작별 인사",
+   "ko": "closing, farewell",
    "ex": "Un saludo y una despedida adecuados ayudan.",
-   "exKo": "적절한 인사말과 맺음말이 도움이 돼요."
+   "exKo": "An appropriate greeting and closing help."
   }
  ],
  "quiz": [

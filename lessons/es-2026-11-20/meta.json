@@ -5,6 +5,7 @@
  "es": "Hoy ha sido un día largo. Ahora solo quiero descansar.",
  "emoji": "🌙",
  "level": "A2",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "My Evening Routine in Spanish | Learn Spanish with Podcast | episode 26 | Easy Spanish",
  "youtube": "j8FTGGT_gbI",
@@ -31,7 +32,7 @@
     "head": [
      "주어",
      "대명사",
-     "예문"
+     "example"
     ],
     "rows": [
      [
@@ -69,38 +70,38 @@
    "table": {
     "head": [
      "동사",
-     "뜻",
-     "예문"
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "quitarse",
-      "(옷·신발을) 벗다",
+      "to take off (clothes, shoes)",
       "Me quito los zapatos."
      ],
      [
       "ponerse",
-      "(옷을) 입다",
+      "to put on (clothes)",
       "Me pongo las zapatillas."
      ],
      [
       "cambiarse",
-      "갈아입다",
+      "to change clothes",
       "Me cambio de ropa."
      ],
      [
       "ducharse",
-      "샤워하다",
+      "to take a shower",
       "Me ducho con agua caliente."
      ],
      [
       "secarse",
-      "몸을 닦다",
+      "to dry oneself",
       "Me seco con una toalla."
      ],
      [
       "dormirse",
-      "잠들다",
+      "to fall asleep",
       "Me estoy durmiendo."
      ]
     ]
@@ -114,7 +115,7 @@
     "head": [
      "주어",
      "표현",
-     "예문"
+     "example"
     ],
     "rows": [
      [
@@ -147,33 +148,33 @@
    "table": {
     "head": [
      "표현",
-     "뜻",
-     "예문"
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "primero",
-      "먼저",
+      "first",
       "Primero lavo la lechuga."
      ],
      [
       "después / luego",
-      "그다음",
+      "then, next",
       "Luego bato los huevos."
      ],
      [
       "finalmente",
-      "마지막으로",
+      "finally",
       "Finalmente cocino la tortilla."
      ],
      [
       "antes de + 동사원형",
-      "~하기 전에",
+      "before (doing)",
       "Antes de dormir leo un libro."
      ],
      [
       "cuando + 현재",
-      "~할 때",
+      "when",
       "Cuando termino de cenar, recojo la mesa."
      ]
     ]
@@ -187,7 +188,7 @@
     "head": [
      "원형",
      "yo 형태",
-     "예문"
+     "example"
     ],
     "rows": [
      [
@@ -226,7 +227,7 @@
     "head": [
      "주어",
      "ir a",
-     "예문"
+     "example"
     ],
     "rows": [
      [
@@ -254,23 +255,23 @@
    "table": {
     "head": [
      "표현",
-     "뜻",
-     "예문"
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "tengo que + 원형",
-      "~해야 한다",
+      "to have to",
       "Tengo que poner el despertador."
      ],
      [
       "ponlo",
-      "그걸 맞춰/놔",
+      "set it / put it",
       "Ponlo a las siete."
      ],
      [
       "necesito + 명사",
-      "~이 필요하다",
+      "to need",
       "Necesito huevos y lechuga."
      ]
     ]
@@ -281,343 +282,343 @@
  "phrases": [
   [
    "Me quito los zapatos.",
-   "신발을 벗어요."
+   "I take off my shoes."
   ],
   [
    "Me pongo ropa cómoda.",
-   "편한 옷을 입어요."
+   "I put on comfortable clothes."
   ],
   [
    "Quiero cocinar algo rápido y ligero.",
-   "빠르고 가벼운 걸 요리하고 싶어요."
+   "I want to cook something quick and light."
   ],
   [
    "Pongo la mesa.",
-   "식탁을 차려요."
+   "I set the table."
   ],
   [
    "¿Qué haces para desconectar?",
-   "머리를 식히려고 뭘 해요?"
+   "What do you do to unwind?"
   ],
   [
    "Me lavo los dientes.",
-   "양치를 해요."
+   "I brush my teeth."
   ],
   [
    "Tengo que poner el despertador.",
-   "알람을 맞춰야 해요."
+   "I have to set the alarm."
   ],
   [
    "Estoy lista para dormir.",
-   "잘 준비가 됐어요."
+   "I'm ready to sleep."
   ]
  ],
  "vocab": [
   {
    "es": "quitarse",
-   "ko": "(옷·신발을) 벗다",
+   "ko": "to take off (clothes, shoes)",
    "ex": "Me quito los zapatos.",
-   "exKo": "신발을 벗어요."
+   "exKo": "I take off my shoes."
   },
   {
    "es": "ponerse",
-   "ko": "(옷을) 입다, 신다",
+   "ko": "to put on (clothes), to put on (shoes)",
    "ex": "Me pongo las zapatillas.",
-   "exKo": "실내화를 신어요."
+   "exKo": "I put on my slippers."
   },
   {
    "es": "las zapatillas de casa",
-   "ko": "실내화",
+   "ko": "house slippers",
    "ex": "Me pongo las zapatillas de casa.",
-   "exKo": "실내화를 신어."
+   "exKo": "I put on my house slippers."
   },
   {
    "es": "cambiarse de ropa",
-   "ko": "옷을 갈아입다",
+   "ko": "to change clothes",
    "ex": "Yo me cambio de ropa.",
-   "exKo": "아니, 절대. 그건 불편해. 난 내 방에 가서 옷을 갈아입어."
+   "exKo": "No, never. That's uncomfortable. I go to my room and change my clothes."
   },
   {
    "es": "el pijama",
-   "ko": "잠옷",
+   "ko": "pajamas",
    "ex": "¿Te pones el pijama inmediatamente?",
-   "exKo": "바로 잠옷을 입어?"
+   "exKo": "Do you put on your pajamas right away?"
   },
   {
    "es": "el abrigo",
-   "ko": "외투",
+   "ko": "coat",
    "ex": "Me he quitado el abrigo.",
-   "exKo": "외투를 벗었어요."
+   "exKo": "I've taken off my coat."
   },
   {
    "es": "el perchero",
-   "ko": "옷걸이",
+   "ko": "coat rack",
    "ex": "Lo he colgado en el perchero.",
-   "exKo": "옷걸이에 걸어 놨어."
+   "exKo": "I've hung it on the coat rack."
   },
   {
    "es": "colgar",
-   "ko": "걸다",
+   "ko": "to hang",
    "ex": "Lo he colgado en el perchero.",
-   "exKo": "옷걸이에 걸어 놨어."
+   "exKo": "I've hung it on the coat rack."
   },
   {
    "es": "la cena",
-   "ko": "저녁 식사",
+   "ko": "dinner",
    "ex": "Es la hora de la cena.",
-   "exKo": "저녁 먹을 시간이에요."
+   "exKo": "It's dinner time."
   },
   {
    "es": "cenar",
-   "ko": "저녁을 먹다",
+   "ko": "to have dinner",
    "ex": "Me gusta cenar.",
-   "exKo": "저녁 먹는 걸 좋아해요."
+   "exKo": "I like having dinner."
   },
   {
    "es": "ligero",
-   "ko": "가벼운",
+   "ko": "light",
    "ex": "Quiero cocinar algo ligero.",
-   "exKo": "가벼운 걸 요리하고 싶어요."
+   "exKo": "I want to cook something light."
   },
   {
    "es": "pesado",
-   "ko": "무거운, 부담스러운",
+   "ko": "heavy",
    "ex": "Ligero es lo contrario de pesado.",
-   "exKo": "ligero는 pesado의 반대예요."
+   "exKo": "Ligero is the opposite of pesado."
   },
   {
    "es": "la ensalada",
-   "ko": "샐러드",
+   "ko": "salad",
    "ex": "Voy a preparar una ensalada.",
-   "exKo": "샐러드를 만들 거예요."
+   "exKo": "I'm going to make a salad."
   },
   {
    "es": "la tortilla francesa",
-   "ko": "프랑스식 오믈렛",
+   "ko": "French omelet",
    "ex": "Hoy voy a preparar una tortilla francesa.",
-   "exKo": "오늘은 프랑스식 오믈렛을 만들 거예요."
+   "exKo": "Today I'm going to make a French omelet."
   },
   {
    "es": "el huevo",
-   "ko": "달걀",
+   "ko": "egg",
    "ex": "Necesito huevos.",
-   "exKo": "달걀이 필요해."
+   "exKo": "I need eggs."
   },
   {
    "es": "la lechuga",
-   "ko": "상추",
+   "ko": "lettuce",
    "ex": "Necesito lechuga.",
-   "exKo": "상추가 필요해요."
+   "exKo": "I need lettuce."
   },
   {
    "es": "el tomate",
-   "ko": "토마토",
+   "ko": "tomato",
    "ex": "Corto el tomate.",
-   "exKo": "토마토를 썰어요."
+   "exKo": "I cut the tomato."
   },
   {
    "es": "el aceite de oliva",
-   "ko": "올리브유",
+   "ko": "olive oil",
    "ex": "Necesito aceite de oliva.",
-   "exKo": "올리브유가 필요해요."
+   "exKo": "I need olive oil."
   },
   {
    "es": "lavar",
-   "ko": "씻다",
+   "ko": "to wash",
    "ex": "Primero lavo la lechuga.",
-   "exKo": "먼저 상추를 씻어요."
+   "exKo": "First I wash the lettuce."
   },
   {
    "es": "cortar",
-   "ko": "썰다",
+   "ko": "to cut",
    "ex": "Corto el tomate con un cuchillo.",
-   "exKo": "칼로 토마토를 썰어요."
+   "exKo": "I cut the tomato with a knife."
   },
   {
    "es": "batir",
-   "ko": "(달걀을) 풀다",
+   "ko": "to beat (eggs)",
    "ex": "Bato los huevos en un plato.",
-   "exKo": "접시에 달걀을 풀어요."
+   "exKo": "I beat the eggs on a plate."
   },
   {
    "es": "la sartén",
-   "ko": "프라이팬",
+   "ko": "frying pan",
    "ex": "Cocino la tortilla en la sartén.",
-   "exKo": "프라이팬에 오믈렛을 부쳐요."
+   "exKo": "I cook the omelet in the pan."
   },
   {
    "es": "poner la mesa",
-   "ko": "식탁을 차리다",
+   "ko": "to set the table",
    "ex": "Ahora pongo la mesa.",
-   "exKo": "이제 식탁을 차려요."
+   "exKo": "Now I set the table."
   },
   {
    "es": "el tenedor",
-   "ko": "포크",
+   "ko": "fork",
    "ex": "Pongo el tenedor.",
-   "exKo": "포크를 놓아요."
+   "exKo": "I put out the fork."
   },
   {
    "es": "el cuchillo",
-   "ko": "칼, 나이프",
+   "ko": "knife",
    "ex": "Pongo el cuchillo.",
-   "exKo": "나이프를 놓아요."
+   "exKo": "I put out the knife."
   },
   {
    "es": "el lavavajillas",
-   "ko": "식기세척기",
+   "ko": "dishwasher",
    "ex": "Meto los platos en el lavavajillas.",
-   "exKo": "접시를 식기세척기에 넣어요."
+   "exKo": "I put the dishes in the dishwasher."
   },
   {
    "es": "recoger la mesa",
-   "ko": "식탁을 치우다",
+   "ko": "to clear the table",
    "ex": "Yo recojo la mesa.",
-   "exKo": "나는 식탁을 치워요."
+   "exKo": "I clear the table."
   },
   {
    "es": "ordenado",
-   "ko": "정리를 잘하는",
+   "ko": "tidy",
    "ex": "No soy ordenada.",
-   "exKo": "나는 정리를 잘하는 편은 아니야."
+   "exKo": "I'm not tidy."
   },
   {
    "es": "el salón",
-   "ko": "거실",
+   "ko": "living room",
    "ex": "Me gusta ir al salón.",
-   "exKo": "거실에 가는 걸 좋아해."
+   "exKo": "I like going to the living room."
   },
   {
    "es": "el sofá",
-   "ko": "소파",
+   "ko": "sofa",
    "ex": "Me siento en el sofá.",
-   "exKo": "소파에 앉아요."
+   "exKo": "I sit on the sofa."
   },
   {
    "es": "la serie",
-   "ko": "시리즈, 드라마",
+   "ko": "series, TV show",
    "ex": "A veces veo una serie en Netflix.",
-   "exKo": "가끔 넷플릭스 시리즈를 봐요."
+   "exKo": "Sometimes I watch a series on Netflix."
   },
   {
    "es": "la luz azul",
-   "ko": "블루라이트",
+   "ko": "blue light",
    "ex": "La luz azul despierta tu cerebro.",
-   "exKo": "블루라이트는 뇌를 깨워."
+   "exKo": "Blue light wakes up your brain."
   },
   {
    "es": "el sueño",
-   "ko": "잠, 졸음",
+   "ko": "sleep, sleepiness",
    "ex": "La luz del teléfono es mala para el sueño.",
-   "exKo": "휴대폰 불빛은 수면에 나빠."
+   "exKo": "The light from the phone is bad for sleep."
   },
   {
    "es": "bostezar",
-   "ko": "하품하다",
+   "ko": "to yawn",
    "ex": "Empiezo a bostezar.",
-   "exKo": "하품이 나기 시작해."
+   "exKo": "I'm starting to yawn."
   },
   {
    "es": "el espejo",
-   "ko": "거울",
+   "ko": "mirror",
    "ex": "Me miro en el espejo.",
-   "exKo": "거울을 봐요."
+   "exKo": "I look at myself in the mirror."
   },
   {
    "es": "ducharse",
-   "ko": "샤워하다",
+   "ko": "to take a shower",
    "ex": "Me gusta ducharme por la noche.",
-   "exKo": "밤에 샤워하는 걸 좋아해요."
+   "exKo": "I like showering at night."
   },
   {
    "es": "el jabón",
-   "ko": "비누",
+   "ko": "soap",
    "ex": "Uso jabón para el cuerpo.",
-   "exKo": "몸에는 비누를 써요."
+   "exKo": "I use soap for my body."
   },
   {
    "es": "el champú",
-   "ko": "샴푸",
+   "ko": "shampoo",
    "ex": "Uso champú para el pelo.",
-   "exKo": "머리에는 샴푸를 써요."
+   "exKo": "I use shampoo for my hair."
   },
   {
    "es": "la toalla",
-   "ko": "수건",
+   "ko": "towel",
    "ex": "Me seco con una toalla.",
-   "exKo": "수건으로 몸을 닦아."
+   "exKo": "I dry myself with a towel."
   },
   {
    "es": "secarse",
-   "ko": "몸을 닦다",
+   "ko": "to dry oneself",
    "ex": "Me seco bien.",
-   "exKo": "잘 닦아."
+   "exKo": "I dry myself well."
   },
   {
    "es": "la crema hidratante",
-   "ko": "보습 크림",
+   "ko": "moisturizer",
    "ex": "Me pongo crema hidratante.",
-   "exKo": "보습 크림을 발라요."
+   "exKo": "I put on moisturizer."
   },
   {
    "es": "el cepillo de dientes",
-   "ko": "칫솔",
+   "ko": "toothbrush",
    "ex": "Cojo el cepillo de dientes.",
-   "exKo": "칫솔을 잡아요."
+   "exKo": "I pick up the toothbrush."
   },
   {
    "es": "la pasta de dientes",
-   "ko": "치약",
+   "ko": "toothpaste",
    "ex": "Pongo la pasta de dientes.",
-   "exKo": "치약을 짜요."
+   "exKo": "I put on the toothpaste."
   },
   {
    "es": "enjuagarse la boca",
-   "ko": "입을 헹구다",
+   "ko": "to rinse one's mouth",
    "ex": "Me enjuago la boca con agua.",
-   "exKo": "물로 입을 헹궈요."
+   "exKo": "I rinse my mouth with water."
   },
   {
    "es": "la persiana",
-   "ko": "롤 블라인드",
+   "ko": "roller shutter, blind",
    "ex": "Bajo la persiana.",
-   "exKo": "블라인드를 내려요."
+   "exKo": "I lower the blind."
   },
   {
    "es": "la sábana",
-   "ko": "시트",
+   "ko": "sheet",
    "ex": "Abro las sábanas.",
-   "exKo": "시트를 펼쳐요."
+   "exKo": "I turn down the sheets."
   },
   {
    "es": "la almohada",
-   "ko": "베개",
+   "ko": "pillow",
    "ex": "La almohada es suave.",
-   "exKo": "베개가 부드러워."
+   "exKo": "The pillow is soft."
   },
   {
    "es": "el despertador",
-   "ko": "알람 시계",
+   "ko": "alarm clock",
    "ex": "Tengo que poner el despertador.",
-   "exKo": "알람을 맞춰야 해."
+   "exKo": "I have to set the alarm."
   },
   {
    "es": "taparse",
-   "ko": "(이불을) 덮다",
+   "ko": "to cover oneself (with blankets)",
    "ex": "Me tapo hasta el cuello.",
-   "exKo": "목까지 덮어."
+   "exKo": "I cover myself up to my neck."
   },
   {
    "es": "la mesita de noche",
-   "ko": "침대 옆 탁자",
+   "ko": "nightstand",
    "ex": "Tengo una lámpara en la mesita de noche.",
-   "exKo": "침대 옆 탁자에 램프가 있어요."
+   "exKo": "I have a lamp on the nightstand."
   },
   {
    "es": "dormirse",
-   "ko": "잠들다",
+   "ko": "to fall asleep",
    "ex": "Me estoy durmiendo.",
-   "exKo": "나 잠들고 있어."
+   "exKo": "I'm falling asleep."
   }
  ],
  "quiz": [

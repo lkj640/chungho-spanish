@@ -6,6 +6,7 @@
  "es": "No me encuentro bien hoy.",
  "emoji": "🤒",
  "level": "A2",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "Learn Spanish Quickly with Shadowing (A2) | Learn Spanish with Podcast | episode 27",
  "youtube": "rrR5aX7cYDw",
@@ -30,9 +31,9 @@
    "lead": "<b>haber</b>(현재형) + <b>과거분사</b>로 만들어요. 오늘·이번 주처럼 <b>지금과 이어지는 가까운 과거</b>를 말할 때 써요.",
    "table": {
     "head": [
-     "주어",
+     "subject",
      "haber",
-     "예문"
+     "example"
     ],
     "rows": [
      [
@@ -69,9 +70,9 @@
    "lead": "동사 어미를 떼고 <b>-ar는 -ado, -er/-ir는 -ido</b>를 붙여요.",
    "table": {
     "head": [
-     "원형",
-     "과거분사",
-     "예문"
+     "infinitive",
+     "past participle",
+     "example"
     ],
     "rows": [
      [
@@ -103,9 +104,9 @@
    "lead": "자주 쓰는 동사는 모양이 달라요. 통째로 외워 두면 편해요.",
    "table": {
     "head": [
-     "원형",
-     "과거분사",
-     "예문"
+     "infinitive",
+     "past participle",
+     "example"
     ],
     "rows": [
      [
@@ -142,29 +143,29 @@
    "lead": "<b>부정어·부사는 haber 앞</b>에 놓고, 과거분사는 haber에 붙여 두어요.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "nunca he…",
-      "한 번도 ~한 적 없다",
+      "I have never (done)…",
       "Nunca he comido sushi."
      ],
      [
       "todavía no he…",
-      "아직 ~하지 않았다",
+      "I haven't (done) … yet",
       "Todavía no he terminado."
      ],
      [
       "ya hemos…",
-      "이미 ~했다",
+      "I have already (done)…",
       "Ya hemos cenado."
      ],
      [
       "¿alguna vez has…?",
-      "~해 본 적 있어요?",
+      "Have you ever (done)…?",
       "¿Alguna vez has estado en España?"
      ]
     ]
@@ -176,29 +177,29 @@
    "lead": "증상은 <b>tener + 명사</b>, 아픈 부위는 <b>doler</b>(me duele + 단수 / me duelen + 복수), 상태는 <b>estar</b>로 말해요.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "tener fiebre / tos / gripe",
-      "열·기침·독감이 있다",
+      "to have a fever / cough / flu",
       "Tengo fiebre y tos."
      ],
      [
       "me duele + 단수",
-      "~이/가 아프다",
+      "(something) hurts",
       "Me duele la espalda."
      ],
      [
       "me duelen + 복수",
-      "~들이 아프다",
+      "(things) hurt",
       "Me duelen los pies."
      ],
      [
       "estar mareado",
-      "어지럽다",
+      "to feel dizzy",
       "Estoy mareado."
      ]
     ]
@@ -210,29 +211,29 @@
    "lead": "<b>ir a + 동사원형</b>은 곧 할 일·계획을 말해요. 약속을 제안할 땐 <b>¿Te apetece…?</b>, 약속을 정할 땐 <b>quedar</b>를 써요.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "voy a + inf.",
-      "~할 거예요",
+      "I'm going to…",
       "Voy a visitar a mis padres."
      ],
      [
       "¿Te apetece + inf.?",
-      "~하고 싶어요?",
+      "Do you feel like…?",
       "¿Te apetece ir al cine?"
      ],
      [
       "quedamos a las…",
-      "~시에 만나요",
+      "Let's meet at…",
       "Quedamos a las siete en la plaza."
      ],
      [
       "¿Qué vas a hacer…?",
-      "뭐 할 거예요?",
+      "What are you going to do…?",
       "¿Qué vas a hacer este fin de semana?"
      ]
     ]
@@ -244,29 +245,29 @@
    "lead": "<b>tener que + 동사원형</b>은 해야 하는 일, <b>deber</b>는 조언, <b>Espero que + 접속법</b>은 바람을 나타내요.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "tengo que + inf.",
-      "~해야 해요",
+      "I have to…",
       "Tengo que estudiar para un examen."
      ],
      [
       "debes + inf.",
-      "~하는 게 좋아요",
+      "you should…",
       "Debes descansar unos días."
      ],
      [
       "es importante + inf.",
-      "~하는 게 중요해요",
+      "it's important to…",
       "Es importante beber mucha agua."
      ],
      [
       "espero que + 접속법",
-      "~하기를 바라요",
+      "I hope that…",
       "Espero que te mejores pronto."
      ]
     ]
@@ -277,343 +278,343 @@
  "phrases": [
   [
    "No me encuentro bien.",
-   "몸이 안 좋아요."
+   "I don't feel well."
   ],
   [
    "Necesito pedir cita con el médico.",
-   "병원 예약을 해야 해요."
+   "I need to make a doctor's appointment."
   ],
   [
    "¿Tiene algo para el dolor de cabeza?",
-   "두통에 먹을 약 있나요?"
+   "Do you have something for a headache?"
   ],
   [
    "Espero que te mejores pronto.",
-   "빨리 나으세요."
+   "Get well soon."
   ],
   [
    "¿Te apetece ir al cine?",
-   "영화 보러 갈래요?"
+   "Do you feel like going to the movies?"
   ],
   [
    "Quedamos a las siete.",
-   "7시에 만나요."
+   "Let's meet at seven."
   ],
   [
    "Lo siento, no puedo ir.",
-   "미안해요, 못 가요."
+   "I'm sorry, I can't go."
   ],
   [
    "Nos vemos entonces.",
-   "그럼 그때 봐요."
+   "See you then."
   ]
  ],
  "vocab": [
   {
    "es": "la fiebre",
-   "ko": "열",
+   "ko": "fever",
    "ex": "Tengo fiebre y tos.",
-   "exKo": "열이 나고 기침이 나요."
+   "exKo": "I have a fever and a cough."
   },
   {
    "es": "la tos",
-   "ko": "기침",
+   "ko": "cough",
    "ex": "Tengo fiebre y tos.",
-   "exKo": "열이 나고 기침이 나요."
+   "exKo": "I have a fever and a cough."
   },
   {
    "es": "la espalda",
-   "ko": "등·허리",
+   "ko": "back",
    "ex": "Me duele la espalda.",
-   "exKo": "허리가 아파요."
+   "exKo": "My back hurts."
   },
   {
    "es": "la gripe",
-   "ko": "독감",
+   "ko": "flu",
    "ex": "Creo que tengo gripe.",
-   "exKo": "독감에 걸린 것 같아요."
+   "exKo": "I think I have the flu."
   },
   {
    "es": "el resfriado",
-   "ko": "감기",
+   "ko": "cold",
    "ex": "Solo es un resfriado.",
-   "exKo": "그냥 감기야."
+   "exKo": "It's just a cold."
   },
   {
    "es": "el médico",
-   "ko": "의사",
+   "ko": "doctor",
    "ex": "Necesito pedir cita con el médico.",
-   "exKo": "병원 진료 예약을 해야 해요."
+   "exKo": "I need to make a doctor's appointment."
   },
   {
    "es": "la cita",
-   "ko": "예약·약속",
+   "ko": "appointment; date",
    "ex": "Necesito pedir cita con el médico.",
-   "exKo": "병원 예약을 해야 해요."
+   "exKo": "I need to make a doctor's appointment."
   },
   {
    "es": "el tobillo",
-   "ko": "발목",
+   "ko": "ankle",
    "ex": "Me torcí el tobillo.",
-   "exKo": "발목을 삐었어요."
+   "exKo": "I twisted my ankle."
   },
   {
    "es": "torcerse",
-   "ko": "(발목 등을) 삐다",
+   "ko": "to twist (an ankle, etc.)",
    "ex": "Me torcí el tobillo.",
-   "exKo": "발목을 삐었어요."
+   "exKo": "I twisted my ankle."
   },
   {
    "es": "el dolor",
-   "ko": "통증",
+   "ko": "pain; ache",
    "ex": "Tengo dolor de estómago.",
-   "exKo": "배가 아파요."
+   "exKo": "I have a stomachache."
   },
   {
    "es": "el estómago",
-   "ko": "위·배",
+   "ko": "stomach; belly",
    "ex": "Tengo dolor de estómago.",
-   "exKo": "배가 아파요."
+   "exKo": "I have a stomachache."
   },
   {
    "es": "mareado",
-   "ko": "어지러운",
+   "ko": "dizzy",
    "ex": "Estoy mareado.",
-   "exKo": "어지러워요."
+   "exKo": "I feel dizzy."
   },
   {
    "es": "el dolor de cabeza",
-   "ko": "두통",
+   "ko": "headache",
    "ex": "¿Tiene algo para el dolor de cabeza?",
-   "exKo": "두통에 먹을 약 있나요?"
+   "exKo": "Do you have something for a headache?"
   },
   {
    "es": "descansar",
-   "ko": "쉬다",
+   "ko": "to rest",
    "ex": "Debes descansar unos días.",
-   "exKo": "며칠 쉬어야 해요."
+   "exKo": "You should rest for a few days."
   },
   {
    "es": "la alergia",
-   "ko": "알레르기",
+   "ko": "allergy",
    "ex": "Tengo una alergia.",
-   "exKo": "알레르기가 있어요."
+   "exKo": "I have an allergy."
   },
   {
    "es": "quemarse",
-   "ko": "데다",
+   "ko": "to burn oneself",
    "ex": "Me quemé la mano cocinando.",
-   "exKo": "요리하다가 손을 데었어요."
+   "exKo": "I burned my hand while cooking."
   },
   {
    "es": "la mano",
-   "ko": "손",
+   "ko": "hand",
    "ex": "Me quemé la mano cocinando.",
-   "exKo": "요리하다가 손을 데었어요."
+   "exKo": "I burned my hand while cooking."
   },
   {
    "es": "cocinar",
-   "ko": "요리하다",
+   "ko": "to cook",
    "ex": "Me quemé la mano cocinando.",
-   "exKo": "요리하다가 손을 데었어요."
+   "exKo": "I burned my hand while cooking."
   },
   {
    "es": "la farmacia",
-   "ko": "약국",
+   "ko": "pharmacy",
    "ex": "Voy a la farmacia.",
-   "exKo": "약국에 갈 거예요."
+   "exKo": "I'm going to the pharmacy."
   },
   {
    "es": "mejorarse",
-   "ko": "나아지다",
+   "ko": "to get better",
    "ex": "Espero que te mejores pronto.",
-   "exKo": "빨리 나으면 좋겠어요."
+   "exKo": "I hope you get better soon."
   },
   {
    "es": "beber",
-   "ko": "마시다",
+   "ko": "to drink",
    "ex": "Es importante beber mucha agua.",
-   "exKo": "물을 많이 마시는 게 중요해요."
+   "exKo": "It's important to drink a lot of water."
   },
   {
    "es": "el agua",
-   "ko": "물",
+   "ko": "water",
    "ex": "Es importante beber mucha agua.",
-   "exKo": "물을 많이 마시는 게 중요해요."
+   "exKo": "It's important to drink a lot of water."
   },
   {
    "es": "el cine",
-   "ko": "영화관",
+   "ko": "movie theater",
    "ex": "¿Te apetece ir al cine?",
-   "exKo": "영화 보러 갈래요?"
+   "exKo": "Do you feel like going to the movies?"
   },
   {
    "es": "las palomitas",
-   "ko": "팝콘",
+   "ko": "popcorn",
    "ex": "Hay palomitas.",
-   "exKo": "팝콘도 있어."
+   "exKo": "There's popcorn."
   },
   {
    "es": "quedar",
-   "ko": "만나기로 하다",
+   "ko": "to meet up; to arrange to meet",
    "ex": "Quedamos a las siete en la plaza.",
-   "exKo": "7시에 광장에서 만나요."
+   "exKo": "Let's meet at seven in the square."
   },
   {
    "es": "la plaza",
-   "ko": "광장",
+   "ko": "square; plaza",
    "ex": "Quedamos a las siete en la plaza.",
-   "exKo": "7시에 광장에서 만나요."
+   "exKo": "Let's meet at seven in the square."
   },
   {
    "es": "llegar tarde",
-   "ko": "늦게 도착하다",
+   "ko": "to arrive late",
    "ex": "No llegues tarde.",
-   "exKo": "늦지 마요."
+   "exKo": "Don't be late."
   },
   {
    "es": "el examen",
-   "ko": "시험",
+   "ko": "exam",
    "ex": "Tengo que estudiar para un examen.",
-   "exKo": "시험공부를 해야 해요."
+   "exKo": "I have to study for an exam."
   },
   {
    "es": "estudiar",
-   "ko": "공부하다",
+   "ko": "to study",
    "ex": "Tengo que estudiar para un examen.",
-   "exKo": "시험공부를 해야 해요."
+   "exKo": "I have to study for an exam."
   },
   {
    "es": "el fin de semana",
-   "ko": "주말",
+   "ko": "weekend",
    "ex": "¿Qué vas a hacer este fin de semana?",
-   "exKo": "이번 주말에 뭐 할 거예요?"
+   "exKo": "What are you going to do this weekend?"
   },
   {
    "es": "cenar",
-   "ko": "저녁 먹다",
+   "ko": "to have dinner",
    "ex": "Podemos cenar juntos mañana.",
-   "exKo": "내일 같이 저녁 먹을 수 있어요."
+   "exKo": "We can have dinner together tomorrow."
   },
   {
    "es": "juntos",
-   "ko": "함께",
+   "ko": "together",
    "ex": "Podemos cenar juntos mañana.",
-   "exKo": "내일 같이 저녁 먹을 수 있어요."
+   "exKo": "We can have dinner together tomorrow."
   },
   {
    "es": "visitar",
-   "ko": "방문하다",
+   "ko": "to visit",
    "ex": "Voy a visitar a mis padres.",
-   "exKo": "부모님을 뵈러 갈 거예요."
+   "exKo": "I'm going to visit my parents."
   },
   {
    "es": "los padres",
-   "ko": "부모님",
+   "ko": "parents",
    "ex": "Mis padres han venido de visita.",
-   "exKo": "부모님이 방문하러 오셨어요."
+   "exKo": "My parents have come to visit."
   },
   {
    "es": "simpático",
-   "ko": "친절한·호감 가는",
+   "ko": "nice; likable",
    "ex": "Son muy simpáticos.",
-   "exKo": "아주 친절한 분들이야."
+   "exKo": "They're very nice."
   },
   {
    "es": "invitar",
-   "ko": "초대하다·대접하다",
+   "ko": "to invite; to treat",
    "ex": "Te invito a un café.",
-   "exKo": "커피 한잔 살게요."
+   "exKo": "I'll treat you to a coffee."
   },
   {
    "es": "pagar",
-   "ko": "지불하다",
+   "ko": "to pay",
    "ex": "Yo pago.",
-   "exKo": "내가 낼게."
+   "exKo": "I'll pay."
   },
   {
    "es": "libre",
-   "ko": "한가한",
+   "ko": "free; available",
    "ex": "¿Estás libre el sábado?",
-   "exKo": "토요일에 시간 돼요?"
+   "exKo": "Are you free on Saturday?"
   },
   {
    "es": "desayunar",
-   "ko": "아침을 먹다",
+   "ko": "to have breakfast",
    "ex": "Hoy he desayunado café con leche.",
-   "exKo": "오늘 아침으로 카페 콘 레체를 마셨어요."
+   "exKo": "Today I had coffee with milk for breakfast."
   },
   {
    "es": "el café con leche",
-   "ko": "우유 탄 커피",
+   "ko": "coffee with milk",
    "ex": "Hoy he desayunado café con leche.",
-   "exKo": "오늘 아침으로 카페 콘 레체를 마셨어요."
+   "exKo": "Today I had coffee with milk for breakfast."
   },
   {
    "es": "el churro",
-   "ko": "추로스",
+   "ko": "churro",
    "ex": "Hoy he desayunado café con leche y churros.",
-   "exKo": "오늘 카페 콘 레체와 추로스를 먹었어요."
+   "exKo": "Today I had coffee with milk and churros."
   },
   {
    "es": "el sueño",
-   "ko": "꿈",
+   "ko": "dream",
    "ex": "Es mi sueño.",
-   "exKo": "내 꿈이야."
+   "exKo": "It's my dream."
   },
   {
    "es": "las vacaciones",
-   "ko": "휴가",
+   "ko": "vacation; holidays",
    "ex": "Necesito vacaciones.",
-   "exKo": "휴가가 필요해."
+   "exKo": "I need a vacation."
   },
   {
    "es": "los deberes",
-   "ko": "숙제",
+   "ko": "homework",
    "ex": "Todavía no he terminado mis deberes.",
-   "exKo": "아직 숙제를 다 못 끝냈어요."
+   "exKo": "I still haven't finished my homework."
   },
   {
    "es": "terminar",
-   "ko": "끝내다",
+   "ko": "to finish",
    "ex": "Todavía no he terminado mis deberes.",
-   "exKo": "아직 숙제를 다 못 끝냈어요."
+   "exKo": "I still haven't finished my homework."
   },
   {
    "es": "el museo",
-   "ko": "박물관",
+   "ko": "museum",
    "ex": "Hemos visitado el Museo del Prado.",
-   "exKo": "우리는 프라도 미술관에 가 봤어요."
+   "exKo": "We have visited the Prado Museum."
   },
   {
    "es": "la película",
-   "ko": "영화",
+   "ko": "movie; film",
    "ex": "¿Has visto la nueva película de Almodóvar?",
-   "exKo": "알모도바르의 새 영화 봤어요?"
+   "exKo": "Have you seen Almodóvar's new movie?"
   },
   {
    "es": "la cartera",
-   "ko": "지갑",
+   "ko": "wallet",
    "ex": "He perdido mi cartera.",
-   "exKo": "지갑을 잃어버렸어요."
+   "exKo": "I've lost my wallet."
   },
   {
    "es": "el dinero",
-   "ko": "돈",
+   "ko": "money",
    "ex": "Mi dinero.",
-   "exKo": "내 돈!"
+   "exKo": "My money!"
   },
   {
    "es": "el piano",
-   "ko": "피아노",
+   "ko": "piano",
    "ex": "Siempre he querido aprender a tocar el piano.",
-   "exKo": "저는 늘 피아노를 배우고 싶었어요."
+   "exKo": "I've always wanted to learn to play the piano."
   },
   {
    "es": "culto",
-   "ko": "교양 있는",
+   "ko": "cultured; well-read",
    "ex": "Soy muy culto.",
-   "exKo": "난 교양이 넘치지."
+   "exKo": "I'm very cultured."
   }
  ],
  "quiz": [
@@ -752,759 +753,759 @@
  ],
  "sections": [
   {
-   "title": "대화 시작 — 감기에 걸린 마테오",
+   "title": "Dialogue opening — Mateo has a cold",
    "lines": [
     {
      "t": 0.3,
      "s": "S",
      "es": "Bienvenido a Easy Spanish Podcast.",
-     "ko": "이지 스패니시 팟캐스트에 오신 걸 환영해요."
+     "ko": "Welcome to Easy Spanish Podcast."
     },
     {
      "t": 3.0,
      "s": "M",
      "es": "Ay, Sofía, me muero. Adiós, mundo cruel.",
-     "ko": "아, 소피아, 나 죽겠어. 안녕, 잔인한 세상아."
+     "ko": "Ah, Sofía, I'm dying. Goodbye, cruel world."
     },
     {
      "t": 11.0,
      "s": "S",
      "es": "Mateo, no seas dramático. Solo es un resfriado.",
-     "ko": "마테오, 오버하지 마. 그냥 감기야."
+     "ko": "Mateo, don't be so dramatic. It's just a cold."
     },
     {
      "t": 16.0,
      "s": "S",
      "es": "Hoy vamos a aprender a hablar de salud, hacer planes y usar el pretérito perfecto. El pasado.",
-     "ko": "오늘은 건강 이야기, 약속 잡기, 그리고 현재완료(pretérito perfecto)를 배울 거예요. 과거 말이에요."
+     "ko": "Today we're going to learn to talk about health, make plans, and use the pretérito perfecto. The past."
     },
     {
      "t": 26.0,
      "s": "M",
      "es": "Me encanta el pasado.",
-     "ko": "난 과거가 좋아."
+     "ko": "I love the past."
     },
     {
      "t": 28.5,
      "s": "S",
      "es": "Empezamos.",
-     "ko": "시작해요."
+     "ko": "Let's begin."
     }
    ]
   },
   {
-   "title": "쉐도잉 1~15 — 아플 때 쓰는 말",
+   "title": "Shadowing 1-15 — Talking about being sick",
    "lines": [
     {
      "t": 30.0,
      "s": "S",
      "es": "Frase uno.",
-     "ko": "문장 1."
+     "ko": "Sentence 1."
     },
     {
      "t": 32.0,
      "s": "S",
      "es": "No me encuentro bien hoy.",
-     "ko": "오늘은 몸이 안 좋아요."
+     "ko": "I don't feel well today."
     },
     {
      "t": 47.0,
      "s": "S",
      "es": "Frase dos.",
-     "ko": "문장 2."
+     "ko": "Sentence 2."
     },
     {
      "t": 50.6,
      "s": "S",
      "es": "Tengo fiebre y tos.",
-     "ko": "열이 나고 기침이 나요."
+     "ko": "I have a fever and a cough."
     },
     {
      "t": 69.5,
      "s": "S",
      "es": "Frase tres.",
-     "ko": "문장 3."
+     "ko": "Sentence 3."
     },
     {
      "t": 71.5,
      "s": "S",
      "es": "Me duele la espalda.",
-     "ko": "허리(등)가 아파요."
+     "ko": "My back hurts."
     },
     {
      "t": 87.5,
      "s": "M",
      "es": "Ay, mi espalda.",
-     "ko": "아, 내 허리."
+     "ko": "Ah, my back."
     },
     {
      "t": 90.0,
      "s": "S",
      "es": "Frase cuatro.",
-     "ko": "문장 4."
+     "ko": "Sentence 4."
     },
     {
      "t": 91.5,
      "s": "S",
      "es": "Creo que tengo gripe.",
-     "ko": "독감에 걸린 것 같아요."
+     "ko": "I think I have the flu."
     },
     {
      "t": 110.5,
      "s": "M",
      "es": "Es grave.",
-     "ko": "심각해."
+     "ko": "It's serious."
     },
     {
      "t": 113.0,
      "s": "S",
      "es": "Frase cinco.",
-     "ko": "문장 5."
+     "ko": "Sentence 5."
     },
     {
      "t": 114.5,
      "s": "S",
      "es": "Necesito pedir cita con el médico.",
-     "ko": "병원 진료 예약을 해야 해요."
+     "ko": "I need to make a doctor's appointment."
     },
     {
      "t": 130.0,
      "s": "S",
      "es": "Ahora, frase seis.",
-     "ko": "이제 문장 6."
+     "ko": "Now, sentence 6."
     },
     {
      "t": 132.5,
      "s": "S",
      "es": "Me torcí el tobillo.",
-     "ko": "발목을 삐었어요."
+     "ko": "I twisted my ankle."
     },
     {
      "t": 150.0,
      "s": "M",
      "es": "Auch.",
-     "ko": "아야."
+     "ko": "Ouch."
     },
     {
      "t": 152.0,
      "s": "S",
      "es": "Frase siete.",
-     "ko": "문장 7."
+     "ko": "Sentence 7."
     },
     {
      "t": 154.0,
      "s": "S",
      "es": "Tengo dolor de estómago.",
-     "ko": "배가 아파요."
+     "ko": "I have a stomachache."
     },
     {
      "t": 172.0,
      "s": "M",
      "es": "Demasiados tacos.",
-     "ko": "타코를 너무 많이 먹었어."
+     "ko": "Too many tacos."
     },
     {
      "t": 174.0,
      "s": "S",
      "es": "Frase ocho.",
-     "ko": "문장 8."
+     "ko": "Sentence 8."
     },
     {
      "t": 183.0,
      "s": "S",
      "es": "Estoy mareado.",
-     "ko": "어지러워요."
+     "ko": "I feel dizzy."
     },
     {
      "t": 192.0,
      "s": "M",
      "es": "Todo gira.",
-     "ko": "다 빙빙 돌아."
+     "ko": "Everything is spinning."
     },
     {
      "t": 195.0,
      "s": "S",
      "es": "Frase nueve.",
-     "ko": "문장 9."
+     "ko": "Sentence 9."
     },
     {
      "t": 216.4,
      "s": "S",
      "es": "¿Tiene algo para el dolor de cabeza?",
-     "ko": "두통에 먹을 약 있나요?"
+     "ko": "Do you have something for a headache?"
     },
     {
      "t": 229.0,
      "s": "M",
      "es": "Por favor.",
-     "ko": "부탁드려요."
+     "ko": "Please."
     },
     {
      "t": 231.5,
      "s": "S",
      "es": "Frase diez.",
-     "ko": "문장 10."
+     "ko": "Sentence 10."
     },
     {
      "t": 238.0,
      "s": "S",
      "es": "Debes descansar unos días.",
-     "ko": "며칠 쉬어야 해요."
+     "ko": "You should rest for a few days."
     },
     {
      "t": 253.0,
      "s": "S",
      "es": "Frase once.",
-     "ko": "문장 11."
+     "ko": "Sentence 11."
     },
     {
      "t": 267.5,
      "s": "S",
      "es": "Tengo una alergia.",
-     "ko": "알레르기가 있어요."
+     "ko": "I have an allergy."
     },
     {
      "t": 272.8,
      "s": "M",
      "es": "Achís.",
-     "ko": "에취."
+     "ko": "Achoo."
     },
     {
      "t": 277.0,
      "s": "S",
      "es": "Frase doce.",
-     "ko": "문장 12."
+     "ko": "Sentence 12."
     },
     {
      "t": 286.0,
      "s": "S",
      "es": "Me quemé la mano cocinando.",
-     "ko": "요리하다가 손을 데었어요."
+     "ko": "I burned my hand while cooking."
     },
     {
      "t": 303.0,
      "s": "M",
      "es": "Quema.",
-     "ko": "뜨거워."
+     "ko": "It burns."
     },
     {
      "t": 305.0,
      "s": "S",
      "es": "Frase trece.",
-     "ko": "문장 13."
+     "ko": "Sentence 13."
     },
     {
      "t": 307.0,
      "s": "S",
      "es": "Voy a la farmacia.",
-     "ko": "약국에 갈 거예요."
+     "ko": "I'm going to the pharmacy."
     },
     {
      "t": 326.0,
      "s": "M",
      "es": "Vuelvo pronto.",
-     "ko": "금방 올게."
+     "ko": "I'll be back soon."
     },
     {
      "t": 328.5,
      "s": "S",
      "es": "Frase catorce.",
-     "ko": "문장 14."
+     "ko": "Sentence 14."
     },
     {
      "t": 339.0,
      "s": "S",
      "es": "Es importante beber mucha agua.",
-     "ko": "물을 많이 마시는 게 중요해요."
+     "ko": "It's important to drink a lot of water."
     },
     {
      "t": 354.0,
      "s": "S",
      "es": "Frase quince.",
-     "ko": "문장 15."
+     "ko": "Sentence 15."
     },
     {
      "t": 363.0,
      "s": "S",
      "es": "Espero que te mejores pronto.",
-     "ko": "빨리 나으면 좋겠어요."
+     "ko": "I hope you get better soon."
     }
    ]
   },
   {
-   "title": "쉐도잉 16~25 — 약속 잡기와 거절",
+   "title": "Shadowing 16-25 — Making plans and turning them down",
    "lines": [
     {
      "t": 379.0,
      "s": "M",
      "es": "Hola, Sofía. ¿Ya estoy bien? ¿Hacemos planes?",
-     "ko": "안녕, 소피아. 나 이제 괜찮지? 우리 약속 잡을까?"
+     "ko": "Hi, Sofía. Am I better now? Shall we make plans?"
     },
     {
      "t": 383.0,
      "s": "S",
      "es": "Claro que sí. Vamos a practicar.",
-     "ko": "물론이죠. 연습해 봐요."
+     "ko": "Of course. Let's practice."
     },
     {
      "t": 386.0,
      "s": "S",
      "es": "Frase dieciséis.",
-     "ko": "문장 16."
+     "ko": "Sentence 16."
     },
     {
      "t": 402.0,
      "s": "S",
      "es": "¿Te apetece ir al cine?",
-     "ko": "영화 보러 갈래요?"
+     "ko": "Do you feel like going to the movies?"
     },
     {
      "t": 418.0,
      "s": "M",
      "es": "Hay palomitas.",
-     "ko": "팝콘도 있어."
+     "ko": "There's popcorn."
     },
     {
      "t": 419.5,
      "s": "S",
      "es": "Frase diecisiete.",
-     "ko": "문장 17."
+     "ko": "Sentence 17."
     },
     {
      "t": 431.0,
      "s": "S",
      "es": "Quedamos a las siete en la plaza.",
-     "ko": "7시에 광장에서 만나요."
+     "ko": "Let's meet at seven in the square."
     },
     {
      "t": 444.5,
      "s": "S",
      "es": "No llegues tarde.",
-     "ko": "늦지 마요."
+     "ko": "Don't be late."
     },
     {
      "t": 447.0,
      "s": "S",
      "es": "Frase dieciocho.",
-     "ko": "문장 18."
+     "ko": "Sentence 18."
     },
     {
      "t": 461.0,
      "s": "S",
      "es": "Lo siento, no puedo ir.",
-     "ko": "미안해요, 못 가요."
+     "ko": "I'm sorry, I can't go."
     },
     {
      "t": 470.5,
      "s": "M",
      "es": "Tengo fútbol.",
-     "ko": "축구가 있어."
+     "ko": "I have soccer."
     },
     {
      "t": 474.0,
      "s": "S",
      "es": "Frase diecinueve.",
-     "ko": "문장 19."
+     "ko": "Sentence 19."
     },
     {
      "t": 490.0,
      "s": "S",
      "es": "Tengo que estudiar para un examen.",
-     "ko": "시험공부를 해야 해요."
+     "ko": "I have to study for an exam."
     },
     {
      "t": 511.0,
      "s": "M",
      "es": "Es difícil.",
-     "ko": "어려워."
+     "ko": "It's hard."
     },
     {
      "t": 513.0,
      "s": "S",
      "es": "Frase veinte.",
-     "ko": "문장 20."
+     "ko": "Sentence 20."
     },
     {
      "t": 515.5,
      "s": "S",
      "es": "¿Qué vas a hacer este fin de semana?",
-     "ko": "이번 주말에 뭐 할 거예요?"
+     "ko": "What are you going to do this weekend?"
     },
     {
      "t": 537.5,
      "s": "M",
      "es": "Fiesta.",
-     "ko": "파티!"
+     "ko": "Party!"
     },
     {
      "t": 539.5,
      "s": "S",
      "es": "Frase veintiuno.",
-     "ko": "문장 21."
+     "ko": "Sentence 21."
     },
     {
      "t": 553.0,
      "s": "S",
      "es": "Podemos cenar juntos mañana.",
-     "ko": "내일 같이 저녁 먹을 수 있어요."
+     "ko": "We can have dinner together tomorrow."
     },
     {
      "t": 571.5,
      "s": "S",
      "es": "Frase veintidós.",
-     "ko": "문장 22."
+     "ko": "Sentence 22."
     },
     {
      "t": 575.0,
      "s": "S",
      "es": "Voy a visitar a mis padres.",
-     "ko": "부모님을 뵈러 갈 거예요."
+     "ko": "I'm going to visit my parents."
     },
     {
      "t": 597.0,
      "s": "M",
      "es": "Son muy simpáticos.",
-     "ko": "아주 친절한 분들이야."
+     "ko": "They're very nice."
     },
     {
      "t": 600.0,
      "s": "S",
      "es": "Frase veintitrés.",
-     "ko": "문장 23."
+     "ko": "Sentence 23."
     },
     {
      "t": 609.0,
      "s": "S",
      "es": "Te invito a un café.",
-     "ko": "커피 한잔 살게요."
+     "ko": "I'll treat you to a coffee."
     },
     {
      "t": 625.0,
      "s": "M",
      "es": "Yo pago.",
-     "ko": "내가 낼게."
+     "ko": "I'll pay."
     },
     {
      "t": 627.0,
      "s": "S",
      "es": "Frase veinticuatro.",
-     "ko": "문장 24."
+     "ko": "Sentence 24."
     },
     {
      "t": 633.0,
      "s": "S",
      "es": "¿Estás libre el sábado?",
-     "ko": "토요일에 시간 돼요?"
+     "ko": "Are you free on Saturday?"
     },
     {
      "t": 646.0,
      "s": "S",
      "es": "Frase veinticinco.",
-     "ko": "문장 25."
+     "ko": "Sentence 25."
     },
     {
      "t": 653.0,
      "s": "S",
      "es": "Nos vemos entonces.",
-     "ko": "그럼 그때 봐요."
+     "ko": "See you then."
     }
    ]
   },
   {
-   "title": "쉐도잉 26~40 — 현재완료 (pretérito perfecto)",
+   "title": "Shadowing 26-40 — Present perfect (pretérito perfecto)",
    "lines": [
     {
      "t": 661.0,
      "s": "S",
      "es": "Y ahora el pasado reciente.",
-     "ko": "이제 가까운 과거를 연습해요."
+     "ko": "And now the recent past."
     },
     {
      "t": 664.8,
      "s": "S",
      "es": "¿Qué has hecho hoy, Mateo?",
-     "ko": "마테오, 오늘 뭐 했어요?"
+     "ko": "What have you done today, Mateo?"
     },
     {
      "t": 668.0,
      "s": "M",
      "es": "He hecho muchas cosas.",
-     "ko": "나 많은 걸 했어."
+     "ko": "I've done lots of things."
     },
     {
      "t": 670.5,
      "s": "S",
      "es": "Escucha.",
-     "ko": "들어 봐요."
+     "ko": "Listen."
     },
     {
      "t": 671.5,
      "s": "S",
      "es": "Frase veintiséis.",
-     "ko": "문장 26."
+     "ko": "Sentence 26."
     },
     {
      "t": 674.0,
      "s": "S",
      "es": "Hoy he desayunado café con leche.",
-     "ko": "오늘 아침으로 카페 콘 레체를 마셨어요."
+     "ko": "Today I had coffee with milk for breakfast."
     },
     {
      "t": 693.0,
      "s": "M",
      "es": "Y churros.",
-     "ko": "그리고 추로스도."
+     "ko": "And churros."
     },
     {
      "t": 695.0,
      "s": "S",
      "es": "Frase veintisiete.",
-     "ko": "문장 27."
+     "ko": "Sentence 27."
     },
     {
      "t": 714.8,
      "s": "S",
      "es": "¿Alguna vez has estado en España?",
-     "ko": "스페인에 가 본 적 있어요?"
+     "ko": "Have you ever been to Spain?"
     },
     {
      "t": 726.0,
      "s": "M",
      "es": "Es mi sueño.",
-     "ko": "내 꿈이야."
+     "ko": "It's my dream."
     },
     {
      "t": 728.5,
      "s": "S",
      "es": "Frase veintiocho.",
-     "ko": "문장 28."
+     "ko": "Sentence 28."
     },
     {
      "t": 743.0,
      "s": "S",
      "es": "Esta semana he trabajado mucho.",
-     "ko": "이번 주에 일을 많이 했어요."
+     "ko": "I've worked a lot this week."
     },
     {
      "t": 756.0,
      "s": "M",
      "es": "Necesito vacaciones.",
-     "ko": "휴가가 필요해."
+     "ko": "I need a vacation."
     },
     {
      "t": 759.0,
      "s": "S",
      "es": "Frase veintinueve.",
-     "ko": "문장 29."
+     "ko": "Sentence 29."
     },
     {
      "t": 781.6,
      "s": "S",
      "es": "Todavía no he terminado mis deberes.",
-     "ko": "아직 숙제를 다 못 끝냈어요."
+     "ko": "I still haven't finished my homework."
     },
     {
      "t": 791.0,
      "s": "S",
      "es": "Frase treinta.",
-     "ko": "문장 30."
+     "ko": "Sentence 30."
     },
     {
      "t": 812.0,
      "s": "S",
      "es": "Hemos visitado el Museo del Prado.",
-     "ko": "우리는 프라도 미술관에 가 봤어요."
+     "ko": "We have visited the Prado Museum."
     },
     {
      "t": 826.0,
      "s": "M",
      "es": "Es arte puro.",
-     "ko": "순수한 예술이야."
+     "ko": "It's pure art."
     },
     {
      "t": 828.5,
      "s": "S",
      "es": "Frase treinta y uno.",
-     "ko": "문장 31."
+     "ko": "Sentence 31."
     },
     {
      "t": 841.0,
      "s": "S",
      "es": "¿Has visto la nueva película de Almodóvar?",
-     "ko": "알모도바르의 새 영화 봤어요?"
+     "ko": "Have you seen Almodóvar's new movie?"
     },
     {
      "t": 864.5,
      "s": "S",
      "es": "Frase treinta y dos.",
-     "ko": "문장 32."
+     "ko": "Sentence 32."
     },
     {
      "t": 873.0,
      "s": "S",
      "es": "Nunca he comido sushi.",
-     "ko": "저는 스시를 먹어 본 적이 없어요."
+     "ko": "I have never eaten sushi."
     },
     {
      "t": 884.5,
      "s": "M",
      "es": "Está bueno.",
-     "ko": "맛있어."
+     "ko": "It's good."
     },
     {
      "t": 886.5,
      "s": "S",
      "es": "Frase treinta y tres.",
-     "ko": "문장 33."
+     "ko": "Sentence 33."
     },
     {
      "t": 903.0,
      "s": "S",
      "es": "Ella ha comprado un coche nuevo.",
-     "ko": "그녀는 새 차를 샀어요."
+     "ko": "She has bought a new car."
     },
     {
      "t": 916.0,
      "s": "M",
      "es": "Un Ferrari seguro.",
-     "ko": "분명 페라리일걸."
+     "ko": "A Ferrari, surely."
     },
     {
      "t": 918.0,
      "s": "S",
      "es": "Frase treinta y cuatro.",
-     "ko": "문장 34."
+     "ko": "Sentence 34."
     },
     {
      "t": 929.5,
      "s": "S",
      "es": "Mis padres han venido de visita.",
-     "ko": "부모님이 방문하러 오셨어요."
+     "ko": "My parents have come to visit."
     },
     {
      "t": 941.5,
      "s": "S",
      "es": "Frase treinta y cinco.",
-     "ko": "문장 35."
+     "ko": "Sentence 35."
     },
     {
      "t": 949.5,
      "s": "S",
      "es": "¿Has hablado con Juan hoy?",
-     "ko": "오늘 후안과 얘기했어요?"
+     "ko": "Have you talked to Juan today?"
     },
     {
      "t": 963.0,
      "s": "M",
      "es": "¿Qué ha dicho?",
-     "ko": "뭐라고 했어?"
+     "ko": "What did he say?"
     },
     {
      "t": 965.5,
      "s": "S",
      "es": "Frase treinta y seis.",
-     "ko": "문장 36."
+     "ko": "Sentence 36."
     },
     {
      "t": 982.6,
      "s": "S",
      "es": "He perdido mi cartera, no la encuentro.",
-     "ko": "지갑을 잃어버렸어요, 못 찾겠어요."
+     "ko": "I've lost my wallet, I can't find it."
     },
     {
      "t": 998.5,
      "s": "M",
      "es": "Mi dinero.",
-     "ko": "내 돈!"
+     "ko": "My money!"
     },
     {
      "t": 1000.5,
      "s": "S",
      "es": "Frase treinta y siete.",
-     "ko": "문장 37."
+     "ko": "Sentence 37."
     },
     {
      "t": 1005.0,
      "s": "S",
      "es": "Ya hemos cenado.",
-     "ko": "우리는 벌써 저녁을 먹었어요."
+     "ko": "We've already had dinner."
     },
     {
      "t": 1015.5,
      "s": "S",
      "es": "Frase treinta y ocho.",
-     "ko": "문장 38."
+     "ko": "Sentence 38."
     },
     {
      "t": 1018.0,
      "s": "S",
      "es": "¿Qué has hecho este fin de semana?",
-     "ko": "이번 주말에 뭐 했어요?"
+     "ko": "What did you do this weekend?"
     },
     {
      "t": 1038.0,
      "s": "S",
      "es": "Frase treinta y nueve.",
-     "ko": "문장 39."
+     "ko": "Sentence 39."
     },
     {
      "t": 1056.0,
      "s": "S",
      "es": "He leído un libro muy interesante.",
-     "ko": "아주 흥미로운 책을 읽었어요."
+     "ko": "I've read a very interesting book."
     },
     {
      "t": 1070.0,
      "s": "M",
      "es": "Soy muy culto.",
-     "ko": "난 교양이 넘치지."
+     "ko": "I'm very cultured."
     },
     {
      "t": 1073.5,
      "s": "S",
      "es": "Frase cuarenta.",
-     "ko": "문장 40."
+     "ko": "Sentence 40."
     },
     {
      "t": 1086.0,
      "s": "S",
      "es": "Siempre he querido aprender a tocar el piano.",
-     "ko": "저는 늘 피아노를 배우고 싶었어요."
+     "ko": "I've always wanted to learn to play the piano."
     },
     {
      "t": 1100.5,
      "s": "M",
      "es": "Do, re, mi.",
-     "ko": "도, 레, 미."
+     "ko": "Do, re, mi."
     }
    ]
   },
   {
-   "title": "마무리",
+   "title": "Wrap-up",
    "lines": [
     {
      "t": 1103.0,
      "s": "S",
      "es": "Muy bien, Mateo. ¿Has trabajado mucho hoy?",
-     "ko": "잘했어요, 마테오. 오늘 열심히 했어요?"
+     "ko": "Well done, Mateo. Have you worked hard today?"
     },
     {
      "t": 1108.0,
      "s": "M",
      "es": "Sí, he aprendido mucho y ya no me duele la cabeza.",
-     "ko": "응, 많이 배웠고 이제 머리도 안 아파."
+     "ko": "Yes, I've learned a lot and my head doesn't hurt anymore."
     },
     {
      "t": 1112.5,
      "s": "S",
      "es": "Excelente. Nos vemos en el próximo episodio de Easy Spanish Podcast.",
-     "ko": "훌륭해요. 다음 이지 스패니시 팟캐스트 에피소드에서 만나요."
+     "ko": "Excellent. See you in the next episode of Easy Spanish Podcast."
     },
     {
      "t": 1118.0,
      "s": "M",
      "es": "Adiós, amigos, hasta la próxima.",
-     "ko": "안녕, 친구들, 다음에 또 만나요."
+     "ko": "Bye, friends, until next time."
     }
    ]
   }

@@ -5,6 +5,7 @@
  "es": "Hecho es mejor que perfecto.",
  "emoji": "⏳",
  "level": "B1-B2",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "The Importance of Time Management | Learn español with Podcast | episode 68 | Easy Spanish",
  "youtube": "4qvTt_H_I2E",
@@ -29,45 +30,45 @@
    "lead": "조언·지시는 <b>명령법</b>으로 해요. -ar 동사는 <b>-e</b>, -er/-ir 동사는 <b>-a</b>로 끝나는 형태(긍정 tú 명령은 3인칭 현재형과 같아요).",
    "table": {
     "head": [
-     "동사",
-     "tú 명령 (긍정)",
-     "뜻"
+     "verb",
+     "tú command (affirmative)",
+     "meaning"
     ],
     "rows": [
      [
       "apagar",
       "apaga las notificaciones",
-      "알림을 꺼라"
+      "turn off the notifications"
      ],
      [
       "cerrar",
       "cierra las pestañas",
-      "탭을 닫아라"
+      "close the tabs"
      ],
      [
       "dedicar",
       "dedica diez minutos",
-      "10분을 쏟아라"
+      "set aside ten minutes"
      ],
      [
       "planificar",
       "planifica tu día",
-      "하루를 계획해라"
+      "plan your day"
      ],
      [
       "aprender",
       "aprende a decir no",
-      "거절하는 법을 배워라"
+      "learn to say no"
      ],
      [
       "utilizar",
       "utiliza herramientas",
-      "도구를 활용해라"
+      "use tools"
      ],
      [
       "revisar",
       "revisa tu sistema",
-      "점검해라"
+      "review your system"
      ]
     ]
    },
@@ -79,19 +80,19 @@
    "examples": [
     [
      "Es una habilidad fundamental para cualquier persona.",
-     "누구에게나 기본이 되는 능력이에요."
+     "It's a fundamental skill for anyone."
     ],
     [
      "Es un proceso continuo.",
-     "계속 이어지는 과정이에요."
+     "It's an ongoing process."
     ],
     [
      "La procrastinación es el enemigo número uno.",
-     "미루기는 가장 큰 적이에요."
+     "Procrastination is the number one enemy."
     ],
     [
      "Es cuestión de flexibilidad.",
-     "유연성의 문제예요."
+     "It's a matter of flexibility."
     ]
    ]
   },
@@ -101,19 +102,19 @@
    "examples": [
     [
      "Primero, planifica tu día la noche anterior.",
-     "첫째, 전날 밤에 하루를 계획하세요."
+     "First, plan your day the night before."
     ],
     [
      "Segundo, aprende a decir no.",
-     "둘째, 거절하는 법을 배우세요."
+     "Second, learn to say no."
     ],
     [
      "Tercero, evita la perfección.",
-     "셋째, 완벽함을 피하세요."
+     "Third, avoid perfection."
     ],
     [
      "Y finalmente, revisa tu sistema regularmente.",
-     "마지막으로 정기적으로 점검하세요."
+     "And finally, review your system regularly."
     ]
    ],
    "tip": "el siguiente paso(다음 단계) · el primer paso(첫걸음) — 남성 단수 명사 앞에서 primero/tercero는 primer/tercer로 줄어요."
@@ -124,19 +125,19 @@
    "examples": [
     [
      "Sé consciente de cómo usas tu tiempo.",
-     "시간을 어떻게 쓰는지 의식하세요."
+     "Be aware of how you use your time."
     ],
     [
      "No se trata solo de trabajar más.",
-     "더 많이 일하는 것만의 문제가 아니에요."
+     "It's not just about working more."
     ],
     [
      "Aprende a delegar.",
-     "위임하는 법을 배우세요."
+     "Learn to delegate."
     ],
     [
      "Se enfoca en lo que importa.",
-     "중요한 것에 집중해요."
+     "It focuses on what matters."
     ]
    ],
    "tip": "aprender a + 동사원형 · empezar a + 동사원형 · dividir en + 명사 · hablar de + 명사"
@@ -147,19 +148,19 @@
    "examples": [
     [
      "Espero que nuestros oyentes puedan empezar hoy mismo.",
-     "청취자 여러분이 오늘 바로 시작할 수 있기를 바라요."
+     "I hope our listeners can start today."
     ],
     [
      "Es útil que sean SMART.",
-     "SMART하면 유용해요."
+     "It's useful for them to be SMART."
     ],
     [
      "Esperamos que este episodio les haya dado las herramientas.",
-     "이번 에피소드가 도구를 주었기를 바라요."
+     "We hope this episode has given you the tools."
     ],
     [
      "Encuentra una que funcione para ti.",
-     "나에게 맞는 것을 찾으세요."
+     "Find one that works for you."
     ]
    ],
    "tip": "un/una que + 접속법 — 아직 정해지지 않은 대상을 가리킬 때: Encuentra una herramienta que funcione para ti."
@@ -170,19 +171,19 @@
    "examples": [
     [
      "Necesitamos saber dónde se nos va el tiempo.",
-     "시간이 어디로 새는지 알아야 해요."
+     "We need to know where our time is going."
     ],
     [
      "A veces me olvido de descansar.",
-     "가끔 쉬는 걸 잊어요."
+     "Sometimes I forget to rest."
     ],
     [
      "Nos quedamos estancados tratando de ser perfectos.",
-     "완벽하려다 막혀 버려요."
+     "We get stuck trying to be perfect."
     ],
     [
      "Te despertarás con un plan claro.",
-     "분명한 계획과 함께 깨어날 거예요."
+     "You'll wake up with a clear plan."
     ]
    ]
   },
@@ -191,39 +192,39 @@
    "lead": "대화를 이끄는 연결어를 익혀 두면 듣기와 말하기가 모두 쉬워져요.",
    "table": {
     "head": [
-     "연결어",
-     "뜻",
-     "예"
+     "connector",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "una vez que",
-      "일단 ~하면",
+      "once (something happens)",
       "Una vez que empiezas, sigues adelante."
      ],
      [
       "en lugar de",
-      "~ 대신에",
+      "instead of",
       "en lugar de cada vez que llega uno nuevo"
      ],
      [
       "en resumen / para resumir",
-      "요약하면",
+      "in short / to sum up",
       "Así que, para resumir…"
      ],
      [
       "a largo plazo",
-      "장기적으로",
+      "in the long run",
       "a largo plazo aprender a delegar…"
      ],
      [
       "sino",
-      "~가 아니라",
+      "but rather",
       "no solo X, sino Y"
      ],
      [
       "hablando de",
-      "~ 얘기가 나왔으니",
+      "speaking of",
       "Y hablando de paz…"
      ]
     ]
@@ -233,373 +234,373 @@
  "phrases": [
   [
    "Es una habilidad fundamental para cualquier persona.",
-   "누구에게나 기본이 되는 능력이에요."
+   "It's a fundamental skill for anyone."
   ],
   [
    "Todos tenemos las mismas 24 horas al día.",
-   "우리 모두 하루 24시간이 똑같아요."
+   "We all have the same 24 hours a day."
   ],
   [
    "Necesitamos saber dónde se nos va el tiempo.",
-   "시간이 어디로 새는지 알아야 해요."
+   "We need to know where our time is going."
   ],
   [
    "Si no sabes a dónde vas, cualquier camino te servirá.",
-   "어디로 가는지 모르면 어떤 길이든 괜찮겠죠."
+   "If you don't know where you're going, any road will do."
   ],
   [
    "Hecho es mejor que perfecto.",
-   "완벽한 것보다 끝낸 것이 낫습니다."
+   "Done is better than perfect."
   ],
   [
    "Decir no te permite decir sí a lo que realmente importa.",
-   "거절은 정말 중요한 것에 '네'라고 하게 해 줘요."
+   "Saying no lets you say yes to what really matters."
   ],
   [
    "Es mejor hacer una cosa a la vez y terminarla.",
-   "한 번에 하나씩 끝내는 게 나아요."
+   "It's better to do one thing at a time and finish it."
   ],
   [
    "Sé amable contigo mismo durante el proceso.",
-   "그 과정에서 자신에게 친절하세요."
+   "Be kind to yourself along the way."
   ]
  ],
  "vocab": [
   {
    "es": "la gestión del tiempo",
-   "ko": "시간 관리",
+   "ko": "time management",
    "ex": "La gestión del tiempo es una habilidad fundamental.",
-   "exKo": "시간 관리는 기본이 되는 능력이에요."
+   "exKo": "Time management is a fundamental skill."
   },
   {
    "es": "abrumado/a",
-   "ko": "압도당한, 벅찬",
+   "ko": "overwhelmed",
    "ex": "Me siento abrumado con tantas tareas.",
-   "exKo": "할 일이 너무 많아 벅차요."
+   "exKo": "I feel overwhelmed with so many tasks."
   },
   {
    "es": "el estrés",
-   "ko": "스트레스",
+   "ko": "stress",
    "ex": "Quiero reducir el estrés.",
-   "exKo": "스트레스를 줄이고 싶어요."
+   "exKo": "I want to reduce stress."
   },
   {
    "es": "la ansiedad",
-   "ko": "불안",
+   "ko": "anxiety",
    "ex": "Esto nos causa estrés y ansiedad.",
-   "exKo": "이것은 우리에게 스트레스와 불안을 줘요."
+   "exKo": "This causes us stress and anxiety."
   },
   {
    "es": "el plazo",
-   "ko": "기한, 마감",
+   "ko": "deadline, time limit",
    "ex": "Perdí el plazo del informe.",
-   "exKo": "보고서 마감을 놓쳤어요."
+   "exKo": "I missed the deadline for the report."
   },
   {
    "es": "el agotamiento",
-   "ko": "탈진, 소진",
+   "ko": "exhaustion, burnout",
    "ex": "El exceso de trabajo lleva al agotamiento.",
-   "exKo": "과로는 탈진으로 이어져요."
+   "exKo": "Overwork leads to exhaustion."
   },
   {
    "es": "atrasado/a",
-   "ko": "뒤처진, 늦은",
+   "ko": "behind, late",
    "ex": "Me siento siempre atrasado.",
-   "exKo": "늘 뒤처진 느낌이에요."
+   "exKo": "I always feel behind."
   },
   {
    "es": "la meta",
-   "ko": "목표, 결승선",
+   "ko": "goal, finish line",
    "ex": "Una carrera sin línea de meta.",
-   "exKo": "결승선 없는 달리기."
+   "exKo": "A race with no finish line."
   },
   {
    "es": "el objetivo",
-   "ko": "목표",
+   "ko": "goal, objective",
    "ex": "Establece objetivos claros.",
-   "exKo": "분명한 목표를 세우세요."
+   "exKo": "Set clear goals."
   },
   {
    "es": "la conciencia",
-   "ko": "자각, 의식",
+   "ko": "awareness",
    "ex": "El primer paso es la conciencia.",
-   "exKo": "첫걸음은 자각이에요."
+   "exKo": "The first step is awareness."
   },
   {
    "es": "el registro",
-   "ko": "기록",
+   "ko": "log, record",
    "ex": "Lleva un registro de tu tiempo.",
-   "exKo": "시간 기록을 남기세요."
+   "exKo": "Keep a log of your time."
   },
   {
    "es": "anotar",
-   "ko": "적어 두다",
+   "ko": "to write down",
    "ex": "Anota todo lo que haces.",
-   "exKo": "하는 일을 전부 적어 두세요."
+   "exKo": "Write down everything you do."
   },
   {
    "es": "revelador/a",
-   "ko": "깨닫게 해 주는",
+   "ko": "revealing, eye-opening",
    "ex": "Es muy revelador.",
-   "exKo": "아주 많은 걸 알려 줘요."
+   "exKo": "It's very revealing."
   },
   {
    "es": "el ladrón de tiempo",
-   "ko": "시간 도둑",
+   "ko": "time thief",
    "ex": "Las redes sociales son un ladrón de tiempo.",
-   "exKo": "SNS는 시간 도둑이에요."
+   "exKo": "Social media is a time thief."
   },
   {
    "es": "lograr",
-   "ko": "이루다, 달성하다",
+   "ko": "to achieve, to accomplish",
    "ex": "¿Qué quieres lograr?",
-   "exKo": "무엇을 이루고 싶나요?"
+   "exKo": "What do you want to achieve?"
   },
   {
    "es": "el enfoque",
-   "ko": "집중, 초점",
+   "ko": "focus",
    "ex": "Esto te ayuda a mantener el enfoque.",
-   "exKo": "이렇게 하면 집중을 유지할 수 있어요."
+   "exKo": "This helps you stay focused."
   },
   {
    "es": "medible",
-   "ko": "측정 가능한",
+   "ko": "measurable",
    "ex": "Un objetivo medible.",
-   "exKo": "측정 가능한 목표."
+   "exKo": "A measurable goal."
   },
   {
    "es": "alcanzable",
-   "ko": "달성 가능한",
+   "ko": "achievable",
    "ex": "Las metas deben ser alcanzables.",
-   "exKo": "목표는 달성 가능해야 해요."
+   "exKo": "Goals must be achievable."
   },
   {
    "es": "realista",
-   "ko": "현실적인",
+   "ko": "realistic",
    "ex": "Esto lo hace más realista.",
-   "exKo": "그러면 더 현실적이에요."
+   "exKo": "This makes it more realistic."
   },
   {
    "es": "la priorización",
-   "ko": "우선순위 정하기",
+   "ko": "prioritization",
    "ex": "Ahí entra la priorización.",
-   "exKo": "거기서 우선순위 정하기가 필요해요."
+   "exKo": "That's where prioritization comes in."
   },
   {
    "es": "urgente",
-   "ko": "급한",
+   "ko": "urgent",
    "ex": "Esta tarea es urgente.",
-   "exKo": "이 일은 급해요."
+   "exKo": "This task is urgent."
   },
   {
    "es": "posponer",
-   "ko": "미루다",
+   "ko": "to put off, to postpone",
    "ex": "Siempre pospongo las tareas difíciles.",
-   "exKo": "어려운 일은 늘 미뤄요."
+   "exKo": "I always put off difficult tasks."
   },
   {
    "es": "delegar",
-   "ko": "위임하다",
+   "ko": "to delegate",
    "ex": "Intenta delegar esa tarea.",
-   "exKo": "그 일은 위임해 보세요."
+   "exKo": "Try to delegate that task."
   },
   {
    "es": "eliminar",
-   "ko": "없애다",
+   "ko": "to eliminate",
    "ex": "Elimina lo que no importa.",
-   "exKo": "중요하지 않은 건 없애세요."
+   "exKo": "Eliminate what doesn't matter."
   },
   {
    "es": "la procrastinación",
-   "ko": "미루는 습관",
+   "ko": "procrastination",
    "ex": "La procrastinación es el enemigo número uno.",
-   "exKo": "미루기는 가장 큰 적이에요."
+   "exKo": "Procrastination is the number one enemy."
   },
   {
    "es": "procrastinar",
-   "ko": "미루다",
+   "ko": "to procrastinate",
    "ex": "Procrastinamos cuando la tarea es enorme.",
-   "exKo": "일이 클 때 우리는 미뤄요."
+   "exKo": "We procrastinate when the task is huge."
   },
   {
    "es": "manejable",
-   "ko": "다룰 만한",
+   "ko": "manageable",
    "ex": "Divide la tarea en partes manejables.",
-   "exKo": "일을 다룰 만한 단위로 나누세요."
+   "exKo": "Divide the task into manageable parts."
   },
   {
    "es": "el esquema",
-   "ko": "개요, 윤곽",
+   "ko": "outline",
    "ex": "Crea un esquema del informe.",
-   "exKo": "보고서 개요를 만드세요."
+   "exKo": "Create an outline of the report."
   },
   {
    "es": "el logro",
-   "ko": "성취",
+   "ko": "accomplishment",
    "ex": "Cada parte se siente como un logro.",
-   "exKo": "각 부분이 성취처럼 느껴져요."
+   "exKo": "Each part feels like an accomplishment."
   },
   {
    "es": "comprometerse a",
-   "ko": "~하기로 약속하다",
+   "ko": "to commit to (doing)",
    "ex": "Comprométete a trabajar cinco minutos.",
-   "exKo": "5분 일하기로 약속하세요."
+   "exKo": "Commit to working for five minutes."
   },
   {
    "es": "el descanso",
-   "ko": "휴식",
+   "ko": "break, rest",
    "ex": "Toma un descanso de cinco minutos.",
-   "exKo": "5분 쉬세요."
+   "exKo": "Take a five-minute break."
   },
   {
    "es": "la concentración",
-   "ko": "집중력",
+   "ko": "concentration",
    "ex": "Mejora tu concentración.",
-   "exKo": "집중력을 높이세요."
+   "exKo": "Improve your concentration."
   },
   {
    "es": "revitalizar",
-   "ko": "활력을 되찾게 하다",
+   "ko": "to revitalize",
    "ex": "Un descanso puede revitalizarte.",
-   "exKo": "휴식이 활력을 되찾아 줄 수 있어요."
+   "exKo": "A break can revitalize you."
   },
   {
    "es": "quemado/a",
-   "ko": "녹초가 된(번아웃)",
+   "ko": "burned out",
    "ex": "Termino quemado si no descanso.",
-   "exKo": "쉬지 않으면 녹초가 돼요."
+   "exKo": "I end up burned out if I don't rest."
   },
   {
    "es": "la distracción",
-   "ko": "산만함, 방해",
+   "ko": "distraction",
    "ex": "Las distracciones son un gran problema.",
-   "exKo": "산만함은 큰 문제예요."
+   "exKo": "Distractions are a big problem."
   },
   {
    "es": "las notificaciones",
-   "ko": "알림",
+   "ko": "notifications",
    "ex": "Apaga las notificaciones del teléfono.",
-   "exKo": "휴대폰 알림을 끄세요."
+   "exKo": "Turn off your phone notifications."
   },
   {
    "es": "la pestaña",
-   "ko": "(브라우저) 탭",
+   "ko": "(browser) tab",
    "ex": "Cierra las pestañas que no necesitas.",
-   "exKo": "필요 없는 탭을 닫으세요."
+   "exKo": "Close the tabs you don't need."
   },
   {
    "es": "los auriculares",
-   "ko": "헤드폰, 이어폰",
+   "ko": "headphones, earphones",
    "ex": "Uso auriculares para concentrarme.",
-   "exKo": "집중하려고 헤드폰을 써요."
+   "exKo": "I use headphones to concentrate."
   },
   {
    "es": "agrupar",
-   "ko": "묶다, 모으다",
+   "ko": "to group, to batch",
    "ex": "Agrupa tareas similares.",
-   "exKo": "비슷한 일을 묶으세요."
+   "exKo": "Group similar tasks together."
   },
   {
    "es": "el cambio de contexto",
-   "ko": "작업(맥락) 전환",
+   "ko": "context switching",
    "ex": "El cambio de contexto consume energía.",
-   "exKo": "작업 전환은 에너지를 소모해요."
+   "exKo": "Context switching uses up energy."
   },
   {
    "es": "subestimado/a",
-   "ko": "과소평가된",
+   "ko": "underrated, underestimated",
    "ex": "Es una habilidad muy subestimada.",
-   "exKo": "매우 과소평가된 능력이에요."
+   "exKo": "It's a very underrated skill."
   },
   {
    "es": "empoderar",
-   "ko": "힘을 실어 주다",
+   "ko": "to empower",
    "ex": "Delegar empodera a otros.",
-   "exKo": "위임은 다른 사람에게 힘을 실어 줘요."
+   "exKo": "Delegating empowers others."
   },
   {
    "es": "repartir",
-   "ko": "나누다, 분배하다",
+   "ko": "to share out, to divide up",
    "ex": "Repartimos las tareas del hogar.",
-   "exKo": "집안일을 나눠요."
+   "exKo": "We share out the household chores."
   },
   {
    "es": "las tareas del hogar",
-   "ko": "집안일",
+   "ko": "household chores",
    "ex": "Las tareas del hogar se reparten.",
-   "exKo": "집안일은 나눠서 해요."
+   "exKo": "Household chores are shared out."
   },
   {
    "es": "desconectar",
-   "ko": "(업무에서) 벗어나다",
+   "ko": "to disconnect (from work)",
    "ex": "Es importante desconectar al final del día.",
-   "exKo": "하루 끝에 업무에서 벗어나는 게 중요해요."
+   "exKo": "It's important to disconnect at the end of the day."
   },
   {
    "es": "las horas extras",
-   "ko": "야근, 초과 근무",
+   "ko": "overtime",
    "ex": "Mucha gente trabaja horas extras.",
-   "exKo": "많은 사람이 야근을 해요."
+   "exKo": "Many people work overtime."
   },
   {
    "es": "el equilibrio",
-   "ko": "균형",
+   "ko": "balance",
    "ex": "Busca un equilibrio en tu vida.",
-   "exKo": "삶의 균형을 찾으세요."
+   "exKo": "Look for balance in your life."
   },
   {
    "es": "pleno/a",
-   "ko": "충만한",
+   "ko": "full, fulfilling",
    "ex": "Una vida más plena y equilibrada.",
-   "exKo": "더 충만하고 균형 잡힌 삶."
+   "exKo": "A fuller, more balanced life."
   },
   {
    "es": "retomar el control",
-   "ko": "통제권을 되찾다",
+   "ko": "to take back control",
    "ex": "Es retomar el control de tu día.",
-   "exKo": "하루의 통제권을 되찾는 거예요."
+   "exKo": "It's taking back control of your day."
   },
   {
    "es": "estancado/a",
-   "ko": "막힌, 정체된",
+   "ko": "stuck, stagnant",
    "ex": "Me quedo estancado en los detalles.",
-   "exKo": "세부 사항에 막혀 버려요."
+   "exKo": "I get stuck on the details."
   },
   {
    "es": "impecable",
-   "ko": "흠 잡을 데 없는",
+   "ko": "flawless",
    "ex": "Quiere que todo sea impecable.",
-   "exKo": "모든 게 흠 없기를 원해요."
+   "exKo": "He wants everything to be flawless."
   },
   {
    "es": "sutil",
-   "ko": "미묘한, 교묘한",
+   "ko": "subtle",
    "ex": "El perfeccionismo es un ladrón muy sutil.",
-   "exKo": "완벽주의는 아주 교묘한 도둑이에요."
+   "exKo": "Perfectionism is a very subtle thief."
   },
   {
    "es": "el hábito",
-   "ko": "습관",
+   "ko": "habit",
    "ex": "Lo importante es el hábito.",
-   "exKo": "중요한 건 습관이에요."
+   "exKo": "The important thing is the habit."
   },
   {
    "es": "la autogestión",
-   "ko": "자기 관리",
+   "ko": "self-management",
    "ex": "La gestión del tiempo es una forma de autogestión.",
-   "exKo": "시간 관리는 자기 관리의 한 형태예요."
+   "exKo": "Time management is a form of self-management."
   },
   {
    "es": "el autoconocimiento",
-   "ko": "자기 이해",
+   "ko": "self-knowledge",
    "ex": "Es cuestión de flexibilidad y autoconocimiento.",
-   "exKo": "유연성과 자기 이해의 문제예요."
+   "exKo": "It's a matter of flexibility and self-knowledge."
   },
   {
    "es": "las riendas",
-   "ko": "고삐, 주도권",
+   "ko": "reins, control",
    "ex": "Toma las riendas de tu tiempo.",
-   "exKo": "시간의 주도권을 잡으세요."
+   "exKo": "Take the reins of your time."
   }
  ],
  "quiz": [

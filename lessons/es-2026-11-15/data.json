@@ -6,6 +6,7 @@
  "es": "Me encanta explicar cosas.",
  "emoji": "🙋",
  "level": "A2",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "How to Talk about Yourself in Spanish (A2) | Learn español with Podcast | episode 31 | Easy Spanish",
  "youtube": "pYMxPuJ1_f0",
@@ -104,19 +105,19 @@
    "examples": [
     [
      "Me encanta el fútbol.",
-     "축구를 아주 좋아해요."
+     "I love soccer."
     ],
     [
      "Me gusta cocinar los fines de semana.",
-     "주말에 요리하는 걸 좋아해요."
+     "I like cooking on weekends."
     ],
     [
      "Me gustan las películas de ciencia ficción.",
-     "SF 영화를 좋아해요."
+     "I like science fiction movies."
     ],
     [
      "Me apasiona leer libros de misterio.",
-     "미스터리 소설 읽기에 푹 빠져 있어요."
+     "I'm passionate about reading mystery books."
     ]
    ],
    "tip": "좋아하는 대상이 복수면 gustan: Me gustan los perros. 싫어함은 <b>odiar</b>(Odio la sopa) 또는 no me gusta."
@@ -127,19 +128,19 @@
    "examples": [
     [
      "Soy baja y tengo el pelo castaño.",
-     "키가 작고 밤색 머리예요."
+     "I'm short and have brown hair."
     ],
     [
      "Tengo los ojos marrones.",
-     "눈은 갈색이에요."
+     "I have brown eyes."
     ],
     [
      "Siempre llevo barba.",
-     "항상 수염을 길러요."
+     "I always wear a beard."
     ],
     [
      "Físicamente es alta, rubia y tiene los ojos verdes.",
-     "외모는 키가 크고 금발이며 눈이 초록색이에요."
+     "Physically she's tall, blonde and has green eyes."
     ]
    ],
    "tip": "형용사는 성·수 일치: alto/alta, rubio/rubia. 말하는 사람이 여성이면 baja·alegre처럼 -a형을 써요."
@@ -184,19 +185,19 @@
    "examples": [
     [
      "Yo prefiero los tacos al pastor.",
-     "저는 타코 알 파스토르가 더 좋아요."
+     "I prefer tacos al pastor."
     ],
     [
      "Prefiero el silencio de ser hijo único.",
-     "외동의 조용함이 더 좋아요."
+     "I prefer the quiet of being an only child."
     ],
     [
      "Mi fin de semana es mucho más activo.",
-     "제 주말은 훨씬 더 활동적이에요."
+     "My weekend is much more active."
     ],
     [
      "Habla mucho más que yo.",
-     "저보다 훨씬 말이 많아요."
+     "She talks much more than I do."
     ]
    ],
    "tip": "preferir는 e→ie: prefiero, prefieres, prefiere, preferimos, preferís, prefieren. 비교 대상 앞에는 que."
@@ -207,19 +208,19 @@
    "examples": [
     [
      "Allí hace mucho calor.",
-     "거기는 아주 더워요."
+     "It's very hot there."
     ],
     [
      "En Sevilla hace 40 grados.",
-     "세비야는 40도예요."
+     "In Seville it's 40 degrees."
     ],
     [
      "Si hace frío, compro una chaqueta allí.",
-     "추우면 거기서 재킷을 사요."
+     "If it's cold, I buy a jacket there."
     ],
     [
      "Si quieres, puedes venir conmigo.",
-     "원하면 나랑 가도 돼요."
+     "If you want, you can come with me."
     ]
    ],
    "tip": "비가 와요 = llueve(lluevo 아님, o→ue), 눈이 와요 = nieva. hace frío/calor/buen tiempo는 hacer를 써요."
@@ -228,349 +229,349 @@
  "phrases": [
   [
    "¿Cómo te llamas oficialmente?",
-   "공식적으로 이름이 어떻게 돼요?"
+   "What's your official name?"
   ],
   [
    "Llamadme Mateo, por favor.",
-   "그냥 마테오라고 불러 주세요."
+   "Just call me Mateo, please."
   ],
   [
    "¿A qué te dedicas?",
-   "무슨 일을 하세요?"
+   "What do you do for a living?"
   ],
   [
    "Me encanta explicar cosas.",
-   "뭔가를 설명하는 걸 아주 좋아해요."
+   "I love explaining things."
   ],
   [
    "¿Cómo es un día normal en tu vida?",
-   "평범한 하루는 어떤가요?"
+   "What's a normal day like in your life?"
   ],
   [
    "Soy un poco difícil para comer.",
-   "먹는 게 좀 까다로워요."
+   "I'm a bit of a picky eater."
   ],
   [
    "No puedo funcionar sin desayunar.",
-   "아침을 안 먹으면 아무것도 못 해요."
+   "I can't function without breakfast."
   ],
   [
    "Nunca cambies.",
-   "절대 변하지 마."
+   "Never change."
   ]
  ],
  "vocab": [
   {
    "es": "el apodo",
-   "ko": "별명",
+   "ko": "nickname",
    "ex": "¿Y tienes un apodo?",
-   "exKo": "별명도 있어요?"
+   "exKo": "Do you have a nickname too?"
   },
   {
    "es": "la sabiduría",
-   "ko": "지혜",
+   "ko": "wisdom",
    "ex": "Mi nombre significa sabiduría.",
-   "exKo": "제 이름은 지혜라는 뜻이에요."
+   "exKo": "My name means wisdom."
   },
   {
    "es": "exactamente",
-   "ko": "정확히",
+   "ko": "exactly",
    "ex": "Cuéntanos de dónde eres exactamente.",
-   "exKo": "정확히 어디 출신인지 말해 줘요."
+   "exKo": "Tell us exactly where you're from."
   },
   {
    "es": "la edad",
-   "ko": "나이",
+   "ko": "age",
    "ex": "Tienes que decir tu edad.",
-   "exKo": "나이를 말해야 해요."
+   "exKo": "You have to say your age."
   },
   {
    "es": "el creador de contenido",
-   "ko": "콘텐츠 크리에이터",
+   "ko": "content creator",
    "ex": "Soy creador de contenido y profesor.",
-   "exKo": "저는 콘텐츠 크리에이터이자 선생님이에요."
+   "exKo": "I'm a content creator and a teacher."
   },
   {
    "es": "la corbata",
-   "ko": "넥타이",
+   "ko": "tie",
    "ex": "Odiaba la corbata.",
-   "exKo": "넥타이가 너무 싫었어요."
+   "exKo": "I hated ties."
   },
   {
    "es": "el pijama",
-   "ko": "잠옷",
+   "ko": "pajamas",
    "ex": "Trabajo en pijama desde casa.",
-   "exKo": "집에서 잠옷 차림으로 일해요."
+   "exKo": "I work in my pajamas from home."
   },
   {
    "es": "el diseñador gráfico",
-   "ko": "그래픽 디자이너",
+   "ko": "graphic designer",
    "ex": "Yo soy diseñadora gráfica.",
-   "exKo": "저는 그래픽 디자이너예요."
+   "exKo": "I'm a graphic designer."
   },
   {
    "es": "el hermano mayor",
-   "ko": "형·오빠",
+   "ko": "older brother",
    "ex": "Tengo un hermano mayor.",
-   "exKo": "오빠가 한 명 있어요."
+   "exKo": "I have an older brother."
   },
   {
    "es": "hijo único",
-   "ko": "외동",
+   "ko": "only child",
    "ex": "Yo soy hijo único.",
-   "exKo": "저는 외동이에요."
+   "exKo": "I'm an only child."
   },
   {
    "es": "el tío / la tía",
-   "ko": "삼촌·이모·고모",
+   "ko": "uncle / aunt",
    "ex": "Tengo cinco tíos y diez primos.",
-   "exKo": "삼촌·이모가 다섯 분에 사촌이 열 명이에요."
+   "exKo": "I have five aunts and uncles and ten cousins."
   },
   {
    "es": "el tiempo libre",
-   "ko": "여가 시간",
+   "ko": "free time",
    "ex": "¿Qué haces en tu tiempo libre?",
-   "exKo": "쉬는 시간에 뭐 해요?"
+   "exKo": "What do you do in your free time?"
   },
   {
    "es": "apasionar",
-   "ko": "열광하게 하다",
+   "ko": "to thrill, to be a passion",
    "ex": "Me apasiona leer libros de misterio.",
-   "exKo": "미스터리 소설 읽는 걸 정말 좋아해요."
+   "exKo": "I'm really into reading mystery books."
   },
   {
    "es": "bailar",
-   "ko": "춤추다",
+   "ko": "to dance",
    "ex": "Me gusta bailar salsa.",
-   "exKo": "살사 추는 걸 좋아해요."
+   "exKo": "I like dancing salsa."
   },
   {
    "es": "alegre",
-   "ko": "밝은, 쾌활한",
+   "ko": "cheerful",
    "ex": "Soy una persona alegre.",
-   "exKo": "저는 밝은 사람이에요."
+   "exKo": "I'm a cheerful person."
   },
   {
    "es": "impaciente",
-   "ko": "성급한",
+   "ko": "impatient",
    "ex": "Soy un poco impaciente.",
-   "exKo": "저는 좀 성급해요."
+   "exKo": "I'm a bit impatient."
   },
   {
    "es": "tímido",
-   "ko": "수줍은",
+   "ko": "shy",
    "ex": "Soy un poco tímido al principio.",
-   "exKo": "처음엔 좀 수줍어요."
+   "exKo": "I'm a bit shy at first."
   },
   {
    "es": "castaño",
-   "ko": "밤색의",
+   "ko": "chestnut brown",
    "ex": "Tengo el pelo castaño.",
-   "exKo": "밤색 머리예요."
+   "exKo": "I have brown hair."
   },
   {
    "es": "la barba",
-   "ko": "수염",
+   "ko": "beard",
    "ex": "Siempre llevo barba.",
-   "exKo": "항상 수염을 길러요."
+   "exKo": "I always wear a beard."
   },
   {
    "es": "afeitarse",
-   "ko": "면도하다",
+   "ko": "to shave",
    "ex": "Me da pereza afeitarme.",
-   "exKo": "면도하기 귀찮아요."
+   "exKo": "I'm too lazy to shave."
   },
   {
    "es": "levantarse",
-   "ko": "일어나다",
+   "ko": "to get up",
    "ex": "Me levanto a las 7.",
-   "exKo": "7시에 일어나요."
+   "exKo": "I get up at 7."
   },
   {
    "es": "el desayuno",
-   "ko": "아침 식사",
+   "ko": "breakfast",
    "ex": "Preparo un buen desayuno.",
-   "exKo": "든든한 아침을 차려요."
+   "exKo": "I make a good breakfast."
   },
   {
    "es": "acostarse",
-   "ko": "잠자리에 들다",
+   "ko": "to go to bed",
    "ex": "Me acuesto a las 12.",
-   "exKo": "12시에 자요."
+   "exKo": "I go to bed at 12."
   },
   {
    "es": "la rutina",
-   "ko": "일상, 루틴",
+   "ko": "routine",
    "ex": "Una rutina muy tranquila.",
-   "exKo": "아주 조용한 루틴이에요."
+   "exKo": "A very calm routine."
   },
   {
    "es": "la tortilla de patatas",
-   "ko": "감자 오믈렛",
+   "ko": "Spanish potato omelet",
    "ex": "Me encanta la tortilla de patatas.",
-   "exKo": "감자 오믈렛이 정말 좋아요."
+   "exKo": "I love Spanish potato omelet."
   },
   {
    "es": "el pollo al horno",
-   "ko": "오븐 구이 닭",
+   "ko": "roast chicken",
    "ex": "Hago pollo al horno y pasta.",
-   "exKo": "오븐 치킨과 파스타를 만들어요."
+   "exKo": "I make roast chicken and pasta."
   },
   {
    "es": "la verdura",
-   "ko": "채소",
+   "ko": "vegetable",
    "ex": "Como mucha fruta y verdura.",
-   "exKo": "과일과 채소를 많이 먹어요."
+   "exKo": "I eat a lot of fruit and vegetables."
   },
   {
    "es": "el pescado",
-   "ko": "생선",
+   "ko": "fish",
    "ex": "No me gusta el pescado.",
-   "exKo": "생선을 안 좋아해요."
+   "exKo": "I don't like fish."
   },
   {
    "es": "la sopa",
-   "ko": "수프",
+   "ko": "soup",
    "ex": "Odio la sopa.",
-   "exKo": "수프는 질색이에요."
+   "exKo": "I hate soup."
   },
   {
    "es": "regar",
-   "ko": "물을 주다",
+   "ko": "to water",
    "ex": "No tengo tiempo para regar las plantas.",
-   "exKo": "식물에 물 줄 시간이 없어요."
+   "exKo": "I don't have time to water the plants."
   },
   {
    "es": "la mascota",
-   "ko": "반려동물",
+   "ko": "pet",
    "ex": "¿No tienes ninguna mascota?",
-   "exKo": "반려동물은 없어요?"
+   "exKo": "Don't you have any pet?"
   },
   {
    "es": "perezoso",
-   "ko": "게으른",
+   "ko": "lazy",
    "ex": "Es muy gordo y muy perezoso.",
-   "exKo": "아주 뚱뚱하고 게을러요."
+   "exKo": "He's very fat and very lazy."
   },
   {
    "es": "los vaqueros",
-   "ko": "청바지",
+   "ko": "jeans",
    "ex": "Normalmente llevo vaqueros.",
-   "exKo": "보통 청바지를 입어요."
+   "exKo": "I usually wear jeans."
   },
   {
    "es": "el jersey",
-   "ko": "스웨터",
+   "ko": "sweater",
    "ex": "En invierno, un jersey.",
-   "exKo": "겨울엔 스웨터를 입어요."
+   "exKo": "In winter, I wear a sweater."
   },
   {
    "es": "el traje",
-   "ko": "정장",
+   "ko": "suit",
    "ex": "Nunca uso traje.",
-   "exKo": "정장은 절대 안 입어요."
+   "exKo": "I never wear a suit."
   },
   {
    "es": "quedar con",
-   "ko": "~와 만나기로 하다",
+   "ko": "to meet up with",
    "ex": "Quedo con mis amigos para tomar un café.",
-   "exKo": "친구들과 만나 커피를 마셔요."
+   "exKo": "I meet up with my friends for a coffee."
   },
   {
    "es": "la excursión",
-   "ko": "소풍, 짧은 여행",
+   "ko": "outing, short trip",
    "ex": "Hago excursiones a la montaña.",
-   "exKo": "산으로 소풍을 가요."
+   "exKo": "I go on hiking trips to the mountains."
   },
   {
    "es": "la estación del año",
-   "ko": "계절",
+   "ko": "season of the year",
    "ex": "¿Cuál es tu estación del año favorita?",
-   "exKo": "제일 좋아하는 계절이 뭐예요?"
+   "exKo": "What's your favorite season of the year?"
   },
   {
    "es": "la siesta",
-   "ko": "낮잠",
+   "ko": "nap, siesta",
    "ex": "Tienes que dormir la siesta.",
-   "exKo": "낮잠을 자야 해요."
+   "exKo": "You have to take a siesta."
   },
   {
    "es": "la alergia",
-   "ko": "알레르기",
+   "ko": "allergy",
    "ex": "En primavera tengo alergia.",
-   "exKo": "봄에는 알레르기가 있어요."
+   "exKo": "In spring I have allergies."
   },
   {
    "es": "estornudar",
-   "ko": "재채기하다",
+   "ko": "to sneeze",
    "ex": "Siempre estoy estornudando.",
-   "exKo": "항상 재채기를 해요."
+   "exKo": "I'm always sneezing."
   },
   {
    "es": "la hora punta",
-   "ko": "러시아워",
+   "ko": "rush hour",
    "ex": "No me gusta el metro en hora punta.",
-   "exKo": "러시아워 지하철은 싫어요."
+   "exKo": "I don't like the metro at rush hour."
   },
   {
    "es": "los auriculares",
-   "ko": "이어폰",
+   "ko": "headphones",
    "ex": "Un día perdí mis auriculares.",
-   "exKo": "어느 날 이어폰을 잃어버렸어요."
+   "exKo": "One day I lost my headphones."
   },
   {
    "es": "sudar",
-   "ko": "땀 흘리다",
+   "ko": "to sweat",
    "ex": "Hablo de mover el cuerpo, sudar.",
-   "exKo": "몸을 움직이고 땀 흘리는 걸 말해요."
+   "exKo": "I mean moving your body, sweating."
   },
   {
    "es": "levantar pesas",
-   "ko": "역기를 들다",
+   "ko": "to lift weights",
    "ex": "Corro en la cinta y levanto pesas.",
-   "exKo": "러닝머신을 달리고 역기를 들어요."
+   "exKo": "I run on the treadmill and lift weights."
   },
   {
    "es": "las redes sociales",
-   "ko": "SNS",
+   "ko": "social media",
    "ex": "¿Usas muchas redes sociales?",
-   "exKo": "SNS 많이 써요?"
+   "exKo": "Do you use a lot of social media?"
   },
   {
    "es": "el mensaje de audio",
-   "ko": "음성 메시지",
+   "ko": "voice message",
    "ex": "Odio los mensajes de audio largos.",
-   "exKo": "긴 음성 메시지는 싫어요."
+   "exKo": "I hate long voice messages."
   },
   {
    "es": "echar de menos",
-   "ko": "그리워하다",
+   "ko": "to miss",
    "ex": "La echo de menos.",
-   "exKo": "그녀가 그리워요."
+   "exKo": "I miss her."
   },
   {
    "es": "la banda sonora",
-   "ko": "영화 음악",
+   "ko": "movie soundtrack",
    "ex": "Escucho bandas sonoras de películas.",
-   "exKo": "영화 사운드트랙을 들어요."
+   "exKo": "I listen to movie soundtracks."
   },
   {
    "es": "las palomitas",
-   "ko": "팝콘",
+   "ko": "popcorn",
    "ex": "Me gusta comprar palomitas gigantes.",
-   "exKo": "특대 팝콘 사는 걸 좋아해요."
+   "exKo": "I like buying giant popcorn."
   },
   {
    "es": "hacer la maleta",
-   "ko": "짐을 싸다",
+   "ko": "to pack a suitcase",
    "ex": "Soy un desastre haciendo maletas.",
-   "exKo": "짐 싸는 데는 엉망이에요."
+   "exKo": "I'm a disaster at packing."
   },
   {
    "es": "el cargador",
-   "ko": "충전기",
+   "ko": "charger",
    "ex": "Mi cargador del móvil.",
-   "exKo": "휴대폰 충전기요."
+   "exKo": "My phone charger."
   }
  ],
  "quiz": [
@@ -709,1322 +710,1322 @@
  ],
  "sections": [
   {
-   "title": "인사 — 파티에서 나이를 말해 버린 마테오",
+   "title": "Greetings — Mateo, who told his age at a party",
    "lines": [
     {
      "t": 0.6,
      "s": "M",
      "es": "Sofía, estoy en una fiesta y una chica me ha preguntado: «¿Cómo te va?»",
-     "ko": "소피아, 제가 파티에 있는데 어떤 여자가 «¿Cómo te va?(요즘 어때요?)»라고 물었어요."
+     "ko": "Sofía, I'm at a party and a girl asked me: «¿Cómo te va?» (How's it going?)"
     },
     {
      "t": 8.1,
      "s": "M",
      "es": "Y he respondido: «Tengo 30 años.»",
-     "ko": "그래서 저는 «서른 살이에요.»라고 대답했어요."
+     "ko": "And I answered: «I'm 30 years old.»"
     },
     {
      "t": 11.4,
      "s": "S",
      "es": "Ay, Mateo, qué desastre.",
-     "ko": "아이고, 마테오, 이런 참사가 있나."
+     "ko": "Oh, Mateo, what a disaster."
     },
     {
      "t": 13.9,
      "s": "S",
      "es": "Ella te ha preguntado «How is it going?» y tú has respondido tu edad.",
-     "ko": "그분은 «How is it going?» 하고 물었는데, 너는 나이를 대답했잖아."
+     "ko": "She asked you «How is it going?» and you answered with your age."
     },
     {
      "t": 20.4,
      "s": "S",
      "es": "Hola a todos, bienvenidos a este episodio especial de Easy Spanish Podcast.",
-     "ko": "여러분 안녕하세요, 이지 스패니시 팟캐스트 특별 에피소드에 오신 걸 환영해요."
+     "ko": "Hi everyone, welcome to this special episode of Easy Spanish Podcast."
     },
     {
      "t": 27.7,
      "s": "S",
      "es": "Hoy no vamos a hacer shadowing.",
-     "ko": "오늘은 쉐도잉은 하지 않아요."
+     "ko": "Today we're not going to do shadowing."
     },
     {
      "t": 30.7,
      "s": "S",
      "es": "Hoy vamos a hablar mucho, muy claro y muy divertido para que aprendas a presentarte perfectamente y hablar de toda tu vida. Empezamos.",
-     "ko": "오늘은 아주 많이, 또렷하고 재미있게 이야기해서 여러분이 완벽하게 자기소개를 하고 자기 삶 전체를 이야기할 수 있게 할 거예요. 시작해요."
+     "ko": "Today we're going to talk a lot, very clearly and in a really fun way, so that you learn to introduce yourself perfectly and talk about your whole life. Let's begin."
     }
    ]
   },
   {
-   "title": "이름·별명·출신",
+   "title": "Name, nickname, origin",
    "lines": [
     {
      "t": 42.9,
      "s": "S",
      "es": "A ver, Mateo, la primera regla para presentarse es el nombre.",
-     "ko": "자, 마테오, 자기소개의 첫 번째 규칙은 이름이에요."
+     "ko": "Okay, Mateo, the first rule of introducing yourself is your name."
     },
     {
      "t": 48.1,
      "s": "S",
      "es": "¿Cómo te llamas oficialmente?",
-     "ko": "공식적으로 이름이 어떻게 돼요?"
+     "ko": "What's your official name?"
     },
     {
      "t": 50.5,
      "s": "M",
      "es": "Mi nombre completo es Mateo García López, pero por favor, llamadme Mateo.",
-     "ko": "제 본명은 마테오 가르시아 로페스지만, 그냥 마테오라고 불러 주세요."
+     "ko": "My full name is Mateo García López, but please, just call me Mateo."
     },
     {
      "t": 58.4,
      "s": "S",
      "es": "¿Y tienes un apodo, un nickname?",
-     "ko": "별명도 있어요, 닉네임 같은 거?"
+     "ko": "And do you have a nickname?"
     },
     {
      "t": 61.6,
      "s": "M",
      "es": "Sí, mi madre me llama «tesoro», pero mis amigos me llaman «el lento» porque siempre llego tarde.",
-     "ko": "네, 어머니는 저를 «보물(tesoro)»이라고 부르는데, 친구들은 항상 늦게 와서 «느림보(el lento)»라고 불러요."
+     "ko": "Yes, my mother calls me «tesoro» (treasure), but my friends call me «el lento» (slowpoke) because I'm always late."
     },
     {
      "t": 70.8,
      "s": "S",
      "es": "Me gusta «el lento».",
-     "ko": "«느림보» 마음에 드네요."
+     "ko": "I like «el lento»."
     },
     {
      "t": 72.8,
      "s": "S",
      "es": "Yo soy Sofía y mi nombre significa «sabiduría», aunque a veces no sé ni dónde están mis llaves.",
-     "ko": "저는 소피아이고 제 이름은 «지혜»라는 뜻인데, 가끔은 열쇠가 어디 있는지도 몰라요."
+     "ko": "I'm Sofía and my name means «wisdom», although sometimes I don't even know where my keys are."
     },
     {
      "t": 82.1,
      "s": "M",
      "es": "Sofía, cuéntanos de dónde eres exactamente, porque hablas un español muy bonito.",
-     "ko": "소피아, 정확히 어디 출신인지 말해 줘요, 스페인어를 아주 예쁘게 하니까요."
+     "ko": "Sofía, tell us exactly where you're from, because you speak really beautiful Spanish."
     },
     {
      "t": 89.2,
      "s": "S",
      "es": "Gracias. Soy de Ciudad de México.",
-     "ko": "고마워요. 저는 멕시코시티 출신이에요."
+     "ko": "Thanks. I'm from Mexico City."
     },
     {
      "t": 92.3,
      "s": "S",
      "es": "Es una ciudad enorme y con mucha comida rica. ¿Tú eres de Madrid?",
-     "ko": "엄청나게 큰 도시이고 맛있는 음식도 많아요. 마테오는 마드리드 사람이에요?"
+     "ko": "It's a huge city with lots of great food. Are you from Madrid?"
     },
     {
      "t": 98.3,
      "s": "M",
      "es": "No, no. Yo soy de Sevilla, en el sur de España.",
-     "ko": "아니, 아니에요. 저는 스페인 남부 세비야 출신이에요."
+     "ko": "No, no. I'm from Seville, in the south of Spain."
     },
     {
      "t": 102.9,
      "s": "M",
      "es": "Allí hace mucho calor, por eso soy un poco lento.",
-     "ko": "거기는 아주 더워서 제가 좀 느린 거예요."
+     "ko": "It gets really hot there, that's why I'm a bit slow."
     },
     {
      "t": 105.5,
      "s": "M",
      "es": "Soy de Sevilla, pero ahora vivo en Madrid por el trabajo.",
-     "ko": "세비야 출신이지만 지금은 일 때문에 마드리드에 살아요."
+     "ko": "I'm from Seville, but now I live in Madrid for work."
     }
    ]
   },
   {
-   "title": "언어와 나이",
+   "title": "Languages and age",
    "lines": [
     {
      "t": 110.4,
      "s": "S",
      "es": "¿Y qué idiomas hablas, Mateo?",
-     "ko": "마테오는 어떤 언어를 해요?"
+     "ko": "And what languages do you speak, Mateo?"
     },
     {
      "t": 113.0,
      "s": "M",
      "es": "Hablo español, por supuesto. También hablo un poco de inglés y sé decir «pizza» en italiano. ¿Y tú?",
-     "ko": "스페인어는 당연히 하고요. 영어도 조금 하고, 이탈리아어로 «pizza»라고 말할 줄 알아요. 소피아는요?"
+     "ko": "I speak Spanish, of course. I also speak a little English and I can say «pizza» in Italian. And you?"
     },
     {
      "t": 122.0,
      "s": "S",
      "es": "Yo hablo español, inglés y estoy aprendiendo francés.",
-     "ko": "저는 스페인어와 영어를 하고 프랑스어를 배우는 중이에요."
+     "ko": "I speak Spanish and English, and I'm learning French."
     },
     {
      "t": 127.2,
      "s": "M",
      "es": "El francés es muy difícil.",
-     "ko": "프랑스어는 정말 어려워요."
+     "ko": "French is really hard."
     },
     {
      "t": 129.9,
      "s": "M",
      "es": "Sofía, una pregunta difícil: ¿cuántos años tienes?",
-     "ko": "소피아, 어려운 질문 하나: 몇 살이에요?"
+     "ko": "Sofía, a tough question: how old are you?"
     },
     {
      "t": 135.4,
      "s": "S",
      "es": "Uy, qué pregunta. Tengo 28 años. Soy muy joven. ¿Y tú?",
-     "ko": "어머, 무슨 질문이람. 저는 스물여덟이에요. 아주 젊죠. 너는?"
+     "ko": "Oh, what a question. I'm 28. I'm very young. And you?"
     },
     {
      "t": 143.4,
      "s": "S",
      "es": "Pareces de 40.",
-     "ko": "마흔 살처럼 보여요."
+     "ko": "You look 40."
     },
     {
      "t": 146.2,
      "s": "M",
      "es": "¿40? Qué mala eres. Tengo 31 años. Nací en 1995.",
-     "ko": "마흔? 못됐네요. 저는 서른한 살이에요. 1995년에 태어났어요."
+     "ko": "40? That's mean. I'm 31. I was born in 1995."
     },
     {
      "t": 154.6,
      "s": "S",
      "es": "Es broma, Mateo, estás en la mejor edad.",
-     "ko": "농담이에요, 마테오, 가장 좋은 나이예요."
+     "ko": "Just kidding, Mateo, you're in the best years of your life."
     }
    ]
   },
   {
-   "title": "직업",
+   "title": "Jobs",
    "lines": [
     {
      "t": 157.9,
      "s": "S",
      "es": "Bueno, ¿y para que la gente te conozca mejor, a qué te dedicas? ¿En qué trabajas?",
-     "ko": "자, 그럼 사람들이 너를 더 잘 알도록, 무슨 일을 해요? 어디서 일해요?"
+     "ko": "Well, so that people get to know you better, what do you do for a living? Where do you work?"
     },
     {
      "t": 164.7,
      "s": "M",
      "es": "Pues ahora mismo soy creador de contenido y profesor. Me encanta explicar cosas.",
-     "ko": "지금은 콘텐츠 크리에이터이자 선생님이에요. 뭔가를 설명하는 걸 아주 좋아해요."
+     "ko": "Right now I'm a content creator and a teacher. I love explaining things."
     },
     {
      "t": 171.9,
      "s": "M",
      "es": "Pero hace cinco años trabajaba en un banco. Era muy aburrido.",
-     "ko": "하지만 5년 전에는 은행에서 일했어요. 아주 지루했죠."
+     "ko": "But five years ago I worked at a bank. It was really boring."
     },
     {
      "t": 177.5,
      "s": "S",
      "es": "¿En un banco? No te imagino con corbata.",
-     "ko": "은행에서요? 넥타이 맨 모습은 상상이 안 돼요."
+     "ko": "At a bank? I can't picture you in a tie."
     },
     {
      "t": 181.1,
      "s": "M",
      "es": "Odiaba la corbata. Ahora trabajo en pijama desde casa. Es mucho mejor. ¿Y tú, Sofía?",
-     "ko": "넥타이가 너무 싫었어요. 지금은 집에서 잠옷 차림으로 일해요. 훨씬 낫죠. 소피아는요?"
+     "ko": "I hated ties. Now I work in my pajamas from home. It's much better. And you, Sofía?"
     },
     {
      "t": 188.9,
      "s": "S",
      "es": "Yo soy diseñadora gráfica. Hago logos y dibujos en mi ordenador. Es un trabajo muy creativo.",
-     "ko": "저는 그래픽 디자이너예요. 컴퓨터로 로고와 그림을 만들어요. 아주 창의적인 일이에요."
+     "ko": "I'm a graphic designer. I make logos and drawings on my computer. It's a very creative job."
     }
    ]
   },
   {
-   "title": "가족",
+   "title": "Family",
    "lines": [
     {
      "t": 197.1,
      "s": "M",
      "es": "Hablemos de la familia. ¿Tienes hermanos?",
-     "ko": "가족 이야기를 해 봐요. 형제자매가 있어요?"
+     "ko": "Let's talk about family. Do you have siblings?"
     },
     {
      "t": 200.4,
      "s": "S",
      "es": "Sí, tengo un hermano mayor y una hermana pequeña.",
-     "ko": "네, 오빠 한 명과 여동생 한 명이 있어요."
+     "ko": "Yes, I have an older brother and a younger sister."
     },
     {
      "t": 204.0,
      "s": "S",
      "es": "Mi hermano es médico y mi hermana es estudiante. Somos muy diferentes. ¿Y tú?",
-     "ko": "오빠는 의사이고 동생은 학생이에요. 우리는 아주 달라요. 마테오는요?"
+     "ko": "My brother is a doctor and my sister is a student. We're very different. And you?"
     },
     {
      "t": 209.8,
      "s": "M",
      "es": "Yo soy hijo único. No tengo hermanos, por eso soy el favorito de mi abuela.",
-     "ko": "저는 외동이에요. 형제가 없어서 할머니가 제일 예뻐하세요."
+     "ko": "I'm an only child. I have no siblings, which is why I'm my grandmother's favorite."
     },
     {
      "t": 215.9,
      "s": "S",
      "es": "Ah, qué suerte. Yo tengo cinco tíos y diez primos.",
-     "ko": "아, 좋겠네요. 저는 삼촌·이모가 다섯 분에 사촌이 열 명이에요."
+     "ko": "Ah, lucky you. I have five aunts and uncles and ten cousins."
     },
     {
      "t": 220.4,
      "s": "S",
      "es": "Nuestras cenas de Navidad son una locura.",
-     "ko": "우리 집 크리스마스 저녁은 정신이 없어요."
+     "ko": "Our Christmas dinners are crazy."
     },
     {
      "t": 224.1,
      "s": "M",
      "es": "Madre mía, yo prefiero el silencio de ser hijo único.",
-     "ko": "세상에, 저는 외동의 조용함이 더 좋아요."
+     "ko": "Goodness, I prefer the quiet of being an only child."
     }
    ]
   },
   {
-   "title": "취미",
+   "title": "Hobbies",
    "lines": [
     {
      "t": 228.1,
      "s": "S",
      "es": "Mateo, ¿qué haces en tu tiempo libre? ¿Cuáles son tus hobbies?",
-     "ko": "마테오, 쉬는 시간에는 뭐 해요? 취미가 뭐예요?"
+     "ko": "Mateo, what do you do in your free time? What are your hobbies?"
     },
     {
      "t": 232.8,
      "s": "M",
      "es": "Me encanta el fútbol, ver series en Netflix y cocinar.",
-     "ko": "축구, 넷플릭스로 드라마 보기, 요리를 아주 좋아해요."
+     "ko": "I love soccer, watching series on Netflix, and cooking."
     },
     {
      "t": 237.2,
      "s": "S",
      "es": "Bueno, «cocinar» significa pedir comida por una app. Eso no es cocinar.",
-     "ko": "음, 마테오에게 «요리»는 앱으로 음식을 시키는 거잖아요. 그건 요리가 아니에요."
+     "ko": "Well, for you «cooking» means ordering food through an app. That's not cooking."
     },
     {
      "t": 243.0,
      "s": "S",
      "es": "A mí me gusta mucho bailar salsa y caminar por el parque.",
-     "ko": "저는 살사 춤추기와 공원 산책을 아주 좋아해요."
+     "ko": "I really like dancing salsa and walking in the park."
     },
     {
      "t": 247.5,
      "s": "S",
      "es": "También me apasiona leer libros de misterio.",
-     "ko": "미스터리 소설 읽는 것도 정말 좋아해요."
+     "ko": "I'm also passionate about reading mystery books."
     },
     {
      "t": 250.8,
      "s": "M",
      "es": "¿Bailar salsa? Tenemos que grabar un video bailando.",
-     "ko": "살사를 춘다고요? 춤추는 영상을 찍어야겠어요."
+     "ko": "Dancing salsa? We have to record a video of us dancing."
     },
     {
      "t": 254.5,
      "s": "S",
      "es": "Vale, pero tú eres el lento, así que no sé si podrás seguir el ritmo.",
-     "ko": "좋아요, 근데 너는 느림보라서 리듬을 따라올 수 있을지 모르겠네."
+     "ko": "Okay, but you're the slowpoke, so I don't know if you'll be able to keep up with the rhythm."
     }
    ]
   },
   {
-   "title": "성격과 외모",
+   "title": "Personality and appearance",
    "lines": [
     {
      "t": 259.7,
      "s": "M",
      "es": "Para terminar con lo básico, ¿cómo te describes?",
-     "ko": "기본 질문을 마무리하며, 자신을 어떻게 설명해요?"
+     "ko": "To wrap up the basics, how would you describe yourself?"
     },
     {
      "t": 263.6,
      "s": "S",
      "es": "Pues soy una persona alegre, un poco impaciente y muy curiosa.",
-     "ko": "음, 저는 밝고, 조금 성급하고, 호기심이 많은 사람이에요."
+     "ko": "Well, I'm a cheerful, slightly impatient and very curious person."
     },
     {
      "t": 268.5,
      "s": "S",
      "es": "Físicamente soy baja, tengo el pelo castaño y los ojos marrones. ¿Y tú?",
-     "ko": "외모는 키가 작고, 밤색 머리에 갈색 눈이에요. 너는?"
+     "ko": "Physically I'm short, I have brown hair and brown eyes. And you?"
     },
     {
      "t": 274.7,
      "s": "M",
      "es": "Yo soy alto, un poco tímido al principio, pero muy divertido después.",
-     "ko": "저는 키가 크고, 처음엔 약간 수줍지만 나중엔 아주 재미있어요."
+     "ko": "I'm tall, a bit shy at first, but very fun afterwards."
     },
     {
      "t": 279.5,
      "s": "M",
      "es": "Tengo el pelo corto y siempre llevo barba porque me da pereza afeitarme.",
-     "ko": "머리는 짧고, 면도하기 귀찮아서 항상 수염을 길러요."
+     "ko": "I have short hair and I always wear a beard because I'm too lazy to shave."
     }
    ]
   },
   {
-   "title": "하루 일과",
+   "title": "Daily routine",
    "lines": [
     {
      "t": 284.2,
      "s": "S",
      "es": "Bueno, Mateo, la gente ya sabe quiénes somos, pero ¿cómo es un día normal en tu vida?",
-     "ko": "자, 마테오, 사람들은 이제 우리가 누군지 알아요. 그럼 평범한 하루는 어때요?"
+     "ko": "Well, Mateo, people already know who we are, but what's a normal day like in your life?"
     },
     {
      "t": 290.4,
      "s": "S",
      "es": "¿A qué hora te levantas?",
-     "ko": "몇 시에 일어나요?"
+     "ko": "What time do you get up?"
     },
     {
      "t": 292.4,
      "s": "M",
      "es": "Ay, la mañana es mi enemiga. Me levanto a las 9 de la mañana, bebo un café muy grande y enciendo mi ordenador.",
-     "ko": "아, 아침은 제 적이에요. 아침 9시에 일어나서 아주 큰 커피를 마시고 컴퓨터를 켜요."
+     "ko": "Oh, the morning is my enemy. I get up at 9 a.m., drink a really big coffee and turn on my computer."
     },
     {
      "t": 300.6,
      "s": "M",
      "es": "¿Y tú seguro que te levantas a las 6 para hacer yoga?",
-     "ko": "소피아는 분명히 6시에 일어나서 요가를 하겠죠?"
+     "ko": "And I bet you get up at 6 to do yoga?"
     },
     {
      "t": 304.9,
      "s": "S",
      "es": "Casi. Me levanto a las 7, me ducho, escucho música y preparo un buen desayuno.",
-     "ko": "거의요. 7시에 일어나서 샤워하고, 음악을 듣고, 든든한 아침을 차려요."
+     "ko": "Almost. I get up at 7, take a shower, listen to music and make a good breakfast."
     },
     {
      "t": 312.8,
      "s": "S",
      "es": "No puedo funcionar sin desayunar.",
-     "ko": "아침을 안 먹으면 아무것도 못 해요."
+     "ko": "I can't function without breakfast."
     },
     {
      "t": 315.5,
      "s": "M",
      "es": "Yo desayuno muy rápido: una tostada y listo.",
-     "ko": "저는 아주 빨리 먹어요. 토스트 하나로 끝."
+     "ko": "I have breakfast very quickly: a piece of toast and done."
     },
     {
      "t": 319.2,
      "s": "M",
      "es": "Después trabajo hasta las 2 de la tarde.",
-     "ko": "그다음 오후 2시까지 일해요."
+     "ko": "Then I work until 2 in the afternoon."
     },
     {
      "t": 322.3,
      "s": "S",
      "es": "A las 2 como. En México comemos un poco más tarde, pero aquí en España me he acostumbrado.",
-     "ko": "2시에 점심을 먹어요. 멕시코에서는 좀 더 늦게 먹는데, 여기 스페인에서는 적응했어요."
+     "ko": "At 2 I have lunch. In Mexico we eat a bit later, but here in Spain I've gotten used to it."
     },
     {
      "t": 329.1,
      "s": "S",
      "es": "Yo trabajo de 9 a 5.",
-     "ko": "저는 9시부터 5시까지 일해요."
+     "ko": "I work from 9 to 5."
     },
     {
      "t": 331.0,
      "s": "S",
      "es": "¿Y por la noche qué haces?",
-     "ko": "밤에는 뭘 해요?"
+     "ko": "And what do you do at night?"
     },
     {
      "t": 333.3,
      "s": "M",
      "es": "Por la noche ceno a las 9, veo la televisión y me acuesto a las 12. Una rutina muy tranquila.",
-     "ko": "밤에는 9시에 저녁을 먹고, TV를 보고, 12시에 자요. 아주 조용한 루틴이죠."
+     "ko": "At night I have dinner at 9, watch TV and go to bed at 12. A very calm routine."
     },
     {
      "t": 340.4,
      "s": "S",
      "es": "Yo también me acuesto a las 12, pero antes leo un libro.",
-     "ko": "저도 12시에 자는데, 그 전에 책을 읽어요."
+     "ko": "I also go to bed at 12, but first I read a book."
     },
     {
      "t": 344.6,
      "s": "S",
      "es": "Nunca veo la televisión en la cama.",
-     "ko": "침대에서는 절대 TV를 안 봐요."
+     "ko": "I never watch TV in bed."
     }
    ]
   },
   {
-   "title": "음식",
+   "title": "Food",
    "lines": [
     {
      "t": 347.6,
      "s": "S",
      "es": "Hablando de comer, ¿cuál es tu comida favorita?",
-     "ko": "먹는 얘기가 나왔으니, 제일 좋아하는 음식이 뭐예요?"
+     "ko": "Speaking of eating, what's your favorite food?"
     },
     {
      "t": 351.8,
      "s": "M",
      "es": "Para mí la decisión es fácil: la pizza.",
-     "ko": "저한테는 쉬운 결정이에요. 피자죠."
+     "ko": "For me the decision is easy: pizza."
     },
     {
      "t": 356.4,
      "s": "S",
      "es": "¡Qué sorpresa! El rey de la pizza ama la pizza.",
-     "ko": "놀랍지도 않네요! 피자의 왕이 피자를 사랑한다니."
+     "ko": "What a surprise! The king of pizza loves pizza."
     },
     {
      "t": 361.6,
      "s": "S",
      "es": "Yo prefiero los tacos al pastor, son deliciosos.",
-     "ko": "저는 타코 알 파스토르가 더 좋아요, 정말 맛있어요."
+     "ko": "I prefer tacos al pastor, they're delicious."
     },
     {
      "t": 366.7,
      "s": "S",
      "es": "Pero en España me encanta la tortilla de patatas.",
-     "ko": "하지만 스페인에서는 감자 오믈렛(토르티야 데 파타타스)이 정말 좋아요."
+     "ko": "But in Spain I love the Spanish potato omelet."
     },
     {
      "t": 371.9,
      "s": "M",
      "es": "La tortilla es genial. ¿Te gusta cocinar o prefieres ir a restaurantes?",
-     "ko": "토르티야는 최고죠. 요리하는 걸 좋아해요, 아니면 식당 가는 걸 더 좋아해요?"
+     "ko": "The tortilla is great. Do you like cooking, or do you prefer going to restaurants?"
     },
     {
      "t": 378.3,
      "s": "S",
      "es": "Me gusta cocinar los fines de semana. Hago ensaladas, pollo al horno y pasta.",
-     "ko": "주말에 요리하는 걸 좋아해요. 샐러드, 오븐 치킨, 파스타를 만들어요."
+     "ko": "I like cooking on weekends. I make salads, roast chicken and pasta."
     },
     {
      "t": 386.0,
      "s": "S",
      "es": "Como mucha fruta y verdura. ¿Tú comes fruta, Mateo?",
-     "ko": "과일과 채소를 많이 먹어요. 마테오는 과일 먹어요?"
+     "ko": "I eat a lot of fruit and vegetables. Do you eat fruit, Mateo?"
     },
     {
      "t": 391.4,
      "s": "M",
      "es": "Eh... el tomate de la pizza es una verdura.",
-     "ko": "어… 피자에 들어간 토마토는 채소잖아요."
+     "ko": "Um... the tomato on the pizza is a vegetable."
     },
     {
      "t": 396.2,
      "s": "S",
      "es": "No, Mateo, por favor, tienes que comer mejor.",
-     "ko": "아니야, 마테오, 제발, 더 잘 먹어야 해."
+     "ko": "No, Mateo, please, you have to eat better."
     },
     {
      "t": 401.0,
      "s": "S",
      "es": "El café y la pizza no son una dieta saludable.",
-     "ko": "커피와 피자는 건강한 식단이 아니에요."
+     "ko": "Coffee and pizza are not a healthy diet."
     },
     {
      "t": 405.8,
      "s": "M",
      "es": "Lo sé, lo sé, pero no me gusta el pescado y odio la sopa. Soy un poco difícil para comer.",
-     "ko": "알아요, 알아요, 근데 생선이 싫고 수프는 질색이에요. 먹는 게 좀 까다로워요."
+     "ko": "I know, I know, but I don't like fish and I hate soup. I'm a bit of a picky eater."
     }
    ]
   },
   {
-   "title": "집과 반려동물",
+   "title": "Home and pets",
    "lines": [
     {
      "t": 413.4,
      "s": "S",
      "es": "Cambiando de tema, cuéntame de tu casa.",
-     "ko": "주제를 바꿔서, 네 집 이야기를 해 줘요."
+     "ko": "Changing the subject, tell me about your home."
     },
     {
      "t": 416.9,
      "s": "S",
      "es": "¿Vives en un piso o en una casa con jardín?",
-     "ko": "피소에 살아요, 아니면 정원 있는 집에 살아요?"
+     "ko": "Do you live in an apartment or in a house with a garden?"
     },
     {
      "t": 420.9,
      "s": "M",
      "es": "Vivo en un piso en el centro de Madrid. Es pequeño y bonito.",
-     "ko": "마드리드 중심가의 피소에 살아요. 작지만 예뻐요."
+     "ko": "I live in an apartment in the center of Madrid. It's small and pretty."
     },
     {
      "t": 426.4,
      "s": "M",
      "es": "Tiene un salón, una cocina, un baño y un dormitorio. No tengo balcón.",
-     "ko": "거실, 주방, 욕실, 침실이 하나씩 있어요. 발코니는 없어요."
+     "ko": "It has a living room, a kitchen, a bathroom and a bedroom. I don't have a balcony."
     },
     {
      "t": 433.5,
      "s": "S",
      "es": "Yo vivo en un piso compartido con una amiga.",
-     "ko": "저는 친구와 함께 쓰는 피소에 살아요."
+     "ko": "I live in a shared apartment with a friend."
     },
     {
      "t": 437.6,
      "s": "S",
      "es": "Nuestro piso es grande. Tiene tres habitaciones, dos baños y una terraza preciosa con muchas plantas.",
-     "ko": "우리 집은 커요. 방이 세 개, 욕실이 두 개, 식물이 많은 멋진 테라스가 있어요."
+     "ko": "Our apartment is big. It has three bedrooms, two bathrooms and a gorgeous terrace with lots of plants."
     },
     {
      "t": 447.0,
      "s": "M",
      "es": "¿Plantas? Yo tuve una planta una vez y murió en una semana.",
-     "ko": "식물이요? 저는 한 번 식물을 키웠는데 일주일 만에 죽었어요."
+     "ko": "Plants? I had a plant once and it died within a week."
     },
     {
      "t": 452.4,
      "s": "M",
      "es": "No tengo tiempo para regar las plantas.",
-     "ko": "식물에 물 줄 시간이 없어요."
+     "ko": "I don't have time to water plants."
     },
     {
      "t": 455.9,
      "s": "S",
      "es": "Pobre planta. Mi habitación es mi lugar favorito.",
-     "ko": "불쌍한 식물. 제 방이 제일 좋아하는 곳이에요."
+     "ko": "Poor plant. My room is my favorite place."
     },
     {
      "t": 460.3,
      "s": "S",
      "es": "Tengo una cama grande, un escritorio para trabajar y un armario para mi ropa. ¿Cómo es tu salón?",
-     "ko": "큰 침대, 작업용 책상, 옷장이 있어요. 마테오의 거실은 어때요?"
+     "ko": "I have a big bed, a desk to work at and a wardrobe for my clothes. What's your living room like?"
     },
     {
      "t": 468.8,
      "s": "M",
      "es": "Mi salón es muy simple: un sofá muy cómodo, una televisión gigante y mi consola de videojuegos. Es todo lo que necesito.",
-     "ko": "제 거실은 아주 단순해요. 아주 편한 소파, 거대한 TV, 게임 콘솔. 필요한 건 그게 전부예요."
+     "ko": "My living room is very simple: a really comfortable sofa, a giant TV and my video game console. It's all I need."
     },
     {
      "t": 479.6,
      "s": "S",
      "es": "Oye, con tanto tiempo en casa, ¿no tienes ninguna mascota? ¿Un perro, un gato?",
-     "ko": "있잖아, 집에 그렇게 오래 있는데 반려동물은 없어요? 개나 고양이는?"
+     "ko": "Hey, with so much time at home, don't you have any pet? A dog, a cat?"
     },
     {
      "t": 487.2,
      "s": "M",
      "es": "Me encantan los perros, pero un perro necesita mucha atención.",
-     "ko": "개를 아주 좋아하지만, 개는 관심이 많이 필요해요."
+     "ko": "I love dogs, but a dog needs a lot of attention."
     },
     {
      "t": 492.2,
      "s": "M",
      "es": "Hay que pasearlo tres veces al día y yo soy el lento.",
-     "ko": "하루 세 번 산책시켜야 하는데 저는 느림보잖아요."
+     "ko": "You have to walk it three times a day and I'm the slowpoke."
     },
     {
      "t": 497.1,
      "s": "S",
      "es": "Es verdad. Yo tengo un gato, se llama Taco. Es muy gordo y muy perezoso, como tú.",
-     "ko": "맞아요. 저는 고양이가 있는데 이름이 타코예요. 아주 뚱뚱하고 아주 게으르죠, 너처럼."
+     "ko": "True. I have a cat, his name is Taco. He's very fat and very lazy, like you."
     },
     {
      "t": 506.8,
      "s": "M",
      "es": "Oye, yo no soy gordo, solo soy relajado.",
-     "ko": "이봐요, 저는 뚱뚱한 게 아니라 여유로울 뿐이에요."
+     "ko": "Hey, I'm not fat, I'm just relaxed."
     },
     {
      "t": 511.4,
      "s": "S",
      "es": "Taco duerme mucho. Duerme todo el día.",
-     "ko": "타코는 잠이 많아요. 하루 종일 자요."
+     "ko": "Taco sleeps a lot. He sleeps all day."
     },
     {
      "t": 515.8,
      "s": "S",
      "es": "Solo se levanta para comer y para jugar con mis zapatos. Es mi mejor amigo en Madrid.",
-     "ko": "먹고, 제 신발을 가지고 놀 때만 일어나요. 마드리드에서 제 가장 친한 친구예요."
+     "ko": "He only gets up to eat and to play with my shoes. He's my best friend in Madrid."
     }
    ]
   },
   {
-   "title": "옷 스타일과 주말",
+   "title": "Clothing style and weekends",
    "lines": [
     {
      "t": 523.6,
      "s": "M",
      "es": "Hablando de zapatos, ¿cuál es tu estilo de ropa favorito?",
-     "ko": "신발 얘기가 나왔으니, 제일 좋아하는 옷 스타일은 뭐예요?"
+     "ko": "Speaking of shoes, what's your favorite clothing style?"
     },
     {
      "t": 528.2,
      "s": "M",
      "es": "Cuando te presentas, la ropa también habla por ti.",
-     "ko": "자기소개를 할 때는 옷도 너를 대신해서 말해 줘요."
+     "ko": "When you introduce yourself, your clothes also speak for you."
     },
     {
      "t": 532.1,
      "s": "S",
      "es": "Tienes razón. A mí me gusta la ropa cómoda pero bonita.",
-     "ko": "맞는 말이에요. 저는 편하지만 예쁜 옷이 좋아요."
+     "ko": "You're right. I like clothes that are comfortable but pretty."
     },
     {
      "t": 536.9,
      "s": "S",
      "es": "Normalmente llevo vaqueros, una camiseta blanca y zapatillas deportivas. En invierno me encantan los abrigos largos.",
-     "ko": "보통 청바지에 흰 티셔츠, 운동화를 신어요. 겨울에는 긴 코트가 정말 좋아요."
+     "ko": "I usually wear jeans, a white T-shirt and sneakers. In winter I love long coats."
     },
     {
      "t": 547.1,
      "s": "M",
      "es": "Yo soy el rey de la comodidad. En verano llevo pantalones cortos y camisetas de grupos de música.",
-     "ko": "저는 편안함의 왕이에요. 여름에는 반바지에 밴드 티셔츠를 입어요."
+     "ko": "I'm the king of comfort. In summer I wear shorts and band T-shirts."
     },
     {
      "t": 554.4,
      "s": "M",
      "es": "En invierno, pantalones oscuros y un jersey. Nunca uso traje.",
-     "ko": "겨울에는 어두운 바지와 스웨터. 정장은 절대 안 입어요."
+     "ko": "In winter, dark pants and a sweater. I never wear a suit."
     },
     {
      "t": 559.6,
      "s": "S",
      "es": "Sí. Ya me dijiste que odias las corbatas. Eres un rebelde, Mateo.",
-     "ko": "네. 넥타이를 싫어한다고 이미 말했잖아요. 마테오는 반항아예요."
+     "ko": "Yes. You already told me you hate ties. You're a rebel, Mateo."
     },
     {
      "t": 566.6,
      "s": "S",
      "es": "Y cuando no trabajas, ¿qué haces? ¿Cómo es tu fin de semana perfecto?",
-     "ko": "일하지 않을 때는 뭘 해요? 완벽한 주말은 어때요?"
+     "ko": "And when you're not working, what do you do? What's your perfect weekend like?"
     },
     {
      "t": 572.0,
      "s": "M",
      "es": "Mi sábado perfecto empieza durmiendo hasta las 11.",
-     "ko": "제 완벽한 토요일은 11시까지 자는 것으로 시작해요."
+     "ko": "My perfect Saturday starts with sleeping until 11."
     },
     {
      "t": 575.8,
      "s": "M",
      "es": "Luego quedo con mis amigos para tomar un café y dar un paseo. Por la tarde vemos un partido de fútbol.",
-     "ko": "그다음 친구들과 만나 커피를 마시고 산책해요. 오후에는 축구 경기를 봐요."
+     "ko": "Then I meet up with my friends for a coffee and a walk. In the afternoon we watch a soccer match."
     },
     {
      "t": 583.5,
      "s": "M",
      "es": "El domingo es el día de la limpieza.",
-     "ko": "일요일은 청소하는 날이에요."
+     "ko": "Sunday is cleaning day."
     },
     {
      "t": 586.5,
      "s": "S",
      "es": "Qué aburrido. Mi fin de semana es mucho más activo.",
-     "ko": "지루하네요. 제 주말은 훨씬 활동적이에요."
+     "ko": "How boring. My weekend is much more active."
     },
     {
      "t": 590.6,
      "s": "S",
      "es": "El sábado voy a museos, visito exposiciones o hago excursiones a la montaña.",
-     "ko": "토요일에는 박물관에 가고, 전시를 보거나 산으로 소풍을 가요."
+     "ko": "On Saturday I go to museums, visit exhibitions or go on hiking trips to the mountains."
     },
     {
      "t": 597.0,
      "s": "M",
      "es": "Es solo de escucharte, ya estoy cansado. No descansas nunca.",
-     "ko": "듣기만 해도 벌써 피곤해요. 절대 안 쉬네요."
+     "ko": "Just listening to you makes me tired. You never rest."
     },
     {
      "t": 601.5,
      "s": "S",
      "es": "El domingo por la tarde sí. Me quedo en casa, preparo la ropa para la semana y escucho música.",
-     "ko": "일요일 오후에는 쉬어요. 집에 있으면서 한 주 입을 옷을 챙기고 음악을 들어요."
+     "ko": "On Sunday afternoon I do. I stay at home, get my clothes ready for the week and listen to music."
     }
    ]
   },
   {
-   "title": "미래의 꿈과 계절",
+   "title": "Dreams for the future and seasons",
    "lines": [
     {
      "t": 609.0,
      "s": "M",
      "es": "Bueno, Sofía, la gente ya sabe desde lo que comemos hasta cómo dormimos, pero falta una cosa: un sueño para el futuro. ¿Cuál es el tuyo?",
-     "ko": "자, 소피아, 사람들은 우리가 뭘 먹는지부터 어떻게 자는지까지 이미 알아요. 그런데 한 가지가 빠졌어요. 미래의 꿈이요. 소피아의 꿈은 뭐예요?"
+     "ko": "Well, Sofía, people already know everything from what we eat to how we sleep, but one thing is missing: a dream for the future. What's yours?"
     },
     {
      "t": 620.5,
      "s": "S",
      "es": "Mi sueño es tener mi propia agencia de diseño gráfico y quizás vivir cerca de la playa algún día.",
-     "ko": "제 꿈은 제 디자인 에이전시를 갖는 것, 그리고 언젠가 해변 가까이에 사는 거예요."
+     "ko": "My dream is to have my own graphic design agency and maybe live near the beach someday."
     },
     {
      "t": 627.5,
      "s": "M",
      "es": "Qué bonito. Mi sueño es viajar a Japón.",
-     "ko": "멋지네요. 제 꿈은 일본을 여행하는 거예요."
+     "ko": "How lovely. My dream is to travel to Japan."
     },
     {
      "t": 630.8,
      "s": "M",
      "es": "Me encanta la cultura y quiero probar el sushi real.",
-     "ko": "문화를 아주 좋아하고 진짜 초밥을 먹어 보고 싶어요."
+     "ko": "I love the culture and I want to try real sushi."
     },
     {
      "t": 635.2,
      "s": "S",
      "es": "Mateo, antes hablamos de que eres de Sevilla y de vivir en la playa. Allí hace mucho calor, ¿verdad?",
-     "ko": "마테오, 아까 네가 세비야 출신이라고 했고 해변에 사는 얘기도 했죠. 거기는 아주 덥죠, 그렇죠?"
+     "ko": "Mateo, earlier we talked about you being from Seville and about living on the beach. It's very hot there, right?"
     },
     {
      "t": 642.1,
      "s": "S",
      "es": "¿Cuál es tu estación del año favorita?",
-     "ko": "제일 좋아하는 계절은 뭐예요?"
+     "ko": "What's your favorite season of the year?"
     },
     {
      "t": 645.2,
      "s": "M",
      "es": "El invierno, sin duda. En verano en Sevilla hace 40 grados.",
-     "ko": "단연 겨울이에요. 세비야의 여름은 40도예요."
+     "ko": "Winter, no doubt. In summer in Seville it's 40 degrees."
     },
     {
      "t": 649.8,
      "s": "M",
      "es": "Es imposible salir a la calle por la tarde. Tienes que dormir la siesta para sobrevivir.",
-     "ko": "오후에는 밖에 나가는 게 불가능해요. 살아남으려면 낮잠을 자야 해요."
+     "ko": "It's impossible to go outside in the afternoon. You have to take a siesta to survive."
     },
     {
      "t": 657.4,
      "s": "S",
      "es": "Qué exagerado. A mí me encanta el verano. Me gusta el sol, ir a la piscina y tomar helado de chocolate.",
-     "ko": "과장도 심하네요. 저는 여름이 정말 좋아요. 햇볕, 수영장, 초콜릿 아이스크림을 좋아해요."
+     "ko": "What an exaggeration. I love summer. I like the sun, going to the pool and having chocolate ice cream."
     },
     {
      "t": 666.4,
      "s": "M",
      "es": "El invierno en Madrid es muy frío, pero en invierno puedes llevar ropa cómoda, estar en casa con una manta y beber chocolate caliente.",
-     "ko": "마드리드의 겨울은 아주 춥지만, 겨울에는 편한 옷을 입고 집에서 담요를 덮고 핫초코를 마실 수 있어요."
+     "ko": "Winter in Madrid is very cold, but in winter you can wear comfortable clothes, stay home under a blanket and drink hot chocolate."
     },
     {
      "t": 676.0,
      "s": "S",
      "es": "El otoño también es bonito. Los árboles son amarillos y rojos.",
-     "ko": "가을도 예뻐요. 나무가 노랗고 빨갛죠."
+     "ko": "Autumn is nice too. The trees are yellow and red."
     },
     {
      "t": 680.5,
      "s": "M",
      "es": "El otoño es un poco triste para mí. Llueve mucho.",
-     "ko": "가을은 저한테는 좀 슬퍼요. 비가 많이 와요."
+     "ko": "Autumn is a bit sad for me. It rains a lot."
     },
     {
      "t": 684.9,
      "s": "S",
      "es": "Yo prefiero la primavera. Hace buen tiempo. Hay muchas flores y los días son más largos.",
-     "ko": "저는 봄이 더 좋아요. 날씨가 좋고, 꽃이 많고, 낮이 더 길어요."
+     "ko": "I prefer spring. The weather is nice. There are lots of flowers and the days are longer."
     },
     {
      "t": 692.2,
      "s": "M",
      "es": "La primavera está bien, pero en primavera tengo alergia. ¡Achís! Siempre estoy estornudando.",
-     "ko": "봄도 좋지만 봄에는 알레르기가 있어요. 에취! 항상 재채기를 해요."
+     "ko": "Spring is fine, but in spring I have allergies. Achoo! I'm always sneezing."
     },
     {
      "t": 699.8,
      "s": "S",
      "es": "Salud. Siempre tienes un problema, Mateo.",
-     "ko": "건강하길. 마테오는 항상 문제가 있네요."
+     "ko": "Bless you. You always have some problem, Mateo."
     }
    ]
   },
   {
-   "title": "교통과 운동",
+   "title": "Transportation and exercise",
    "lines": [
     {
      "t": 703.4,
      "s": "M",
      "es": "Bueno, cambiando de tema, ¿cómo vas al trabajo, Sofía? Madrid es una ciudad muy grande.",
-     "ko": "자, 주제를 바꿔서, 소피아는 어떻게 출근해요? 마드리드는 아주 큰 도시잖아요."
+     "ko": "Well, changing the subject, how do you get to work, Sofía? Madrid is a very big city."
     },
     {
      "t": 710.0,
      "s": "S",
      "es": "Yo no tengo coche. Normalmente voy en metro. Es rápido, barato y no hay tráfico.",
-     "ko": "저는 차가 없어요. 보통 지하철로 가요. 빠르고, 싸고, 교통체증도 없죠."
+     "ko": "I don't have a car. I usually take the metro. It's fast, cheap and there's no traffic."
     },
     {
      "t": 717.4,
      "s": "S",
      "es": "A veces, si hace buen tiempo, voy en bicicleta.",
-     "ko": "가끔 날씨가 좋으면 자전거를 타요."
+     "ko": "Sometimes, if the weather is nice, I ride my bike."
     },
     {
      "t": 721.5,
      "s": "M",
      "es": "En bicicleta por Madrid eres muy valiente. Hay muchos coches y autobuses.",
-     "ko": "마드리드에서 자전거를 타다니 정말 용감하네요. 차와 버스가 많잖아요."
+     "ko": "Riding a bike in Madrid takes a lot of courage. There are lots of cars and buses."
     },
     {
      "t": 727.3,
      "s": "M",
      "es": "Yo prefiero ir caminando si el lugar está cerca.",
-     "ko": "저는 가까운 곳이면 걸어가는 게 좋아요."
+     "ko": "I prefer to walk if the place is nearby."
     },
     {
      "t": 730.8,
      "s": "S",
      "es": "Caminar es muy bueno para la salud, pero ¿y si tienes que ir muy lejos?",
-     "ko": "걷기는 건강에 아주 좋지만, 아주 먼 곳에 가야 하면요?"
+     "ko": "Walking is very good for your health, but what if you have to go very far?"
     },
     {
      "t": 735.9,
      "s": "M",
      "es": "Entonces tomo un taxi o un Uber. No me gusta el metro en hora punta.",
-     "ko": "그럼 택시나 우버를 타요. 러시아워의 지하철은 싫어요."
+     "ko": "Then I take a taxi or an Uber. I don't like the metro at rush hour."
     },
     {
      "t": 741.1,
      "s": "M",
      "es": "Hay mucha gente, todos están serios y nadie habla.",
-     "ko": "사람이 많고, 다들 심각한 얼굴이고 아무도 말을 안 해요."
+     "ko": "There are lots of people, everyone looks serious and nobody talks."
     },
     {
      "t": 745.0,
      "s": "S",
      "es": "Es verdad. El metro a las 8 de la mañana es un lugar muy silencioso.",
-     "ko": "맞아요. 아침 8시의 지하철은 아주 조용한 곳이에요."
+     "ko": "True. The metro at 8 in the morning is a very quiet place."
     },
     {
      "t": 750.2,
      "s": "S",
      "es": "Yo siempre escucho música o leo un libro en el tren.",
-     "ko": "저는 열차에서 항상 음악을 듣거나 책을 읽어요."
+     "ko": "I always listen to music or read a book on the train."
     },
     {
      "t": 754.2,
      "s": "M",
      "es": "Yo también escuchaba música en el tren hasta que un día perdí mis auriculares. Fue un día terrible.",
-     "ko": "저도 열차에서 음악을 들었는데, 어느 날 이어폰을 잃어버렸어요. 끔찍한 날이었죠."
+     "ko": "I used to listen to music on the train too, until one day I lost my headphones. It was a terrible day."
     },
     {
      "t": 761.6,
      "s": "S",
      "es": "Antes dijiste que no te gusta el gimnasio, pero hacer deporte es importante. ¿Haces algún ejercicio?",
-     "ko": "아까 헬스장이 싫다고 했지만 운동은 중요해요. 운동하는 게 있어요?"
+     "ko": "Earlier you said you don't like the gym, but exercising is important. Do you do any exercise?"
     },
     {
      "t": 769.9,
      "s": "M",
      "es": "Bueno, el ajedrez es un deporte, ¿no?",
-     "ko": "음, 체스도 스포츠잖아요, 아닌가요?"
+     "ko": "Well, chess is a sport, isn't it?"
     },
     {
      "t": 773.5,
      "s": "S",
      "es": "No, hablo de mover el cuerpo, sudar.",
-     "ko": "아니, 몸을 움직이고 땀 흘리는 걸 말하는 거예요."
+     "ko": "No, I mean moving your body, sweating."
     },
     {
      "t": 777.4,
      "s": "M",
      "es": "Ah, eso... Pues a veces juego al tenis con un amigo los domingos, pero él siempre gana. También nado en la piscina en verano.",
-     "ko": "아, 그거요… 음, 가끔 일요일에 친구와 테니스를 치는데 그 친구가 항상 이겨요. 여름에는 수영장에서 수영도 해요."
+     "ko": "Ah, that... Well, sometimes I play tennis with a friend on Sundays, but he always wins. I also swim in the pool in summer."
     },
     {
      "t": 788.4,
      "s": "S",
      "es": "Eso está mejor. Yo voy al gimnasio tres veces por semana, hago yoga, corro en la cinta y levanto pesas.",
-     "ko": "그게 더 낫네요. 저는 일주일에 세 번 헬스장에 가서 요가를 하고, 러닝머신을 달리고, 역기를 들어요."
+     "ko": "That's better. I go to the gym three times a week, I do yoga, run on the treadmill and lift weights."
     },
     {
      "t": 796.5,
      "s": "S",
      "es": "Me hace sentir fuerte y con energía.",
-     "ko": "힘이 나고 활력이 생기는 기분이에요."
+     "ko": "It makes me feel strong and energetic."
     },
     {
      "t": 799.3,
      "s": "M",
      "es": "Yo intenté correr una vez: corrí 5 minutos y tuve que sentarme en un banco a beber agua. No nací para ser atleta.",
-     "ko": "저는 한 번 달려 보려고 했는데, 5분 뛰고 벤치에 앉아 물을 마셔야 했어요. 운동선수로 태어나지 않았나 봐요."
+     "ko": "I tried running once: I ran for 5 minutes and had to sit on a bench to drink water. I wasn't born to be an athlete."
     },
     {
      "t": 808.2,
      "s": "S",
      "es": "Todo es práctica, Mateo. Si quieres, puedes venir conmigo al gimnasio mañana.",
-     "ko": "다 연습이에요, 마테오. 원하면 내일 나랑 헬스장에 가도 돼요."
+     "ko": "It's all practice, Mateo. If you want, you can come to the gym with me tomorrow."
     },
     {
      "t": 814.3,
      "s": "M",
      "es": "Eh... mañana tengo que limpiar las ventanas de mi casa. Sí, están muy sucias. Qué pena.",
-     "ko": "어… 내일은 집 창문을 닦아야 해요. 네, 아주 더럽거든요. 아쉽네요."
+     "ko": "Um... tomorrow I have to clean the windows at my place. Yes, they're really dirty. What a pity."
     }
    ]
   },
   {
-   "title": "휴대폰과 SNS",
+   "title": "Phones and social media",
    "lines": [
     {
      "t": 823.4,
      "s": "S",
      "es": "Mateo, eres imposible. Seguro que prefieres estar con el teléfono móvil todo el día. ¿Usas muchas redes sociales?",
-     "ko": "마테오, 못 말려요. 분명 하루 종일 휴대폰 붙들고 있는 게 더 좋겠죠. SNS 많이 써요?"
+     "ko": "Mateo, you're impossible. I bet you'd rather be on your cell phone all day. Do you use a lot of social media?"
     },
     {
      "t": 832.5,
      "s": "M",
      "es": "Soy culpable. Uso mucho Instagram para ver fotos de comida y de viajes. Y TikTok.",
-     "ko": "유죄예요. 음식과 여행 사진을 보려고 인스타그램을 많이 써요. 틱톡도요."
+     "ko": "Guilty. I use Instagram a lot to look at photos of food and travel. And TikTok."
     },
     {
      "t": 839.6,
      "s": "M",
      "es": "TikTok es peligroso. Entro 5 minutos y, cuando miro el reloj, han pasado 2 horas.",
-     "ko": "틱톡은 위험해요. 5분만 들어가는데, 시계를 보면 두 시간이 지나 있어요."
+     "ko": "TikTok is dangerous. I go on for 5 minutes and, when I look at the clock, 2 hours have gone by."
     },
     {
      "t": 848.6,
      "s": "S",
      "es": "A mí también me pasa. Yo uso Instagram para mi trabajo de diseño. Subo mis dibujos.",
-     "ko": "저도 그래요. 저는 디자인 일 때문에 인스타그램을 써요. 그림을 올리죠."
+     "ko": "That happens to me too. I use Instagram for my design work. I post my drawings."
     },
     {
      "t": 854.9,
      "s": "S",
      "es": "También uso WhatsApp todo el día para hablar con mi familia en México.",
-     "ko": "멕시코에 있는 가족과 이야기하려고 왓츠앱도 하루 종일 써요."
+     "ko": "I also use WhatsApp all day to talk with my family in Mexico."
     },
     {
      "t": 860.4,
      "s": "M",
      "es": "WhatsApp es fundamental, pero odio los mensajes de audio largos.",
-     "ko": "왓츠앱은 필수지만 긴 음성 메시지는 정말 싫어요."
+     "ko": "WhatsApp is essential, but I hate long voice messages."
     },
     {
      "t": 865.7,
      "s": "M",
      "es": "Tengo un amigo que me envía audios de 10 minutos. Es un podcast.",
-     "ko": "10분짜리 음성을 보내는 친구가 있어요. 그건 팟캐스트예요."
+     "ko": "I have a friend who sends me 10-minute voice messages. It's a podcast."
     },
     {
      "t": 871.6,
      "s": "S",
      "es": "Yo también lo odio. Si quieres hablar 10 minutos, llámame por teléfono.",
-     "ko": "저도 싫어요. 10분 동안 얘기하고 싶으면 전화해요."
+     "ko": "I hate it too. If you want to talk for 10 minutes, call me on the phone."
     },
     {
      "t": 877.5,
      "s": "M",
      "es": "Exacto. Yo solo uso el teléfono para llamar a mi madre y para pedir pizza.",
-     "ko": "맞아요. 저는 전화를 어머니께 걸 때와 피자 주문할 때만 써요."
+     "ko": "Exactly. I only use the phone to call my mother and to order pizza."
     },
     {
      "t": 883.5,
      "s": "M",
      "es": "La tecnología moderna es maravillosa.",
-     "ko": "현대 기술은 정말 훌륭해요."
+     "ko": "Modern technology is wonderful."
     }
    ]
   },
   {
-   "title": "친구들",
+   "title": "Friends",
    "lines": [
     {
      "t": 886.4,
      "s": "S",
      "es": "Hablando de amigos, ¿cómo es tu mejor amigo?",
-     "ko": "친구 이야기가 나왔으니, 가장 친한 친구는 어떤 사람이에요?"
+     "ko": "Speaking of friends, what's your best friend like?"
     },
     {
      "t": 889.6,
      "s": "M",
      "es": "Mi mejor amigo se llama Carlos. Nos conocemos desde el colegio, desde que teníamos 6 años.",
-     "ko": "제 가장 친한 친구 이름은 카를로스예요. 학교 때부터, 우리가 여섯 살 때부터 알고 지냈어요."
+     "ko": "My best friend is called Carlos. We've known each other since school, since we were 6 years old."
     },
     {
      "t": 896.7,
      "s": "M",
      "es": "Él es muy diferente a mí.",
-     "ko": "그는 저와 아주 달라요."
+     "ko": "He's very different from me."
     },
     {
      "t": 898.9,
      "s": "S",
      "es": "¿Diferente? ¿En qué sentido?",
-     "ko": "달라요? 어떤 면에서요?"
+     "ko": "Different? In what way?"
     },
     {
      "t": 901.3,
      "s": "M",
      "es": "Carlos es muy organizado, muy serio en el trabajo y muy puntual. Nunca llega tarde.",
-     "ko": "카를로스는 아주 체계적이고, 일에는 아주 진지하고, 시간을 잘 지켜요. 절대 늦지 않아요."
+     "ko": "Carlos is very organized, very serious at work and very punctual. He's never late."
     },
     {
      "t": 908.4,
      "s": "M",
      "es": "Yo soy el caos y él es el orden. ¿Y tu mejor amiga?",
-     "ko": "저는 혼돈이고 그는 질서예요. 소피아의 가장 친한 친구는요?"
+     "ko": "I'm chaos and he's order. And your best friend?"
     },
     {
      "t": 912.8,
      "s": "S",
      "es": "Mi mejor amiga se llama Elena. Es superdivertida. Siempre está riendo y habla mucho más que yo.",
-     "ko": "제 가장 친한 친구는 엘레나예요. 정말 재미있어요. 항상 웃고 있고 저보다 말이 훨씬 많아요."
+     "ko": "My best friend is called Elena. She's super funny. She's always laughing and talks much more than I do."
     },
     {
      "t": 920.9,
      "s": "S",
      "es": "Físicamente es alta, rubia y tiene los ojos verdes.",
-     "ko": "외모는 키가 크고, 금발이고, 눈이 초록색이에요."
+     "ko": "Physically she's tall, blonde and has green eyes."
     },
     {
      "t": 925.7,
      "s": "M",
      "es": "¿Viven cerca?",
-     "ko": "가까이 살아요?"
+     "ko": "Do you live close to each other?"
     },
     {
      "t": 926.9,
      "s": "S",
      "es": "No, por desgracia no. Ella vive en Barcelona, pero hablamos por videollamada casi todos los días. La echo de menos.",
-     "ko": "아니요, 안타깝게도요. 그녀는 바르셀로나에 살지만 거의 매일 화상통화를 해요. 그리워요."
+     "ko": "No, unfortunately not. She lives in Barcelona, but we talk by video call almost every day. I miss her."
     }
    ]
   },
   {
-   "title": "음악과 영화",
+   "title": "Music and movies",
    "lines": [
     {
      "t": 935.9,
      "s": "M",
      "es": "Para alegrarte, vamos a hablar de cosas divertidas. ¿Qué música escuchas cuando estás triste?",
-     "ko": "기운 나게 재미있는 이야기를 해 봐요. 슬플 때는 어떤 음악을 들어요?"
+     "ko": "To cheer you up, let's talk about fun things. What music do you listen to when you're sad?"
     },
     {
      "t": 942.4,
      "s": "S",
      "es": "Escucho música pop o música latina para tener energía y bailar en mi habitación. No me gusta la música triste. ¿Y tú?",
-     "ko": "힘을 내고 방에서 춤추려고 팝이나 라틴 음악을 들어요. 슬픈 음악은 싫어요. 너는?"
+     "ko": "I listen to pop or Latin music to get energy and dance in my room. I don't like sad music. And you?"
     },
     {
      "t": 950.8,
      "s": "M",
      "es": "A mí me encanta el rock clásico y un poco de jazz para relajarme por la noche.",
-     "ko": "저는 클래식 록이 좋고, 밤에 긴장을 풀려고 재즈도 조금 들어요."
+     "ko": "I love classic rock and a bit of jazz to relax at night."
     },
     {
      "t": 956.7,
      "s": "M",
      "es": "También escucho bandas sonoras de películas.",
-     "ko": "영화 사운드트랙도 들어요."
+     "ko": "I also listen to movie soundtracks."
     },
     {
      "t": 960.5,
      "s": "S",
      "es": "¿Te gusta ir al cine?",
-     "ko": "영화관에 가는 거 좋아해요?"
+     "ko": "Do you like going to the movies?"
     },
     {
      "t": 962.2,
      "s": "M",
      "es": "Me encanta. Me gustan las películas de ciencia ficción y las comedias. Voy al cine todos los meses.",
-     "ko": "아주 좋아해요. SF 영화와 코미디를 좋아해요. 매달 영화관에 가요."
+     "ko": "I love it. I like science fiction movies and comedies. I go to the movies every month."
     },
     {
      "t": 969.4,
      "s": "M",
      "es": "Me gusta comprar palomitas gigantes y un refresco.",
-     "ko": "특대 팝콘과 음료수를 사는 게 좋아요."
+     "ko": "I like buying giant popcorn and a soda."
     },
     {
      "t": 973.4,
      "s": "S",
      "es": "Yo prefiero el cine de terror. Me gusta pasar miedo, pero nunca voy sola. Siempre voy con amigos porque después no puedo dormir.",
-     "ko": "저는 공포 영화가 더 좋아요. 무서운 게 좋은데 혼자서는 절대 안 가요. 나중에 잠을 못 자서 항상 친구들과 가요."
+     "ko": "I prefer horror movies. I like being scared, but I never go alone. I always go with friends because afterwards I can't sleep."
     },
     {
      "t": 983.6,
      "s": "M",
      "es": "¿Películas de terror? Ni loco. Yo cierro los ojos cuando hay sangre o fantasmas. Soy un miedoso.",
-     "ko": "공포 영화요? 절대 안 봐요. 피나 유령이 나오면 눈을 감아요. 저는 겁쟁이예요."
+     "ko": "Horror movies? No way. I close my eyes when there's blood or ghosts. I'm a scaredy-cat."
     }
    ]
   },
   {
-   "title": "쇼핑과 여행 짐",
+   "title": "Shopping and packing for trips",
    "lines": [
     {
      "t": 991.8,
      "s": "S",
      "es": "Eres muy miedoso y muy perezoso, pero ¿te gusta ir de compras? A casi todo el mundo le gusta comprar cosas nuevas.",
-     "ko": "너는 겁도 많고 아주 게으르지만 쇼핑은 좋아해요? 거의 모든 사람이 새 물건 사는 걸 좋아하죠."
+     "ko": "You're very scared and very lazy, but do you like shopping? Almost everyone likes buying new things."
     },
     {
      "t": 1001.1,
      "s": "M",
      "es": "Odio ir a las tiendas de ropa. Hay mucha gente, hace calor, la música está muy alta y probarse la ropa es muy aburrido. Yo compro todo por internet.",
-     "ko": "옷 가게에 가는 건 질색이에요. 사람은 많고, 덥고, 음악은 너무 크고, 옷을 입어 보는 건 정말 지루해요. 저는 전부 인터넷으로 사요."
+     "ko": "I hate going to clothing stores. There are lots of people, it's hot, the music is very loud and trying on clothes is really boring. I buy everything online."
     },
     {
      "t": 1013.6,
      "s": "S",
      "es": "A mí me encanta ir de compras. Ir al centro comercial es mi terapia.",
-     "ko": "저는 쇼핑이 정말 좋아요. 쇼핑몰에 가는 게 제 치료예요."
+     "ko": "I love shopping. Going to the mall is my therapy."
     },
     {
      "t": 1019.1,
      "s": "S",
      "es": "Entrar en las tiendas, tocar las telas, probar vestidos de diferentes colores.",
-     "ko": "가게에 들어가고, 옷감을 만져 보고, 여러 색의 원피스를 입어 보는 거죠."
+     "ko": "Going into the stores, touching the fabrics, trying on dresses in different colors."
     },
     {
      "t": 1024.9,
      "s": "M",
      "es": "¿Y cuál es tu color favorito para la ropa?",
-     "ko": "옷에서 제일 좋아하는 색은 뭐예요?"
+     "ko": "And what's your favorite color for clothes?"
     },
     {
      "t": 1027.9,
      "s": "S",
      "es": "El azul y el rojo son colores fuertes y alegres. Y el tuyo?",
-     "ko": "파란색과 빨간색은 강렬하고 경쾌한 색이에요. 너는?"
+     "ko": "Blue and red are strong, cheerful colors. And yours?"
     },
     {
      "t": 1032.8,
      "s": "M",
      "es": "El negro, el gris y el blanco. Colores fáciles. Así no tengo que pensar qué ponerme por la mañana.",
-     "ko": "검정, 회색, 흰색이요. 쉬운 색이죠. 그러면 아침에 뭘 입을지 생각할 필요가 없어요."
+     "ko": "Black, gray and white. Easy colors. That way I don't have to think about what to wear in the morning."
     },
     {
      "t": 1040.7,
      "s": "S",
      "es": "Muy práctico. ¿Y cuánto dinero gastas en ropa al mes?",
-     "ko": "아주 실용적이네요. 한 달에 옷에는 돈을 얼마나 써요?"
+     "ko": "Very practical. And how much money do you spend on clothes per month?"
     },
     {
      "t": 1044.8,
      "s": "M",
      "es": "Muy poco, pero gasto mucho dinero en tecnología, videojuegos y en comida, por supuesto.",
-     "ko": "아주 조금요. 하지만 기술 제품, 게임, 그리고 당연히 음식에는 돈을 많이 써요."
+     "ko": "Very little, but I spend a lot of money on technology, video games and, of course, food."
     },
     {
      "t": 1052.5,
      "s": "M",
      "es": "Antes dijiste que tu sueño es vivir cerca de la playa y el mío, ir a Japón. ¿Qué pones en tu maleta cuando vas de viaje?",
-     "ko": "아까 네 꿈은 해변 근처에 사는 거라고 했고 제 꿈은 일본에 가는 거였죠. 여행 갈 때 캐리어에는 뭘 넣어요?"
+     "ko": "Earlier you said your dream is to live near the beach and mine is to go to Japan. What do you put in your suitcase when you travel?"
     },
     {
      "t": 1061.4,
      "s": "S",
      "es": "Yo soy un desastre haciendo maletas. Siempre llevo cosas que no necesito.",
-     "ko": "저는 짐 싸는 데는 엉망이에요. 항상 필요 없는 것을 가져가요."
+     "ko": "I'm a disaster at packing. I always bring things I don't need."
     },
     {
      "t": 1067.4,
      "s": "S",
      "es": "Cinco pares de zapatos, diez camisetas, tres pantalones, medicamentos, libros. Mi maleta siempre pesa 20 kg.",
-     "ko": "신발 다섯 켤레, 티셔츠 열 장, 바지 세 벌, 약, 책. 제 캐리어는 항상 20kg이에요."
+     "ko": "Five pairs of shoes, ten T-shirts, three pairs of pants, medicine, books. My suitcase always weighs 20 kg."
     },
     {
      "t": 1077.4,
      "s": "M",
      "es": "¡Qué locura! Yo soy muy minimalista para viajar.",
-     "ko": "말도 안 돼요! 저는 여행할 때 아주 미니멀리스트예요."
+     "ko": "That's crazy! I'm very minimalist when I travel."
     },
     {
      "t": 1082.1,
      "s": "M",
      "es": "Una mochila pequeña, dos camisetas, un pantalón, ropa interior, el cepillo de dientes y mi cargador del móvil. Listo.",
-     "ko": "작은 배낭, 티셔츠 두 장, 바지 한 벌, 속옷, 칫솔, 휴대폰 충전기. 끝."
+     "ko": "A small backpack, two T-shirts, one pair of pants, underwear, a toothbrush and my phone charger. Done."
     },
     {
      "t": 1092.3,
      "s": "S",
      "es": "¿Y si hace frío? ¿Y si llueve? ¿Y si tienes una cena elegante?",
-     "ko": "추우면요? 비가 오면요? 근사한 저녁 식사가 있으면요?"
+     "ko": "And what if it's cold? What if it rains? What if you have an elegant dinner?"
     },
     {
      "t": 1097.5,
      "s": "M",
      "es": "Si hace frío, compro una chaqueta allí. Y yo nunca tengo cenas elegantes. Soy el lento, no James Bond.",
-     "ko": "추우면 거기서 재킷을 사요. 그리고 저는 근사한 저녁 식사가 절대 없어요. 저는 느림보지, 제임스 본드가 아니에요."
+     "ko": "If it's cold, I buy a jacket there. And I never have elegant dinners. I'm the slowpoke, not James Bond."
     },
     {
      "t": 1107.4,
      "s": "S",
      "es": "Eres único, Mateo. Nunca cambies.",
-     "ko": "너는 유일무이해요, 마테오. 절대 변하지 마요."
+     "ko": "You're one of a kind, Mateo. Never change."
     }
    ]
   },
   {
-   "title": "마무리",
+   "title": "Wrap-up",
    "lines": [
     {
      "t": 1111.0,
      "s": "M",
      "es": "Bueno, Sofía, creo que ahora sí hemos hablado de nuestra familia, el clima, los transportes, los amigos, la ropa y los viajes.",
-     "ko": "자, 소피아, 이제는 정말 우리 가족, 날씨, 교통, 친구, 옷, 여행 이야기를 다 한 것 같아요."
+     "ko": "Well, Sofía, I think now we really have talked about our family, the weather, transportation, friends, clothes and travel."
     },
     {
      "t": 1121.4,
      "s": "M",
      "es": "Hemos hablado durante muchísimo tiempo.",
-     "ko": "정말 오랫동안 이야기했네요."
+     "ko": "We've talked for a very long time."
     },
     {
      "t": 1124.9,
      "s": "S",
      "es": "Ha sido una clase magistral, una masterclass de español.",
-     "ko": "마스터클래스 같은, 스페인어 마스터클래스였어요."
+     "ko": "It's been a masterclass, a Spanish masterclass."
     },
     {
      "t": 1129.2,
      "s": "S",
      "es": "Ahora nuestros oyentes tienen muchísimo vocabulario nuevo.",
-     "ko": "이제 청취자분들에게 새 어휘가 정말 많이 생겼어요."
+     "ko": "Now our listeners have lots of new vocabulary."
     },
     {
      "t": 1133.8,
      "s": "M",
      "es": "Exactamente. A todos los que están escuchando, gracias por su paciencia.",
-     "ko": "맞아요. 듣고 계신 모든 분께, 인내심에 감사드려요."
+     "ko": "Exactly. To everyone who is listening, thank you for your patience."
     },
     {
      "t": 1139.8,
      "s": "M",
      "es": "Esperamos que este episodio largo sea muy útil para su español.",
-     "ko": "이 긴 에피소드가 여러분의 스페인어에 큰 도움이 되길 바라요."
+     "ko": "We hope this long episode is very useful for your Spanish."
     },
     {
      "t": 1144.2,
      "s": "S",
      "es": "Pueden escuchar este episodio en el coche, en el tren o mientras limpian la casa.",
-     "ko": "이 에피소드는 차에서, 열차에서, 또는 집을 청소하면서 들어도 좋아요."
+     "ko": "You can listen to this episode in the car, on the train or while you clean the house."
     },
     {
      "t": 1149.6,
      "s": "M",
      "es": "Déjennos un comentario largo y cuéntennos: ¿son organizados como Sofía o caóticos como yo?",
-     "ko": "긴 댓글을 남겨서 알려 주세요. 소피아처럼 체계적인가요, 아니면 저처럼 혼란스러운가요?"
+     "ko": "Leave us a long comment and tell us: are you organized like Sofía or chaotic like me?"
     },
     {
      "t": 1157.8,
      "s": "S",
      "es": "Suscríbanse a Easy Spanish Podcast. Un abrazo a todos y hasta la próxima.",
-     "ko": "이지 스패니시 팟캐스트를 구독해 주세요. 모두에게 포옹을 보내며, 다음에 만나요."
+     "ko": "Subscribe to Easy Spanish Podcast. A hug to everyone and see you next time."
     },
     {
      "t": 1163.2,
      "s": "S",
      "es": "Adiós, amigos.",
-     "ko": "안녕, 친구들."
+     "ko": "Goodbye, friends."
     },
     {
      "t": 1164.2,
      "s": "M",
      "es": "Me voy a comer una pizza.",
-     "ko": "저는 피자 먹으러 갈게요."
+     "ko": "I'm going to eat a pizza."
     }
    ]
   }

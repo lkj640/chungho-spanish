@@ -1,418 +1,419 @@
-# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 한국어
+# 형식: [mm:ss.ss] 문장 시작 시각 / ## 섹션 제목 / 화자 | 원문 | 영어 번역
 # 화자: M = Mateo, S = Sofía.  END = 영상 끝 시각
 # 원본: 유튜브 스페인어 자막(es-ES). 붙어 버린 문장을 나누고 de tr a 6→de 3 a 6, tampa→trampa, superhábit→superávit, regla 503020→regla 50-30-20, Vistas tus deudas→Ordenas tus deudas, 끝의 "M." 등 잡음을 바로잡았어요.
 # 시각은 자막 구간 시각을 글자 위치로 나눠 구한 문장별 시작 시각이에요.
+# 번역: 사용자 요청으로 한국어 대신 영어 번역을 달았어요 (2026-12-19).
 END 19:18
 
-## 인사 — 오늘의 주제는 개인 재무
+## Greetings — today's topic is personal finance
 [00:00.32]
-M | Hola a todos, bienvenidos a Finanzas Claras, el podcast donde desglosamos el complejo mundo del dinero para que sea fácil de entender y aplicar en tu vida diaria. | 여러분 안녕하세요, 복잡한 돈의 세계를 쉽게 이해하고 일상에 적용할 수 있도록 풀어 드리는 팟캐스트 '피난사스 클라라스'에 오신 걸 환영해요.
+M | Hola a todos, bienvenidos a Finanzas Claras, el podcast donde desglosamos el complejo mundo del dinero para que sea fácil de entender y aplicar en tu vida diaria. | Hi everyone, welcome to Clear Finances, the podcast where we break down the complex world of money so it's easy to understand and apply in your daily life.
 [00:12.28]
-M | Estoy muy contento de estar aquí hoy. | 오늘 여기 있게 되어 정말 기뻐요.
+M | Estoy muy contento de estar aquí hoy. | I'm very happy to be here today.
 [00:14.92]
-S | Hola, Mateo, y hola a todos nuestros oyentes. | 안녕, 마테오, 그리고 청취자 여러분 모두 안녕하세요.
+S | Hola, Mateo, y hola a todos nuestros oyentes. | Hello, Mateo, and hello to all our listeners.
 [00:18.89]
-S | Yo también estoy emocionada de sumergirnos en un tema tan crucial como las finanzas personales. | 나도 개인 재무처럼 중요한 주제에 푹 빠져 보게 되어 설레요.
+S | Yo también estoy emocionada de sumergirnos en un tema tan crucial como las finanzas personales. | I'm excited too to dive into a topic as crucial as personal finance.
 [00:26.44]
-S | A menudo la gente se siente abrumada o incluso asustada por este tema, ¿verdad? | 사람들은 이 주제 앞에서 종종 압도되거나 심지어 겁을 먹잖아요, 그렇죠?
+S | A menudo la gente se siente abrumada o incluso asustada por este tema, ¿verdad? | People often feel overwhelmed or even scared by this topic, right?
 [00:32.55]
-M | Absolutamente, Sofía. | 전적으로 그래요, 소피아.
+M | Absolutamente, Sofía. | Absolutely, Sofía.
 [00:34.41]
-M | Y ese es precisamente el objetivo de nuestro episodio de hoy: desmitificar las finanzas personales y ofrecer una guía práctica para que cualquiera, sin importar su nivel de ingresos o conocimientos previos, pueda empezar a tomar las riendas de su economía. | 그리고 그게 바로 오늘 에피소드의 목표예요. 개인 재무의 신비감을 벗기고, 소득 수준이나 사전 지식과 상관없이 누구나 자기 경제의 고삐를 쥘 수 있도록 실용적인 안내를 드리는 거죠.
+M | Y ese es precisamente el objetivo de nuestro episodio de hoy: desmitificar las finanzas personales y ofrecer una guía práctica para que cualquiera, sin importar su nivel de ingresos o conocimientos previos, pueda empezar a tomar las riendas de su economía. | And that's precisely the goal of today's episode: to demystify personal finance and offer a practical guide so that anyone, no matter their income level or prior knowledge, can start taking control of their finances.
 [00:52.83]
-M | Queremos que te sientas empoderado. | 여러분이 힘을 얻었다고 느끼셨으면 해요.
+M | Queremos que te sientas empoderado. | We want you to feel empowered.
 [00:56.00]
-S | Exacto. | 맞아요.
+S | Exacto. | Exactly.
 [00:56.70]
-S | Hoy vamos a cubrir los pilares fundamentales: cómo crear un presupuesto, la importancia del ahorro, cómo manejar las deudas y una introducción muy básica al mundo de la inversión. | 오늘은 기본 기둥들을 다룰 거예요. 예산을 세우는 법, 저축의 중요성, 빚을 관리하는 법, 그리고 투자 세계에 대한 아주 기초적인 소개예요.
+S | Hoy vamos a cubrir los pilares fundamentales: cómo crear un presupuesto, la importancia del ahorro, cómo manejar las deudas y una introducción muy básica al mundo de la inversión. | Today we're going to cover the fundamental pillars: how to create a budget, the importance of saving, how to manage debt, and a very basic introduction to the world of investing.
 [01:10.85]
-S | ¿Listos para empezar? | 시작할 준비 됐나요?
+S | ¿Listos para empezar? | Ready to get started?
 [01:12.48]
-M | Claro que sí. | 물론이죠.
-## 첫 번째 기둥 — 예산은 지도다
+M | Claro que sí. | Of course.
+## The first pillar — a budget is a map
 [01:13.61]
-M | Comencemos con el primer pilar, que para mí es el más importante: el presupuesto. | 저에게 가장 중요한 첫 번째 기둥, 예산부터 시작해요.
+M | Comencemos con el primer pilar, que para mí es el más importante: el presupuesto. | Let's begin with the first pillar, which for me is the most important: the budget.
 [01:20.73]
-M | Sofía, muchas personas escuchan la palabra «presupuesto» y piensan en restricciones, en no poder gastar, en algo aburrido. | 소피아, 많은 사람이 '예산'이라는 말을 들으면 제약, 돈을 못 쓴다는 것, 지루한 무언가를 떠올려요.
+M | Sofía, muchas personas escuchan la palabra «presupuesto» y piensan en restricciones, en no poder gastar, en algo aburrido. | Sofía, many people hear the word "budget" and think of restrictions, of not being able to spend, of something boring.
 [01:29.16]
-M | ¿Cómo podemos cambiar esa percepción? | 그 인식을 어떻게 바꿀 수 있을까요?
+M | ¿Cómo podemos cambiar esa percepción? | How can we change that perception?
 [01:32.11]
-S | Esa es una excelente pregunta, Mateo. | 아주 좋은 질문이에요, 마테오.
+S | Esa es una excelente pregunta, Mateo. | That's an excellent question, Mateo.
 [01:35.09]
-S | Un presupuesto no es una camisa de fuerza, sino más bien un mapa. | 예산은 구속복이 아니라 오히려 지도예요.
+S | Un presupuesto no es una camisa de fuerza, sino más bien un mapa. | A budget isn't a straitjacket, but rather a map.
 [01:40.49]
-S | Es una herramienta que te permite ver dónde va tu dinero cada mes, te da control y te ayuda a tomar decisiones informadas sobre tus gastos. | 매달 돈이 어디로 가는지 볼 수 있게 해 주고, 통제력을 주며, 지출에 대해 정보에 근거한 결정을 내리도록 도와주는 도구예요.
+S | Es una herramienta que te permite ver dónde va tu dinero cada mes, te da control y te ayuda a tomar decisiones informadas sobre tus gastos. | It's a tool that lets you see where your money goes each month, gives you control, and helps you make informed decisions about your spending.
 [01:50.51]
-S | En esencia, es simplemente un plan para tu dinero. | 본질적으로는 그저 내 돈을 위한 계획이에요.
+S | En esencia, es simplemente un plan para tu dinero. | In essence, it's simply a plan for your money.
 [01:54.45]
-M | Me gusta la analogía del mapa. | 지도 비유가 마음에 들어요.
+M | Me gusta la analogía del mapa. | I like the map analogy.
 [01:56.79]
-M | Es cierto que, si no sabes dónde estás gastando, es imposible saber dónde puedes ajustar o mejorar. | 어디에 쓰고 있는지 모르면 어디를 조정하거나 개선할 수 있는지 알 수 없다는 건 맞아요.
+M | Es cierto que, si no sabes dónde estás gastando, es imposible saber dónde puedes ajustar o mejorar. | It's true that if you don't know where you're spending, it's impossible to know where you can adjust or improve.
 [02:04.04]
-M | Entonces, ¿cuáles son los primeros pasos para crear un presupuesto efectivo? | 그럼 효과적인 예산을 만들기 위한 첫걸음은 뭘까요?
+M | Entonces, ¿cuáles son los primeros pasos para crear un presupuesto efectivo? | So, what are the first steps to create an effective budget?
 [02:09.88]
-S | Lo primero, y quizás lo más importante, es conocer tus ingresos netos. | 첫째이자 아마 가장 중요한 건 순소득을 아는 거예요.
+S | Lo primero, y quizás lo más importante, es conocer tus ingresos netos. | The first thing, and perhaps the most important, is to know your net income.
 [02:15.89]
-S | Esto es, cuánto dinero entra en tu cuenta bancaria después de impuestos y deducciones. | 세금과 공제를 뺀 뒤 은행 계좌에 실제로 들어오는 돈이 얼마인지 말이에요.
+S | Esto es, cuánto dinero entra en tu cuenta bancaria después de impuestos y deducciones. | That is, how much money comes into your bank account after taxes and deductions.
 [02:22.97]
-S | Luego, necesitas identificar y categorizar tus gastos. | 그다음엔 지출을 파악하고 분류해야 해요.
+S | Luego, necesitas identificar y categorizar tus gastos. | Then you need to identify and categorize your expenses.
 [02:27.73]
-S | Puedes dividirlos en gastos fijos y gastos variables. | 고정비와 변동비로 나눌 수 있어요.
+S | Puedes dividirlos en gastos fijos y gastos variables. | You can divide them into fixed expenses and variable expenses.
 [02:32.75]
-M | Ah, sí. | 아, 그렇죠.
+M | Ah, sí. | Ah, yes.
 [02:33.44]
-S | Los gastos fijos son los que se mantienen más o menos constantes cada mes, como el alquiler o la hipoteca, las facturas de servicios públicos o la cuota del coche. | 고정비는 월세나 주택담보대출, 공과금, 자동차 할부금처럼 매달 거의 일정하게 유지되는 지출이에요.
+S | Los gastos fijos son los que se mantienen más o menos constantes cada mes, como el alquiler o la hipoteca, las facturas de servicios públicos o la cuota del coche. | Fixed expenses are the ones that stay more or less constant every month, like rent or the mortgage, utility bills, or the car payment.
 [02:45.12]
-S | Y los variables son aquellos que pueden cambiar de un mes a otro, como la comida, el entretenimiento, la ropa o el transporte, si no usas transporte público con una cuota fija. | 그리고 변동비는 식비, 오락, 옷, 교통비처럼 달마다 달라질 수 있는 지출이에요. 정액 대중교통 이용권이 없다면 교통비도 그렇죠.
+S | Y los variables son aquellos que pueden cambiar de un mes a otro, como la comida, el entretenimiento, la ropa o el transporte, si no usas transporte público con una cuota fija. | And variable expenses are the ones that can change from one month to the next, like food, entertainment, clothes, or transportation, if you don't use public transport with a fixed fee.
 [02:58.48]
-S | Registrar estos gastos puede parecer tedioso al principio, pero es fundamental. | 이런 지출을 기록하는 게 처음엔 지루해 보일 수 있지만 꼭 필요해요.
+S | Registrar estos gastos puede parecer tedioso al principio, pero es fundamental. | Recording these expenses may seem tedious at first, but it's essential.
 [03:05.58]
-M | Mm, entiendo. | 음, 알겠어요.
+M | Mm, entiendo. | Mm, I see.
 [03:06.98]
-M | ¿Y cómo se registra todo esto? | 그럼 이걸 다 어떻게 기록하죠?
+M | ¿Y cómo se registra todo esto? | And how do you record all this?
 [03:10.00]
-M | ¿Hay alguna herramienta o método que recomiendes para nuestros oyentes? | 청취자분들께 추천할 도구나 방법이 있나요?
+M | ¿Hay alguna herramienta o método que recomiendes para nuestros oyentes? | Is there a tool or method you'd recommend to our listeners?
 [03:15.02]
-S | Hay muchas opciones. | 선택지가 많아요.
+S | Hay muchas opciones. | There are many options.
 [03:16.49]
-S | Puedes usar una simple hoja de cálculo en Excel o Google Sheets, aplicaciones de presupuesto en tu teléfono o incluso el buen método de lápiz y papel. | 엑셀이나 구글 시트의 간단한 스프레드시트, 휴대폰 예산 앱, 혹은 좋은 옛 방식인 연필과 종이도 쓸 수 있어요.
+S | Puedes usar una simple hoja de cálculo en Excel o Google Sheets, aplicaciones de presupuesto en tu teléfono o incluso el buen método de lápiz y papel. | You can use a simple spreadsheet in Excel or Google Sheets, budgeting apps on your phone, or even the good old pen-and-paper method.
 [03:26.81]
-S | Lo importante es elegir el método que te resulte más cómodo y que puedas mantener de forma consistente. | 중요한 건 가장 편하고 꾸준히 유지할 수 있는 방법을 고르는 거예요.
+S | Lo importante es elegir el método que te resulte más cómodo y que puedas mantener de forma consistente. | The important thing is to choose the method that's most comfortable for you and that you can keep up consistently.
 [03:34.37]
-S | La consistencia es clave aquí. | 여기서는 꾸준함이 핵심이에요.
+S | La consistencia es clave aquí. | Consistency is key here.
 [03:36.71]
-M | La consistencia es, de hecho, clave en todo lo relacionado con las finanzas. | 사실 꾸준함은 재무와 관련된 모든 일에서 핵심이죠.
+M | La consistencia es, de hecho, clave en todo lo relacionado con las finanzas. | Consistency is, in fact, key in everything related to finances.
 [03:43.49]
-M | Una vez que tenemos nuestros ingresos y gastos registrados, ¿cuál es el siguiente paso en la creación del presupuesto? | 소득과 지출을 기록하고 나면 예산 만들기의 다음 단계는 뭔가요?
+M | Una vez que tenemos nuestros ingresos y gastos registrados, ¿cuál es el siguiente paso en la creación del presupuesto? | Once we have our income and expenses recorded, what's the next step in creating the budget?
 [03:51.86]
-S | Una vez que tienes una idea clara de tus ingresos y gastos, puedes empezar a ver dónde está el problema, si lo hay. | 소득과 지출이 명확해지면, 문제가 있다면 어디에 있는지 보이기 시작해요.
+S | Una vez que tienes una idea clara de tus ingresos y gastos, puedes empezar a ver dónde está el problema, si lo hay. | Once you have a clear idea of your income and expenses, you can start to see where the problem is, if there is one.
 [03:59.82]
-S | Si tus gastos son mayores que tus ingresos, estás en un déficit y necesitas hacer ajustes. | 지출이 소득보다 크다면 적자 상태이고 조정이 필요해요.
+S | Si tus gastos son mayores que tus ingresos, estás en un déficit y necesitas hacer ajustes. | If your expenses are greater than your income, you're in a deficit and you need to make adjustments.
 [04:06.66]
-S | Si tus ingresos son mayores, felicidades: tienes un superávit que puedes destinar a tus metas financieras. | 소득이 더 크다면 축하해요. 재무 목표에 쓸 수 있는 흑자가 있는 거예요.
+S | Si tus ingresos son mayores, felicidades: tienes un superávit que puedes destinar a tus metas financieras. | If your income is greater, congratulations: you have a surplus that you can put toward your financial goals.
 [04:14.86]
-M | Eso tiene mucho sentido. | 아주 일리가 있네요.
+M | Eso tiene mucho sentido. | That makes a lot of sense.
 [04:16.83]
-M | ¿Hay alguna regla general o método popular para asignar el dinero una vez que lo visualizamos? | 돈을 눈으로 확인한 뒤 배분할 때 쓰는 일반 규칙이나 인기 있는 방법이 있나요?
+M | ¿Hay alguna regla general o método popular para asignar el dinero una vez que lo visualizamos? | Is there a general rule or popular method for allocating the money once we can see it all laid out?
 [04:24.44]
-S | Sí. | 네.
+S | Sí. | Yes.
 [04:24.77]
-S | Una regla muy popular y sencilla es la regla 50-30-20. | 아주 인기 있고 간단한 규칙은 50-30-20 규칙이에요.
+S | Una regla muy popular y sencilla es la regla 50-30-20. | A very popular and simple rule is the 50-30-20 rule.
 [04:29.92]
-S | Funciona así: el 50 % de tus ingresos netos se destina a tus necesidades: alquiler, comida básica, transporte esencial, servicios. | 이렇게 돼요. 순소득의 50%는 필수 지출에 써요. 월세, 기본 식비, 필수 교통비, 공과금이요.
+S | Funciona así: el 50 % de tus ingresos netos se destina a tus necesidades: alquiler, comida básica, transporte esencial, servicios. | It works like this: 50% of your net income goes to your needs: rent, basic groceries, essential transportation, utilities.
 [04:42.05]
-S | El 30 % se destina a tus deseos: comer fuera, entretenimiento, ropa no esencial, vacaciones. | 30%는 원하는 것에 써요. 외식, 오락, 필수가 아닌 옷, 휴가요.
+S | El 30 % se destina a tus deseos: comer fuera, entretenimiento, ropa no esencial, vacaciones. | 30% goes to your wants: eating out, entertainment, non-essential clothing, vacations.
 [04:50.32]
-S | Y el 20 % se destina al ahorro y al pago de deudas. | 그리고 20%는 저축과 빚 상환에 써요.
+S | Y el 20 % se destina al ahorro y al pago de deudas. | And 20% goes to savings and paying off debt.
 [04:54.95]
-M | Me encanta esa regla: es fácil de recordar y ofrece una buena estructura sin ser demasiado rígida. | 그 규칙이 정말 좋아요. 기억하기 쉽고, 너무 경직되지 않으면서 좋은 틀을 주니까요.
+M | Me encanta esa regla: es fácil de recordar y ofrece una buena estructura sin ser demasiado rígida. | I love that rule: it's easy to remember and offers a good structure without being too rigid.
 [05:03.48]
-M | Así que, si mis gastos fijos y esenciales superan el 50 %, eso ya es una señal de que necesito revisar mis necesidades o aumentar mis ingresos. | 그러니까 내 고정·필수 지출이 50%를 넘으면, 필요한 것들을 점검하거나 소득을 늘려야 한다는 신호겠네요.
+M | Así que, si mis gastos fijos y esenciales superan el 50 %, eso ya es una señal de que necesito revisar mis necesidades o aumentar mis ingresos. | So, if my fixed and essential expenses exceed 50%, that's already a sign that I need to review my needs or increase my income.
 [05:16.10]
-S | Exactamente. | 바로 그거예요.
+S | Exactamente. | Exactly.
 [05:17.31]
-S | Es una guía, no una ley estricta, pero te da un punto de partida excelente para evaluar tus hábitos de gasto. | 엄격한 법이 아니라 가이드지만, 소비 습관을 평가하는 훌륭한 출발점을 줘요.
+S | Es una guía, no una ley estricta, pero te da un punto de partida excelente para evaluar tus hábitos de gasto. | It's a guideline, not a strict law, but it gives you an excellent starting point to evaluate your spending habits.
 [05:25.94]
-S | El objetivo final del presupuesto es que te sientas en control de tu dinero, no que el dinero te controle a ti. | 예산의 최종 목표는 내가 돈을 통제한다고 느끼는 것이지, 돈이 나를 통제하게 하는 게 아니에요.
-## 두 번째 기둥 — 저축과 비상금
+S | El objetivo final del presupuesto es que te sientas en control de tu dinero, no que el dinero te controle a ti. | The ultimate goal of a budget is for you to feel in control of your money, not for the money to control you.
+## The second pillar — savings and the emergency fund
 [05:34.00]
-M | Eso es muy liberador de escuchar. | 듣기만 해도 마음이 홀가분해지네요.
+M | Eso es muy liberador de escuchar. | That's very liberating to hear.
 [05:36.97]
-M | Y creo que, una vez que uno tiene un presupuesto en marcha, el siguiente paso natural es el ahorro, ¿verdad? | 그리고 예산이 굴러가기 시작하면 다음 자연스러운 단계는 저축이겠죠, 맞죠?
+M | Y creo que, una vez que uno tiene un presupuesto en marcha, el siguiente paso natural es el ahorro, ¿verdad? | And I think that once you have a budget up and running, the natural next step is saving, right?
 [05:45.11]
-M | ¿Por qué es tan importante ahorrar, Sofía? | 저축이 왜 그렇게 중요한가요, 소피아?
+M | ¿Por qué es tan importante ahorrar, Sofía? | Why is saving so important, Sofía?
 [05:48.54]
-S | El ahorro es vital, Mateo. | 저축은 필수예요, 마테오.
+S | El ahorro es vital, Mateo. | Saving is vital, Mateo.
 [05:50.87]
-S | Es tu colchón de seguridad, tu pasaporte hacia la libertad financiera y el camino para alcanzar tus metas. | 안전 쿠션이자 재정적 자유로 가는 여권이고, 목표에 이르는 길이에요.
+S | Es tu colchón de seguridad, tu pasaporte hacia la libertad financiera y el camino para alcanzar tus metas. | It's your safety cushion, your passport to financial freedom, and the path to reaching your goals.
 [05:59.62]
-S | Primero, un fondo de emergencia. | 먼저 비상금이에요.
+S | Primero, un fondo de emergencia. | First, an emergency fund.
 [06:02.17]
-S | Esto es dinero reservado para imprevistos como la pérdida de empleo, una enfermedad o una reparación inesperada del coche. | 실직, 질병, 예상치 못한 자동차 수리 같은 돌발 상황을 위해 따로 떼어 둔 돈이에요.
+S | Esto es dinero reservado para imprevistos como la pérdida de empleo, una enfermedad o una reparación inesperada del coche. | This is money set aside for unexpected events like losing your job, an illness, or an unexpected car repair.
 [06:11.67]
-M | Ah, el fondo de emergencia. | 아, 비상금.
+M | Ah, el fondo de emergencia. | Ah, the emergency fund.
 [06:14.04]
-M | He escuchado mucho sobre eso. | 그 얘긴 많이 들어 봤어요.
+M | He escuchado mucho sobre eso. | I've heard a lot about that.
 [06:16.54]
-M | ¿Cuánto dinero se recomienda tener en este fondo? | 이 비상금에 얼마를 두라고 권장하나요?
+M | ¿Cuánto dinero se recomienda tener en este fondo? | How much money is recommended to keep in this fund?
 [06:20.18]
-S | La recomendación general es tener de 3 a 6 meses de tus gastos esenciales cubiertos en tu fondo de emergencia. | 일반적인 권장은 비상금으로 필수 지출 3~6개월치를 충당할 수 있게 두는 거예요.
+S | La recomendación general es tener de 3 a 6 meses de tus gastos esenciales cubiertos en tu fondo de emergencia. | The general recommendation is to have 3 to 6 months of your essential expenses covered in your emergency fund.
 [06:28.22]
-S | Este dinero debe estar en una cuenta de ahorro de fácil acceso, pero separada de tu cuenta corriente, para que no te tiente gastarlo. | 이 돈은 쉽게 꺼낼 수 있는 저축 계좌에 두되, 쓰고 싶은 유혹이 들지 않게 입출금 계좌와는 분리해야 해요.
+S | Este dinero debe estar en una cuenta de ahorro de fácil acceso, pero separada de tu cuenta corriente, para que no te tiente gastarlo. | This money should be in an easily accessible savings account, but separate from your checking account, so you aren't tempted to spend it.
 [06:36.61]
-S | Nunca lo toques para cosas que no sean una verdadera emergencia. | 진짜 비상 상황이 아닌 일에는 절대 손대지 마세요.
+S | Nunca lo toques para cosas que no sean una verdadera emergencia. | Never touch it for things that aren't a true emergency.
 [06:41.56]
-M | Esa es una gran pauta. | 아주 좋은 지침이네요.
+M | Esa es una gran pauta. | That's a great guideline.
 [06:43.27]
-M | Me parece que muchas personas no tienen un fondo de emergencia y eso las deja muy vulnerables ante cualquier imprevisto. | 많은 사람이 비상금이 없고, 그래서 어떤 돌발 상황에도 아주 취약해지는 것 같아요.
+M | Me parece que muchas personas no tienen un fondo de emergencia y eso las deja muy vulnerables ante cualquier imprevisto. | It seems to me that many people don't have an emergency fund, and that leaves them very vulnerable to any unexpected event.
 [06:51.72]
-M | Además del fondo de emergencia, ¿para qué más debemos ahorrar? | 비상금 말고 또 무엇을 위해 저축해야 할까요?
+M | Además del fondo de emergencia, ¿para qué más debemos ahorrar? | Besides the emergency fund, what else should we save for?
 [06:56.18]
-S | Para todo. | 전부 다요.
+S | Para todo. | For everything.
 [06:57.03]
-S | Para una entrada, para una casa, para la educación de tus hijos, para un coche nuevo, para unas vacaciones de ensueño o incluso para tu jubilación. | 집 계약금, 집, 자녀 교육, 새 차, 꿈같은 휴가, 심지어 노후를 위해서도요.
+S | Para una entrada, para una casa, para la educación de tus hijos, para un coche nuevo, para unas vacaciones de ensueño o incluso para tu jubilación. | For a down payment, for a house, for your children's education, for a new car, for a dream vacation, or even for your retirement.
 [07:10.33]
-S | Te permite hacer realidad tus sueños sin tener que recurrir a la deuda. | 빚에 기대지 않고도 꿈을 현실로 만들 수 있게 해 줘요.
+S | Te permite hacer realidad tus sueños sin tener que recurrir a la deuda. | It lets you make your dreams come true without having to resort to debt.
 [07:16.78]
-S | Te da opciones. | 선택지를 주는 거죠.
+S | Te da opciones. | It gives you options.
 [07:18.13]
-M | Me gusta esa idea de ahorrar para tus sueños. | 꿈을 위해 저축한다는 생각이 마음에 들어요.
+M | Me gusta esa idea de ahorrar para tus sueños. | I like that idea of saving for your dreams.
 [07:21.78]
-M | ¿Hay alguna estrategia para hacer que el ahorro sea más fácil o automático? | 저축을 더 쉽게, 혹은 자동으로 만드는 전략이 있나요?
+M | ¿Hay alguna estrategia para hacer que el ahorro sea más fácil o automático? | Is there a strategy to make saving easier or more automatic?
 [07:27.33]
-S | Absolutamente. | 물론이죠.
+S | Absolutamente. | Absolutely.
 [07:28.81]
-S | La mejor estrategia es automatizar tus ahorros. | 가장 좋은 전략은 저축을 자동화하는 거예요.
+S | La mejor estrategia es automatizar tus ahorros. | The best strategy is to automate your savings.
 [07:33.52]
-S | Configura una transferencia automática desde tu cuenta corriente a tu cuenta de ahorros cada vez que recibas tu salario. | 월급을 받을 때마다 입출금 계좌에서 저축 계좌로 자동이체를 설정하세요.
+S | Configura una transferencia automática desde tu cuenta corriente a tu cuenta de ahorros cada vez que recibas tu salario. | Set up an automatic transfer from your checking account to your savings account every time you receive your paycheck.
 [07:41.38]
-S | Así, el dinero se va antes de que tengas la oportunidad de gastarlo. | 그러면 쓸 기회가 생기기 전에 돈이 빠져나가요.
+S | Así, el dinero se va antes de que tengas la oportunidad de gastarlo. | That way, the money is gone before you have the chance to spend it.
 [07:46.12]
-S | Es como pagarte a ti mismo primero. | 나 자신에게 먼저 지급하는 셈이에요.
+S | Es como pagarte a ti mismo primero. | It's like paying yourself first.
 [07:48.80]
-M | «Págate a ti mismo primero». | '나 자신에게 먼저 지급하라.'
+M | «Págate a ti mismo primero». | "Pay yourself first."
 [07:51.59]
-M | Esa es una frase muy poderosa. | 아주 강력한 말이네요.
+M | Esa es una frase muy poderosa. | That's a very powerful phrase.
 [07:54.57]
-M | Así que, en lugar de esperar a ver cuánto me sobra al final del mes, primero aparto mi porcentaje de ahorro y luego me adapto al resto. | 그러니까 월말에 얼마나 남는지 기다리는 대신, 먼저 저축 비율을 떼어 놓고 나머지에 맞춰 사는 거군요.
+M | Así que, en lugar de esperar a ver cuánto me sobra al final del mes, primero aparto mi porcentaje de ahorro y luego me adapto al resto. | So, instead of waiting to see how much I have left at the end of the month, I first set aside my savings percentage and then adapt to the rest.
 [08:03.84]
-S | Exacto. | 맞아요.
+S | Exacto. | Exactly.
 [08:04.48]
-S | Y te sorprenderá lo rápido que se acostumbra uno a vivir con un poco menos cuando sabe que está construyendo un futuro financiero sólido. | 그리고 탄탄한 재정적 미래를 쌓고 있다는 걸 알면 조금 덜 쓰고 사는 데 얼마나 빨리 익숙해지는지 놀랄 거예요.
+S | Y te sorprenderá lo rápido que se acostumbra uno a vivir con un poco menos cuando sabe que está construyendo un futuro financiero sólido. | And you'll be surprised how quickly you get used to living on a little less when you know you're building a solid financial future.
 [08:13.95]
-S | Empieza con una cantidad pequeña si es necesario, pero sé constante. | 필요하면 적은 금액으로 시작하되 꾸준하세요.
+S | Empieza con una cantidad pequeña si es necesario, pero sé constante. | Start with a small amount if necessary, but be consistent.
 [08:19.32]
-S | Lo importante es el hábito. | 중요한 건 습관이에요.
+S | Lo importante es el hábito. | The important thing is the habit.
 [08:21.59]
-M | El hábito y la disciplina. | 습관과 절제죠.
-## 세 번째 기둥 — 좋은 빚과 나쁜 빚
+M | El hábito y la disciplina. | Habit and discipline.
+## The third pillar — good debt and bad debt
 [08:23.93]
-M | Y, hablando de disciplina, eso nos lleva a nuestro tercer pilar: el manejo de la deuda. | 그리고 절제 얘기가 나왔으니, 세 번째 기둥인 빚 관리로 넘어가요.
+M | Y, hablando de disciplina, eso nos lleva a nuestro tercer pilar: el manejo de la deuda. | And, speaking of discipline, that brings us to our third pillar: managing debt.
 [08:31.81]
-M | La deuda puede ser un gran obstáculo para la libertad financiera. | 빚은 재정적 자유에 큰 걸림돌이 될 수 있어요.
+M | La deuda puede ser un gran obstáculo para la libertad financiera. | Debt can be a big obstacle to financial freedom.
 [08:36.90]
-M | ¿Qué debemos saber sobre ella? | 빚에 대해 무엇을 알아야 할까요?
+M | ¿Qué debemos saber sobre ella? | What should we know about it?
 [08:39.28]
-S | La deuda es un tema delicado, Mateo. | 빚은 민감한 주제예요, 마테오.
+S | La deuda es un tema delicado, Mateo. | Debt is a delicate subject, Mateo.
 [08:42.11]
-S | Puede ser una herramienta útil o una trampa muy peligrosa. | 유용한 도구가 될 수도, 아주 위험한 함정이 될 수도 있어요.
+S | Puede ser una herramienta útil o una trampa muy peligrosa. | It can be a useful tool or a very dangerous trap.
 [08:46.91]
-S | Es importante distinguir entre deuda buena y deuda mala. | 좋은 빚과 나쁜 빚을 구분하는 게 중요해요.
+S | Es importante distinguir entre deuda buena y deuda mala. | It's important to distinguish between good debt and bad debt.
 [08:52.38]
-M | Interesante. | 흥미롭네요.
+M | Interesante. | Interesting.
 [08:53.63]
-M | ¿Podrías explicarnos la diferencia entre deuda buena y deuda mala? | 좋은 빚과 나쁜 빚의 차이를 설명해 주실 수 있나요?
+M | ¿Podrías explicarnos la diferencia entre deuda buena y deuda mala? | Could you explain the difference between good debt and bad debt?
 [08:59.42]
-S | Claro. | 물론이죠.
+S | Claro. | Sure.
 [09:00.02]
-S | La deuda buena es aquella que te ayuda a adquirir un activo que se aprecia en valor, o que genera ingresos, o que te permite invertir en ti mismo. | 좋은 빚은 가치가 오르는 자산을 얻게 해 주거나, 수입을 만들어 내거나, 나 자신에게 투자할 수 있게 해 주는 빚이에요.
+S | La deuda buena es aquella que te ayuda a adquirir un activo que se aprecia en valor, o que genera ingresos, o que te permite invertir en ti mismo. | Good debt is debt that helps you acquire an asset that appreciates in value, or that generates income, or that lets you invest in yourself.
 [09:11.48]
-S | Un préstamo hipotecario para una casa que generalmente aumenta de valor con el tiempo, o un préstamo estudiantil para una educación que mejorará tus ingresos futuros, son ejemplos de deuda buena. | 보통 시간이 지나며 값이 오르는 집을 위한 주택담보대출이나, 미래 소득을 높여 줄 교육을 위한 학자금 대출이 좋은 빚의 예예요.
+S | Un préstamo hipotecario para una casa que generalmente aumenta de valor con el tiempo, o un préstamo estudiantil para una educación que mejorará tus ingresos futuros, son ejemplos de deuda buena. | A mortgage loan for a house that generally rises in value over time, or a student loan for an education that will improve your future income, are examples of good debt.
 [09:25.92]
-M | Ya veo. | 그렇군요.
+M | Ya veo. | I see.
 [09:26.61]
-M | Entonces, la deuda buena es una inversión en tu futuro que te ayuda a construir riqueza. | 그러니까 좋은 빚은 부를 쌓도록 돕는 미래에 대한 투자군요.
+M | Entonces, la deuda buena es una inversión en tu futuro que te ayuda a construir riqueza. | So good debt is an investment in your future that helps you build wealth.
 [09:33.80]
-M | ¿Y la deuda mala? | 그럼 나쁜 빚은요?
+M | ¿Y la deuda mala? | And bad debt?
 [09:35.22]
-S | La deuda mala, por otro lado, es aquella que adquieres para comprar cosas que pierden valor rápidamente o que no generan ningún ingreso, y que además suele tener tasas de interés muy altas. | 나쁜 빚은 반대로 빨리 가치가 떨어지거나 수입을 전혀 만들지 못하는 물건을 사려고 지는 빚이고, 게다가 보통 이자율이 아주 높아요.
+S | La deuda mala, por otro lado, es aquella que adquieres para comprar cosas que pierden valor rápidamente o que no generan ningún ingreso, y que además suele tener tasas de interés muy altas. | Bad debt, on the other hand, is debt you take on to buy things that quickly lose value or that don't generate any income, and that also usually carries very high interest rates.
 [09:48.52]
-S | La deuda de tarjetas de crédito para compras de consumo, o préstamos personales de alto interés para pagar vacaciones o artículos de lujo, son claros ejemplos de deuda mala. | 소비성 구매를 위한 신용카드 빚이나 휴가·명품 비용을 대려는 고금리 개인 대출이 분명한 나쁜 빚의 예예요.
+S | La deuda de tarjetas de crédito para compras de consumo, o préstamos personales de alto interés para pagar vacaciones o artículos de lujo, son claros ejemplos de deuda mala. | Credit card debt for consumer purchases, or high-interest personal loans to pay for vacations or luxury items, are clear examples of bad debt.
 [09:59.97]
-M | Entiendo. | 이해해요.
+M | Entiendo. | I understand.
 [10:00.79]
-M | Las tarjetas de crédito, en particular, pueden ser muy traicioneras con sus altas tasas de interés. | 특히 신용카드는 높은 이자율 때문에 아주 배신적일 수 있어요.
+M | Las tarjetas de crédito, en particular, pueden ser muy traicioneras con sus altas tasas de interés. | Credit cards in particular can be very treacherous with their high interest rates.
 [10:07.89]
-M | ¿Cuáles son las estrategias para salir de la deuda mala? | 나쁜 빚에서 벗어나는 전략에는 어떤 것들이 있나요?
+M | ¿Cuáles son las estrategias para salir de la deuda mala? | What are the strategies for getting out of bad debt?
 [10:11.69]
-S | Hay dos métodos principales que la gente usa para pagar la deuda mala. | 사람들이 나쁜 빚을 갚을 때 쓰는 주된 방법은 두 가지예요.
+S | Hay dos métodos principales que la gente usa para pagar la deuda mala. | There are two main methods that people use to pay off bad debt.
 [10:16.54]
-S | Uno es el método bola de nieve y el otro es el método avalancha. | 하나는 눈덩이 방식이고 다른 하나는 눈사태 방식이에요.
+S | Uno es el método bola de nieve y el otro es el método avalancha. | One is the snowball method and the other is the avalanche method.
 [10:22.04]
-S | Ambos son efectivos, pero funcionan de manera diferente. | 둘 다 효과적이지만 작동 방식이 달라요.
+S | Ambos son efectivos, pero funcionan de manera diferente. | Both are effective, but they work differently.
 [10:26.51]
-M | Explícanoslos, por favor. | 설명해 주세요.
+M | Explícanoslos, por favor. | Explain them to us, please.
 [10:28.38]
-M | Son términos que he oído, pero no los tengo del todo claros. | 들어 본 용어이긴 한데 완전히 명확하진 않아요.
+M | Son términos que he oído, pero no los tengo del todo claros. | They're terms I've heard, but I'm not completely clear on them.
 [10:32.82]
-S | El método bola de nieve consiste en listar todas tus deudas de la más pequeña a la más grande. | 눈덩이 방식은 모든 빚을 가장 작은 것부터 큰 것 순으로 나열하는 거예요.
+S | El método bola de nieve consiste en listar todas tus deudas de la más pequeña a la más grande. | The snowball method consists of listing all your debts from the smallest to the largest.
 [10:39.98]
-S | Haces los pagos mínimos en todas, excepto en la más pequeña, a la que le dedicas todo el dinero extra que puedas. | 가장 작은 것을 뺀 모든 빚엔 최소 금액만 내고, 가장 작은 빚에 낼 수 있는 여윳돈을 전부 쏟아요.
+S | Haces los pagos mínimos en todas, excepto en la más pequeña, a la que le dedicas todo el dinero extra que puedas. | You make the minimum payments on all of them except the smallest one, to which you devote all the extra money you can.
 [10:47.96]
-S | Una vez que la pagas, tomas ese dinero que antes destinabas a esa deuda y lo sumas al pago de la siguiente deuda más pequeña. | 그걸 다 갚고 나면, 전에 그 빚에 쓰던 돈을 다음으로 작은 빚의 상환액에 더해요.
+S | Una vez que la pagas, tomas ese dinero que antes destinabas a esa deuda y lo sumas al pago de la siguiente deuda más pequeña. | Once you pay it off, you take the money you used to put toward that debt and add it to the payment on the next smallest debt.
 [10:56.34]
-S | La idea es que las pequeñas victorias te motivan a seguir adelante. | 작은 승리가 계속 나아갈 동기를 준다는 아이디어예요.
+S | La idea es que las pequeñas victorias te motivan a seguir adelante. | The idea is that small victories motivate you to keep going.
 [11:02.36]
-M | Ah, la motivación psicológica: es como ir quitando obstáculos pequeños para ganar impulso. | 아, 심리적 동기부여군요. 작은 장애물을 하나씩 치우며 추진력을 얻는 거네요.
+M | Ah, la motivación psicológica: es como ir quitando obstáculos pequeños para ganar impulso. | Ah, psychological motivation: it's like removing small obstacles one by one to build momentum.
 [11:10.19]
-M | ¿Y el método avalancha? | 그럼 눈사태 방식은요?
+M | ¿Y el método avalancha? | And the avalanche method?
 [11:12.14]
-S | El método avalancha es más matemático. | 눈사태 방식은 더 수학적이에요.
+S | El método avalancha es más matemático. | The avalanche method is more mathematical.
 [11:15.42]
-S | Ordenas tus deudas por tasa de interés, de la más alta a la más baja. | 빚을 이자율 순으로, 가장 높은 것부터 낮은 것까지 정렬해요.
+S | Ordenas tus deudas por tasa de interés, de la más alta a la más baja. | You order your debts by interest rate, from the highest to the lowest.
 [11:21.37]
-S | Pagas los mínimos en todas, excepto en la que tiene la tasa de interés más alta, a la que le dedicas todo el dinero extra. | 이자율이 가장 높은 것을 뺀 모든 빚엔 최소 금액만 내고, 그 빚에 여윳돈을 전부 쏟아요.
+S | Pagas los mínimos en todas, excepto en la que tiene la tasa de interés más alta, a la que le dedicas todo el dinero extra. | You pay the minimums on all of them except the one with the highest interest rate, to which you devote all the extra money.
 [11:30.88]
-S | Una vez que la pagas, pasas a la siguiente con la tasa más alta. | 그걸 갚고 나면 이자율이 그다음으로 높은 빚으로 넘어가요.
+S | Una vez que la pagas, pasas a la siguiente con la tasa más alta. | Once you pay it off, you move on to the next one with the highest rate.
 [11:36.10]
-S | Este método te ahorra más dinero en intereses a largo plazo. | 이 방법은 장기적으로 이자를 더 많이 아껴 줘요.
+S | Este método te ahorra más dinero en intereses a largo plazo. | This method saves you more money in interest in the long run.
 [11:41.08]
-M | Ambas suenan muy lógicas. | 둘 다 아주 논리적으로 들려요.
+M | Ambas suenan muy lógicas. | Both sound very logical.
 [11:43.21]
-M | La elección dependerá de si uno necesita más motivación rápida —bola de nieve— o si prefiere ahorrar más dinero a largo plazo —avalancha—. | 선택은 빠른 동기부여가 더 필요한지(눈덩이), 아니면 장기적으로 돈을 더 아끼고 싶은지(눈사태)에 달렸겠네요.
+M | La elección dependerá de si uno necesita más motivación rápida —bola de nieve— o si prefiere ahorrar más dinero a largo plazo —avalancha—. | The choice will depend on whether you need more quick motivation (snowball) or prefer to save more money in the long term (avalanche).
 [11:53.26]
-M | ¿Algún consejo adicional para evitar caer de nuevo en deudas? | 다시 빚에 빠지지 않기 위한 추가 조언이 있나요?
+M | ¿Algún consejo adicional para evitar caer de nuevo en deudas? | Any additional tips to avoid falling back into debt?
 [11:58.49]
-S | Sí, por supuesto. | 네, 물론이죠.
+S | Sí, por supuesto. | Yes, of course.
 [12:00.02]
-S | Primero, crea y sigue tu presupuesto para evitar gastar más de lo que tienes. | 첫째, 가진 것보다 더 쓰지 않도록 예산을 만들고 지키세요.
+S | Primero, crea y sigue tu presupuesto para evitar gastar más de lo que tienes. | First, create and follow your budget to avoid spending more than you have.
 [12:06.67]
-S | Segundo, construye tu fondo de emergencia para no tener que usar tarjetas de crédito ante imprevistos. | 둘째, 돌발 상황에 신용카드를 쓰지 않아도 되도록 비상금을 쌓으세요.
+S | Segundo, construye tu fondo de emergencia para no tener que usar tarjetas de crédito ante imprevistos. | Second, build your emergency fund so you don't have to use credit cards when the unexpected happens.
 [12:13.55]
-S | Y tercero, sé consciente de tus hábitos de gasto y evita las compras impulsivas. | 셋째, 소비 습관을 의식하고 충동구매를 피하세요.
+S | Y tercero, sé consciente de tus hábitos de gasto y evita las compras impulsivas. | And third, be aware of your spending habits and avoid impulse purchases.
 [12:19.62]
-S | Pregúntate siempre si realmente necesitas algo antes de comprarlo. | 사기 전에 정말 필요한지 항상 스스로에게 물어보세요.
+S | Pregúntate siempre si realmente necesitas algo antes de comprarlo. | Always ask yourself whether you really need something before you buy it.
 [12:24.75]
-M | Esos son consejos muy sólidos. | 아주 탄탄한 조언이네요.
+M | Esos son consejos muy sólidos. | Those are very solid tips.
 [12:27.14]
-M | La deuda puede ser un lastre enorme, y manejarla adecuadamente es un paso gigante hacia la libertad financiera. | 빚은 엄청난 짐이 될 수 있고, 이를 제대로 관리하는 건 재정적 자유로 가는 거대한 한 걸음이에요.
-## 네 번째 기둥 — 투자의 기초
+M | La deuda puede ser un lastre enorme, y manejarla adecuadamente es un paso gigante hacia la libertad financiera. | Debt can be an enormous burden, and managing it properly is a giant step toward financial freedom.
+## The fourth pillar — investing basics
 [12:35.44]
-M | Ahora pasemos a un tema que a muchos les parece un poco más intimidante, pero que es crucial para el crecimiento de nuestro dinero: la inversión. | 이제 많은 사람에게 조금 더 부담스럽게 느껴지지만 돈이 불어나는 데 꼭 필요한 주제, 투자로 넘어가요.
+M | Ahora pasemos a un tema que a muchos les parece un poco más intimidante, pero que es crucial para el crecimiento de nuestro dinero: la inversión. | Now let's move on to a topic that many people find a bit more intimidating, but that is crucial for the growth of our money: investing.
 [12:45.27]
-S | Ah, la inversión parece un campo solo para expertos, pero no tiene por qué ser así. | 아, 투자는 전문가만의 분야처럼 보이지만 꼭 그럴 필요는 없어요.
+S | Ah, la inversión parece un campo solo para expertos, pero no tiene por qué ser así. | Ah, investing seems like a field only for experts, but it doesn't have to be that way.
 [12:52.22]
-S | La inversión, en su forma más simple, es poner tu dinero a trabajar para ti con la esperanza de que crezca con el tiempo. | 투자는 가장 단순하게 말해 시간이 지나며 불어나길 바라면서 내 돈을 나를 위해 일하게 만드는 거예요.
+S | La inversión, en su forma más simple, es poner tu dinero a trabajar para ti con la esperanza de que crezca con el tiempo. | Investing, in its simplest form, is putting your money to work for you in the hope that it will grow over time.
 [13:00.63]
-S | A diferencia del ahorro, que guarda tu dinero, la inversión busca multiplicarlo. | 돈을 보관하는 저축과 달리, 투자는 돈을 불리려 해요.
+S | A diferencia del ahorro, que guarda tu dinero, la inversión busca multiplicarlo. | Unlike saving, which keeps your money safe, investing seeks to multiply it.
 [13:06.69]
-M | ¿Y por qué es importante invertir? | 그런데 왜 투자가 중요한가요?
+M | ¿Y por qué es importante invertir? | And why is it important to invest?
 [13:09.61]
-M | ¿No es suficiente con ahorrar? | 저축하는 것만으로는 충분하지 않나요?
+M | ¿No es suficiente con ahorrar? | Isn't saving enough?
 [13:12.23]
-S | Ahorrar es fundamental para tu seguridad y para metas a corto plazo, pero la inversión es crucial para metas a largo plazo, como la jubilación o para construir una riqueza significativa. | 저축은 안전과 단기 목표에 필수지만, 투자는 노후나 의미 있는 부를 쌓는 장기 목표에 결정적이에요.
+S | Ahorrar es fundamental para tu seguridad y para metas a corto plazo, pero la inversión es crucial para metas a largo plazo, como la jubilación o para construir una riqueza significativa. | Saving is essential for your security and for short-term goals, but investing is crucial for long-term goals, like retirement or building significant wealth.
 [13:27.61]
-S | La razón principal es la inflación. | 주된 이유는 인플레이션이에요.
+S | La razón principal es la inflación. | The main reason is inflation.
 [13:30.58]
-S | La inflación es el aumento general de los precios y la consiguiente pérdida de poder adquisitivo de la moneda. | 인플레이션은 물가의 전반적인 상승과, 그에 따른 화폐 구매력의 손실이에요.
+S | La inflación es el aumento general de los precios y la consiguiente pérdida de poder adquisitivo de la moneda. | Inflation is the general rise in prices and the resulting loss of the currency's purchasing power.
 [13:39.91]
-M | Ah, la inflación significa que el dinero que tengo hoy valdrá menos en el futuro. | 아, 인플레이션은 오늘 내가 가진 돈이 미래에는 가치가 더 떨어진다는 뜻이군요.
+M | Ah, la inflación significa que el dinero que tengo hoy valdrá menos en el futuro. | Ah, inflation means the money I have today will be worth less in the future.
 [13:46.33]
-M | Entonces, si solo ahorro, mi dinero está perdiendo valor. | 그러니까 저축만 하면 내 돈은 가치를 잃고 있는 거네요.
+M | Entonces, si solo ahorro, mi dinero está perdiendo valor. | So if I only save, my money is losing value.
 [13:50.57]
-S | Exacto. | 맞아요.
+S | Exacto. | Exactly.
 [13:51.23]
-S | Si tu dinero está simplemente sentado en una cuenta de ahorro tradicional con intereses muy bajos, la inflación se está comiendo su valor. | 돈이 이자가 아주 낮은 전통적인 저축 계좌에 그냥 앉아 있다면, 인플레이션이 그 가치를 갉아먹고 있어요.
+S | Si tu dinero está simplemente sentado en una cuenta de ahorro tradicional con intereses muy bajos, la inflación se está comiendo su valor. | If your money is just sitting in a traditional savings account with very low interest, inflation is eating away at its value.
 [14:02.37]
-S | La inversión te permite que tu dinero crezca a una tasa superior a la inflación, manteniendo e incluso aumentando tu poder adquisitivo. | 투자하면 돈이 인플레이션보다 높은 비율로 불어나, 구매력을 유지하거나 오히려 높일 수 있어요.
+S | La inversión te permite que tu dinero crezca a una tasa superior a la inflación, manteniendo e incluso aumentando tu poder adquisitivo. | Investing lets your money grow at a rate higher than inflation, maintaining and even increasing your purchasing power.
 [14:12.53]
-M | Eso lo hace mucho más claro. | 훨씬 명확해지네요.
+M | Eso lo hace mucho más claro. | That makes it much clearer.
 [14:15.31]
-M | Pero ¿no es arriesgado invertir? | 그런데 투자는 위험하지 않나요?
+M | Pero ¿no es arriesgado invertir? | But isn't investing risky?
 [14:18.48]
-M | Mucha gente tiene miedo de perder su dinero. | 많은 사람이 돈을 잃을까 봐 두려워해요.
+M | Mucha gente tiene miedo de perder su dinero. | Many people are afraid of losing their money.
 [14:22.43]
-S | Esa es una preocupación válida, Mateo. | 타당한 걱정이에요, 마테오.
+S | Esa es una preocupación válida, Mateo. | That's a valid concern, Mateo.
 [14:25.48]
-S | Toda inversión conlleva un riesgo, pero el nivel de riesgo varía mucho. | 모든 투자엔 위험이 따르지만 위험의 수준은 크게 달라요.
+S | Toda inversión conlleva un riesgo, pero el nivel de riesgo varía mucho. | Every investment carries some risk, but the level of risk varies a lot.
 [14:31.51]
-S | La clave es entender tu tolerancia al riesgo y diversificar. | 핵심은 나의 위험 감수 성향을 이해하고 분산하는 거예요.
+S | La clave es entender tu tolerancia al riesgo y diversificar. | The key is to understand your risk tolerance and to diversify.
 [14:37.05]
-S | Diversificar significa no poner todos tus huevos en la misma canasta. | 분산한다는 건 계란을 전부 한 바구니에 담지 않는다는 뜻이에요.
+S | Diversificar significa no poner todos tus huevos en la misma canasta. | Diversifying means not putting all your eggs in the same basket.
 [14:42.70]
-M | Diversificar. | 분산 투자.
+M | Diversificar. | Diversify.
 [14:43.82]
-M | ¿Puedes darnos algunos ejemplos de cómo uno puede empezar a invertir sin ser un experto y sin tomar riesgos excesivos? | 전문가가 아니어도, 과도한 위험을 지지 않고 투자를 시작하는 예를 몇 가지 들어 줄 수 있나요?
+M | ¿Puedes darnos algunos ejemplos de cómo uno puede empezar a invertir sin ser un experto y sin tomar riesgos excesivos? | Can you give us some examples of how someone can start investing without being an expert and without taking excessive risks?
 [14:52.60]
-S | Claro. | 물론이죠.
+S | Claro. | Sure.
 [14:53.17]
-S | Para principiantes hay opciones como los fondos de inversión, los ETF —fondos cotizados en bolsa— o incluso los fondos de pensiones. | 초보자에게는 투자 펀드, ETF(상장지수펀드), 심지어 연금 펀드 같은 선택지가 있어요.
+S | Para principiantes hay opciones como los fondos de inversión, los ETF —fondos cotizados en bolsa— o incluso los fondos de pensiones. | For beginners there are options like mutual funds, ETFs (exchange-traded funds), or even pension funds.
 [15:03.84]
-S | Estos vehículos invierten en una gran variedad de activos —acciones, bonos, bienes raíces, etcétera—, lo que reduce el riesgo individual. | 이런 상품은 주식, 채권, 부동산 등 매우 다양한 자산에 투자해서 개별 위험을 줄여 줘요.
+S | Estos vehículos invierten en una gran variedad de activos —acciones, bonos, bienes raíces, etcétera—, lo que reduce el riesgo individual. | These vehicles invest in a wide variety of assets (stocks, bonds, real estate, and so on), which reduces individual risk.
 [15:14.42]
-S | Es como comprar una pequeña parte de muchas empresas diferentes en lugar de una sola. | 한 회사가 아니라 여러 다른 회사의 작은 지분을 사는 것과 같아요.
+S | Es como comprar una pequeña parte de muchas empresas diferentes en lugar de una sola. | It's like buying a small piece of many different companies instead of just one.
 [15:20.62]
-M | Ah, eso suena mucho menos intimidante. | 아, 훨씬 덜 부담스럽게 들리네요.
+M | Ah, eso suena mucho menos intimidante. | Ah, that sounds much less intimidating.
 [15:23.79]
-M | ¿Y qué hay de la cantidad? | 그럼 금액은요?
+M | ¿Y qué hay de la cantidad? | And what about the amount?
 [15:26.03]
-M | ¿Se necesita mucho dinero para empezar a invertir? | 투자를 시작하려면 돈이 많이 필요한가요?
+M | ¿Se necesita mucho dinero para empezar a invertir? | Do you need a lot of money to start investing?
 [15:30.07]
-S | Para nada. | 전혀요.
+S | Para nada. | Not at all.
 [15:30.88]
-S | Hoy en día muchas plataformas permiten empezar a invertir con cantidades muy pequeñas, incluso desde 10 o 50 euros al mes. | 요즘은 많은 플랫폼에서 아주 적은 금액, 심지어 한 달에 10유로나 50유로부터 투자를 시작할 수 있어요.
+S | Hoy en día muchas plataformas permiten empezar a invertir con cantidades muy pequeñas, incluso desde 10 o 50 euros al mes. | Nowadays many platforms let you start investing with very small amounts, even from 10 or 50 euros a month.
 [15:40.98]
-S | Lo importante no es la cantidad inicial, sino la constancia y el tiempo. | 중요한 건 처음 금액이 아니라 꾸준함과 시간이에요.
+S | Lo importante no es la cantidad inicial, sino la constancia y el tiempo. | What matters isn't the initial amount, but consistency and time.
 [15:47.30]
-S | Gracias al interés compuesto, el dinero que inviertes y los rendimientos que genera vuelven a generar más rendimientos, y así sucesivamente. | 복리 덕분에 투자한 돈과 그 수익이 다시 더 많은 수익을 만들고, 그렇게 계속 이어져요.
+S | Gracias al interés compuesto, el dinero que inviertes y los rendimientos que genera vuelven a generar más rendimientos, y así sucesivamente. | Thanks to compound interest, the money you invest and the returns it generates go on to generate more returns, and so on.
 [15:58.51]
-S | Es como una bola de nieve, pero de dinero. | 돈으로 된 눈덩이 같아요.
+S | Es como una bola de nieve, pero de dinero. | It's like a snowball, but made of money.
 [16:02.35]
-M | El interés compuesto es realmente poderoso. | 복리는 정말 강력해요.
+M | El interés compuesto es realmente poderoso. | Compound interest is truly powerful.
 [16:06.59]
-M | Es como una magia financiera que hace que tu dinero trabaje más y más por sí mismo. | 돈이 스스로 점점 더 많이 일하게 만드는 금융의 마법 같아요.
+M | Es como una magia financiera que hace que tu dinero trabaje más y más por sí mismo. | It's like financial magic that makes your money work harder and harder on its own.
 [16:13.46]
-M | Así que, incluso con pequeñas cantidades, si uno es constante y tiene paciencia, puede ver crecer su dinero significativamente a largo plazo. | 그러니 적은 금액이라도 꾸준하고 참을성이 있으면 장기적으로 돈이 상당히 불어나는 걸 볼 수 있겠네요.
+M | Así que, incluso con pequeñas cantidades, si uno es constante y tiene paciencia, puede ver crecer su dinero significativamente a largo plazo. | So even with small amounts, if you're consistent and patient, you can see your money grow significantly in the long term.
 [16:23.49]
-S | Exacto. | 맞아요.
+S | Exacto. | Exactly.
 [16:24.18]
-S | La paciencia es una virtud clave en la inversión. | 참을성은 투자에서 핵심 미덕이에요.
+S | La paciencia es una virtud clave en la inversión. | Patience is a key virtue in investing.
 [16:28.51]
-S | No intentes hacerte rico de la noche a la mañana. | 하룻밤 사이에 부자가 되려 하지 마세요.
+S | No intentes hacerte rico de la noche a la mañana. | Don't try to get rich overnight.
 [16:32.69]
-S | La inversión a largo plazo, con una estrategia diversificada y adaptada a tu perfil de riesgo, es la clave para construir riqueza. | 분산되고 나의 위험 성향에 맞춘 전략으로 하는 장기 투자가 부를 쌓는 열쇠예요.
+S | La inversión a largo plazo, con una estrategia diversificada y adaptada a tu perfil de riesgo, es la clave para construir riqueza. | Long-term investing, with a diversified strategy adapted to your risk profile, is the key to building wealth.
 [16:42.94]
-M | Entonces, para resumir la inversión para nuestros oyentes B1: entender la importancia de combatir la inflación, empezar con opciones diversificadas y de bajo costo, como fondos, y ser constante y paciente suena mucho más manejable de lo que pensaba al principio. | 그럼 B1 청취자분들을 위해 투자를 요약하면, 인플레이션과 싸우는 것의 중요성을 이해하고, 펀드 같은 분산되고 비용이 낮은 선택지로 시작하며, 꾸준하고 참을성 있게 하는 것이 처음 생각보다 훨씬 해 볼 만하게 들려요.
+M | Entonces, para resumir la inversión para nuestros oyentes B1: entender la importancia de combatir la inflación, empezar con opciones diversificadas y de bajo costo, como fondos, y ser constante y paciente suena mucho más manejable de lo que pensaba al principio. | So, to sum up investing for our B1 listeners: understanding the importance of fighting inflation, starting with diversified, low-cost options like funds, and being consistent and patient sounds much more manageable than I thought at first.
 [17:02.45]
-S | Ese es el objetivo. | 그게 목표예요.
+S | Ese es el objetivo. | That's the goal.
 [17:03.84]
-S | Queremos que nuestros oyentes se sientan cómodos para dar esos primeros pasos. | 청취자분들이 편안한 마음으로 첫걸음을 떼도록 하고 싶어요.
-## 정리 — 네 기둥은 서로 연결되어 있다
+S | Queremos que nuestros oyentes se sientan cómodos para dar esos primeros pasos. | We want our listeners to feel comfortable taking those first steps.
+## Wrap-up — the four pillars are connected
 [17:10.34]
-S | Y estos cuatro pilares —presupuesto, ahorro, manejo de deudas e inversión— no son islas separadas, sino que están interconectados y se refuerzan mutuamente. | 그리고 이 네 기둥, 즉 예산, 저축, 빚 관리, 투자는 따로 떨어진 섬이 아니라 서로 연결되어 서로를 강화해 줘요.
+S | Y estos cuatro pilares —presupuesto, ahorro, manejo de deudas e inversión— no son islas separadas, sino que están interconectados y se refuerzan mutuamente. | And these four pillars (budget, savings, debt management, and investing) are not separate islands, but are interconnected and reinforce each other.
 [17:23.53]
-S | Son como los cimientos de una casa financiera sólida. | 탄탄한 재정의 집을 떠받치는 기초와 같아요.
+S | Son como los cimientos de una casa financiera sólida. | They're like the foundations of a solid financial house.
 [17:28.42]
-S | Si uno falla, la estructura completa puede verse comprometida. | 하나가 무너지면 구조 전체가 위태로워질 수 있어요.
+S | Si uno falla, la estructura completa puede verse comprometida. | If one fails, the whole structure can be compromised.
 [17:33.91]
-M | Es un viaje, no un destino. | 이건 목적지가 아니라 여정이에요.
+M | Es un viaje, no un destino. | It's a journey, not a destination.
 [17:36.33]
-M | Empezar hoy, incluso con pequeños cambios, es lo más importante. | 작은 변화로라도 오늘 시작하는 게 가장 중요해요.
+M | Empezar hoy, incluso con pequeños cambios, es lo más importante. | Starting today, even with small changes, is the most important thing.
 [17:41.69]
-S | Totalmente de acuerdo. | 전적으로 동의해요.
+S | Totalmente de acuerdo. | Totally agree.
 [17:43.54]
-S | Y para aquellos que se sienten un poco abrumados con tanta información, recuerden que no tienen que hacerlo todo a la vez. | 그리고 정보가 너무 많아 조금 압도된다고 느끼는 분들은, 한꺼번에 다 할 필요는 없다는 걸 기억하세요.
+S | Y para aquellos que se sienten un poco abrumados con tanta información, recuerden que no tienen que hacerlo todo a la vez. | And for those who feel a bit overwhelmed with so much information, remember that you don't have to do it all at once.
 [17:51.65]
-S | Empiecen con el presupuesto. | 예산부터 시작하세요.
+S | Empiecen con el presupuesto. | Start with the budget.
 [17:54.06]
-S | Una vez que lo dominen, pasen al ahorro. | 익숙해지면 저축으로 넘어가세요.
+S | Una vez que lo dominen, pasen al ahorro. | Once you've mastered it, move on to saving.
 [17:57.49]
-S | Luego aborden las deudas y, finalmente, la inversión. | 그다음 빚을 다루고, 마지막으로 투자를 하세요.
+S | Luego aborden las deudas y, finalmente, la inversión. | Then tackle debt and, finally, investing.
 [18:02.24]
-S | Un paso a la vez. | 한 번에 한 걸음씩.
+S | Un paso a la vez. | One step at a time.
 [18:03.89]
-M | Y no tengan miedo de buscar más información o ayuda si la necesitan. | 그리고 필요하면 더 많은 정보나 도움을 찾는 걸 두려워하지 마세요.
+M | Y no tengan miedo de buscar más información o ayuda si la necesitan. | And don't be afraid to look for more information or help if you need it.
 [18:10.08]
-M | Hay muchos recursos en línea, libros y asesores financieros que pueden guiarte. | 온라인 자료, 책, 재무 상담사처럼 안내해 줄 수 있는 것이 많아요.
+M | Hay muchos recursos en línea, libros y asesores financieros que pueden guiarte. | There are many online resources, books, and financial advisors who can guide you.
 [18:16.80]
-M | La educación financiera es una inversión en ti mismo que siempre vale la pena. | 금융 교육은 언제나 가치 있는 나 자신에 대한 투자예요.
+M | La educación financiera es una inversión en ti mismo que siempre vale la pena. | Financial education is an investment in yourself that is always worth it.
 [18:22.62]
-S | No podría haberlo dicho mejor, Mateo. | 그보다 더 잘 말할 수는 없었을 거예요, 마테오.
+S | No podría haberlo dicho mejor, Mateo. | I couldn't have said it better, Mateo.
 [18:25.55]
-S | La información es poder, especialmente cuando se trata de tus finanzas. | 정보는 힘이에요, 특히 재무에 관해서라면요.
+S | La información es poder, especialmente cuando se trata de tus finanzas. | Information is power, especially when it comes to your finances.
 [18:31.23]
-S | Esperamos que este episodio de Finanzas Claras haya sido una luz en el camino para muchos de nuestros oyentes. | 이번 피난사스 클라라스 에피소드가 많은 청취자분들의 길에 빛이 되었기를 바라요.
+S | Esperamos que este episodio de Finanzas Claras haya sido una luz en el camino para muchos de nuestros oyentes. | We hope this episode of Clear Finances has been a light on the path for many of our listeners.
 [18:39.10]
-M | Eso esperamos de verdad. | 정말 그러길 바라요.
+M | Eso esperamos de verdad. | We truly hope so.
 [18:41.16]
-M | Muchas gracias, Sofía, por compartir tu conocimiento y hacer que un tema tan importante sea tan accesible. | 소피아, 지식을 나눠 주고 이렇게 중요한 주제를 이렇게 쉽게 만들어 줘서 정말 고마워요.
+M | Muchas gracias, Sofía, por compartir tu conocimiento y hacer que un tema tan importante sea tan accesible. | Thank you very much, Sofía, for sharing your knowledge and making such an important topic so accessible.
 [18:48.96]
-M | Y a todos ustedes, nuestros queridos oyentes, gracias por acompañarnos en este viaje hacia una mejor comprensión de sus finanzas personales. | 그리고 사랑하는 청취자 여러분, 개인 재무를 더 잘 이해하기 위한 이 여정에 함께해 주셔서 감사해요.
+M | Y a todos ustedes, nuestros queridos oyentes, gracias por acompañarnos en este viaje hacia una mejor comprensión de sus finanzas personales. | And to all of you, our dear listeners, thank you for joining us on this journey toward a better understanding of your personal finances.
 [18:58.88]
-S | Gracias a ti, Mateo, por la excelente conversación, y a todos. | 훌륭한 대화를 나눠 줘서 고마워요, 마테오, 그리고 여러분 모두에게도요.
+S | Gracias a ti, Mateo, por la excelente conversación, y a todos. | Thank you, Mateo, for the excellent conversation, and thank you all.
 [19:03.76]
-S | Nos vemos en el próximo episodio de Finanzas Claras. | 다음 피난사스 클라라스 에피소드에서 만나요.
+S | Nos vemos en el próximo episodio de Finanzas Claras. | See you in the next episode of Clear Finances.
 [19:07.87]
-S | Empiecen hoy a construir su futuro financiero. | 오늘부터 여러분의 재정적 미래를 쌓기 시작하세요.
+S | Empiecen hoy a construir su futuro financiero. | Start building your financial future today.
 [19:11.02]
-M | Así es, hasta la próxima, y que sus finanzas sean claras y prósperas. | 맞아요, 다음에 또 만나요. 여러분의 재정이 맑고 풍요롭기를 바랍니다.
+M | Así es, hasta la próxima, y que sus finanzas sean claras y prósperas. | Yes, until next time, and may your finances be clear and prosperous.

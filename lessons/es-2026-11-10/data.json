@@ -6,6 +6,7 @@
  "es": "Me levanto, me ducho y me visto.",
  "emoji": "⏰",
  "level": "A2",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "Daily Habits in Spanish (A2) | Learn Spanish | Spanish Conversation Practice | Ep.35",
  "youtube": "wn_hSc_akSY",
@@ -30,55 +31,55 @@
    "lead": "하루 일과 동사는 대부분 <b>me · te · se</b>가 붙는 재귀동사예요. 주어 yo면 <b>me</b>, tú면 <b>te</b>.",
    "table": {
     "head": [
-     "동사원형",
-     "yo (나는)",
-     "뜻"
+     "infinitive",
+     "yo (I)",
+     "meaning"
     ],
     "rows": [
      [
       "levantarse",
       "me levanto",
-      "일어나다"
+      "to get up"
      ],
      [
       "lavarse la cara",
       "me lavo la cara",
-      "세수하다"
+      "to wash one's face"
      ],
      [
       "cepillarse los dientes",
       "me cepillo los dientes",
-      "이를 닦다"
+      "to brush one's teeth"
      ],
      [
       "peinarse",
       "me peino",
-      "머리를 빗다"
+      "to comb one's hair"
      ],
      [
       "ducharse",
       "me ducho",
-      "샤워하다"
+      "to take a shower"
      ],
      [
       "vestirse (e→i)",
       "me visto",
-      "옷을 입다"
+      "to get dressed"
      ],
      [
       "ponerse",
       "me pongo los zapatos / el pijama",
-      "(신발·옷을) 신다/입다"
+      "to put on (shoes/clothes)"
      ],
      [
       "quitarse",
       "me quito los zapatos",
-      "벗다"
+      "to take off"
      ],
      [
       "acostarse (o→ue)",
       "me acuesto",
-      "잠자리에 들다"
+      "to go to bed"
      ]
     ]
    },
@@ -90,23 +91,23 @@
    "examples": [
     [
      "Me levanto a las seis y media de la mañana.",
-     "아침 6시 반에 일어나요. (y media = 반)"
+     "I get up at six thirty in the morning. (y media = half past)"
     ],
     [
      "Salgo de casa alrededor de las ocho y cuarto.",
-     "8시 15분쯤 집에서 나가요. (y cuarto = 15분)"
+     "I leave home at around quarter past eight. (y cuarto = quarter past)"
     ],
     [
      "Salgo de casa sobre las nueve menos cuarto.",
-     "9시 15분 전쯤(8시 45분) 나가요. (menos cuarto = 15분 전)"
+     "I leave home at around quarter to nine (8:45). (menos cuarto = quarter to)"
     ],
     [
      "Empiezo a dar clase a las nueve en punto.",
-     "9시 정각에 수업을 시작해요. (en punto = 정각)"
+     "I start teaching at nine o'clock sharp. (en punto = on the dot)"
     ],
     [
      "Trabajo hasta la una y media.",
-     "1시 반까지 일해요. (1시는 la una)"
+     "I work until one thirty. (one o'clock is la una)"
     ]
    ]
   },
@@ -116,19 +117,19 @@
    "examples": [
     [
      "Después de lavarme la cara, me cepillo los dientes.",
-     "세수하고 나서 이를 닦아요."
+     "After washing my face, I brush my teeth."
     ],
     [
      "Después de vestirme, voy a la cocina.",
-     "옷을 입고 나서 부엌에 가요."
+     "After getting dressed, I go to the kitchen."
     ],
     [
      "¿Qué haces antes de salir?",
-     "나가기 전에 뭘 해요?"
+     "What do you do before leaving?"
     ],
     [
      "Después de cenar, lavo los platos.",
-     "저녁 먹고 나서 설거지를 해요."
+     "After dinner, I wash the dishes."
     ]
    ],
    "tip": "질문할 때는 상대에 맞춰 te: ¿Y después de lavarte la cara? / ¿Y después de vestirte?"
@@ -139,15 +140,15 @@
    "examples": [
     [
      "¿Cuánto tiempo tardas en llegar al trabajo?",
-     "직장까지 가는 데 얼마나 걸려요?"
+     "How long does it take you to get to work?"
     ],
     [
      "Tardo unos treinta minutos en llegar al trabajo en autobús.",
-     "버스로 직장까지 30분쯤 걸려요. (unos = 약)"
+     "It takes me about thirty minutes to get to work by bus. (unos = about)"
     ],
     [
      "Tardo unos veinte minutos en llegar. Es más rápido que el autobús.",
-     "20분쯤 걸려요. 버스보다 빨라요."
+     "It takes about twenty minutes. It's faster than the bus."
     ]
    ]
   },
@@ -157,15 +158,15 @@
    "examples": [
     [
      "Lo primero que hago es levantarme de la cama, por supuesto.",
-     "제일 먼저 하는 건 당연히 침대에서 일어나는 거예요."
+     "The first thing I do is get out of bed, of course."
     ],
     [
      "Lo primero que hago es encender mi ordenador.",
-     "제일 먼저 컴퓨터를 켜요."
+     "The first thing I do is turn on my computer."
     ],
     [
      "Luego voy al baño, me lavo la cara con agua fría.",
-     "그다음 화장실에 가서 찬물로 세수해요."
+     "Then I go to the bathroom and wash my face with cold water."
     ]
    ]
   },
@@ -175,19 +176,19 @@
    "examples": [
     [
      "Siempre desayuno en casa.",
-     "항상 집에서 아침을 먹어요."
+     "I always have breakfast at home."
     ],
     [
      "Hago ejercicio dos o tres veces por semana.",
-     "일주일에 두세 번 운동해요. (… veces por semana)"
+     "I work out two or three times a week. (… veces por semana)"
     ],
     [
      "Yo no me levanto tan temprano como tú.",
-     "나는 너만큼 일찍 일어나지 않아. (tan + 형용사/부사 + como)"
+     "I don't get up as early as you. (tan + adjective/adverb + como)"
     ],
     [
      "Eso es una hora más tarde que yo.",
-     "나보다 한 시간 늦네요. (más … que)"
+     "That's an hour later than me. (más … que)"
     ]
    ]
   },
@@ -196,34 +197,34 @@
    "lead": "<b>en</b> + 교통수단. 식사는 동사 하나로: desayunar · comer · cenar.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "ir en autobús / en bicicleta",
-      "버스로 / 자전거로 가다",
+      "to go by bus / by bike",
       "Voy al trabajo en bicicleta."
      ],
      [
       "desayunar",
-      "아침을 먹다",
+      "to have breakfast",
       "¿Qué desayunas normalmente?"
      ],
      [
       "comer · la hora de comer",
-      "점심을 먹다 · 점심시간",
+      "to have lunch · lunchtime",
       "Mi hora de comer es a las dos."
      ],
      [
       "cenar",
-      "저녁을 먹다",
+      "to have dinner",
       "Ceno sola entre semana."
      ],
      [
       "entre semana / los fines de semana",
-      "평일에 / 주말에",
+      "on weekdays / on weekends",
       "Los fines de semana son muy diferentes."
      ]
     ]
@@ -233,331 +234,331 @@
  "phrases": [
   [
    "¿Cómo es tu mañana típica?",
-   "너의 평소 아침은 어때?"
+   "What's your typical morning like?"
   ],
   [
    "De lunes a viernes me levanto a las seis y media de la mañana.",
-   "월요일부터 금요일까지 아침 6시 반에 일어나요."
+   "From Monday to Friday I get up at six thirty in the morning."
   ],
   [
    "Me gusta disfrutar la mañana sin prisas.",
-   "서두르지 않고 아침을 즐기는 게 좋아요."
+   "I like to enjoy the morning without rushing."
   ],
   [
    "Me lavo la cara con agua fría… ¡me despierta!",
-   "찬물로 세수해요… 잠이 깨요!"
+   "I wash my face with cold water... it wakes me up!"
   ],
   [
    "Bebo un café con leche y como una tostada con aguacate y tomate.",
-   "카페라테를 마시고 아보카도와 토마토 토스트를 먹어요."
+   "I drink a coffee with milk and eat a slice of toast with avocado and tomato."
   ],
   [
    "Tardo unos treinta minutos en llegar al trabajo en autobús.",
-   "버스로 직장까지 30분쯤 걸려요."
+   "It takes me about thirty minutes to get to work by bus."
   ],
   [
    "Me quito los zapatos, me pongo ropa cómoda y me siento en el sofá.",
-   "신발을 벗고, 편한 옷으로 갈아입고, 소파에 앉아요."
+   "I take off my shoes, put on comfortable clothes, and sit on the sofa."
   ],
   [
    "Los fines de semana no tengo despertador.",
-   "주말엔 자명종이 없어요."
+   "On weekends I don't have an alarm clock."
   ]
  ],
  "vocab": [
   {
    "es": "la rutina diaria",
-   "ko": "하루 일과",
+   "ko": "daily routine",
    "ex": "Vamos a hablar de nuestras rutinas diarias.",
-   "exKo": "우리 하루 일과에 대해 이야기할 거예요."
+   "exKo": "We're going to talk about our daily routines."
   },
   {
    "es": "levantarse",
-   "ko": "일어나다",
+   "ko": "to get up",
    "ex": "Me levanto a las seis y media.",
-   "exKo": "6시 반에 일어나요."
+   "exKo": "I get up at six thirty."
   },
   {
    "es": "temprano / pronto",
-   "ko": "일찍",
+   "ko": "early",
    "ex": "¿Por qué te levantas tan pronto?",
-   "exKo": "왜 그렇게 일찍 일어나?"
+   "exKo": "Why do you get up so early?"
   },
   {
    "es": "sin prisas",
-   "ko": "서두르지 않고",
+   "ko": "without rushing",
    "ex": "Me gusta disfrutar la mañana sin prisas.",
-   "exKo": "서두르지 않고 아침을 즐기는 게 좋아요."
+   "exKo": "I like to enjoy the morning without rushing."
   },
   {
    "es": "lavarse la cara",
-   "ko": "세수하다",
+   "ko": "to wash one's face",
    "ex": "Me lavo la cara con agua fría.",
-   "exKo": "찬물로 세수해요."
+   "exKo": "I wash my face with cold water."
   },
   {
    "es": "despertar",
-   "ko": "잠을 깨우다, 깨다",
+   "ko": "to wake (someone) up; to wake up",
    "ex": "El agua fría es buena para despertar.",
-   "exKo": "찬물은 잠 깨는 데 좋아요."
+   "exKo": "Cold water is good for waking up."
   },
   {
    "es": "cepillarse los dientes",
-   "ko": "이를 닦다",
+   "ko": "to brush one's teeth",
    "ex": "Me cepillo los dientes. Siempre lo hago.",
-   "exKo": "이를 닦아요. 항상 그렇게 해요."
+   "exKo": "I brush my teeth. I always do."
   },
   {
    "es": "peinarse",
-   "ko": "머리를 빗다",
+   "ko": "to comb one's hair",
    "ex": "Luego me peino el pelo.",
-   "exKo": "그다음 머리를 빗어요."
+   "exKo": "Then I comb my hair."
   },
   {
    "es": "ducharse",
-   "ko": "샤워하다",
+   "ko": "to take a shower",
    "ex": "Normalmente me ducho por la mañana.",
-   "exKo": "보통 아침에 샤워해요."
+   "exKo": "I usually shower in the morning."
   },
   {
    "es": "tibio, tibia",
-   "ko": "미지근한",
+   "ko": "lukewarm",
    "ex": "Me ducho con agua tibia.",
-   "exKo": "미지근한 물로 샤워해요."
+   "exKo": "I shower with lukewarm water."
   },
   {
    "es": "la noche anterior",
-   "ko": "전날 밤",
+   "ko": "the night before",
    "ex": "¿Preparas tu ropa la noche anterior?",
-   "exKo": "전날 밤에 옷을 준비해 둬?"
+   "exKo": "Do you get your clothes ready the night before?"
   },
   {
    "es": "vestirse",
-   "ko": "옷을 입다",
+   "ko": "to get dressed",
    "ex": "Me visto rápido.",
-   "exKo": "옷을 빨리 입어요."
+   "exKo": "I get dressed quickly."
   },
   {
    "es": "matutino, matutina",
-   "ko": "아침의",
+   "ko": "morning (adj.)",
    "ex": "mi rutina matutina",
-   "exKo": "나의 아침 일과"
+   "exKo": "my morning routine"
   },
   {
    "es": "el café con leche",
-   "ko": "카페라테, 밀크커피",
+   "ko": "coffee with milk (latte)",
    "ex": "Bebo un café con leche.",
-   "exKo": "카페라테를 마셔요."
+   "exKo": "I drink a coffee with milk."
   },
   {
    "es": "la tostada",
-   "ko": "토스트",
+   "ko": "toast; a slice of toast",
    "ex": "Como una tostada con aguacate y tomate.",
-   "exKo": "아보카도와 토마토 토스트를 먹어요."
+   "exKo": "I eat a slice of toast with avocado and tomato."
   },
   {
    "es": "el aguacate",
-   "ko": "아보카도",
+   "ko": "avocado",
    "ex": "A mí también me gusta el aguacate.",
-   "exKo": "나도 아보카도 좋아해요."
+   "exKo": "I like avocado too."
   },
   {
    "es": "saludable",
-   "ko": "건강에 좋은",
+   "ko": "healthy",
    "ex": "Eso suena muy saludable y delicioso.",
-   "exKo": "아주 건강하고 맛있게 들려요."
+   "exKo": "That sounds very healthy and delicious."
   },
   {
    "es": "recoger",
-   "ko": "정리하다, 챙기다",
+   "ko": "to tidy up; to gather",
    "ex": "Recojo un poco la cocina.",
-   "exKo": "부엌을 조금 정리해요."
+   "exKo": "I tidy up the kitchen a bit."
   },
   {
    "es": "coger",
-   "ko": "집다, 챙기다 (스페인)",
+   "ko": "to grab; to take (Spain)",
    "ex": "Cojo mi bolso y mis llaves.",
-   "exKo": "가방과 열쇠를 챙겨요."
+   "exKo": "I grab my bag and my keys."
   },
   {
    "es": "las llaves",
-   "ko": "열쇠",
+   "ko": "keys",
    "ex": "Cojo mi bolso y mis llaves.",
-   "exKo": "가방과 열쇠를 챙겨요."
+   "exKo": "I grab my bag and my keys."
   },
   {
    "es": "salir de casa",
-   "ko": "집에서 나가다",
+   "ko": "to leave home",
    "ex": "Salgo de casa alrededor de las ocho y cuarto.",
-   "exKo": "8시 15분쯤 집에서 나가요."
+   "exKo": "I leave home at around quarter past eight."
   },
   {
    "es": "tardar en",
-   "ko": "~하는 데 시간이 걸리다",
+   "ko": "to take (time) to do something",
    "ex": "Tardo unos treinta minutos en llegar.",
-   "exKo": "도착하는 데 30분쯤 걸려요."
+   "exKo": "It takes me about thirty minutes to get there."
   },
   {
    "es": "estirarse",
-   "ko": "스트레칭하다, 기지개를 켜다",
+   "ko": "to stretch",
    "ex": "Me estiro en la cama.",
-   "exKo": "침대에서 기지개를 켜요."
+   "exKo": "I stretch in bed."
   },
   {
    "es": "coincidir",
-   "ko": "(의견·습관이) 같다, 일치하다",
+   "ko": "to agree; to coincide",
    "ex": "Coincidimos en eso.",
-   "exKo": "그건 우리 같네요."
+   "exKo": "We agree on that."
   },
   {
    "es": "el zumo de naranja",
-   "ko": "오렌지 주스 (스페인)",
+   "ko": "orange juice (Spain)",
    "ex": "Bebo un vaso de zumo de naranja.",
-   "exKo": "오렌지 주스 한 잔을 마셔요."
+   "exKo": "I drink a glass of orange juice."
   },
   {
    "es": "el plátano",
-   "ko": "바나나",
+   "ko": "banana",
    "ex": "A veces como una pieza de fruta, como un plátano.",
-   "exKo": "가끔 바나나 같은 과일 하나를 먹어요."
+   "exKo": "Sometimes I eat a piece of fruit, like a banana."
   },
   {
    "es": "estar informado",
-   "ko": "소식을 알고 있다",
+   "ko": "to be informed; to stay up to date",
    "ex": "Me gusta estar informado.",
-   "exKo": "소식을 알고 있는 게 좋아요."
+   "exKo": "I like to stay informed."
   },
   {
    "es": "el portátil",
-   "ko": "노트북",
+   "ko": "laptop",
    "ex": "Recojo mis cosas: mi portátil, mi cartera, mi móvil.",
-   "exKo": "노트북, 지갑, 휴대폰을 챙겨요."
+   "exKo": "I gather my things: my laptop, my wallet, my phone."
   },
   {
    "es": "la cartera",
-   "ko": "지갑",
+   "ko": "wallet",
    "ex": "mi portátil, mi cartera, mi móvil",
-   "exKo": "내 노트북, 지갑, 휴대폰"
+   "exKo": "my laptop, my wallet, my phone"
   },
   {
    "es": "el medio ambiente",
-   "ko": "환경",
+   "ko": "the environment",
    "ex": "Es bueno para el medio ambiente.",
-   "exKo": "환경에 좋아요."
+   "exKo": "It's good for the environment."
   },
   {
    "es": "encender",
-   "ko": "켜다",
+   "ko": "to turn on",
    "ex": "Lo primero que hago es encender mi ordenador.",
-   "exKo": "제일 먼저 컴퓨터를 켜요."
+   "exKo": "The first thing I do is turn on my computer."
   },
   {
    "es": "revisar",
-   "ko": "확인하다, 점검하다",
+   "ko": "to check; to review",
    "ex": "Reviso mis correos electrónicos.",
-   "exKo": "이메일을 확인해요."
+   "exKo": "I check my emails."
   },
   {
    "es": "la reunión",
-   "ko": "회의",
+   "ko": "meeting",
    "ex": "A veces tengo reuniones con mi equipo.",
-   "exKo": "가끔 팀과 회의를 해요."
+   "exKo": "Sometimes I have meetings with my team."
   },
   {
    "es": "la asignatura",
-   "ko": "과목",
+   "ko": "subject (school)",
    "ex": "¿Qué asignaturas enseñas?",
-   "exKo": "무슨 과목을 가르쳐?"
+   "exKo": "What subjects do you teach?"
   },
   {
    "es": "la pausa",
-   "ko": "휴식, 쉬는 시간",
+   "ko": "break; pause",
    "ex": "Hago una pausa pequeña para tomar un café.",
-   "exKo": "커피 한잔하려고 잠깐 쉬어요."
+   "exKo": "I take a short break to have a coffee."
   },
   {
    "es": "corregir",
-   "ko": "채점하다, 고치다",
+   "ko": "to grade; to correct",
    "ex": "Me quedo un poco más para corregir ejercicios.",
-   "exKo": "과제를 채점하려고 조금 더 남아요."
+   "exKo": "I stay a little longer to grade exercises."
   },
   {
    "es": "mantenerse en forma",
-   "ko": "몸매·건강을 유지하다",
+   "ko": "to stay in shape",
    "ex": "Me gusta mantenerme en forma.",
-   "exKo": "몸을 유지하는 게 좋아요."
+   "exKo": "I like to stay in shape."
   },
   {
    "es": "la cinta (de correr)",
-   "ko": "러닝머신",
+   "ko": "treadmill",
    "ex": "Corro en la cinta.",
-   "exKo": "러닝머신에서 뛰어요."
+   "exKo": "I run on the treadmill."
   },
   {
    "es": "levantar pesas",
-   "ko": "웨이트를 들다",
+   "ko": "to lift weights",
    "ex": "Levanto pesas.",
-   "exKo": "웨이트를 들어요."
+   "exKo": "I lift weights."
   },
   {
    "es": "desconectar",
-   "ko": "머리를 식히다, 쉬다",
+   "ko": "to disconnect; to unwind",
    "ex": "Es un buen momento para desconectar.",
-   "exKo": "머리를 식히기 좋은 시간이에요."
+   "exKo": "It's a good time to disconnect."
   },
   {
    "es": "entre semana",
-   "ko": "평일에",
+   "ko": "on weekdays",
    "ex": "Ceno sola entre semana.",
-   "exKo": "평일엔 혼자 저녁을 먹어요."
+   "exKo": "I eat dinner alone on weekdays."
   },
   {
    "es": "el lavavajillas",
-   "ko": "식기세척기",
+   "ko": "dishwasher",
    "ex": "Los pongo en el lavavajillas.",
-   "exKo": "식기세척기에 넣어요."
+   "exKo": "I put them in the dishwasher."
   },
   {
    "es": "acostarse",
-   "ko": "잠자리에 들다",
+   "ko": "to go to bed",
    "ex": "Me acuesto a las once.",
-   "exKo": "11시에 잠자리에 들어요."
+   "exKo": "I go to bed at eleven."
   },
   {
    "es": "el despertador",
-   "ko": "자명종, 알람 시계",
+   "ko": "alarm clock",
    "ex": "No tengo despertador.",
-   "exKo": "자명종이 없어요."
+   "exKo": "I don't have an alarm clock."
   },
   {
    "es": "¡Qué lujo!",
-   "ko": "호사다! 좋겠다!",
+   "ko": "What a luxury!; Lucky you!",
    "ex": "Me levanto a las nueve o diez. — Qué lujo.",
-   "exKo": "9시나 10시에 일어나. — 호사네."
+   "exKo": "I get up at nine or ten. — What a luxury."
   },
   {
    "es": "las tortitas",
-   "ko": "팬케이크 (스페인)",
+   "ko": "pancakes (Spain)",
    "ex": "Cocino tortitas en casa.",
-   "exKo": "집에서 팬케이크를 만들어요."
+   "exKo": "I make pancakes at home."
   },
   {
    "es": "el ocio",
-   "ko": "여가",
+   "ko": "leisure",
    "ex": "Los fines de semana son para el ocio.",
-   "exKo": "주말은 여가를 위한 거예요."
+   "exKo": "Weekends are for leisure."
   },
   {
    "es": "hacer excursiones",
-   "ko": "소풍·하이킹을 가다",
+   "ko": "to go on hikes/outings",
    "ex": "Hago excursiones a la montaña.",
-   "exKo": "산으로 하이킹을 가요."
+   "exKo": "I go on hikes in the mountains."
   },
   {
    "es": "lo suficiente",
-   "ko": "충분히",
+   "ko": "enough",
    "ex": "Siempre intento dormir lo suficiente.",
-   "exKo": "항상 충분히 자려고 해요."
+   "exKo": "I always try to get enough sleep."
   }
  ],
  "quiz": [
@@ -696,1068 +697,1068 @@
  ],
  "sections": [
   {
-   "title": "인사 — 오늘의 주제는 하루 일과",
+   "title": "Greetings — today's topic is daily routines",
    "lines": [
     {
      "t": 0.4,
      "s": "S",
      "es": "Bienvenidos a Easy Spanish Podcast.",
-     "ko": "이지 스패니시 팟캐스트에 오신 걸 환영해요."
+     "ko": "Welcome to Easy Spanish Podcast."
     },
     {
      "t": 4.9,
      "s": "S",
      "es": "Hola a todos, bienvenidos a Easy Spanish Podcast, su podcast favorito para aprender español.",
-     "ko": "여러분 안녕하세요, 스페인어를 배우는 여러분의 최애 팟캐스트, 이지 스패니시 팟캐스트에 오신 걸 환영해요."
+     "ko": "Hello everyone, welcome to Easy Spanish Podcast, your favorite podcast for learning Spanish."
     },
     {
      "t": 16.3,
      "s": "M",
      "es": "Hola, Sofía. Hola, oyentes, estoy muy contento de estar aquí hoy.",
-     "ko": "안녕, 소피아. 청취자 여러분 안녕하세요, 오늘 여기 있게 되어 정말 기뻐요."
+     "ko": "Hi, Sofía. Hello, listeners, I'm really happy to be here today."
     },
     {
      "t": 23.4,
      "s": "S",
      "es": "Yo también, Mateo.",
-     "ko": "나도야, 마테오."
+     "ko": "Me too, Mateo."
     },
     {
      "t": 25.3,
      "s": "S",
      "es": "Hoy tenemos un tema muy interesante y muy útil para la vida diaria.",
-     "ko": "오늘은 아주 흥미롭고 일상생활에 아주 유용한 주제가 있어요."
+     "ko": "Today we have a very interesting topic that's very useful for everyday life."
     },
     {
      "t": 33.2,
      "s": "M",
      "es": "Sí, Sofía, vamos a hablar de nuestras rutinas diarias.",
-     "ko": "응, 소피아, 우리 하루 일과에 대해 이야기할 거예요."
+     "ko": "Yes, Sofía, we're going to talk about our daily routines."
     },
     {
      "t": 40.1,
      "s": "M",
      "es": "¿Qué hacemos cada día?",
-     "ko": "우리는 매일 무엇을 할까요?"
+     "ko": "What do we do every day?"
     },
     {
      "t": 42.9,
      "s": "S",
      "es": "Exacto. Es una excelente manera de practicar el presente de los verbos y aprender vocabulario nuevo.",
-     "ko": "맞아요. 동사의 현재형을 연습하고 새 어휘를 배우기에 아주 좋은 방법이에요."
+     "ko": "Exactly. It's a great way to practice the present tense of verbs and learn new vocabulary."
     },
     {
      "t": 54.4,
      "s": "M",
      "es": "Sí. Y también de comparar nuestras vidas.",
-     "ko": "응. 그리고 우리 삶을 비교해 보기에도요."
+     "ko": "Yes. And also to compare our lives."
     }
    ]
   },
   {
-   "title": "소피아의 아침 — 6시 반에 일어나요",
+   "title": "Sofía's morning — up at 6:30",
    "lines": [
     {
      "t": 58.7,
      "s": "M",
      "es": "Empezamos contigo, Sofía. ¿Cómo es tu mañana típica?",
-     "ko": "너부터 시작하자, 소피아. 너의 평소 아침은 어때?"
+     "ko": "Let's start with you, Sofía. What's your typical morning like?"
     },
     {
      "t": 65.3,
      "s": "S",
      "es": "Claro que sí. Mi mañana empieza bastante temprano.",
-     "ko": "물론이지. 내 아침은 꽤 일찍 시작해."
+     "ko": "Sure. My morning starts pretty early."
     },
     {
      "t": 72.7,
      "s": "S",
      "es": "De lunes a viernes me levanto a las seis y media de la mañana.",
-     "ko": "월요일부터 금요일까지 나는 아침 6시 반에 일어나."
+     "ko": "From Monday to Friday I get up at six thirty in the morning."
     },
     {
      "t": 78.9,
      "s": "M",
      "es": "Wow, eso es muy temprano. ¿Por qué te levantas tan pronto?",
-     "ko": "와, 그거 엄청 이르다. 왜 그렇게 일찍 일어나?"
+     "ko": "Wow, that's very early. Why do you get up so early?"
     },
     {
      "t": 85.9,
      "s": "S",
      "es": "Me levanto temprano porque me gusta tener tiempo.",
-     "ko": "시간 여유를 갖는 게 좋아서 일찍 일어나."
+     "ko": "I get up early because I like having time."
     },
     {
      "t": 93.0,
      "s": "S",
      "es": "Me gusta disfrutar la mañana sin prisas. No me gusta correr.",
-     "ko": "서두르지 않고 아침을 즐기는 게 좋아. 허둥대는 건 싫어."
+     "ko": "I like to enjoy the morning without rushing. I don't like to run around."
     },
     {
      "t": 100.8,
      "s": "M",
      "es": "Entiendo. Es bueno tener tiempo para ti.",
-     "ko": "이해해. 자기만의 시간을 갖는 건 좋지."
+     "ko": "I understand. It's good to have time for yourself."
     },
     {
      "t": 105.7,
      "s": "M",
      "es": "¿Y qué haces primero cuando te levantas?",
-     "ko": "그럼 일어나면 제일 먼저 뭘 해?"
+     "ko": "And what do you do first when you get up?"
     },
     {
      "t": 110.7,
      "s": "S",
      "es": "Lo primero que hago es levantarme de la cama, por supuesto.",
-     "ko": "제일 먼저 하는 건 당연히 침대에서 일어나는 거지."
+     "ko": "The first thing I do is get out of bed, of course."
     },
     {
      "t": 118.4,
      "s": "S",
      "es": "Luego voy al baño, me lavo la cara con agua fría… ¡me despierta!",
-     "ko": "그다음 화장실에 가서 찬물로 세수를 해… 그러면 잠이 깨!"
+     "ko": "Then I go to the bathroom and wash my face with cold water... it wakes me up!"
     },
     {
      "t": 126.8,
      "s": "M",
      "es": "Sí, el agua fría es buena para despertar. Yo también lo hago a veces.",
-     "ko": "응, 찬물은 잠 깨는 데 좋아. 나도 가끔 그렇게 해."
+     "ko": "Yes, cold water is good for waking up. I do it too sometimes."
     },
     {
      "t": 135.2,
      "s": "M",
      "es": "¿Y después de lavarte la cara?",
-     "ko": "그럼 세수하고 나서는?"
+     "ko": "And after washing your face?"
     },
     {
      "t": 138.1,
      "s": "S",
      "es": "Después de lavarme la cara, me cepillo los dientes. Siempre lo hago.",
-     "ko": "세수하고 나서 이를 닦아. 항상 그렇게 해."
+     "ko": "After washing my face, I brush my teeth. I always do."
     },
     {
      "t": 146.6,
      "s": "S",
      "es": "Es muy importante para la salud. Luego me peino el pelo.",
-     "ko": "건강에 아주 중요하잖아. 그다음 머리를 빗어."
+     "ko": "It's very important for your health. Then I comb my hair."
     },
     {
      "t": 154.3,
      "s": "M",
      "es": "Muy bien. Son pasos importantes.",
-     "ko": "아주 좋아. 중요한 단계들이네."
+     "ko": "Very good. Those are important steps."
     },
     {
      "t": 158.5,
      "s": "M",
      "es": "¿Y te duchas por la mañana o por la noche?",
-     "ko": "그리고 샤워는 아침에 해, 밤에 해?"
+     "ko": "And do you shower in the morning or at night?"
     },
     {
      "t": 163.6,
      "s": "S",
      "es": "Normalmente me ducho por la mañana.",
-     "ko": "보통 아침에 샤워해."
+     "ko": "I usually shower in the morning."
     },
     {
      "t": 168.5,
      "s": "S",
      "es": "Me gusta empezar el día sintiéndome limpia y fresca. Me ducho con agua tibia.",
-     "ko": "깨끗하고 상쾌한 기분으로 하루를 시작하는 게 좋아. 미지근한 물로 샤워해."
+     "ko": "I like to start the day feeling clean and fresh. I shower with lukewarm water."
     },
     {
      "t": 179.6,
      "s": "M",
      "es": "Ah, entiendo. Es una buena forma de empezar el día.",
-     "ko": "아, 그렇구나. 하루를 시작하기에 좋은 방법이네."
+     "ko": "Ah, I see. It's a good way to start the day."
     },
     {
      "t": 184.6,
      "s": "M",
      "es": "¿Y qué ropa te pones? ¿Preparas tu ropa la noche anterior?",
-     "ko": "그리고 옷은 뭘 입어? 전날 밤에 옷을 준비해 둬?"
+     "ko": "And what do you wear? Do you get your clothes ready the night before?"
     },
     {
      "t": 190.3,
      "s": "S",
      "es": "A veces preparo mi ropa la noche anterior, si tengo tiempo.",
-     "ko": "시간이 있으면 가끔 전날 밤에 옷을 준비해 둬."
+     "ko": "Sometimes I get my clothes ready the night before, if I have time."
     },
     {
      "t": 197.6,
      "s": "S",
      "es": "Pero la mayoría de las veces elijo mi ropa por la mañana. Me visto rápido.",
-     "ko": "하지만 대부분은 아침에 옷을 골라. 옷은 빨리 입어."
+     "ko": "But most of the time I pick my clothes in the morning. I get dressed quickly."
     },
     {
      "t": 205.8,
      "s": "M",
      "es": "Y después de vestirte, ¿qué viene después en tu rutina matutina?",
-     "ko": "그럼 옷을 입고 나서, 아침 일과에서 다음은 뭐야?"
+     "ko": "And after getting dressed, what comes next in your morning routine?"
     },
     {
      "t": 213.3,
      "s": "S",
      "es": "Después de vestirme, voy a la cocina. Es mi parte favorita.",
-     "ko": "옷을 입고 나서 부엌에 가. 내가 제일 좋아하는 부분이야."
+     "ko": "After getting dressed, I go to the kitchen. It's my favorite part."
     },
     {
      "t": 220.9,
      "s": "S",
      "es": "Preparo mi desayuno.",
-     "ko": "아침을 준비해."
+     "ko": "I make my breakfast."
     },
     {
      "t": 223.9,
      "s": "M",
      "es": "Ah, el desayuno. ¿Qué desayunas normalmente, Sofía?",
-     "ko": "아, 아침 식사. 보통 아침으로 뭘 먹어, 소피아?"
+     "ko": "Ah, breakfast. What do you usually have for breakfast, Sofía?"
     },
     {
      "t": 231.4,
      "s": "S",
      "es": "Mi desayuno es simple. Bebo un café con leche.",
-     "ko": "내 아침은 간단해. 카페라테를 마셔."
+     "ko": "My breakfast is simple. I drink a coffee with milk."
     },
     {
      "t": 238.5,
      "s": "S",
      "es": "Me encanta el café. Y como una tostada con aguacate y tomate.",
-     "ko": "커피를 정말 좋아하거든. 그리고 아보카도와 토마토를 올린 토스트를 먹어."
+     "ko": "I love coffee. And I eat a slice of toast with avocado and tomato."
     },
     {
      "t": 248.4,
      "s": "S",
      "es": "A veces como fruta también.",
-     "ko": "가끔 과일도 먹고."
+     "ko": "Sometimes I have fruit too."
     },
     {
      "t": 251.8,
      "s": "M",
      "es": "Eso suena muy saludable y delicioso. A mí también me gusta el aguacate.",
-     "ko": "그거 아주 건강하고 맛있게 들린다. 나도 아보카도 좋아해."
+     "ko": "That sounds very healthy and delicious. I like avocado too."
     },
     {
      "t": 259.6,
      "s": "M",
      "es": "¿Desayunas en casa?",
-     "ko": "아침은 집에서 먹어?"
+     "ko": "Do you have breakfast at home?"
     },
     {
      "t": 261.9,
      "s": "S",
      "es": "Sí. Siempre desayuno en casa.",
-     "ko": "응. 항상 집에서 아침을 먹어."
+     "ko": "Yes. I always have breakfast at home."
     },
     {
      "t": 265.5,
      "s": "S",
      "es": "Me gusta sentarme tranquila y leer las noticias en mi teléfono. Es mi momento de paz.",
-     "ko": "편하게 앉아서 휴대폰으로 뉴스를 읽는 게 좋아. 나만의 평화로운 시간이야."
+     "ko": "I like to sit down calmly and read the news on my phone. It's my moment of peace."
     },
     {
      "t": 275.8,
      "s": "M",
      "es": "Qué bien. Yo también valoro mucho el momento del desayuno.",
-     "ko": "좋다. 나도 아침 먹는 시간을 아주 소중하게 여겨."
+     "ko": "How nice. I really value breakfast time too."
     },
     {
      "t": 282.8,
      "s": "M",
      "es": "¿Y después del desayuno, qué haces?",
-     "ko": "그럼 아침 먹고 나서는 뭐 해?"
+     "ko": "And what do you do after breakfast?"
     },
     {
      "t": 287.1,
      "s": "S",
      "es": "Después del desayuno, recojo un poco la cocina. Lavo mi taza y mi plato.",
-     "ko": "아침 먹고 나서 부엌을 조금 정리해. 내 컵과 접시를 씻어."
+     "ko": "After breakfast, I tidy up the kitchen a bit. I wash my cup and my plate."
     },
     {
      "t": 296.1,
      "s": "S",
      "es": "Luego me preparo para salir. Me pongo los zapatos, cojo mi bolso y mis llaves.",
-     "ko": "그다음 나갈 준비를 해. 신발을 신고, 가방과 열쇠를 챙겨."
+     "ko": "Then I get ready to go out. I put on my shoes, grab my bag and my keys."
     },
     {
      "t": 306.6,
      "s": "M",
      "es": "¿Y a qué hora sales de casa para ir al trabajo?",
-     "ko": "그럼 출근하러 몇 시에 집에서 나가?"
+     "ko": "And what time do you leave home to go to work?"
     },
     {
      "t": 314.7,
      "s": "S",
      "es": "Salgo de casa alrededor de las ocho y cuarto. Voy al trabajo en autobús.",
-     "ko": "8시 15분쯤 집에서 나가. 버스로 출근해."
+     "ko": "I leave home at around quarter past eight. I go to work by bus."
     },
     {
      "t": 323.7,
      "s": "S",
      "es": "Mi trabajo está un poco lejos.",
-     "ko": "직장이 좀 멀거든."
+     "ko": "My work is a bit far."
     },
     {
      "t": 327.3,
      "s": "M",
      "es": "Entiendo. ¿Cuánto tiempo tardas en llegar al trabajo?",
-     "ko": "그렇구나. 직장까지 가는 데 얼마나 걸려?"
+     "ko": "I see. How long does it take you to get to work?"
     },
     {
      "t": 334.4,
      "s": "S",
      "es": "Tardo unos treinta minutos en llegar al trabajo en autobús.",
-     "ko": "버스로 직장까지 30분쯤 걸려."
+     "ko": "It takes me about thirty minutes to get to work by bus."
     },
     {
      "t": 343.1,
      "s": "S",
      "es": "A veces leo un libro en el autobús. A veces escucho música.",
-     "ko": "가끔 버스에서 책을 읽어. 가끔은 음악을 듣고."
+     "ko": "Sometimes I read a book on the bus. Sometimes I listen to music."
     },
     {
      "t": 352.7,
      "s": "M",
      "es": "Es un buen tiempo para leer. Bueno, esa es tu mañana.",
-     "ko": "책 읽기 좋은 시간이네. 자, 이게 너의 아침이구나."
+     "ko": "It's a good time to read. Well, that's your morning."
     }
    ]
   },
   {
-   "title": "마테오의 아침 — 7시 반, 그리고 자전거 출근",
+   "title": "Mateo's morning — 7:30, and cycling to work",
    "lines": [
     {
      "t": 361.3,
      "s": "M",
      "es": "Ahora, Sofía, ¿quieres saber sobre mi mañana?",
-     "ko": "이제 소피아, 내 아침에 대해 알고 싶어?"
+     "ko": "Now, Sofía, do you want to hear about my morning?"
     },
     {
      "t": 366.6,
      "s": "S",
      "es": "Sí, por favor, Mateo. Estoy muy interesada.",
-     "ko": "응, 부탁해, 마테오. 정말 궁금해."
+     "ko": "Yes, please, Mateo. I'm very interested."
     },
     {
      "t": 370.8,
      "s": "S",
      "es": "¿Es muy diferente a la mía?",
-     "ko": "내 아침이랑 많이 달라?"
+     "ko": "Is it very different from mine?"
     },
     {
      "t": 373.6,
      "s": "M",
      "es": "Bueno, hay algunas diferencias. Yo no me levanto tan temprano como tú.",
-     "ko": "음, 몇 가지 차이가 있어. 나는 너만큼 일찍 일어나지 않아."
+     "ko": "Well, there are some differences. I don't get up as early as you."
     },
     {
      "t": 383.2,
      "s": "M",
      "es": "Normalmente me levanto a las siete y media.",
-     "ko": "보통 7시 반에 일어나."
+     "ko": "I usually get up at seven thirty."
     },
     {
      "t": 388.3,
      "s": "S",
      "es": "Eso es una hora más tarde que yo. ¡Qué suerte!",
-     "ko": "나보다 한 시간 늦네. 좋겠다!"
+     "ko": "That's an hour later than me. Lucky you!"
     },
     {
      "t": 397.2,
      "s": "M",
      "es": "Sí, me gusta dormir un poco más.",
-     "ko": "응, 조금 더 자는 게 좋아."
+     "ko": "Yes, I like to sleep a little more."
     },
     {
      "t": 400.9,
      "s": "M",
      "es": "Cuando me levanto, lo primero que hago es estirar un poco mi cuerpo. Me estiro en la cama.",
-     "ko": "일어나면 제일 먼저 몸을 조금 스트레칭해. 침대에서 기지개를 켜."
+     "ko": "When I get up, the first thing I do is stretch my body a little. I stretch in bed."
     },
     {
      "t": 412.4,
      "s": "S",
      "es": "Oh, eso es una buena idea. ¿Y luego qué haces?",
-     "ko": "오, 좋은 생각이다. 그다음엔 뭐 해?"
+     "ko": "Oh, that's a good idea. And then what do you do?"
     },
     {
      "t": 419.0,
      "s": "M",
      "es": "Después de estirarme, voy al baño, me lavo la cara como tú, me cepillo los dientes y me ducho.",
-     "ko": "스트레칭하고 나서 화장실에 가서 너처럼 세수하고, 이를 닦고, 샤워해."
+     "ko": "After stretching, I go to the bathroom, wash my face like you, brush my teeth, and shower."
     },
     {
      "t": 437.4,
      "s": "M",
      "es": "Yo también prefiero ducharme por la mañana.",
-     "ko": "나도 아침에 샤워하는 게 더 좋아."
+     "ko": "I also prefer to shower in the morning."
     },
     {
      "t": 443.6,
      "s": "S",
      "es": "Coincidimos en eso. ¿Y qué comes en el desayuno? ¿Es diferente al mío?",
-     "ko": "그건 우리 같네. 그럼 아침으로는 뭘 먹어? 나랑 달라?"
+     "ko": "We agree on that. And what do you eat for breakfast? Is it different from mine?"
     },
     {
      "t": 452.9,
      "s": "M",
      "es": "Sí, un poco. Yo bebo un vaso de zumo de naranja y me gusta comer cereales con leche.",
-     "ko": "응, 조금. 나는 오렌지 주스 한 잔을 마시고, 우유에 시리얼 먹는 걸 좋아해."
+     "ko": "Yes, a little. I drink a glass of orange juice and I like to eat cereal with milk."
     },
     {
      "t": 464.4,
      "s": "M",
      "es": "A veces como una pieza de fruta, como un plátano.",
-     "ko": "가끔 바나나 같은 과일 하나를 먹고."
+     "ko": "Sometimes I eat a piece of fruit, like a banana."
     },
     {
      "t": 471.4,
      "s": "S",
      "es": "Zumo de naranja y cereales. Es un desayuno clásico.",
-     "ko": "오렌지 주스와 시리얼. 클래식한 아침이네."
+     "ko": "Orange juice and cereal. It's a classic breakfast."
     },
     {
      "t": 479.0,
      "s": "S",
      "es": "¿Y dónde desayunas?",
-     "ko": "그럼 어디서 아침을 먹어?"
+     "ko": "And where do you have breakfast?"
     },
     {
      "t": 481.8,
      "s": "M",
      "es": "Siempre desayuno en la cocina, como tú.",
-     "ko": "항상 부엌에서 먹어, 너처럼."
+     "ko": "I always have breakfast in the kitchen, like you."
     },
     {
      "t": 487.6,
      "s": "M",
      "es": "Mientras desayuno, escucho la radio para las noticias. Me gusta estar informado.",
-     "ko": "아침 먹는 동안 라디오로 뉴스를 들어. 소식을 알고 있는 게 좋거든."
+     "ko": "While I eat breakfast, I listen to the radio for the news. I like to stay informed."
     },
     {
      "t": 498.9,
      "s": "S",
      "es": "Eso es bueno. ¿Y después de desayunar, qué haces antes de salir?",
-     "ko": "그거 좋다. 그럼 아침 먹고 나서 나가기 전에 뭘 해?"
+     "ko": "That's good. And after breakfast, what do you do before leaving?"
     },
     {
      "t": 506.6,
      "s": "M",
      "es": "Después de desayunar, me visto. No preparo mi ropa la noche anterior.",
-     "ko": "아침 먹고 나서 옷을 입어. 전날 밤에 옷을 준비하지는 않아."
+     "ko": "After breakfast, I get dressed. I don't get my clothes ready the night before."
     },
     {
      "t": 515.1,
      "s": "M",
      "es": "Elijo mi ropa por la mañana.",
-     "ko": "아침에 옷을 골라."
+     "ko": "I pick my clothes in the morning."
     },
     {
      "t": 518.9,
      "s": "M",
      "es": "Luego recojo mis cosas: mi portátil, mi cartera, mi móvil.",
-     "ko": "그다음 내 물건을 챙겨. 노트북, 지갑, 휴대폰."
+     "ko": "Then I gather my things: my laptop, my wallet, my phone."
     },
     {
      "t": 527.2,
      "s": "S",
      "es": "¿Y a qué hora sales de casa? ¿Cómo vas al trabajo?",
-     "ko": "그럼 몇 시에 집에서 나가? 직장엔 어떻게 가?"
+     "ko": "And what time do you leave home? How do you get to work?"
     },
     {
      "t": 535.6,
      "s": "M",
      "es": "Salgo de casa sobre las nueve menos cuarto. Voy al trabajo en bicicleta.",
-     "ko": "9시 15분 전쯤 집에서 나가. 자전거로 출근해."
+     "ko": "I leave home at around quarter to nine. I go to work by bike."
     },
     {
      "t": 543.7,
      "s": "M",
      "es": "Me gusta mucho ir en bicicleta. Es ejercicio y es bueno para el medio ambiente.",
-     "ko": "자전거 타는 걸 아주 좋아해. 운동도 되고 환경에도 좋아."
+     "ko": "I really like riding my bike. It's exercise and it's good for the environment."
     },
     {
      "t": 553.7,
      "s": "S",
      "es": "Qué bien. Eso es muy saludable. ¿Cuánto tiempo tardas en bicicleta?",
-     "ko": "좋다. 아주 건강하네. 자전거로 얼마나 걸려?"
+     "ko": "How nice. That's very healthy. How long does it take you by bike?"
     },
     {
      "t": 562.5,
      "s": "M",
      "es": "Tardo unos veinte minutos en llegar. Es más rápido que el autobús.",
-     "ko": "도착하는 데 20분쯤 걸려. 버스보다 빨라."
+     "ko": "It takes me about twenty minutes to get there. It's faster than the bus."
     },
     {
      "t": 570.3,
      "s": "M",
      "es": "Para mí es una buena rutina matutina.",
-     "ko": "나한테는 좋은 아침 일과야."
+     "ko": "For me, it's a good morning routine."
     }
    ]
   },
   {
-   "title": "일하는 시간 — 프로그래머와 선생님",
+   "title": "Working hours — programmer and teacher",
    "lines": [
     {
      "t": 575.3,
      "s": "S",
      "es": "Ahora hablemos de nuestro día de trabajo. ¿Qué haces en el trabajo, Mateo?",
-     "ko": "이제 우리 일하는 하루에 대해 이야기하자. 직장에서는 뭘 해, 마테오?"
+     "ko": "Now let's talk about our workday. What do you do at work, Mateo?"
     },
     {
      "t": 584.2,
      "s": "M",
      "es": "En el trabajo, soy programador. Llego a la oficina sobre las nueve o las diez.",
-     "ko": "직장에서 나는 프로그래머야. 9시나 10시쯤 사무실에 도착해."
+     "ko": "At work, I'm a programmer. I get to the office at around nine or ten."
     },
     {
      "t": 591.7,
      "s": "M",
      "es": "Lo primero que hago es encender mi ordenador. Reviso mis correos electrónicos.",
-     "ko": "제일 먼저 컴퓨터를 켜. 이메일을 확인해."
+     "ko": "The first thing I do is turn on my computer. I check my emails."
     },
     {
      "t": 602.5,
      "s": "S",
      "es": "Claro, es importante revisar los correos. Y luego, ¿qué tipo de cosas programas?",
-     "ko": "그렇지, 이메일 확인은 중요하지. 그다음엔 어떤 걸 프로그래밍해?"
+     "ko": "Of course, it's important to check your emails. And then, what kind of things do you program?"
     },
     {
      "t": 612.8,
      "s": "M",
      "es": "Luego empiezo a trabajar en mis proyectos. Escribo código.",
-     "ko": "그다음 내 프로젝트 작업을 시작해. 코드를 짜."
+     "ko": "Then I start working on my projects. I write code."
     },
     {
      "t": 621.6,
      "s": "M",
      "es": "A veces tengo reuniones con mi equipo. Hablamos de los proyectos.",
-     "ko": "가끔 팀과 회의를 해. 프로젝트에 대해 이야기하지."
+     "ko": "Sometimes I have meetings with my team. We talk about the projects."
     },
     {
      "t": 632.8,
      "s": "M",
      "es": "Trabajo hasta la una y media. Y a la una y media es la hora de comer.",
-     "ko": "1시 반까지 일해. 그리고 1시 반이 점심시간이야."
+     "ko": "I work until one thirty. And at one thirty it's lunchtime."
     },
     {
      "t": 641.0,
      "s": "S",
      "es": "Sí, es la hora de la comida.",
-     "ko": "응, 밥 먹을 시간이지."
+     "ko": "Yes, it's lunchtime."
     },
     {
      "t": 644.0,
      "s": "M",
      "es": "Como con mis compañeros de trabajo en la cafetería de la oficina.",
-     "ko": "회사 구내식당에서 동료들이랑 먹어."
+     "ko": "I eat with my coworkers in the office cafeteria."
     },
     {
      "t": 651.1,
      "s": "M",
      "es": "¿Y tú, Sofía? ¿Qué haces en el trabajo?",
-     "ko": "너는, 소피아? 직장에서 뭘 해?"
+     "ko": "And you, Sofía? What do you do at work?"
     },
     {
      "t": 657.1,
      "s": "S",
      "es": "Yo soy profesora. Llego a la escuela sobre las nueve menos cuarto.",
-     "ko": "나는 선생님이야. 9시 15분 전쯤 학교에 도착해."
+     "ko": "I'm a teacher. I get to school at around quarter to nine."
     },
     {
      "t": 665.8,
      "s": "S",
      "es": "Preparo mis clases. Empiezo a dar clase a las nueve en punto.",
-     "ko": "수업을 준비해. 9시 정각에 수업을 시작해."
+     "ko": "I prepare my lessons. I start teaching at nine o'clock sharp."
     },
     {
      "t": 673.4,
      "s": "M",
      "es": "Qué interesante. ¿Qué asignaturas enseñas?",
-     "ko": "흥미롭다. 무슨 과목을 가르쳐?"
+     "ko": "How interesting. What subjects do you teach?"
     },
     {
      "t": 679.0,
      "s": "S",
      "es": "Enseño español a estudiantes extranjeros. Me encanta mi trabajo.",
-     "ko": "외국인 학생들에게 스페인어를 가르쳐. 내 일이 정말 좋아."
+     "ko": "I teach Spanish to foreign students. I love my job."
     },
     {
      "t": 687.7,
      "s": "S",
      "es": "Tengo varias clases por la mañana.",
-     "ko": "오전에 수업이 여러 개 있어."
+     "ko": "I have several classes in the morning."
     },
     {
      "t": 692.5,
      "s": "S",
      "es": "Hago una pausa pequeña para tomar un café a las once.",
-     "ko": "11시에 커피 한잔하려고 잠깐 쉬어."
+     "ko": "I take a short break to have a coffee at eleven."
     },
     {
      "t": 699.1,
      "s": "M",
      "es": "Una pausa para el café es importante. ¿Y cuándo comes?",
-     "ko": "커피 타임은 중요하지. 그럼 점심은 언제 먹어?"
+     "ko": "A coffee break is important. And when do you eat?"
     },
     {
      "t": 707.7,
      "s": "S",
      "es": "Mi hora de comer es a las dos de la tarde. Normalmente llevo mi comida de casa.",
-     "ko": "내 점심시간은 오후 2시야. 보통 집에서 도시락을 싸 가."
+     "ko": "My lunchtime is at two in the afternoon. I usually bring my food from home."
     },
     {
      "t": 719.3,
      "s": "S",
      "es": "Como en la sala de profesores con mis colegas.",
-     "ko": "교무실에서 동료들이랑 먹어."
+     "ko": "I eat in the teachers' lounge with my colleagues."
     },
     {
      "t": 726.6,
      "s": "M",
      "es": "Ah, entonces tú comes más tarde que yo. ¿Y qué haces después de comer?",
-     "ko": "아, 그럼 너는 나보다 늦게 먹는구나. 그럼 점심 먹고 나서는 뭐 해?"
+     "ko": "Ah, so you eat later than I do. And what do you do after lunch?"
     },
     {
      "t": 735.1,
      "s": "S",
      "es": "Después de comer, tengo más clases. Termino de trabajar sobre las cinco de la tarde.",
-     "ko": "점심 먹고 나서 수업이 더 있어. 오후 5시쯤 일을 마쳐."
+     "ko": "After lunch, I have more classes. I finish work at around five in the afternoon."
     },
     {
      "t": 745.0,
      "s": "S",
      "es": "A veces me quedo un poco más para corregir ejercicios.",
-     "ko": "가끔은 과제를 채점하려고 조금 더 남아."
+     "ko": "Sometimes I stay a little longer to grade exercises."
     },
     {
      "t": 752.3,
      "s": "M",
      "es": "Entiendo.",
-     "ko": "그렇구나."
+     "ko": "I see."
     },
     {
      "t": 753.7,
      "s": "S",
      "es": "Y tú, Mateo, ¿qué haces después de tu comida? ¿Terminas a la misma hora?",
-     "ko": "너는, 마테오, 점심 먹고 나서 뭐 해? 같은 시간에 끝나?"
+     "ko": "And you, Mateo, what do you do after your lunch? Do you finish at the same time?"
     },
     {
      "t": 763.0,
      "s": "M",
      "es": "Después de comer, vuelvo a mi trabajo. Tengo reuniones o sigo programando.",
-     "ko": "점심 먹고 나서 다시 일해. 회의를 하거나 계속 프로그래밍을 해."
+     "ko": "After lunch, I go back to work. I have meetings or I keep programming."
     },
     {
      "t": 773.5,
      "s": "M",
      "es": "Termino de trabajar sobre las seis de la tarde.",
-     "ko": "오후 6시쯤 일을 마쳐."
+     "ko": "I finish work at around six in the evening."
     }
    ]
   },
   {
-   "title": "퇴근 후 — 헬스장, 소파, 저녁 준비",
+   "title": "After work — gym, sofa, making dinner",
    "lines": [
     {
      "t": 778.7,
      "s": "S",
      "es": "¿Y qué haces cuando terminas de trabajar? ¿Vas directamente a casa?",
-     "ko": "그럼 일 끝나면 뭐 해? 바로 집에 가?"
+     "ko": "And what do you do when you finish work? Do you go straight home?"
     },
     {
      "t": 786.6,
      "s": "M",
      "es": "No siempre. A veces voy al gimnasio.",
-     "ko": "항상 그렇진 않아. 가끔 헬스장에 가."
+     "ko": "Not always. Sometimes I go to the gym."
     },
     {
      "t": 791.8,
      "s": "M",
      "es": "Hago ejercicio dos o tres veces por semana después del trabajo. Me gusta mantenerme en forma.",
-     "ko": "퇴근 후에 일주일에 두세 번 운동해. 몸매를 유지하는 게 좋거든."
+     "ko": "I work out two or three times a week after work. I like to stay in shape."
     },
     {
      "t": 805.2,
      "s": "S",
      "es": "Eso es muy bueno. ¿Qué tipo de ejercicio haces?",
-     "ko": "그거 아주 좋다. 어떤 운동을 해?"
+     "ko": "That's very good. What kind of exercise do you do?"
     },
     {
      "t": 811.1,
      "s": "M",
      "es": "Corro en la cinta, levanto pesas y a veces hago clases de spinning. Me ayuda a relajarme.",
-     "ko": "러닝머신에서 뛰고, 웨이트를 들고, 가끔 스피닝 수업을 들어. 긴장을 푸는 데 도움이 돼."
+     "ko": "I run on the treadmill, lift weights, and sometimes I take spinning classes. It helps me relax."
     },
     {
      "t": 824.1,
      "s": "S",
      "es": "Sí, el ejercicio es un buen antiestrés. ¿Y los días que no vas al gimnasio?",
-     "ko": "응, 운동은 좋은 스트레스 해소법이지. 그럼 헬스장에 안 가는 날은?"
+     "ko": "Yes, exercise is a good stress reliever. And on the days you don't go to the gym?"
     },
     {
      "t": 833.0,
      "s": "M",
      "es": "Los días que no voy al gimnasio, vuelvo a casa en bicicleta. Tardo veinte minutos.",
-     "ko": "헬스장에 안 가는 날은 자전거로 집에 와. 20분 걸려."
+     "ko": "On the days I don't go to the gym, I go home by bike. It takes me twenty minutes."
     },
     {
      "t": 844.7,
      "s": "M",
      "es": "Llego a casa sobre las seis y media o las siete.",
-     "ko": "6시 반이나 7시쯤 집에 도착해."
+     "ko": "I get home at around six thirty or seven."
     },
     {
      "t": 848.8,
      "s": "S",
      "es": "Entiendo. Mi tarde es un poco diferente.",
-     "ko": "그렇구나. 내 오후는 좀 달라."
+     "ko": "I see. My evening is a bit different."
     },
     {
      "t": 853.5,
      "s": "S",
      "es": "Cuando salgo del trabajo, vuelvo a casa en autobús. Llego a casa sobre las cinco y media.",
-     "ko": "퇴근하면 버스로 집에 와. 5시 반쯤 집에 도착해."
+     "ko": "When I leave work, I go home by bus. I get home at around five thirty."
     },
     {
      "t": 863.2,
      "s": "M",
      "es": "¿Y qué haces al llegar a casa? ¿Descansas un poco?",
-     "ko": "그럼 집에 도착하면 뭐 해? 좀 쉬어?"
+     "ko": "And what do you do when you get home? Do you rest a bit?"
     },
     {
      "t": 871.9,
      "s": "S",
      "es": "Sí, un poco. Me quito los zapatos, me pongo ropa cómoda y me siento en el sofá por unos quince minutos.",
-     "ko": "응, 조금. 신발을 벗고, 편한 옷으로 갈아입고, 15분쯤 소파에 앉아."
+     "ko": "Yes, a little. I take off my shoes, put on comfortable clothes, and sit on the sofa for about fifteen minutes."
     },
     {
      "t": 886.1,
      "s": "S",
      "es": "Reviso mis mensajes.",
-     "ko": "메시지를 확인해."
+     "ko": "I check my messages."
     },
     {
      "t": 889.2,
      "s": "M",
      "es": "Es un buen momento para desconectar. ¿Y después de ese pequeño descanso?",
-     "ko": "머리를 식히기 좋은 시간이네. 그럼 그 짧은 휴식 다음에는?"
+     "ko": "It's a good time to disconnect. And after that little rest?"
     },
     {
      "t": 897.7,
      "s": "S",
      "es": "Después preparo la cena. Me gusta cocinar.",
-     "ko": "그다음 저녁을 준비해. 요리하는 걸 좋아해."
+     "ko": "Then I make dinner. I like to cook."
     },
     {
      "t": 903.4,
      "s": "S",
      "es": "Normalmente cocino verduras, pollo o pescado. Algo saludable.",
-     "ko": "보통 채소나 닭고기, 생선을 요리해. 건강한 걸로."
+     "ko": "I usually cook vegetables, chicken, or fish. Something healthy."
     },
     {
      "t": 913.4,
      "s": "M",
      "es": "Qué bien. ¿Cenas sola o con alguien?",
-     "ko": "좋다. 저녁은 혼자 먹어, 누구랑 먹어?"
+     "ko": "How nice. Do you eat dinner alone or with someone?"
     },
     {
      "t": 918.6,
      "s": "S",
      "es": "Ceno sola entre semana. A veces llamo a mi familia mientras ceno.",
-     "ko": "평일엔 혼자 먹어. 가끔 저녁 먹으면서 가족에게 전화해."
+     "ko": "I eat dinner alone on weekdays. Sometimes I call my family while I eat."
     },
     {
      "t": 928.4,
      "s": "S",
      "es": "¿Y tú, Mateo? ¿Quién cocina en tu casa?",
-     "ko": "너는, 마테오? 너희 집에선 누가 요리해?"
+     "ko": "And you, Mateo? Who cooks at your place?"
     },
     {
      "t": 932.7,
      "s": "M",
      "es": "Yo cocino la mayoría de las veces. Me gusta cocinar también.",
-     "ko": "대부분 내가 요리해. 나도 요리하는 거 좋아해."
+     "ko": "I cook most of the time. I like cooking too."
     },
     {
      "t": 940.3,
      "s": "M",
      "es": "Ceno sobre las ocho de la noche.",
-     "ko": "저녁 8시쯤 저녁을 먹어."
+     "ko": "I have dinner at around eight at night."
     },
     {
      "t": 943.8,
      "s": "M",
      "es": "A veces ceno con amigos, pero la mayoría de las noches ceno solo.",
-     "ko": "가끔 친구들이랑 먹지만, 대부분의 밤엔 혼자 먹어."
+     "ko": "Sometimes I have dinner with friends, but most nights I eat alone."
     }
    ]
   },
   {
-   "title": "밤 일과 — 설거지, 책, 그리고 잠자리",
+   "title": "Night routine — dishes, books, and bedtime",
    "lines": [
     {
      "t": 952.1,
      "s": "S",
      "es": "Entiendo. ¿Y qué haces después de cenar? ¿Cómo es tu rutina nocturna?",
-     "ko": "그렇구나. 그럼 저녁 먹고 나서는 뭐 해? 밤 일과는 어때?"
+     "ko": "I see. And what do you do after dinner? What's your night routine like?"
     },
     {
      "t": 961.0,
      "s": "M",
      "es": "Después de cenar, lavo los platos o los pongo en el lavavajillas.",
-     "ko": "저녁 먹고 나서 설거지를 하거나 식기세척기에 넣어."
+     "ko": "After dinner, I wash the dishes or put them in the dishwasher."
     },
     {
      "t": 970.1,
      "s": "M",
      "es": "Luego me relajo en el sofá, veo una serie en la televisión o leo un libro.",
-     "ko": "그다음 소파에서 쉬면서 TV로 드라마를 보거나 책을 읽어."
+     "ko": "Then I relax on the sofa, watch a series on TV, or read a book."
     },
     {
      "t": 980.0,
      "s": "S",
      "es": "Yo hago algo parecido. Después de cenar, limpio la cocina.",
-     "ko": "나도 비슷해. 저녁 먹고 나서 부엌을 치워."
+     "ko": "I do something similar. After dinner, I clean the kitchen."
     },
     {
      "t": 986.9,
      "s": "S",
      "es": "Luego me gusta leer un poco. Leo novelas.",
-     "ko": "그다음 책을 조금 읽는 게 좋아. 소설을 읽어."
+     "ko": "Then I like to read a little. I read novels."
     },
     {
      "t": 992.7,
      "s": "M",
      "es": "¿Hasta qué hora lees? ¿A qué hora te vas a la cama?",
-     "ko": "몇 시까지 읽어? 몇 시에 잠자리에 들어?"
+     "ko": "Until what time do you read? What time do you go to bed?"
     },
     {
      "t": 1000.4,
      "s": "S",
      "es": "Leo hasta las diez y media. Luego me preparo para dormir.",
-     "ko": "10시 반까지 읽어. 그다음 잘 준비를 해."
+     "ko": "I read until ten thirty. Then I get ready for bed."
     },
     {
      "t": 1007.2,
      "s": "S",
      "es": "Me lavo la cara otra vez, me cepillo los dientes y me pongo el pijama.",
-     "ko": "다시 세수하고, 이를 닦고, 잠옷을 입어."
+     "ko": "I wash my face again, brush my teeth, and put on my pajamas."
     },
     {
      "t": 1017.4,
      "s": "S",
      "es": "Me acuesto a las once.",
-     "ko": "11시에 잠자리에 들어."
+     "ko": "I go to bed at eleven."
     },
     {
      "t": 1020.3,
      "s": "M",
      "es": "Entonces te acuestas a las once. Yo me acuesto un poco más tarde.",
-     "ko": "그럼 너는 11시에 자는구나. 나는 조금 더 늦게 자."
+     "ko": "So you go to bed at eleven. I go to bed a little later."
     },
     {
      "t": 1030.9,
      "s": "M",
      "es": "Normalmente me acuesto a las once y media, o a veces a las doce.",
-     "ko": "보통 11시 반에, 가끔은 12시에 자."
+     "ko": "I usually go to bed at eleven thirty, or sometimes at twelve."
     },
     {
      "t": 1038.2,
      "s": "S",
      "es": "Eso es porque te levantas más tarde.",
-     "ko": "그건 네가 더 늦게 일어나니까 그렇지."
+     "ko": "That's because you get up later."
     },
     {
      "t": 1043.9,
      "s": "S",
      "es": "¿Y qué haces antes de dormir? ¿Revisas tu teléfono?",
-     "ko": "그럼 자기 전에는 뭐 해? 휴대폰 확인해?"
+     "ko": "And what do you do before going to sleep? Do you check your phone?"
     },
     {
      "t": 1050.5,
      "s": "M",
      "es": "Sí, a veces reviso mi teléfono, pero intento no hacerlo mucho tiempo.",
-     "ko": "응, 가끔 휴대폰을 확인하는데, 오래 하지 않으려고 해."
+     "ko": "Yes, sometimes I check my phone, but I try not to do it for too long."
     },
     {
      "t": 1058.8,
      "s": "M",
      "es": "Prefiero leer un poco o escuchar música tranquila. Me ayuda a relajarme.",
-     "ko": "책을 조금 읽거나 잔잔한 음악을 듣는 게 더 좋아. 긴장을 푸는 데 도움이 돼."
+     "ko": "I prefer to read a little or listen to quiet music. It helps me relax."
     },
     {
      "t": 1067.3,
      "s": "S",
      "es": "Sí, es mejor para dormir.",
-     "ko": "응, 잠자는 데 그게 더 좋지."
+     "ko": "Yes, that's better for sleeping."
     }
    ]
   },
   {
-   "title": "주말 — 자명종 없는 아침과 여가",
+   "title": "Weekend — mornings without an alarm, and free time",
    "lines": [
     {
      "t": 1070.2,
      "s": "S",
      "es": "Entonces, esas son nuestras rutinas de lunes a viernes.",
-     "ko": "그러니까 이게 월요일부터 금요일까지 우리의 일과네."
+     "ko": "So, those are our routines from Monday to Friday."
     },
     {
      "t": 1077.2,
      "s": "M",
      "es": "¿Y los fines de semana? ¿Cambian mucho tus hábitos?",
-     "ko": "그럼 주말엔? 습관이 많이 바뀌어?"
+     "ko": "And on weekends? Do your habits change much?"
     },
     {
      "t": 1082.6,
      "s": "S",
      "es": "Oh, sí. Los fines de semana son muy diferentes. No tengo despertador.",
-     "ko": "오, 응. 주말은 완전히 달라. 자명종이 없어."
+     "ko": "Oh, yes. Weekends are very different. I don't have an alarm clock."
     },
     {
      "t": 1089.4,
      "s": "S",
      "es": "Me levanto más tarde, a las nueve o diez de la mañana.",
-     "ko": "더 늦게, 아침 9시나 10시에 일어나."
+     "ko": "I get up later, at nine or ten in the morning."
     },
     {
      "t": 1095.4,
      "s": "M",
      "es": "Qué lujo. Yo también. Los sábados y domingos me levanto a las ocho o nueve, no tan tarde como tú.",
-     "ko": "호사네. 나도 그래. 토요일과 일요일엔 8시나 9시에 일어나. 너만큼 늦진 않아."
+     "ko": "What a luxury. Me too. On Saturdays and Sundays I get up at eight or nine, not as late as you."
     },
     {
      "t": 1107.2,
      "s": "S",
      "es": "Los fines de semana, mi desayuno es diferente.",
-     "ko": "주말엔 아침 식사도 달라."
+     "ko": "On weekends, my breakfast is different."
     },
     {
      "t": 1113.7,
      "s": "S",
      "es": "A veces voy a una cafetería y tomo un brunch, o cocino tortitas en casa. Me encanta el brunch.",
-     "ko": "가끔 카페에 가서 브런치를 먹거나, 집에서 팬케이크를 만들어. 브런치 정말 좋아해."
+     "ko": "Sometimes I go to a café and have brunch, or I make pancakes at home. I love brunch."
     },
     {
      "t": 1124.7,
      "s": "M",
      "es": "Yo a veces también lo hago, o preparo un desayuno más grande en casa con huevos y zumo.",
-     "ko": "나도 가끔 그렇게 해. 아니면 집에서 달걀과 주스로 더 푸짐한 아침을 차려."
+     "ko": "Sometimes I do that too, or I make a bigger breakfast at home with eggs and juice."
     },
     {
      "t": 1134.0,
      "s": "M",
      "es": "Y por la tarde, los fines de semana, salgo con mis amigos.",
-     "ko": "그리고 주말 오후엔 친구들이랑 나가."
+     "ko": "And in the afternoon, on weekends, I go out with my friends."
     },
     {
      "t": 1141.7,
      "s": "M",
      "es": "Vamos al parque, o vamos al cine, o visitamos un museo.",
-     "ko": "공원에 가거나, 영화관에 가거나, 박물관에 가."
+     "ko": "We go to the park, or to the movies, or visit a museum."
     },
     {
      "t": 1149.2,
      "s": "S",
      "es": "Sí, los fines de semana son para el ocio.",
-     "ko": "응, 주말은 여가를 위한 거지."
+     "ko": "Yes, weekends are for leisure."
     },
     {
      "t": 1154.9,
      "s": "S",
      "es": "Yo visito a mi familia, o voy de compras, o hago excursiones a la montaña.",
-     "ko": "나는 가족을 만나러 가거나, 쇼핑을 하거나, 산으로 하이킹을 가."
+     "ko": "I visit my family, or go shopping, or go on hikes in the mountains."
     },
     {
      "t": 1164.3,
      "s": "M",
      "es": "Es genial tener tiempo libre.",
-     "ko": "자유 시간이 있다는 건 정말 좋아."
+     "ko": "It's great to have free time."
     },
     {
      "t": 1168.2,
      "s": "M",
      "es": "Y por la noche, los sábados, a veces salgo a cenar o voy a un concierto.",
-     "ko": "그리고 토요일 밤엔 가끔 저녁을 먹으러 나가거나 콘서트에 가."
+     "ko": "And at night, on Saturdays, sometimes I go out to dinner or go to a concert."
     },
     {
      "t": 1177.7,
      "s": "S",
      "es": "Yo también. O ceno con amigos en casa.",
-     "ko": "나도. 아니면 집에서 친구들이랑 저녁을 먹어."
+     "ko": "Me too. Or I have dinner with friends at home."
     },
     {
      "t": 1183.1,
      "s": "S",
      "es": "Y me acuesto más tarde los fines de semana, a la una o las dos de la mañana.",
-     "ko": "그리고 주말엔 새벽 1시나 2시에, 더 늦게 자."
+     "ko": "And I go to bed later on weekends, at one or two in the morning."
     },
     {
      "t": 1193.6,
      "s": "M",
      "es": "Yo también me acuesto más tarde, pero siempre intento dormir lo suficiente.",
-     "ko": "나도 더 늦게 자지만, 항상 충분히 자려고 해."
+     "ko": "I go to bed later too, but I always try to get enough sleep."
     },
     {
      "t": 1201.4,
      "s": "M",
      "es": "Es importante para la salud.",
-     "ko": "건강에 중요하니까."
+     "ko": "It's important for your health."
     },
     {
      "t": 1204.3,
      "s": "S",
      "es": "Absolutamente. Dormir es muy importante.",
-     "ko": "당연하지. 잠은 정말 중요해."
+     "ko": "Absolutely. Sleeping is very important."
     }
    ]
   },
   {
-   "title": "마무리 — 현재형 동사로 내 일과 말하기",
+   "title": "Wrap-up — talking about my routine in the present tense",
    "lines": [
     {
      "t": 1210.1,
      "s": "S",
      "es": "Mateo, esta conversación ha sido muy útil para nuestros oyentes.",
-     "ko": "마테오, 이번 대화는 청취자분들께 아주 유용했을 거야."
+     "ko": "Mateo, this conversation has been very useful for our listeners."
     },
     {
      "t": 1218.4,
      "s": "M",
      "es": "Sí, Sofía. Hemos usado muchos verbos en presente y hemos hablado de actividades diarias.",
-     "ko": "응, 소피아. 현재형 동사를 많이 썼고 일상 활동에 대해 이야기했지."
+     "ko": "Yes, Sofía. We've used lots of verbs in the present tense and talked about daily activities."
     },
     {
      "t": 1228.0,
      "s": "S",
      "es": "Espero que les haya gustado.",
-     "ko": "마음에 드셨길 바라요."
+     "ko": "I hope you liked it."
     },
     {
      "t": 1230.8,
      "s": "M",
      "es": "Esperamos que sí. Practiquen estas frases y hablen de sus propias rutinas.",
-     "ko": "그랬길 바라요. 이 문장들을 연습하고 여러분 자신의 일과에 대해 말해 보세요."
+     "ko": "We hope so. Practice these phrases and talk about your own routines."
     },
     {
      "t": 1238.5,
      "s": "M",
      "es": "Es la mejor forma de aprender.",
-     "ko": "그게 가장 좋은 공부 방법이에요."
+     "ko": "It's the best way to learn."
     },
     {
      "t": 1241.5,
      "s": "S",
      "es": "Muchas gracias por escucharnos. Nos vemos en el próximo episodio de Easy Spanish Podcast.",
-     "ko": "들어 주셔서 정말 고마워요. 이지 스패니시 팟캐스트 다음 에피소드에서 만나요."
+     "ko": "Thank you very much for listening. See you in the next episode of Easy Spanish Podcast."
     },
     {
      "t": 1251.5,
      "s": "M",
      "es": "Hasta la próxima, amigos. Adiós.",
-     "ko": "다음에 또 만나요, 여러분. 안녕."
+     "ko": "See you next time, friends. Goodbye."
     }
    ]
   }

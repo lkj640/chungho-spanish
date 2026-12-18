@@ -5,6 +5,7 @@
  "es": "Me levanto, me ducho y desayuno.",
  "emoji": "⏰",
  "level": "A2",
+ "translation": "en",
  "channel": "Easy Spanish Podcast",
  "videoTitle": "español for Beginners : My Daily Routine (A2) | episode 30 | Easy Spanish",
  "youtube": "LjRMF2-1qjQ",
@@ -29,40 +30,40 @@
    "lead": "하루 일과 동사는 <b>me</b>가 붙어요. 소피아는 영상에서 \"escuchen el verbo: me levanto\"라고 짚어 줘요.",
    "table": {
     "head": [
-     "동사원형",
-     "yo (나는)",
-     "뜻"
+     "infinitive",
+     "yo (I)",
+     "meaning"
     ],
     "rows": [
      [
       "levantarse",
       "me levanto",
-      "일어나다"
+      "to get up"
      ],
      [
       "lavarse",
       "me lavo la cara",
-      "세수하다"
+      "to wash one's face"
      ],
      [
       "ducharse",
       "me ducho",
-      "샤워하다"
+      "to take a shower"
      ],
      [
       "peinarse",
       "me peino",
-      "머리를 빗다"
+      "to comb one's hair"
      ],
      [
       "tumbarse",
       "me tumbo",
-      "눕다"
+      "to lie down"
      ],
      [
       "ponerse",
       "me pongo el pijama",
-      "(옷을) 입다"
+      "to put on (clothes)"
      ]
     ]
    },
@@ -73,35 +74,35 @@
    "lead": "-ar 동사의 규칙 변화: <b>-o · -as · -a · -amos · -áis · -an</b>.",
    "table": {
     "head": [
-     "주어",
+     "subject",
      "desayunar",
-     "뜻"
+     "meaning"
     ],
     "rows": [
      [
       "yo",
       "desayuno",
-      "나는 아침을 먹어요"
+      "I have breakfast"
      ],
      [
       "tú",
       "desayunas",
-      "너는 아침을 먹어"
+      "you have breakfast"
      ],
      [
       "él/ella",
       "desayuna",
-      "그는 아침을 먹어요"
+      "he has breakfast"
      ],
      [
       "nosotros",
       "desayunamos",
-      "우리는 아침을 먹어요"
+      "we have breakfast"
      ],
      [
       "ellos",
       "desayunan",
-      "그들은 아침을 먹어요"
+      "they have breakfast"
      ]
     ]
    }
@@ -112,15 +113,15 @@
    "examples": [
     [
      "Siempre pierdo las llaves.",
-     "나는 항상 열쇠를 잃어버려요. (perder: e→ie)"
+     "I always lose my keys. (perder: e→ie)"
     ],
     [
      "La segunda alarma suena a las siete y diez.",
-     "두 번째 알람은 7시 10분에 울려요. (sonar: o→ue)"
+     "The second alarm goes off at ten past seven. (sonar: o→ue)"
     ],
     [
      "¿Dónde buscas las llaves?",
-     "열쇠는 어디서 찾아? (buscar는 규칙 변화)"
+     "Where do you look for your keys? (buscar is regular)"
     ]
    ]
   },
@@ -130,19 +131,19 @@
    "examples": [
     [
      "Mi primera alarma suena a las siete.",
-     "첫 알람은 7시에 울려요."
+     "My first alarm goes off at seven."
     ],
     [
      "Llego a las nueve en punto.",
-     "9시 정각에 도착해요."
+     "I arrive at nine on the dot."
     ],
     [
      "Llego a las nueve y cuarto.",
-     "9시 15분에 도착해요."
+     "I arrive at a quarter past nine."
     ],
     [
      "Voy al gimnasio a las seis.",
-     "6시에 헬스장에 가요."
+     "At six I go to the gym."
     ]
    ]
   },
@@ -152,19 +153,19 @@
    "examples": [
     [
      "Voy en bicicleta.",
-     "자전거로 가요."
+     "I go by bike."
     ],
     [
      "Yo tomo el metro.",
-     "나는 지하철을 타요."
+     "I take the metro."
     ],
     [
      "Voy al gimnasio.",
-     "헬스장에 가요. (a + el = al)"
+     "I go to the gym. (a + el = al)"
     ],
     [
      "Primero voy al baño.",
-     "먼저 욕실에 가요."
+     "First I go to the bathroom."
     ]
    ]
   },
@@ -174,15 +175,15 @@
    "examples": [
     [
      "Si tengo mucho sueño, me ducho por la mañana.",
-     "많이 졸리면 아침에 샤워해요."
+     "If I'm very sleepy, I shower in the morning."
     ],
     [
      "Si estoy cansado, prefiero una ducha caliente.",
-     "피곤하면 따뜻한 샤워가 좋아요."
+     "If I'm tired, I prefer a hot shower."
     ],
     [
      "Si encuentro las llaves, voy en bicicleta.",
-     "열쇠를 찾으면 자전거로 가요."
+     "If I find my keys, I go by bike."
     ]
    ],
    "tip": "조건의 si(만약)에는 악센트가 없고, 대답 sí(응)에는 있어요."
@@ -193,19 +194,19 @@
    "examples": [
     [
      "Yo prefiero algo más ligero.",
-     "나는 좀 더 가벼운 게 좋아요."
+     "I prefer something lighter."
     ],
     [
      "Prefiero el aire libre y mi bicicleta.",
-     "야외와 자전거가 더 좋아요."
+     "I prefer the open air and my bike."
     ],
     [
      "Tengo un sándwich un poco triste.",
-     "좀 슬픈 샌드위치가 있어요."
+     "I have a rather sad sandwich."
     ],
     [
      "Yo tengo una ensalada de quinoa.",
-     "나는 퀴노아 샐러드가 있어요."
+     "I have a quinoa salad."
     ]
    ]
   }
@@ -213,361 +214,361 @@
  "phrases": [
   [
    "Mi primera alarma suena a las siete.",
-   "내 첫 알람은 7시에 울려요."
+   "My first alarm goes off at seven."
   ],
   [
    "Me lavo la cara con agua fría.",
-   "찬물로 세수해요."
+   "I wash my face with cold water."
   ],
   [
    "Depende del día.",
-   "그날그날 달라요."
+   "It depends on the day."
   ],
   [
    "Si tengo mucho sueño, me ducho por la mañana para despertar.",
-   "많이 졸리면 깨려고 아침에 샤워해요."
+   "If I'm very sleepy, I shower in the morning to wake up."
   ],
   [
    "Un café con leche gigante y sin azúcar.",
-   "엄청 큰 카페라테, 설탕은 빼고요."
+   "A giant coffee with milk and no sugar."
   ],
   [
    "Si encuentro las llaves, voy en bicicleta.",
-   "열쇠를 찾으면 자전거로 가요."
+   "If I find my keys, I go by bike."
   ],
   [
    "No me juzgues.",
-   "날 판단하지 마."
+   "Don't judge me."
   ],
   [
    "Hago ejercicio por una hora.",
-   "한 시간 동안 운동해요."
+   "I exercise for an hour."
   ]
  ],
  "vocab": [
   {
    "es": "la rutina diaria",
-   "ko": "하루 일과",
+   "ko": "daily routine",
    "ex": "Hoy vamos a hablar de la rutina diaria.",
-   "exKo": "오늘은 하루 일과에 대해 이야기할 거예요."
+   "exKo": "Today we're going to talk about the daily routine."
   },
   {
    "es": "la alarma",
-   "ko": "알람",
+   "ko": "alarm",
    "ex": "Mi primera alarma suena a las siete.",
-   "exKo": "내 첫 알람은 7시에 울려요."
+   "exKo": "My first alarm goes off at seven."
   },
   {
    "es": "sonar (o→ue)",
-   "ko": "울리다",
+   "ko": "to ring, to go off",
    "ex": "La segunda alarma suena a las siete y diez.",
-   "exKo": "두 번째 알람은 7시 10분에 울려요."
+   "exKo": "The second alarm goes off at ten past seven."
   },
   {
    "es": "levantarse",
-   "ko": "일어나다",
+   "ko": "to get up",
    "ex": "Finalmente me levanto a las ocho.",
-   "exKo": "마침내 8시에 일어나요."
+   "exKo": "I finally get up at eight."
   },
   {
    "es": "estar de pie",
-   "ko": "서 있다",
+   "ko": "to be on one's feet",
    "ex": "Escucho mi alarma y estoy de pie.",
-   "exKo": "알람을 듣고 바로 일어서요."
+   "exKo": "I hear my alarm and I'm on my feet right away."
   },
   {
    "es": "la cama",
-   "ko": "침대",
+   "ko": "bed",
    "ex": "Necesito tiempo antes de salir de la cama.",
-   "exKo": "침대에서 나오기 전에 시간이 필요해요."
+   "exKo": "I need time before getting out of bed."
   },
   {
    "es": "el baño",
-   "ko": "욕실",
+   "ko": "bathroom",
    "ex": "Primero voy al baño.",
-   "exKo": "먼저 욕실에 가요."
+   "exKo": "First I go to the bathroom."
   },
   {
    "es": "lavarse la cara",
-   "ko": "세수하다",
+   "ko": "to wash one's face",
    "ex": "Me lavo la cara con agua fría.",
-   "exKo": "찬물로 세수해요."
+   "exKo": "I wash my face with cold water."
   },
   {
    "es": "el agua fría",
-   "ko": "찬물",
+   "ko": "cold water",
    "ex": "Me lavo la cara con agua fría.",
-   "exKo": "찬물로 세수해요."
+   "exKo": "I wash my face with cold water."
   },
   {
    "es": "ducharse",
-   "ko": "샤워하다",
+   "ko": "to take a shower",
    "ex": "Siempre me ducho por la mañana.",
-   "exKo": "나는 항상 아침에 샤워해요."
+   "exKo": "I always shower in the morning."
   },
   {
    "es": "la ducha caliente",
-   "ko": "따뜻한 샤워",
+   "ko": "hot shower",
    "ex": "Prefiero una ducha caliente por la noche.",
-   "exKo": "밤에는 따뜻한 샤워가 좋아요."
+   "exKo": "At night I prefer a hot shower."
   },
   {
    "es": "lavarse los dientes",
-   "ko": "이를 닦다",
+   "ko": "to brush one's teeth",
    "ex": "Me lavo los dientes y me peino.",
-   "exKo": "이를 닦고 머리를 빗어요."
+   "exKo": "I brush my teeth and comb my hair."
   },
   {
    "es": "peinarse",
-   "ko": "머리를 빗다",
+   "ko": "to comb one's hair",
    "ex": "¿Tú te peinas?",
-   "exKo": "너는 머리 빗어?"
+   "exKo": "Do you comb your hair?"
   },
   {
    "es": "el peine",
-   "ko": "빗",
+   "ko": "comb",
    "ex": "No necesito peine.",
-   "exKo": "빗은 필요 없어요."
+   "exKo": "I don't need a comb."
   },
   {
    "es": "el pelo",
-   "ko": "머리카락",
+   "ko": "hair",
    "ex": "Tengo el pelo como un loco.",
-   "exKo": "머리가 엉망이에요."
+   "exKo": "My hair looks wild."
   },
   {
    "es": "tener sueño",
-   "ko": "졸리다",
+   "ko": "to be sleepy",
    "ex": "Si tengo mucho sueño, me ducho por la mañana.",
-   "exKo": "많이 졸리면 아침에 샤워해요."
+   "exKo": "If I'm very sleepy, I shower in the morning."
   },
   {
    "es": "estar cansado",
-   "ko": "피곤하다",
+   "ko": "to be tired",
    "ex": "Si estoy cansado, prefiero una ducha caliente.",
-   "exKo": "피곤하면 따뜻한 샤워가 좋아요."
+   "exKo": "If I'm tired, I prefer a hot shower."
   },
   {
    "es": "despertar",
-   "ko": "깨우다·깨다",
+   "ko": "to wake (someone) up / to wake up",
    "ex": "Me ducho por la mañana para despertar.",
-   "exKo": "깨려고 아침에 샤워해요."
+   "exKo": "I shower in the morning to wake up."
   },
   {
    "es": "el desayuno",
-   "ko": "아침 식사",
+   "ko": "breakfast",
    "ex": "Mi parte favorita es el desayuno.",
-   "exKo": "내가 제일 좋아하는 부분은 아침 식사예요."
+   "exKo": "My favorite part is breakfast."
   },
   {
    "es": "desayunar",
-   "ko": "아침을 먹다",
+   "ko": "to have breakfast",
    "ex": "Yo desayuno. Tú desayunas.",
-   "exKo": "나는 아침을 먹어요. 너는 아침을 먹어."
+   "exKo": "I have breakfast. You have breakfast."
   },
   {
    "es": "el café con leche",
-   "ko": "카페라테(우유 커피)",
+   "ko": "coffee with milk (café latte)",
    "ex": "Un café con leche gigante y sin azúcar.",
-   "exKo": "엄청 큰 카페라테, 설탕은 빼고요."
+   "exKo": "A giant coffee with milk and no sugar."
   },
   {
    "es": "el azúcar",
-   "ko": "설탕",
+   "ko": "sugar",
    "ex": "Sin azúcar, por favor.",
-   "exKo": "설탕은 빼 주세요."
+   "exKo": "No sugar, please."
   },
   {
    "es": "el aceite de oliva",
-   "ko": "올리브유",
+   "ko": "olive oil",
    "ex": "Desayuno pan con tomate y aceite de oliva.",
-   "exKo": "빵에 토마토와 올리브유를 곁들여 먹어요."
+   "exKo": "I have bread with tomato and olive oil."
   },
   {
    "es": "ligero/a",
-   "ko": "가벼운",
+   "ko": "light",
    "ex": "Prefiero algo más ligero.",
-   "exKo": "좀 더 가벼운 게 좋아요."
+   "exKo": "I prefer something lighter."
   },
   {
    "es": "el yogur",
-   "ko": "요거트",
+   "ko": "yogurt",
    "ex": "Desayuno un yogur con frutas.",
-   "exKo": "과일 요거트를 먹어요."
+   "exKo": "I have yogurt with fruit."
   },
   {
    "es": "el té verde",
-   "ko": "녹차",
+   "ko": "green tea",
    "ex": "Bebo té verde.",
-   "exKo": "녹차를 마셔요."
+   "exKo": "I drink green tea."
   },
   {
    "es": "la hierba",
-   "ko": "풀",
+   "ko": "grass",
    "ex": "Eso sabe a hierba del parque.",
-   "exKo": "그건 공원 풀 맛이에요."
+   "exKo": "That tastes like grass from the park."
   },
   {
    "es": "salir de casa",
-   "ko": "집을 나서다",
+   "ko": "to leave the house",
    "ex": "Ahora hay que salir de casa.",
-   "exKo": "이제 집을 나서야 해요."
+   "exKo": "Now we have to leave the house."
   },
   {
    "es": "ir en bicicleta",
-   "ko": "자전거로 가다",
+   "ko": "to go by bike",
    "ex": "Voy en bicicleta al trabajo.",
-   "exKo": "자전거로 출근해요."
+   "exKo": "I go to work by bike."
   },
   {
    "es": "perder (e→ie)",
-   "ko": "잃어버리다",
+   "ko": "to lose",
    "ex": "Siempre pierdo las llaves.",
-   "exKo": "나는 항상 열쇠를 잃어버려요."
+   "exKo": "I always lose my keys."
   },
   {
    "es": "las llaves",
-   "ko": "열쇠",
+   "ko": "keys",
    "ex": "¿Dónde buscas las llaves?",
-   "exKo": "열쇠는 어디서 찾아?"
+   "exKo": "Where do you look for your keys?"
   },
   {
    "es": "buscar",
-   "ko": "찾다",
+   "ko": "to look for",
    "ex": "Las busco en la mesa.",
-   "exKo": "탁자 위에서 찾아요."
+   "exKo": "I look for them on the table."
   },
   {
    "es": "debajo de",
-   "ko": "~ 아래에",
+   "ko": "under, below",
    "ex": "Busco debajo del sofá.",
-   "exKo": "소파 밑을 찾아요."
+   "exKo": "I look under the sofa."
   },
   {
    "es": "la nevera",
-   "ko": "냉장고",
+   "ko": "fridge",
    "ex": "Incluso dentro de la nevera.",
-   "exKo": "심지어 냉장고 안까지요."
+   "exKo": "Even inside the fridge."
   },
   {
    "es": "al lado de",
-   "ko": "~ 옆에",
+   "ko": "next to",
    "ex": "Pongo las llaves al lado del queso.",
-   "exKo": "열쇠를 치즈 옆에 놔요."
+   "exKo": "I put my keys next to the cheese."
   },
   {
    "es": "tomar el metro",
-   "ko": "지하철을 타다",
+   "ko": "to take the metro",
    "ex": "Yo tomo el metro.",
-   "exKo": "나는 지하철을 타요."
+   "exKo": "I take the metro."
   },
   {
    "es": "relajante",
-   "ko": "편안하게 하는",
+   "ko": "relaxing",
    "ex": "El metro no es relajante.",
-   "exKo": "지하철은 편안하지 않아요."
+   "exKo": "The metro isn't relaxing."
   },
   {
    "es": "el aire libre",
-   "ko": "야외",
+   "ko": "the open air, outdoors",
    "ex": "Prefiero el aire libre.",
-   "exKo": "나는 야외가 더 좋아요."
+   "exKo": "I prefer the open air."
   },
   {
    "es": "puntual",
-   "ko": "시간을 잘 지키는",
+   "ko": "punctual",
    "ex": "Soy muy puntual.",
-   "exKo": "나는 시간을 아주 잘 지켜요."
+   "exKo": "I'm very punctual."
   },
   {
    "es": "a las nueve en punto",
-   "ko": "9시 정각에",
+   "ko": "at nine on the dot",
    "ex": "Llego a las nueve en punto.",
-   "exKo": "9시 정각에 도착해요."
+   "exKo": "I arrive at nine on the dot."
   },
   {
    "es": "el jefe",
-   "ko": "상사",
+   "ko": "boss",
    "ex": "Entro sin que el jefe me vea.",
-   "exKo": "상사가 못 보게 들어가요."
+   "exKo": "I get in without the boss seeing me."
   },
   {
    "es": "encender el ordenador",
-   "ko": "컴퓨터를 켜다",
+   "ko": "to turn on the computer",
    "ex": "Enciendo el ordenador y voy a por otro café.",
-   "exKo": "컴퓨터를 켜고 또 커피를 가지러 가요."
+   "exKo": "I turn on the computer and go get another coffee."
   },
   {
    "es": "el correo electrónico",
-   "ko": "이메일",
+   "ko": "email",
    "ex": "Escribo los correos electrónicos.",
-   "exKo": "이메일을 써요."
+   "exKo": "I write emails."
   },
   {
    "es": "la reunión",
-   "ko": "회의",
+   "ko": "meeting",
    "ex": "Organizo mis reuniones.",
-   "exKo": "회의 일정을 정리해요."
+   "exKo": "I organize my meetings."
   },
   {
    "es": "los compañeros",
-   "ko": "동료들",
+   "ko": "coworkers",
    "ex": "Prefiero hablar con mis compañeros.",
-   "exKo": "동료들과 이야기하는 게 좋아요."
+   "exKo": "I prefer talking with my coworkers."
   },
   {
    "es": "la hora de comer",
-   "ko": "점심(식사) 시간",
+   "ko": "lunchtime",
    "ex": "Es la hora de comer.",
-   "exKo": "점심 먹을 시간이에요."
+   "exKo": "It's lunchtime."
   },
   {
    "es": "la fiambrera",
-   "ko": "도시락통",
+   "ko": "lunchbox",
    "ex": "¿Qué tienes en tu fiambrera hoy?",
-   "exKo": "오늘 도시락통에 뭐가 있어?"
+   "exKo": "What do you have in your lunchbox today?"
   },
   {
    "es": "el bocadillo de jamón",
-   "ko": "햄 샌드위치",
+   "ko": "ham sandwich",
    "ex": "Necesito un bocadillo de jamón.",
-   "exKo": "햄 샌드위치가 필요해요."
+   "exKo": "I need a ham sandwich."
   },
   {
    "es": "la siesta",
-   "ko": "낮잠",
+   "ko": "nap",
    "ex": "No hay siesta en la oficina.",
-   "exKo": "사무실에는 낮잠이 없어요."
+   "exKo": "There's no nap in the office."
   },
   {
    "es": "hacer ejercicio",
-   "ko": "운동하다",
+   "ko": "to exercise",
    "ex": "Hago ejercicio por una hora.",
-   "exKo": "한 시간 동안 운동해요."
+   "exKo": "I exercise for an hour."
   },
   {
    "es": "el gimnasio",
-   "ko": "헬스장",
+   "ko": "gym",
    "ex": "A las seis voy al gimnasio.",
-   "exKo": "6시에 헬스장에 가요."
+   "exKo": "At six I go to the gym."
   },
   {
    "es": "tumbarse",
-   "ko": "눕다",
+   "ko": "to lie down",
    "ex": "Vuelvo a casa y me tumbo en el sofá.",
-   "exKo": "집에 와서 소파에 누워요."
+   "exKo": "I go back home and lie down on the sofa."
   },
   {
    "es": "la cena ligera",
-   "ko": "가벼운 저녁",
+   "ko": "light dinner",
    "ex": "Preparo una cena ligera.",
-   "exKo": "가벼운 저녁을 준비해요."
+   "exKo": "I prepare a light dinner."
   },
   {
    "es": "ponerse el pijama",
-   "ko": "잠옷을 입다",
+   "ko": "to put on pajamas",
    "ex": "Me lavo los dientes y me pongo el pijama.",
-   "exKo": "이를 닦고 잠옷을 입어요."
+   "exKo": "I brush my teeth and put on my pajamas."
   }
  ],
  "quiz": [

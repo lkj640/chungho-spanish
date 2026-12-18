@@ -6,6 +6,7 @@
  "es": "Tengo hambre, tengo sueño, tengo prisa…",
  "emoji": "💪",
  "level": "A1–A2",
+ "translation": "en",
  "channel": "Español Auténtico",
  "videoTitle": "15 Essential Phrases with the Verb TENER | Learn Spanish for Beginners",
  "youtube": "_km0prjkHH8",
@@ -29,9 +30,9 @@
    "lead": "tener는 불규칙 동사예요. 오늘 나오는 표현은 모두 이 형태에 명사만 붙이면 돼요.",
    "table": {
     "head": [
-     "주어",
+     "subject",
      "tener",
-     "예시"
+     "example"
     ],
     "rows": [
      [
@@ -73,84 +74,84 @@
    "lead": "한국어로는 '배고프다', 영어로는 I am hungry지만, 스페인어는 '배고픔을 <b>가지고</b> 있다'라고 말해요.",
    "table": {
     "head": [
-     "표현",
-     "뜻",
-     "예문"
+     "expression",
+     "meaning",
+     "example"
     ],
     "rows": [
      [
       "tener hambre",
-      "배고프다",
+      "hungry",
       "Tengo mucha hambre."
      ],
      [
       "tener sed",
-      "목마르다",
+      "thirsty",
       "Dame agua, tengo sed."
      ],
      [
       "tener calor",
-      "덥다",
+      "hot",
       "Tengo mucho calor."
      ],
      [
       "tener frío",
-      "춥다",
+      "cold",
       "Tengo frío, cierra la ventana."
      ],
      [
       "tener prisa",
-      "급하다, 바쁘다",
+      "in a hurry, busy",
       "Corre, que tengo prisa."
      ],
      [
       "tener sueño",
-      "졸리다",
+      "sleepy",
       "Me voy a la cama, tengo sueño."
      ],
      [
       "tener miedo (a/de)",
-      "무섭다",
+      "afraid, scared",
       "Tengo miedo a las arañas."
      ],
      [
       "tener razón",
-      "(말이) 맞다, 옳다",
+      "to be right",
       "Sí, tienes razón."
      ],
      [
       "tener dolor de…",
-      "~가 아프다",
+      "to have pain in…",
       "Tengo dolor de cabeza."
      ],
      [
       "tener cuidado",
-      "조심하다",
+      "to be careful",
       "Tienes que tener cuidado."
      ],
      [
       "tener suerte",
-      "운이 좋다",
+      "to be lucky",
       "¡Tengo mucha suerte!"
      ],
      [
       "tener ganas de + 원형",
-      "~하고 싶다",
+      "to feel like (doing) + infinitive",
       "Tengo ganas de comer pizza."
      ],
      [
       "tener … años",
-      "~살이다",
+      "to be … years old",
       "Tengo 30 años."
      ],
      [
       "tener paciencia",
-      "인내심이 있다",
+      "to be patient",
       "Respiro y tengo paciencia."
      ],
      [
       "tener éxito",
-      "성공하다",
+      "to be successful",
       "Mi negocio tiene éxito."
      ]
     ]
@@ -161,8 +162,8 @@
    "lead": "hambre, frío, calor 같은 말은 형용사가 아니라 <b>명사</b>예요. 그래서 '아주'는 muy가 아니라 명사를 꾸미는 <b>mucho/mucha</b>를 쓰고, 명사의 성에 맞춰요.",
    "table": {
     "head": [
-     "여성 명사 → mucha",
-     "남성 명사 → mucho"
+     "feminine noun → mucha",
+     "masculine noun → mucho"
     ],
     "rows": [
      [
@@ -199,19 +200,19 @@
    "examples": [
     [
      "Tengo dolor de cabeza / de estómago / de muelas / de espalda.",
-     "tener dolor + de + 신체 부위 (두통 / 복통 / 치통 / 요통)"
+     "tener dolor + de + body part (headache / stomachache / toothache / backache)"
     ],
     [
      "Tengo ganas de ir a la playa este fin de semana.",
-     "tener ganas de + 동사원형 (항상 원형!)"
+     "tener ganas de + infinitive (always the infinitive!)"
     ],
     [
      "Tengo miedo a volar en avión.",
-     "tener miedo a / de + 대상·동사원형"
+     "tener miedo a / de + object or infinitive"
     ],
     [
      "Tienes que tener cuidado.",
-     "tener que + 동사원형 = ~해야 한다"
+     "tener que + infinitive = must, have to"
     ]
    ]
   },
@@ -221,19 +222,19 @@
    "examples": [
     [
      "Tengo 30 años.",
-     "저는 서른 살이에요. (✗ Soy 30)"
+     "I'm 30 years old. (✗ Soy 30)"
     ],
     [
      "¿Cuántos años tienes?",
-     "몇 살이에요?"
+     "How old are you?"
     ],
     [
      "Esta casa antigua tiene 100 años.",
-     "이 오래된 집은 100년 됐어요."
+     "This old house is 100 years old."
     ],
     [
      "Mi coche nuevo tiene 2 años.",
-     "내 새 차는 2년 됐어요."
+     "My new car is 2 years old."
     ]
    ],
    "tip": "흔한 실수: soy hambriento ✗ · soy rápido ✗ (급하다는 뜻으로) · ser suceso ✗ → tengo hambre · tengo prisa · tener éxito ✓"
@@ -242,289 +243,289 @@
  "phrases": [
   [
    "Tengo mucha hambre. Necesito comer.",
-   "너무 배고파. 뭐 좀 먹어야겠어."
+   "I'm really hungry. I need to eat."
   ],
   [
    "Por favor, dame un vaso de agua, porque tengo sed.",
-   "물 한 잔만 줘, 목말라."
+   "Give me a glass of water, I'm thirsty."
   ],
   [
    "Tengo mucho frío. Necesito mi chaqueta.",
-   "너무 추워. 재킷이 필요해."
+   "I'm very cold. I need my jacket."
   ],
   [
    "Corre, corre, que tengo prisa.",
-   "뛰어, 뛰어, 급해!"
+   "Run, run, I'm in a hurry!"
   ],
   [
    "Me voy a la cama, porque tengo mucho sueño.",
-   "너무 졸려서 자러 갈래."
+   "I'm going to bed, because I'm very sleepy."
   ],
   [
    "¿Qué fue ese ruido? Tengo miedo.",
-   "방금 그 소리 뭐야? 무서워."
+   "What was that noise? I'm scared."
   ],
   [
    "Sí, estoy de acuerdo contigo. Tienes razón.",
-   "응, 네 말에 동의해. 네 말이 맞아."
+   "Yes, I agree with you. You're right."
   ],
   [
    "Tengo dolor de cabeza.",
-   "머리가 아파."
+   "I have a headache."
   ],
   [
    "Voy a tener cuidado para no caer al suelo.",
-   "넘어지지 않게 조심할게."
+   "I'm going to be careful so I don't fall."
   ],
   [
    "¡Qué día tan maravilloso! Tengo mucha suerte.",
-   "정말 멋진 날이야! 나 운이 너무 좋아."
+   "What a wonderful day! I'm so lucky."
   ],
   [
    "Tengo ganas de ir a la playa este fin de semana.",
-   "이번 주말에 해변에 가고 싶어."
+   "I feel like going to the beach this weekend."
   ],
   [
    "Tengo 30 años.",
-   "저는 서른 살이에요."
+   "I'm 30 years old."
   ],
   [
    "No pasa nada. Tengo paciencia.",
-   "괜찮아. 나는 인내심이 있어."
+   "It's okay. I have patience."
   ],
   [
    "Mi negocio es muy famoso. Tengo éxito.",
-   "내 가게는 아주 유명해. 나 성공했어."
+   "My business is very famous. I'm successful."
   ]
  ],
  "vocab": [
   {
    "es": "tener hambre",
-   "ko": "배고프다",
+   "ko": "to be hungry",
    "ex": "Tengo mucha hambre. Necesito comer.",
-   "exKo": "너무 배고파. 뭐 좀 먹어야겠어."
+   "exKo": "I'm really hungry. I need to eat."
   },
   {
    "es": "tener sed",
-   "ko": "목마르다",
+   "ko": "to be thirsty",
    "ex": "Dame un vaso de agua, porque tengo sed.",
-   "exKo": "물 한 잔 줘, 목말라."
+   "exKo": "Give me a glass of water, because I'm thirsty."
   },
   {
    "es": "tener calor",
-   "ko": "덥다",
+   "ko": "to be hot",
    "ex": "Necesito la sombra, porque tengo mucho calor.",
-   "exKo": "너무 더워서 그늘이 필요해."
+   "exKo": "I need shade, because I'm very hot."
   },
   {
    "es": "tener frío",
-   "ko": "춥다",
+   "ko": "to be cold",
    "ex": "Tengo frío. Por favor, cierra la ventana.",
-   "exKo": "추워. 창문 좀 닫아 줘."
+   "exKo": "I'm cold. Please close the window."
   },
   {
    "es": "tener prisa",
-   "ko": "급하다, 서두르다",
+   "ko": "to be in a hurry",
    "ex": "Señor, vaya más rápido, tengo mucha prisa.",
-   "exKo": "기사님, 더 빨리 가 주세요, 너무 급해요."
+   "exKo": "Sir, please go faster, I'm in a big hurry."
   },
   {
    "es": "tener sueño",
-   "ko": "졸리다",
+   "ko": "to be sleepy",
    "ex": "Me voy a la cama porque tengo sueño.",
-   "exKo": "졸려서 자러 갈래."
+   "exKo": "I'm going to bed because I'm sleepy."
   },
   {
    "es": "tener miedo (a / de)",
-   "ko": "무섭다, ~을 무서워하다",
+   "ko": "to be afraid (of)",
    "ex": "Tengo miedo a las arañas.",
-   "exKo": "나는 거미가 무서워."
+   "exKo": "I'm afraid of spiders."
   },
   {
    "es": "tener razón",
-   "ko": "(말이) 맞다, 옳다",
+   "ko": "to be right",
    "ex": "Sí, tienes razón, pienso igual que tú.",
-   "exKo": "응, 네 말이 맞아, 나도 같은 생각이야."
+   "exKo": "Yes, you're right, I think the same as you."
   },
   {
    "es": "tener dolor de…",
-   "ko": "~가 아프다",
+   "ko": "to have a pain in…",
    "ex": "Tengo dolor de estómago.",
-   "exKo": "배가 아파."
+   "exKo": "I have a stomachache."
   },
   {
    "es": "tener cuidado",
-   "ko": "조심하다",
+   "ko": "to be careful",
    "ex": "Tienes que tener cuidado con los coches.",
-   "exKo": "차 조심해야 해."
+   "exKo": "You have to be careful with the cars."
   },
   {
    "es": "tener suerte",
-   "ko": "운이 좋다",
+   "ko": "to be lucky",
    "ex": "Aprobaste sin estudiar. ¡Tienes mucha suerte!",
-   "exKo": "공부도 안 하고 붙었네. 너 정말 운 좋다!"
+   "exKo": "You passed without studying. You're so lucky!"
   },
   {
    "es": "tener ganas de + 원형",
-   "ko": "~하고 싶다",
+   "ko": "to feel like (doing) + infinitive",
    "ex": "Tengo ganas de comer pizza.",
-   "exKo": "피자 먹고 싶다."
+   "exKo": "I feel like eating pizza."
   },
   {
    "es": "tener … años",
-   "ko": "~살이다",
+   "ko": "to be … years old",
    "ex": "Mi hermano tiene 20 años.",
-   "exKo": "내 남동생은 스무 살이야."
+   "exKo": "My brother is 20 years old."
   },
   {
    "es": "tener paciencia",
-   "ko": "인내심이 있다, 참을성 있다",
+   "ko": "to be patient",
    "ex": "Para estudiar español, sí tengo paciencia.",
-   "exKo": "스페인어 공부에는 인내심이 있어."
+   "exKo": "For studying Spanish, I do have patience."
   },
   {
    "es": "tener éxito",
-   "ko": "성공하다",
+   "ko": "to be successful, to succeed",
    "ex": "Vas a tener éxito si practicas cada día.",
-   "exKo": "매일 연습하면 성공할 거야."
+   "exKo": "You're going to succeed if you practice every day."
   },
   {
    "es": "tener que + 원형",
-   "ko": "~해야 한다",
+   "ko": "to have to + infinitive",
    "ex": "Tienes que tener cuidado.",
-   "exKo": "조심해야 해."
+   "exKo": "You have to be careful."
   },
   {
    "es": "poseer",
-   "ko": "소유하다",
+   "ko": "to own, to possess",
    "ex": "El verbo tener significa poseer cosas.",
-   "exKo": "tener는 물건을 소유한다는 뜻이야."
+   "exKo": "The verb \"tener\" means to own things."
   },
   {
    "es": "la nevera",
-   "ko": "냉장고",
+   "ko": "fridge",
    "ex": "Abro la nevera y digo: tengo hambre.",
-   "exKo": "냉장고를 열고 '배고파'라고 해."
+   "exKo": "I open the fridge and say: I'm hungry."
   },
   {
    "es": "sudar",
-   "ko": "땀을 흘리다",
+   "ko": "to sweat",
    "ex": "El sol me hace sudar.",
-   "exKo": "햇볕 때문에 땀이 나."
+   "exKo": "The sun makes me sweat."
   },
   {
    "es": "la sombra",
-   "ko": "그늘, 그림자",
+   "ko": "shade",
    "ex": "Necesito la sombra o el aire acondicionado.",
-   "exKo": "그늘이나 에어컨이 필요해."
+   "exKo": "I need shade or air conditioning."
   },
   {
    "es": "la maleta",
-   "ko": "여행 가방",
+   "ko": "suitcase",
    "ex": "Corres por la calle con tu maleta.",
-   "exKo": "여행 가방을 들고 길을 뛰어."
+   "exKo": "You run down the street with your suitcase."
   },
   {
    "es": "bostezar",
-   "ko": "하품하다",
+   "ko": "to yawn",
    "ex": "Solo de pensarlo, bostezo.",
-   "exKo": "생각만 해도 하품이 나."
+   "exKo": "Just thinking about it, I yawn."
   },
   {
    "es": "el ruido",
-   "ko": "소음, 소리",
+   "ko": "noise, sound",
    "ex": "Escuchas un ruido extraño cerca de la ventana.",
-   "exKo": "창문 근처에서 이상한 소리가 들려."
+   "exKo": "You hear a strange noise near the window."
   },
   {
    "es": "latir",
-   "ko": "(심장이) 뛰다",
+   "ko": "to beat (heart)",
    "ex": "Tu corazón late muy rápido.",
-   "exKo": "심장이 아주 빨리 뛰어."
+   "exKo": "Your heart beats very fast."
   },
   {
    "es": "estar de acuerdo (con)",
-   "ko": "(~와) 동의하다",
+   "ko": "to agree (with)",
    "ex": "Estoy de acuerdo contigo.",
-   "exKo": "네 말에 동의해."
+   "exKo": "I agree with you."
   },
   {
    "es": "mojado/a",
-   "ko": "젖은",
+   "ko": "wet",
    "ex": "El suelo está muy mojado.",
-   "exKo": "바닥이 아주 젖어 있어."
+   "exKo": "The ground is very wet."
   },
   {
    "es": "la advertencia",
-   "ko": "경고",
+   "ko": "warning",
    "ex": "«Ten cuidado» funciona como una advertencia.",
-   "exKo": "'조심해'는 경고처럼 쓰여."
+   "exKo": "\"Be careful\" works like a warning."
   },
   {
    "es": "ojalá",
-   "ko": "그랬으면 좋겠다",
+   "ko": "I wish, hopefully",
    "ex": "¿Ganar la lotería? ¡Ojalá!",
-   "exKo": "복권 당첨? 그랬으면 좋겠다!"
+   "exKo": "Win the lottery? I wish!"
   },
   {
    "es": "la muela · la espalda",
-   "ko": "어금니 · 등",
+   "ko": "molar, back",
    "ex": "Tengo dolor de muelas y de espalda.",
-   "exKo": "이랑 등이 아파."
+   "exKo": "I have a toothache and a backache."
   },
   {
    "es": "aprobar (un examen)",
-   "ko": "(시험에) 합격하다",
+   "ko": "to pass (an exam)",
    "ex": "Aprobaste un examen muy difícil.",
-   "exKo": "아주 어려운 시험에 합격했어."
+   "exKo": "You passed a very difficult exam."
   },
   {
    "es": "enfadarse",
-   "ko": "화내다",
+   "ko": "to get angry",
    "ex": "Tolerar problemas sin enfadarse.",
-   "exKo": "화내지 않고 문제를 견디다."
+   "exKo": "To tolerate problems without getting angry."
   },
   {
    "es": "la edad",
-   "ko": "나이",
+   "ko": "age",
    "ex": "¿Cuál es tu edad?",
-   "exKo": "나이가 어떻게 돼?"
+   "exKo": "What is your age?"
   },
   {
    "es": "el triunfo",
-   "ko": "승리, 성공",
+   "ko": "triumph, victory",
    "ex": "Entender a los nativos será un triunfo.",
-   "exKo": "원어민 말을 알아듣는 건 큰 승리가 될 거야."
+   "exKo": "Understanding native speakers will be a triumph."
   },
   {
    "es": "de madrugada",
-   "ko": "새벽에",
+   "ko": "in the early morning hours",
    "ex": "Son las 2 de la madrugada.",
-   "exKo": "새벽 2시야."
+   "exKo": "It's 2 in the morning."
   },
   {
    "es": "adivinar",
-   "ko": "맞히다, 추측하다",
+   "ko": "to guess",
    "ex": "¿Cuántas situaciones adivinaron?",
-   "exKo": "몇 개 상황을 맞히셨나요?"
+   "exKo": "How many situations did you guess?"
   },
   {
    "es": "rendirse",
-   "ko": "포기하다",
+   "ko": "to give up",
    "ex": "Para hablar bien, nunca deben rendirse.",
-   "exKo": "잘 말하려면 절대 포기하면 안 돼요."
+   "exKo": "To speak well, you should never give up."
   },
   {
    "es": "la clave",
-   "ko": "핵심, 비결",
+   "ko": "key",
    "ex": "La clave es escuchar a los nativos todos los días.",
-   "exKo": "비결은 매일 원어민의 말을 듣는 거야."
+   "exKo": "The key is to listen to native speakers every day."
   },
   {
    "es": "el mensaje",
-   "ko": "메시지",
+   "ko": "message",
    "ex": "Nos encanta leer todos sus mensajes.",
-   "exKo": "여러분의 메시지를 읽는 게 정말 좋아요."
+   "exKo": "We love reading all your messages."
   }
  ],
  "quiz": [
@@ -663,1202 +664,1202 @@
  ],
  "sections": [
   {
-   "title": "인사와 소개",
+   "title": "Greetings and introduction",
    "lines": [
     {
      "t": 0.0,
      "s": "S",
      "es": "Hola a todos y todas, bienvenidos a Español Auténtico.",
-     "ko": "안녕하세요 여러분, Español Auténtico에 오신 걸 환영해요."
+     "ko": "Hello everyone, welcome to Español Auténtico."
     },
     {
      "t": 4.5,
      "s": "S",
      "es": "Si tu objetivo es aprender a hablar español de forma natural, o si buscas un buen Spanish podcast para escuchar todos los días, estás en el lugar perfecto.",
-     "ko": "스페인어를 자연스럽게 말하는 게 목표이거나, 매일 들을 좋은 스페인어 팟캐스트를 찾고 있다면 딱 맞는 곳에 오셨어요."
+     "ko": "If your goal is to learn to speak Spanish naturally, or if you're looking for a good Spanish podcast to listen to every day, you're in the perfect place."
     },
     {
      "t": 17.3,
      "s": "C",
      "es": "Hola, amigos, qué bueno estar aquí con ustedes. Este es el canal ideal para tu Spanish listening practice.",
-     "ko": "안녕하세요 여러분, 함께하게 되어 정말 좋네요. 듣기 연습을 하기에 딱 좋은 채널이에요."
+     "ko": "Hello, friends, it's great to be here with you. This is the ideal channel for your Spanish listening practice."
     },
     {
      "t": 26.0,
      "s": "C",
      "es": "Hoy hemos preparado un episodio muy especial, pensado para todos los que buscan español para principiantes.",
-     "ko": "오늘은 초급 스페인어를 찾는 모든 분들을 위해 아주 특별한 에피소드를 준비했어요."
+     "ko": "Today we've prepared a very special episode, designed for everyone looking for Spanish for beginners."
     },
     {
      "t": 32.6,
      "s": "S",
      "es": "Así es, Carlos. En Español Auténtico nos encanta practicar la conversación en español real, el que usamos en la calle.",
-     "ko": "맞아요, 카를로스. Español Auténtico에서는 길거리에서 실제로 쓰는 진짜 스페인어 회화를 연습하는 걸 좋아해요."
+     "ko": "That's right, Carlos. At Español Auténtico we love practicing real conversational Spanish, the kind we use on the street."
     },
     {
      "t": 39.9,
      "s": "S",
      "es": "Pero antes de empezar con nuestro tema de hoy, quiero pedirles un favor muy importante a todos los que nos escuchan.",
-     "ko": "그런데 오늘 주제를 시작하기 전에, 듣고 계신 모든 분께 아주 중요한 부탁을 하나 드리고 싶어요."
+     "ko": "But before we start with today's topic, I want to ask a very important favor of everyone who's listening."
     },
     {
      "t": 47.1,
      "s": "S",
      "es": "Si les gusta aprender con nosotros, por favor, suscríbanse al canal ahora mismo.",
-     "ko": "저희와 함께 배우는 게 좋으시다면, 지금 바로 채널을 구독해 주세요."
+     "ko": "If you like learning with us, please subscribe to the channel right now."
     },
     {
      "t": 52.0,
      "s": "C",
      "es": "Sí, por favor. Es superimportante. Dejar un me gusta, escribir un comentario y suscribirse ayuda muchísimo a que el canal crezca.",
-     "ko": "네, 부탁드려요. 정말 중요해요. '좋아요'를 누르고, 댓글을 쓰고, 구독하는 게 채널이 성장하는 데 큰 도움이 돼요."
+     "ko": "Yes, please. It's super important. Leaving a like, writing a comment, and subscribing helps the channel grow a lot."
     },
     {
      "t": 62.1,
      "s": "C",
      "es": "Cuando ustedes interactúan, YouTube recomienda nuestros videos a más personas, y así nosotros podemos seguir creando más clases de español totalmente gratis para ustedes. Solo toma un segundo.",
-     "ko": "여러분이 참여해 주시면 유튜브가 더 많은 사람에게 저희 영상을 추천해 주고, 그래야 완전히 무료인 스페인어 수업을 계속 만들 수 있어요. 1초면 돼요."
+     "ko": "When you interact, YouTube recommends our videos to more people, and that way we can keep creating more completely free Spanish classes for you. It only takes a second."
     },
     {
      "t": 77.1,
      "s": "S",
      "es": "Exactamente.",
-     "ko": "맞아요."
+     "ko": "Exactly."
     },
     {
      "t": 78.0,
      "s": "S",
      "es": "Y para participar hoy de forma activa, les pido que escriban en los comentarios una de las expresiones nuevas que vamos a aprender.",
-     "ko": "그리고 오늘 적극적으로 참여하실 수 있게, 오늘 배울 새 표현 중 하나를 댓글에 써 주세요."
+     "ko": "And to take part actively today, I'm asking you to write in the comments one of the new expressions we're going to learn."
     },
     {
      "t": 86.5,
      "s": "S",
      "es": "Hoy vamos a estudiar el vocabulario español relacionado con el verbo tener. Es un verbo fundamental.",
-     "ko": "오늘은 동사 tener와 관련된 어휘를 공부할 거예요. 아주 기본적인 동사죠."
+     "ko": "Today we're going to study Spanish vocabulary related to the verb \"tener\". It's a fundamental verb."
     },
     {
      "t": 93.1,
      "s": "C",
      "es": "El verbo tener… yo sé que significa poseer cosas. Por ejemplo, yo digo: \"Tengo un teléfono nuevo\" o \"Tengo una casa pequeña\". ¿Vamos a practicar eso hoy, Sofía?",
-     "ko": "동사 tener… 물건을 가지고 있다는 뜻인 건 알아요. 예를 들어 \"새 휴대폰이 있어\" 또는 \"작은 집이 있어\"라고 하죠. 오늘 그걸 연습하는 거예요, 소피아?"
+     "ko": "The verb \"tener\"... I know it means to own things. For example, I say: \"I have a new phone\" or \"I have a small house.\" Are we going to practice that today, Sofía?"
     },
     {
      "t": 103.5,
      "s": "S",
      "es": "No exactamente, Carlos.",
-     "ko": "꼭 그렇진 않아요, 카를로스."
+     "ko": "Not exactly, Carlos."
     },
     {
      "t": 105.0,
      "s": "S",
      "es": "Hoy vamos a practicar frases en español muy comunes donde usamos el verbo tener para expresar sensaciones físicas de nuestro cuerpo.",
-     "ko": "오늘은 우리 몸의 신체 감각을 표현할 때 tener를 쓰는, 아주 흔한 스페인어 문장들을 연습할 거예요."
+     "ko": "Today we're going to practice very common Spanish phrases where we use the verb \"tener\" to express physical sensations in our bodies."
     },
     {
      "t": 116.2,
      "s": "S",
      "es": "En otros idiomas las personas usan el verbo ser o estar para esto, pero los hablantes de español nativo siempre usamos tener.",
-     "ko": "다른 언어에서는 이럴 때 '~이다(ser/estar)' 동사를 쓰지만, 스페인어 원어민은 항상 tener를 써요."
+     "ko": "In other languages people use the verb \"to be\" for this, but native Spanish speakers always use \"tener\"."
     },
     {
      "t": 126.8,
      "s": "C",
      "es": "Ah, claro, ya entiendo. Te refieres a situaciones del cuerpo.",
-     "ko": "아, 그렇군요, 이제 알겠어요. 몸 상태에 관한 상황을 말하는 거군요."
+     "ko": "Ah, of course, now I understand. You mean situations involving the body."
     }
    ]
   },
   {
-   "title": "① 배고파 · 목말라 · 더워 · 추워",
+   "title": "① Hungry, thirsty, hot, cold",
    "lines": [
     {
      "t": 132.0,
      "s": "C",
      "es": "Por ejemplo, son las 2 de la tarde, yo no he comido nada en todo el día y mi estómago hace ruido.",
-     "ko": "예를 들어 오후 2시인데 하루 종일 아무것도 안 먹어서 배에서 꼬르륵 소리가 나요."
+     "ko": "For example, it's 2 in the afternoon, I haven't eaten anything all day, and my stomach is growling."
     },
     {
      "t": 138.3,
      "s": "S",
      "es": "Ese es el mejor ejemplo. En esa situación nosotros decimos tener hambre. Tener hambre es una sensación que todos conocemos muy bien.",
-     "ko": "그게 가장 좋은 예예요. 그럴 때 우리는 tener hambre(배고프다)라고 해요. 배고픔은 우리 모두 잘 아는 감각이죠."
+     "ko": "That's the best example. In that situation we say \"tener hambre\". Being hungry is a feeling we all know very well."
     },
     {
      "t": 147.0,
      "s": "C",
      "es": "Claro. Tener hambre. Yo llego a casa después del trabajo, abro la nevera y digo: \"Tengo mucha hambre. Necesito comer\". Tengo mucha hambre.",
-     "ko": "그렇죠. Tener hambre. 퇴근하고 집에 와서 냉장고를 열고 \"너무 배고파. 뭐 좀 먹어야겠어\"라고 말해요. Tengo mucha hambre."
+     "ko": "Right. \"Tener hambre.\" I get home after work, open the fridge, and say: \"I'm very hungry. I need to eat.\" I'm very hungry."
     },
     {
      "t": 156.0,
      "s": "S",
      "es": "Perfecto, esa es nuestra primera expresión. Ahora imagina otra microsituación.",
-     "ko": "완벽해요, 그게 첫 번째 표현이에요. 이제 또 다른 짧은 상황을 상상해 봐요."
+     "ko": "Perfect, that's our first expression. Now imagine another micro-situation."
     },
     {
      "t": 162.5,
      "s": "S",
      "es": "Estás caminando por un parque enorme. Hace mucho sol. Has caminado por una hora y necesitas beber agua de forma urgente.",
-     "ko": "아주 큰 공원을 걷고 있어요. 햇볕이 강해요. 한 시간 동안 걸어서 급하게 물을 마셔야 해요."
+     "ko": "You're walking through a huge park. It's very sunny. You've been walking for an hour and you urgently need to drink some water."
     },
     {
      "t": 172.5,
      "s": "C",
      "es": "¡Uf! En ese caso digo tener sed. Tener sed. Digo: \"Por favor, dame un vaso de agua, porque tengo sed\".",
-     "ko": "휴! 그럴 땐 tener sed(목마르다)라고 해요. Tener sed. \"물 한 잔만 줘, 목말라\"라고 하죠."
+     "ko": "Phew! In that case I say \"tener sed\". \"Tener sed.\" I say: \"Please give me a glass of water, because I'm thirsty.\""
     },
     {
      "t": 181.0,
      "s": "C",
      "es": "Tengo sed.",
-     "ko": "Tengo sed."
+     "ko": "I'm thirsty."
     },
     {
      "t": 181.8,
      "s": "S",
      "es": "Muy bien, Carlos. Tener sed es nuestra segunda expresión vital. Pero, ¿qué pasa con la temperatura de tu cuerpo mientras caminas bajo ese sol tan fuerte?",
-     "ko": "아주 좋아요, 카를로스. Tener sed가 두 번째 필수 표현이에요. 그런데 그렇게 강한 햇볕 아래를 걸을 때 몸의 온도는 어때요?"
+     "ko": "Very good, Carlos. \"Tener sed\" is our second vital expression. But what about your body temperature while you walk under that strong sun?"
     },
     {
      "t": 194.7,
      "s": "C",
      "es": "Tengo calor. Tener calor. El sol me hace sudar. Necesito la sombra o el aire acondicionado, porque tengo mucho calor.",
-     "ko": "더워요. Tener calor(덥다). 햇볕 때문에 땀이 나요. 너무 더워서 그늘이나 에어컨이 필요해요."
+     "ko": "I'm hot. \"Tener calor.\" The sun makes me sweat. I need shade or air conditioning, because I'm very hot."
     },
     {
      "t": 204.5,
      "s": "S",
      "es": "Así es. Tener calor. Tener calor. Ahora vamos al extremo opuesto.",
-     "ko": "맞아요. Tener calor. Tener calor. 이제 정반대로 가 볼까요."
+     "ko": "That's right. \"Tener calor.\" \"Tener calor.\" Now let's go to the opposite extreme."
     },
     {
      "t": 210.0,
      "s": "S",
      "es": "Imagina que es diciembre, estás en la nieve y olvidaste tu chaqueta en casa.",
-     "ko": "12월이고, 눈 속에 있는데 재킷을 집에 두고 왔다고 상상해 봐요."
+     "ko": "Imagine it's December, you're out in the snow, and you left your jacket at home."
     },
     {
      "t": 217.3,
      "s": "C",
      "es": "Entonces, la expresión es tener frío. Tener frío. Yo diría: \"Tengo mucho frío. Necesito mi chaqueta de inmediato\".",
-     "ko": "그럼 표현은 tener frío(춥다)예요. Tener frío. 저라면 \"너무 추워. 당장 재킷이 필요해\"라고 하겠어요."
+     "ko": "Then the expression is \"tener frío\". \"Tener frío.\" I would say: \"I'm very cold. I need my jacket right away.\""
     },
     {
      "t": 228.2,
      "s": "S",
      "es": "Excelente. Ya hemos visto cuatro situaciones muy cotidianas.",
-     "ko": "훌륭해요. 벌써 아주 일상적인 상황 네 가지를 봤어요."
+     "ko": "Excellent. We've already seen four very everyday situations."
     },
     {
      "t": 234.0,
      "s": "S",
      "es": "Vamos a repasarlas lentamente para mejorar la pronunciación española y fijar las ideas en la memoria de nuestros estudiantes.",
-     "ko": "발음을 좋게 하고 학생들 기억에 확실히 남도록 천천히 복습해 봐요."
+     "ko": "Let's review them slowly to improve our Spanish pronunciation and fix the ideas in our students' memory."
     },
     {
      "t": 242.0,
      "s": "C",
      "es": "Me parece una idea genial, Sofía. Vamos a hacer nuestra famosa sección de análisis del vocabulario para explicar todo paso a paso.",
-     "ko": "아주 좋은 생각이에요, 소피아. 우리의 유명한 어휘 분석 코너로 하나씩 차근차근 설명해 봐요."
+     "ko": "That sounds like a great idea, Sofía. Let's do our famous vocabulary analysis section to explain everything step by step."
     }
    ]
   },
   {
-   "title": "어휘 분석 ①",
+   "title": "Vocabulary analysis ①",
    "lines": [
     {
      "t": 250.4,
      "s": "S",
      "es": "Tener. En español, este verbo es la base para expresar estados físicos. No lo usamos solo para objetos, sino para decir cómo se siente nuestro cuerpo.",
-     "ko": "Tener. 스페인어에서 이 동사는 신체 상태를 표현하는 기본이에요. 물건에만 쓰는 게 아니라 우리 몸이 어떻게 느끼는지 말할 때도 써요."
+     "ko": "\"Tener.\" In Spanish, this verb is the basis for expressing physical states. We don't use it only for objects, but to say how our body feels."
     },
     {
      "t": 260.0,
      "s": "S",
      "es": "Es vital memorizar su conjugación básica: yo tengo, tú tienes, él tiene.",
-     "ko": "기본 변화형을 꼭 외워야 해요. yo tengo, tú tienes, él tiene."
+     "ko": "It's vital to memorize its basic conjugation: yo tengo, tú tienes, él tiene."
     },
     {
      "t": 265.4,
      "s": "S",
      "es": "Tener hambre. Usamos esta expresión cuando nuestro cuerpo necesita alimentos. Nunca decimos \"soy hambriento\". Decimos \"tengo hambre\". Es ideal para usar en un restaurante o en casa antes de la comida.",
-     "ko": "Tener hambre. 몸이 음식을 필요로 할 때 쓰는 표현이에요. 절대 \"soy hambriento\"라고 하지 않고 \"tengo hambre\"라고 해요. 식당이나 집에서 식사 전에 쓰기 좋아요."
+     "ko": "\"Tener hambre.\" We use this expression when our body needs food. We never say \"soy hambriento\"; we say \"tengo hambre.\" It's ideal to use in a restaurant or at home before a meal."
     },
     {
      "t": 280.3,
      "s": "S",
      "es": "Tener sed es la necesidad de beber líquidos, casi siempre agua. Cuando haces deporte o caminas bajo el sol, tú dices: \"Tengo sed\".",
-     "ko": "Tener sed는 마실 것, 거의 언제나 물이 필요한 상태예요. 운동하거나 햇볕 아래를 걸을 때 \"Tengo sed\"라고 해요."
+     "ko": "\"Tener sed\" is the need to drink liquids, almost always water. When you play sports or walk under the sun, you say: \"I'm thirsty.\""
     },
     {
      "t": 290.0,
      "s": "S",
      "es": "Escucha y repite en casa: tengo sed, tienes sed.",
-     "ko": "집에서 듣고 따라 해 보세요. tengo sed, tienes sed."
+     "ko": "Listen and repeat at home: tengo sed, tienes sed."
     },
     {
      "t": 293.7,
      "s": "S",
      "es": "Tener calor es la sensación que sentimos cuando la temperatura del ambiente es muy alta. En el verano de España, la frase más escuchada es \"tengo calor\".",
-     "ko": "Tener calor는 주변 온도가 아주 높을 때 느끼는 감각이에요. 스페인의 여름에 가장 많이 들리는 말이 \"tengo calor\"예요."
+     "ko": "\"Tener calor\" is the feeling we have when the temperature of the environment is very high. In the Spanish summer, the most commonly heard phrase is \"tengo calor.\""
     },
     {
      "t": 305.5,
      "s": "S",
      "es": "Tener frío es lo contrario. Cuando la temperatura es muy baja, en pleno invierno, usamos tener frío.",
-     "ko": "Tener frío는 그 반대예요. 한겨울처럼 온도가 아주 낮을 때 써요."
+     "ko": "\"Tener frío\" is the opposite. When the temperature is very low, in the middle of winter, we use \"tener frío.\""
     },
     {
      "t": 313.2,
      "s": "S",
      "es": "En casa, si la ventana está abierta en invierno, decimos: \"Tengo frío. Por favor, cierra la ventana\".",
-     "ko": "겨울에 집에서 창문이 열려 있으면 \"추워. 창문 좀 닫아 줘\"라고 해요."
+     "ko": "At home, if the window is open in winter, we say: \"I'm cold. Please close the window.\""
     }
    ]
   },
   {
-   "title": "mucho vs muy — 왜 mucho일까?",
+   "title": "\"Mucho\" vs. \"muy\" — why \"mucho\"?",
    "lines": [
     {
      "t": 321.0,
      "s": "C",
      "es": "Sofía, estoy notando un detalle muy interesante en estas frases en español.",
-     "ko": "소피아, 이 문장들에서 아주 흥미로운 점을 발견했어요."
+     "ko": "Sofía, I'm noticing a very interesting detail in these Spanish phrases."
     },
     {
      "t": 327.8,
      "s": "C",
      "es": "Me doy cuenta de que siempre usamos la palabra mucho con estas expresiones y nunca usamos muy. Decimos \"tengo mucho frío\" o \"tengo mucha hambre\", pero nunca decimos \"tengo muy frío\". Es un poco confuso para los extranjeros.",
-     "ko": "이 표현들에는 항상 mucho를 쓰고 muy는 절대 안 쓰네요. \"tengo mucho frío\", \"tengo mucha hambre\"라고 하지 \"tengo muy frío\"라고는 안 해요. 외국인에게는 좀 헷갈려요."
+     "ko": "I realize that we always use the word \"mucho\" with these expressions and never \"muy\". We say \"tengo mucho frío\" or \"tengo mucha hambre\", but we never say \"tengo muy frío\". It's a bit confusing for foreigners."
     },
     {
      "t": 348.0,
      "s": "C",
      "es": "¿Es una regla fija?",
-     "ko": "정해진 규칙인가요?"
+     "ko": "Is it a fixed rule?"
     },
     {
      "t": 349.5,
      "s": "S",
      "es": "Esa es una pregunta excelente, Carlos, y es una duda muy normal cuando quieres aprender español desde cero.",
-     "ko": "아주 좋은 질문이에요, 카를로스. 스페인어를 처음부터 배울 때 아주 흔히 생기는 궁금증이죠."
+     "ko": "That's an excellent question, Carlos, and a very normal doubt when you're learning Spanish from scratch."
     },
     {
      "t": 358.2,
      "s": "S",
      "es": "La respuesta es bastante sencilla: palabras como hambre, frío o calor no son adjetivos, son sustantivos. Son cosas.",
-     "ko": "답은 꽤 간단해요. hambre, frío, calor 같은 말은 형용사가 아니라 명사예요. '것'이죠."
+     "ko": "The answer is fairly simple: words like \"hambre\", \"frío\", or \"calor\" are not adjectives, they're nouns. They're things."
     },
     {
      "t": 367.6,
      "s": "C",
      "es": "Ah, claro, entiendo. Por eso decimos mucho, porque tenemos mucha cantidad de esa cosa en nuestro cuerpo.",
-     "ko": "아, 그렇구나, 이해했어요. 그래서 mucho라고 하는 거군요. 우리 몸에 그 '것'이 많이 있으니까요."
+     "ko": "Ah, of course, I get it. That's why we say \"mucho\", because we have a large quantity of that thing in our body."
     },
     {
      "t": 376.0,
      "s": "C",
      "es": "No podemos usar muy. Qué buen consejo para nuestra Spanish conversation de hoy.",
-     "ko": "muy는 쓸 수 없는 거죠. 오늘 회화에 정말 좋은 팁이에요."
+     "ko": "We can't use \"muy\". What good advice for our Spanish conversation today."
     },
     {
      "t": 382.8,
      "s": "S",
      "es": "Exactamente. Es un error común, pero muy fácil de corregir.",
-     "ko": "바로 그거예요. 흔한 실수지만 고치기 아주 쉬워요."
+     "ko": "Exactly. It's a common mistake, but very easy to fix."
     }
    ]
   },
   {
-   "title": "② 바빠 · 졸려 · 무서워 · 네 말이 맞아",
+   "title": "② Busy, sleepy, scared, you're right",
    "lines": [
     {
      "t": 387.9,
      "s": "S",
      "es": "Ahora que sabemos esto, vamos a continuar con nuestras microsituaciones. Imagina esta escena: son las 8:05 de la mañana. Tu tren sale a las 8 en punto.",
-     "ko": "이제 이걸 알았으니 짧은 상황 연습을 계속해 봐요. 이런 장면을 상상해 봐요. 아침 8시 5분이에요. 기차는 8시 정각에 출발해요."
+     "ko": "Now that we know this, let's continue with our micro-situations. Imagine this scene: it's 8:05 in the morning. Your train leaves at 8 sharp."
     },
     {
      "t": 401.0,
      "s": "S",
      "es": "Corres por la calle con tu maleta y miras el reloj constantemente. ¿Qué dices?",
-     "ko": "여행 가방을 들고 길을 뛰면서 계속 시계를 봐요. 뭐라고 말해요?"
+     "ko": "You run down the street with your suitcase and keep looking at the clock. What do you say?"
     },
     {
      "t": 408.2,
      "s": "C",
      "es": "Digo: tengo prisa. Tener prisa. Digo: \"Corre, corre, que tengo prisa y pierdo el tren\". Tengo prisa.",
-     "ko": "\"급해!\"라고 해요. Tener prisa(급하다, 서두르다). \"뛰어, 뛰어, 급해서 기차 놓치겠어\"라고 하죠. Tengo prisa."
+     "ko": "I say: \"tengo prisa.\" \"Tener prisa.\" I say: \"Run, run, I'm in a hurry and I'm going to miss the train.\" I'm in a hurry."
     },
     {
      "t": 417.4,
      "s": "S",
      "es": "Exacto. Tener prisa. Tener prisa.",
-     "ko": "맞아요. Tener prisa. Tener prisa."
+     "ko": "Exactly. \"Tener prisa.\" \"Tener prisa.\""
     },
     {
      "t": 420.5,
      "s": "S",
      "es": "Ahora imagina otro escenario. Son las 12 de la noche. Tuviste un día de trabajo muy largo y cansado. Tus ojos se cierran solos frente al televisor y bostezas sin parar.",
-     "ko": "이제 다른 상황을 상상해 봐요. 밤 12시예요. 아주 길고 피곤한 하루를 보냈어요. TV 앞에서 눈이 저절로 감기고 하품이 멈추지 않아요."
+     "ko": "Now imagine another scenario. It's 12 at night. You had a very long, tiring day at work. Your eyes close on their own in front of the TV and you can't stop yawning."
     },
     {
      "t": 436.0,
      "s": "C",
      "es": "En ese caso digo: tengo sueño. Tener sueño. Digo: \"Me voy a la cama ahora mismo, porque tengo mucho sueño\". Tengo sueño.",
-     "ko": "그럴 땐 \"졸려\"라고 해요. Tener sueño(졸리다). \"너무 졸려서 지금 바로 자러 갈래\"라고 하죠. Tengo sueño."
+     "ko": "In that case I say: \"tengo sueño.\" \"Tener sueño.\" I say: \"I'm going to bed right now, because I'm very sleepy.\" I'm sleepy."
     },
     {
      "t": 449.6,
      "s": "S",
      "es": "Muy bien, Carlos. Tener sueño. Tener sueño.",
-     "ko": "아주 좋아요, 카를로스. Tener sueño. Tener sueño."
+     "ko": "Very good, Carlos. \"Tener sueño.\" \"Tener sueño.\""
     },
     {
      "t": 454.5,
      "s": "S",
      "es": "Vamos con otra emoción corporal muy fuerte. Estás solo en tu casa. Es de noche y todo está muy oscuro.",
-     "ko": "또 다른 아주 강한 몸의 감정으로 가 봐요. 집에 혼자 있어요. 밤이고 모든 게 아주 어두워요."
+     "ko": "Let's go with another very strong bodily emotion. You're alone at home. It's night and everything is very dark."
     },
     {
      "t": 466.0,
      "s": "S",
      "es": "De repente escuchas un ruido extraño cerca de la ventana y tu corazón late muy rápido.",
-     "ko": "갑자기 창문 근처에서 이상한 소리가 들리고 심장이 아주 빨리 뛰어요."
+     "ko": "Suddenly you hear a strange noise near the window and your heart beats very fast."
     },
     {
      "t": 473.7,
      "s": "C",
      "es": "Uy, en esa situación digo: tengo miedo. Tener miedo. Digo: \"¿Qué fue ese ruido enorme? Tengo miedo\". Tengo miedo.",
-     "ko": "으, 그럴 땐 \"무서워\"라고 해요. Tener miedo(무섭다). \"방금 그 엄청난 소리 뭐야? 무서워\"라고 하죠. Tengo miedo."
+     "ko": "Oh, in that situation I say: \"tengo miedo.\" \"Tener miedo.\" I say: \"What was that huge noise? I'm scared.\" I'm scared."
     },
     {
      "t": 483.9,
      "s": "S",
      "es": "Sí, es una reacción natural tener miedo. Tener miedo.",
-     "ko": "네, 무서운 건 자연스러운 반응이에요. Tener miedo."
+     "ko": "Yes, being scared is a natural reaction. \"Tener miedo.\""
     },
     {
      "t": 488.7,
      "s": "S",
      "es": "Y aquí va otra situación un poco diferente a las demás, pero que usamos todos los días. Tú y yo estamos debatiendo amigablemente. Yo digo que el cielo es azul.",
-     "ko": "그리고 다른 것들과 조금 다르지만 매일 쓰는 상황이 하나 더 있어요. 당신과 제가 사이좋게 토론하고 있어요. 제가 하늘은 파랗다고 말해요."
+     "ko": "And here's another situation, a bit different from the others, but one we use every day. You and I are having a friendly debate. I say that the sky is blue."
     },
     {
      "t": 503.0,
      "s": "S",
      "es": "Tú estás totalmente de acuerdo conmigo porque es un hecho real. ¿Qué me dices?",
-     "ko": "그건 사실이니까 당신은 저에게 완전히 동의해요. 저에게 뭐라고 해요?"
+     "ko": "You completely agree with me because it's a real fact. What do you say to me?"
     },
     {
      "t": 509.9,
      "s": "C",
      "es": "Te digo: tienes razón. Tener razón. Digo: \"Sí, Sofía, estoy de acuerdo contigo. Tienes razón\". Tienes razón.",
-     "ko": "\"네 말이 맞아\"라고 해요. Tener razón(옳다, 맞다). \"응, 소피아, 네 말에 동의해. 네 말이 맞아\"라고 하죠. Tienes razón."
+     "ko": "I tell you: \"tienes razón.\" \"Tener razón.\" I say: \"Yes, Sofía, I agree with you. You're right.\" You're right."
     },
     {
      "t": 519.4,
      "s": "S",
      "es": "Perfecto. Tener razón. Tener razón. Dominar estas expresiones es fundamental para hablar español con fluidez y naturalidad.",
-     "ko": "완벽해요. Tener razón. Tener razón. 이 표현들을 익히는 게 유창하고 자연스럽게 말하는 데 아주 중요해요."
+     "ko": "Perfect. \"Tener razón.\" \"Tener razón.\" Mastering these expressions is essential for speaking Spanish fluently and naturally."
     },
     {
      "t": 530.3,
      "s": "C",
      "es": "Amigos que nos escuchan, si este episodio les está ayudando a mejorar su vocabulario, por favor, dejen un me gusta en este video ahora mismo.",
-     "ko": "듣고 계신 여러분, 이 에피소드가 어휘 공부에 도움이 된다면 지금 바로 '좋아요'를 눌러 주세요."
+     "ko": "Friends who are listening, if this episode is helping you improve your vocabulary, please leave a like on this video right now."
     },
     {
      "t": 542.8,
      "s": "S",
      "es": "Sí, por favor.",
-     "ko": "네, 부탁드려요."
+     "ko": "Yes, please."
     },
     {
      "t": 544.0,
      "s": "S",
      "es": "Y también pueden escribir en los comentarios cuál de estas emociones sienten en este momento. ¿Tienen sueño? ¿Tienen prisa?",
-     "ko": "그리고 지금 이 감정 중 어떤 걸 느끼고 있는지 댓글로 써 주셔도 돼요. 졸리세요? 바쁘세요?"
+     "ko": "And you can also write in the comments which of these feelings you're experiencing right now. Are you sleepy? Are you in a hurry?"
     },
     {
      "t": 553.0,
      "s": "S",
      "es": "Escribir en los comentarios es un ejercicio fantástico de Spanish vocabulary y además apoya muchísimo al canal. Muchas gracias a todos por ese apoyo.",
-     "ko": "댓글을 쓰는 건 훌륭한 어휘 연습이고, 채널에도 큰 도움이 돼요. 응원해 주셔서 모두 정말 감사해요."
+     "ko": "Writing in the comments is a fantastic Spanish vocabulary exercise and it also supports the channel a lot. Thank you all very much for that support."
     },
     {
      "t": 563.8,
      "s": "S",
      "es": "Bueno, Carlos, vamos a hacer una pausa para analizar estas cuatro nuevas expresiones.",
-     "ko": "자, 카를로스, 잠깐 멈추고 이 새로운 표현 네 개를 분석해 봐요."
+     "ko": "Well, Carlos, let's take a break to analyze these four new expressions."
     }
    ]
   },
   {
-   "title": "어휘 분석 ②",
+   "title": "Vocabulary analysis ②",
    "lines": [
     {
      "t": 570.0,
      "s": "S",
      "es": "Es el momento de nuestra sección de análisis del vocabulario.",
-     "ko": "어휘 분석 코너 시간이에요."
+     "ko": "It's time for our vocabulary analysis section."
     },
     {
      "t": 574.8,
      "s": "C",
      "es": "Claro que sí, Sofía. Hacer este repaso paso a paso es la mejor técnica para escuchar español de forma activa y no olvidar las palabras nuevas.",
-     "ko": "물론이죠, 소피아. 이렇게 하나씩 복습하는 게 적극적으로 듣고 새 단어를 잊지 않는 최고의 방법이에요."
+     "ko": "Of course, Sofía. Doing this review step by step is the best technique for actively listening to Spanish and not forgetting new words."
     },
     {
      "t": 586.0,
      "s": "C",
      "es": "Tener prisa. Usamos esta expresión cuando no tenemos tiempo suficiente. Cuando necesitas ir rápido a un lugar o terminar algo pronto, no dices \"soy rápido\", dices \"tengo prisa\".",
-     "ko": "Tener prisa. 시간이 충분하지 않을 때 쓰는 표현이에요. 어딘가에 빨리 가거나 뭔가를 빨리 끝내야 할 때, \"soy rápido\"가 아니라 \"tengo prisa\"라고 해요."
+     "ko": "\"Tener prisa.\" We use this expression when we don't have enough time. When you need to get somewhere fast or finish something soon, you don't say \"soy rápido,\" you say \"tengo prisa.\""
     },
     {
      "t": 600.0,
      "s": "C",
      "es": "Tener sueño es la sensación física que sientes cuando tu cuerpo necesita dormir. Al final de un día largo es muy común decir: \"Tengo mucho sueño\" antes de ir a descansar.",
-     "ko": "Tener sueño는 몸이 잠을 필요로 할 때 느끼는 신체 감각이에요. 긴 하루가 끝나고 쉬러 가기 전에 \"Tengo mucho sueño\"라고 아주 흔히 말해요."
+     "ko": "\"Tener sueño\" is the physical sensation you feel when your body needs to sleep. At the end of a long day it's very common to say: \"I'm very sleepy\" before going to rest."
     },
     {
      "t": 616.4,
      "s": "C",
      "es": "Tener miedo es la emoción de alarma, peligro o pánico ante algo. Por ejemplo, muchas personas dicen: \"Tengo miedo a volar en avión\" o \"Tengo miedo a las arañas\".",
-     "ko": "Tener miedo는 무언가 앞에서 느끼는 경계, 위험, 공포의 감정이에요. 예를 들어 많은 사람이 \"비행기 타는 게 무서워\" 또는 \"거미가 무서워\"라고 해요."
+     "ko": "\"Tener miedo\" is the emotion of alarm, danger, or panic toward something. For example, many people say: \"I'm afraid of flying\" or \"I'm afraid of spiders.\""
     },
     {
      "t": 631.8,
      "s": "C",
      "es": "Tener razón.",
-     "ko": "Tener razón."
+     "ko": "\"Tener razón.\""
     },
     {
      "t": 633.0,
      "s": "C",
      "es": "Usamos esta frase para confirmar que una persona dice la verdad o que su opinión es correcta. Es muy útil en cualquier debate para decir: \"Sí, tienes razón, pienso igual que tú\".",
-     "ko": "누군가 사실을 말하거나 그 의견이 옳다고 확인할 때 쓰는 말이에요. 어떤 토론에서든 \"응, 네 말이 맞아, 나도 같은 생각이야\"라고 할 때 아주 유용해요."
+     "ko": "We use this phrase to confirm that a person is telling the truth or that their opinion is correct. It's very useful in any debate to say: \"Yes, you're right, I think the same as you.\""
     },
     {
      "t": 645.3,
      "s": "S",
      "es": "Excelente. Estas frases con el verbo tener son supernecesarias. Si practican esto todos los días, van a notar una mejora gigante al escuchar a los nativos.",
-     "ko": "훌륭해요. tener를 쓴 이 문장들은 정말 꼭 필요해요. 매일 연습하면 원어민 말을 들을 때 엄청난 발전을 느낄 거예요."
+     "ko": "Excellent. These phrases with the verb \"tener\" are super necessary. If you practice this every day, you'll notice a huge improvement when listening to native speakers."
     },
     {
      "t": 656.1,
      "s": "C",
      "es": "Oye, Sofía, todas estas frases son muy útiles en la vida diaria, pero me surge otra duda importante.",
-     "ko": "저기, 소피아, 이 문장들 모두 일상에서 아주 유용한데, 또 중요한 궁금증이 생겼어요."
+     "ko": "Hey, Sofía, all these phrases are very useful in daily life, but another important question comes to mind."
     }
    ]
   },
   {
-   "title": "③ 아파 · 조심해 · 운이 좋아 · ~하고 싶어",
+   "title": "③ Hurt, be careful, lucky, feel like doing",
    "lines": [
     {
      "t": 663.0,
      "s": "C",
      "es": "Hasta ahora hemos hablado de sensaciones como el hambre, el frío o el miedo. ¿El verbo tener se usa también para hablar de problemas de salud o partes del cuerpo?",
-     "ko": "지금까지는 배고픔, 추위, 두려움 같은 감각을 이야기했잖아요. tener는 건강 문제나 신체 부위를 말할 때도 쓰나요?"
+     "ko": "So far we've talked about sensations like hunger, cold, or fear. Is the verb \"tener\" also used to talk about health problems or parts of the body?"
     },
     {
      "t": 676.5,
      "s": "C",
      "es": "Por ejemplo, si un día me duele mucho la cabeza, ¿también uso el verbo tener en español?",
-     "ko": "예를 들어 어느 날 머리가 많이 아프면, 스페인어로 그때도 tener를 쓰나요?"
+     "ko": "For example, if one day I have a bad headache, do I also use the verb \"tener\" in Spanish?"
     },
     {
      "t": 683.8,
      "s": "S",
      "es": "Qué buena pregunta, Carlos.",
-     "ko": "아주 좋은 질문이에요, 카를로스."
+     "ko": "What a good question, Carlos."
     },
     {
      "t": 686.0,
      "s": "S",
      "es": "Y la respuesta es sí, absolutamente. Para hablar de problemas físicos o de salud, siempre usamos el verbo tener más la palabra dolor. Es una estructura muy lógica y muy útil en la vida diaria.",
-     "ko": "답은 '그렇다'예요, 당연히요. 신체나 건강 문제를 말할 때는 항상 tener + dolor(통증)를 써요. 아주 논리적이고 일상에서 정말 유용한 구조예요."
+     "ko": "And the answer is yes, absolutely. To talk about physical or health problems, we always use the verb \"tener\" plus the word \"dolor\". It's a very logical and very useful structure in daily life."
     },
     {
      "t": 704.7,
      "s": "C",
      "es": "Ah, entonces, si yo trabajo todo el día mirando la pantalla del ordenador y mis ojos están cansados, yo digo: \"Tengo dolor de cabeza\". Tengo dolor de cabeza.",
-     "ko": "아, 그럼 하루 종일 컴퓨터 화면을 보며 일해서 눈이 피곤하면 \"머리가 아파\"라고 하는 거네요. Tengo dolor de cabeza."
+     "ko": "Ah, so if I work all day looking at the computer screen and my eyes are tired, I say: \"I have a headache.\" I have a headache."
     },
     {
      "t": 720.0,
      "s": "S",
      "es": "Eso es perfecto. Tengo dolor de cabeza. Y si comes mucha cantidad de comida rápida y te sientes mal después, tú dices: \"Tengo dolor de estómago\". Tengo dolor de estómago.",
-     "ko": "완벽해요. Tengo dolor de cabeza. 그리고 패스트푸드를 너무 많이 먹고 나서 속이 안 좋으면 \"배가 아파\"라고 해요. Tengo dolor de estómago."
+     "ko": "That's perfect. \"Tengo dolor de cabeza.\" And if you eat a lot of fast food and feel bad afterward, you say: \"I have a stomachache.\" I have a stomachache."
     },
     {
      "t": 731.3,
      "s": "C",
      "es": "Es muy directo. Así es mucho más fácil hacer nuestra Spanish listening practice y mejorar rápido. ¿Qué otra situación importante expresamos con este verbo?",
-     "ko": "아주 직관적이네요. 이러면 듣기 연습을 하고 빨리 실력을 늘리기 훨씬 쉬워요. 이 동사로 표현하는 또 다른 중요한 상황은 뭐가 있나요?"
+     "ko": "It's very direct. That way it's much easier to do our Spanish listening practice and improve fast. What other important situation do we express with this verb?"
     },
     {
      "t": 741.7,
      "s": "S",
      "es": "Imagina esta escena.",
-     "ko": "이런 장면을 상상해 봐요."
+     "ko": "Imagine this scene."
     },
     {
      "t": 743.0,
      "s": "S",
      "es": "Estás caminando por la calle, ha llovido mucho y el suelo está muy mojado. O estás cruzando una avenida con muchos coches veloces. Yo te miro y te digo: \"Tienes que tener cuidado\". Tener cuidado.",
-     "ko": "길을 걷고 있는데 비가 많이 와서 바닥이 아주 젖어 있어요. 아니면 빠른 차가 많은 큰길을 건너고 있어요. 제가 당신을 보며 \"조심해야 해\"라고 말해요. Tener cuidado(조심하다)."
+     "ko": "You're walking down the street, it has rained a lot and the ground is very wet. Or you're crossing an avenue with lots of fast cars. I look at you and say: \"You have to be careful.\" \"Tener cuidado.\""
     },
     {
      "t": 763.4,
      "s": "C",
      "es": "Ah, funciona como una advertencia.",
-     "ko": "아, 경고처럼 쓰이는군요."
+     "ko": "Ah, it works like a warning."
     },
     {
      "t": 767.0,
      "s": "C",
      "es": "Yo veo el piso mojado y digo: \"Voy a tener cuidado para no caer al suelo\". Tener cuidado. Me encanta esa expresión.",
-     "ko": "젖은 바닥을 보고 \"넘어지지 않게 조심해야지\"라고 하는 거죠. Tener cuidado. 이 표현 정말 좋아요."
+     "ko": "I see the wet floor and say: \"I'm going to be careful so I don't fall to the ground.\" \"Tener cuidado.\" I love that expression."
     },
     {
      "t": 775.3,
      "s": "S",
      "es": "Es una de las frases en español más usadas por todas las madres del mundo.",
-     "ko": "전 세계 모든 엄마들이 가장 많이 쓰는 스페인어 문장 중 하나예요."
+     "ko": "It's one of the most used Spanish phrases by mothers all over the world."
     },
     {
      "t": 780.7,
      "s": "S",
      "es": "Ahora imagina esto: compras un billete de lotería y ganas el premio mayor, o caminas por el parque y encuentras un billete de 50 € en el suelo.",
-     "ko": "이제 이걸 상상해 봐요. 복권을 사서 1등에 당첨되거나, 공원을 걷다가 바닥에서 50유로 지폐를 발견해요."
+     "ko": "Now imagine this: you buy a lottery ticket and win the jackpot, or you walk through the park and find a 50-euro bill on the ground."
     },
     {
      "t": 791.1,
      "s": "C",
      "es": "¡Guau! Ojalá.",
-     "ko": "와! 그랬으면 좋겠다."
+     "ko": "Wow! I wish."
     },
     {
      "t": 792.0,
      "s": "C",
      "es": "En ese caso digo: tengo suerte. Tener suerte. Yo saltaría de alegría y diría: \"¡Qué día tan maravilloso! Tengo mucha suerte\". Tengo suerte.",
-     "ko": "그럴 땐 \"운이 좋아\"라고 해요. Tener suerte(운이 좋다). 기뻐서 펄쩍 뛰며 \"정말 멋진 날이야! 나 운이 너무 좋아\"라고 하겠죠. Tengo suerte."
+     "ko": "In that case I say: \"tengo suerte.\" \"Tener suerte.\" I would jump for joy and say: \"What a wonderful day! I'm very lucky.\" I'm lucky."
     },
     {
      "t": 803.4,
      "s": "S",
      "es": "Exacto. Tener suerte. Tener suerte.",
-     "ko": "맞아요. Tener suerte. Tener suerte."
+     "ko": "Exactly. \"Tener suerte.\" \"Tener suerte.\""
     },
     {
      "t": 806.3,
      "s": "S",
      "es": "Y hablando de cosas buenas, amigos que nos escuchan, si ustedes quieren tener mucha suerte con su aprendizaje y learn Spanish vocabulary de forma fácil, hagan clic en el botón de suscribirse ahora mismo.",
-     "ko": "좋은 일 이야기가 나온 김에, 듣고 계신 여러분, 공부에 큰 행운이 따르고 어휘를 쉽게 배우고 싶다면 지금 바로 구독 버튼을 눌러 주세요."
+     "ko": "And speaking of good things, friends who are listening, if you want to be very lucky with your learning and learn Spanish vocabulary easily, click the subscribe button right now."
     },
     {
      "t": 823.0,
      "s": "S",
      "es": "Dejen su me gusta para apoyar estas clases de español y escriban en los comentarios: ¿tienen suerte ustedes normalmente?",
-     "ko": "이 수업을 응원하는 의미로 '좋아요'를 남기고, 댓글에 써 주세요. 여러분은 평소에 운이 좋은 편인가요?"
+     "ko": "Leave your like to support these Spanish classes and write in the comments: are you usually lucky?"
     },
     {
      "t": 831.6,
      "s": "S",
      "es": "Suscribirse es totalmente gratis y es el motor de nuestro canal.",
-     "ko": "구독은 완전히 무료이고, 저희 채널의 원동력이에요."
+     "ko": "Subscribing is totally free and it's the engine of our channel."
     },
     {
      "t": 836.2,
      "s": "C",
      "es": "Y ya que hablamos de cosas que deseamos, Sofía, ¿cómo digo que quiero hacer algo divertido? Por ejemplo, si es viernes y quiero ir a comer fuera.",
-     "ko": "그리고 바라는 것 이야기가 나온 김에, 소피아, 재미있는 걸 하고 싶다는 건 어떻게 말해요? 예를 들어 금요일이라 외식하러 가고 싶을 때요."
+     "ko": "And since we're talking about things we want, Sofía, how do I say that I want to do something fun? For example, if it's Friday and I want to go out to eat."
     },
     {
      "t": 846.7,
      "s": "S",
      "es": "Para eso usamos otra frase estrella del vocabulario español.",
-     "ko": "그럴 땐 스페인어 어휘의 또 다른 스타 표현을 써요."
+     "ko": "For that we use another star phrase of Spanish vocabulary."
     },
     {
      "t": 851.0,
      "s": "S",
      "es": "Tener ganas de. Si quieres una pizza, dices: \"Tengo ganas de comer pizza\". Tengo ganas de comer pizza.",
-     "ko": "Tener ganas de(~하고 싶다). 피자가 먹고 싶으면 \"피자 먹고 싶다\"라고 해요. Tengo ganas de comer pizza."
+     "ko": "\"Tener ganas de.\" If you want a pizza, you say: \"I feel like eating pizza.\" I feel like eating pizza."
     },
     {
      "t": 859.7,
      "s": "C",
      "es": "Qué útil para hablar español con mis amigos. Entonces, si quiero ver el mar, digo: \"Tengo ganas de ir a la playa este fin de semana\". Tener ganas de.",
-     "ko": "친구들이랑 스페인어로 말할 때 정말 유용하겠네요. 그럼 바다가 보고 싶으면 \"이번 주말에 해변에 가고 싶어\"라고 하는 거죠. Tener ganas de."
+     "ko": "How useful for speaking Spanish with my friends. So, if I want to see the sea, I say: \"I feel like going to the beach this weekend.\" \"Tener ganas de.\""
     },
     {
      "t": 872.4,
      "s": "S",
      "es": "Perfecto, Carlos, lo has entendido a la primera. Ahora vamos a nuestra sección de análisis del vocabulario para explicar estas cuatro frases paso a paso.",
-     "ko": "완벽해요, 카를로스, 한 번에 이해했네요. 이제 어휘 분석 코너에서 이 네 문장을 하나씩 설명해 봐요."
+     "ko": "Perfect, Carlos, you got it the first time. Now let's go to our vocabulary analysis section to explain these four phrases step by step."
     },
     {
      "t": 885.4,
      "s": "C",
      "es": "Genial.",
-     "ko": "좋아요."
+     "ko": "Great."
     }
    ]
   },
   {
-   "title": "어휘 분석 ③",
+   "title": "Vocabulary analysis ③",
    "lines": [
     {
      "t": 886.0,
      "s": "C",
      "es": "Presten mucha atención en casa, porque analizar las palabras nos ayuda muchísimo con el Spanish listening diario.",
-     "ko": "집에서 잘 들어 주세요. 단어를 분석하는 게 매일의 듣기 연습에 정말 큰 도움이 돼요."
+     "ko": "Pay close attention at home, because analyzing words helps us a lot with daily Spanish listening."
     },
     {
      "t": 893.5,
      "s": "C",
      "es": "Tener dolor. Usamos esta combinación para describir molestias físicas. Siempre debes agregar la preposición de y la parte del cuerpo.",
-     "ko": "Tener dolor. 신체의 불편함을 묘사할 때 쓰는 조합이에요. 항상 전치사 de와 신체 부위를 붙여야 해요."
+     "ko": "\"Tener dolor.\" We use this combination to describe physical discomfort. You must always add the preposition \"de\" and the part of the body."
     },
     {
      "t": 902.3,
      "s": "C",
      "es": "Puedes decir tener dolor de cabeza, tener dolor de muelas o tener dolor de espalda. Es vocabulario médico esencial.",
-     "ko": "tener dolor de cabeza(두통), tener dolor de muelas(치통), tener dolor de espalda(요통)처럼 말할 수 있어요. 꼭 필요한 의료 어휘예요."
+     "ko": "You can say \"tener dolor de cabeza,\" \"tener dolor de muelas,\" or \"tener dolor de espalda.\" It's essential medical vocabulary."
     },
     {
      "t": 909.9,
      "s": "C",
      "es": "Tener cuidado significa prestar atención para evitar un accidente, un peligro o un problema.",
-     "ko": "Tener cuidado는 사고, 위험, 문제를 피하려고 주의를 기울인다는 뜻이에요."
+     "ko": "\"Tener cuidado\" means paying attention to avoid an accident, a danger, or a problem."
     },
     {
      "t": 916.0,
      "s": "C",
      "es": "Como dijimos, es muy normal escuchar a los padres decir a sus niños: \"Tienes que tener cuidado\" cuando juegan cerca de la calle.",
-     "ko": "말했듯이, 아이들이 길 근처에서 놀 때 부모가 \"조심해야 해\"라고 하는 걸 아주 흔히 들을 수 있어요."
+     "ko": "As we said, it's very normal to hear parents tell their kids: \"You have to be careful\" when they play near the street."
     },
     {
      "t": 927.7,
      "s": "C",
      "es": "Tener suerte es la situación donde cosas buenas y positivas te pasan por sorpresa o por casualidad.",
-     "ko": "Tener suerte는 좋고 긍정적인 일이 뜻밖에, 또는 우연히 일어나는 상황이에요."
+     "ko": "\"Tener suerte\" is the situation where good, positive things happen to you by surprise or by chance."
     },
     {
      "t": 936.8,
      "s": "C",
      "es": "Si apruebas un examen muy difícil sin estudiar casi nada, tus amigos te dirán: \"Tienes mucha suerte\".",
-     "ko": "거의 공부도 안 했는데 아주 어려운 시험에 합격하면, 친구들이 \"너 정말 운 좋다\"라고 할 거예요."
+     "ko": "If you pass a very difficult exam while barely studying, your friends will tell you: \"You're very lucky.\""
     },
     {
      "t": 946.0,
      "s": "C",
      "es": "Tener ganas de es el equivalente perfecto a desear o querer hacer una actividad. Es una frase muy natural.",
-     "ko": "Tener ganas de는 어떤 활동을 바라거나 하고 싶다는 말과 완벽하게 같은 뜻이에요. 아주 자연스러운 표현이죠."
+     "ko": "\"Tener ganas de\" is the perfect equivalent of wanting or desiring to do an activity. It's a very natural phrase."
     },
     {
      "t": 953.2,
      "s": "C",
      "es": "Recuerden que siempre, siempre va seguida de un verbo en infinitivo, como tener ganas de dormir o tener ganas de bailar.",
-     "ko": "기억하세요. 뒤에는 항상, 항상 동사원형이 와요. tener ganas de dormir(자고 싶다), tener ganas de bailar(춤추고 싶다)처럼요."
+     "ko": "Remember that it's always, always followed by a verb in the infinitive, like \"tener ganas de dormir\" or \"tener ganas de bailar.\""
     },
     {
      "t": 961.4,
      "s": "S",
      "es": "Muy bien explicado, Carlos. Cada día dominas mejor el español nativo.",
-     "ko": "아주 잘 설명했어요, 카를로스. 날마다 원어민 스페인어를 더 잘하게 되네요."
+     "ko": "Very well explained, Carlos. Every day you master native Spanish better."
     },
     {
      "t": 966.1,
      "s": "C",
      "es": "Muchas gracias, Sofía. Tú tienes mucha paciencia. Pero me queda una duda muy grande sobre este verbo.",
-     "ko": "정말 고마워요, 소피아. 정말 인내심이 많으시네요. 그런데 이 동사에 대해 아주 큰 궁금증이 하나 남아 있어요."
+     "ko": "Thank you very much, Sofía. You have a lot of patience. But I still have one big question about this verb."
     }
    ]
   },
   {
-   "title": "④ 나이 · 인내심 · 성공",
+   "title": "④ Age, patience, success",
    "lines": [
     {
      "t": 973.0,
      "s": "C",
      "es": "Ya hemos visto dolores, emociones, necesidades físicas y deseos. Pero cuando yo hablo en inglés sobre los años que tengo de vida, uso el verbo to be.",
-     "ko": "통증, 감정, 신체적 욕구, 바람은 이미 봤어요. 그런데 영어로 제 나이를 말할 때는 to be 동사를 쓰거든요."
+     "ko": "We've already seen pains, emotions, physical needs, and wishes. But when I talk in English about how many years old I am, I use the verb \"to be.\""
     },
     {
      "t": 984.3,
      "s": "C",
      "es": "En la lengua española, ¿cómo hablamos de nuestra edad? ¿Los años también son una cosa que tenemos?",
-     "ko": "스페인어로는 나이를 어떻게 말해요? 나이도 우리가 '가진' 것인가요?"
+     "ko": "In the Spanish language, how do we talk about our age? Are years also something we have?"
     },
     {
      "t": 991.8,
      "s": "S",
      "es": "Tienes toda la razón, Carlos.",
-     "ko": "정확해요, 카를로스."
+     "ko": "You're absolutely right, Carlos."
     },
     {
      "t": 994.0,
      "s": "S",
      "es": "Es una excelente observación para aprender español de verdad. Esta es una regla de oro.",
-     "ko": "스페인어를 제대로 배우는 데 아주 훌륭한 관찰이에요. 이건 황금률이에요."
+     "ko": "That's an excellent observation for really learning Spanish. This is a golden rule."
     },
     {
      "t": 1001.7,
      "s": "S",
      "es": "En la lengua española, los años no son algo que tú eres, sino algo que tú has acumulado. Los años son tuyos, los posees. Por lo tanto, usamos el verbo tener.",
-     "ko": "스페인어에서 나이는 내가 '~인' 것이 아니라 내가 쌓아 온 것이에요. 세월은 내 것이고, 내가 가진 거죠. 그래서 tener를 써요."
+     "ko": "In the Spanish language, years aren't something you are, but something you've accumulated. The years are yours, you possess them. Therefore, we use the verb \"tener\"."
     },
     {
      "t": 1015.6,
      "s": "C",
      "es": "Qué interesante forma de pensar. Entonces, los años son como una colección. Si estoy en una fiesta de cumpleaños y una persona me pregunta mi edad, yo digo: \"Tengo 30 años\". Tengo 30 años.",
-     "ko": "흥미로운 사고방식이네요. 그럼 나이는 일종의 수집품 같은 거군요. 생일 파티에서 누가 나이를 물으면 \"서른 살이에요\"라고 하는 거죠. Tengo 30 años."
+     "ko": "What an interesting way of thinking. So years are like a collection. If I'm at a birthday party and someone asks me my age, I say: \"I'm 30 years old.\" I'm 30 years old."
     },
     {
      "t": 1032.3,
      "s": "S",
      "es": "Exacto. Tener años.",
-     "ko": "맞아요. Tener años."
+     "ko": "Exactly. \"Tener años.\""
     },
     {
      "t": 1034.0,
      "s": "S",
      "es": "Tener años es fundamental en nuestra conversación en español diaria. Tú tienes 30 años, mi hermano tiene 20 y yo tengo 32 años.",
-     "ko": "Tener años는 일상 회화에서 아주 기본이에요. 당신은 서른 살, 제 남동생은 스무 살, 저는 서른두 살이에요."
+     "ko": "\"Tener años\" is fundamental in our daily Spanish conversation. You are 30 years old, my brother is 20, and I'm 32."
     },
     {
      "t": 1044.7,
      "s": "S",
      "es": "Es un error muy común decir \"soy 30\". Por favor, amigos, no lo hagan nunca.",
-     "ko": "\"soy 30\"이라고 말하는 건 아주 흔한 실수예요. 여러분, 절대 그렇게 말하지 마세요."
+     "ko": "It's a very common mistake to say \"soy 30\". Please, friends, never do it."
     },
     {
      "t": 1051.1,
      "s": "C",
      "es": "Prometido, Sofía. Usar el verbo correcto es clave para improve Spanish rapidly. Incluso podemos usarlo con las cosas, ¿verdad? Por ejemplo, puedo decir: \"Esta casa antigua tiene 100 años\".",
-     "ko": "약속할게요, 소피아. 올바른 동사를 쓰는 게 빨리 느는 비결이죠. 물건에도 쓸 수 있죠? 예를 들어 \"이 오래된 집은 100년 됐어\"라고 할 수 있잖아요."
+     "ko": "I promise, Sofía. Using the correct verb is key to improving Spanish rapidly. We can even use it with things, right? For example, I can say: \"This old house is 100 years old.\""
     },
     {
      "t": 1067.0,
      "s": "S",
      "es": "Perfectamente, Carlos. Es exactamente igual para personas, animales o cosas.",
-     "ko": "완벽해요, 카를로스. 사람, 동물, 물건 모두 똑같아요."
+     "ko": "Perfectly, Carlos. It's exactly the same for people, animals, or things."
     },
     {
      "t": 1073.9,
      "s": "S",
      "es": "Y dime, ¿qué cualidad necesitas cuando esa casa antigua necesita muchas reparaciones y el trabajo es lento?",
-     "ko": "그럼 말해 봐요. 그 오래된 집에 수리할 게 많고 작업이 느릴 때 어떤 자질이 필요할까요?"
+     "ko": "And tell me, what quality do you need when that old house needs lots of repairs and the work is slow?"
     },
     {
      "t": 1083.5,
      "s": "C",
      "es": "Ah, en ese caso necesito estar muy tranquilo. Digo: tengo paciencia. Tener paciencia. Respiro profundo y repito: \"Tengo paciencia\".",
-     "ko": "아, 그럴 땐 아주 차분해야죠. \"인내심을 가져\"라고 해요. Tener paciencia(인내심이 있다). 깊게 숨 쉬고 \"Tengo paciencia\"라고 되뇌어요."
+     "ko": "Ah, in that case I need to stay very calm. I say: \"tengo paciencia.\" \"Tener paciencia.\" I breathe deeply and repeat: \"I have patience.\""
     },
     {
      "t": 1095.3,
      "s": "S",
      "es": "Así es. Tener paciencia. Tener paciencia.",
-     "ko": "맞아요. Tener paciencia. Tener paciencia."
+     "ko": "That's right. \"Tener paciencia.\" \"Tener paciencia.\""
     },
     {
      "t": 1099.0,
      "s": "S",
      "es": "Y si ustedes, nuestros queridos estudiantes, tienen paciencia y practican todos los días, van a lograr su objetivo de hablar fluido. Aprender un idioma no es mágico, requiere tiempo.",
-     "ko": "그리고 사랑하는 학생 여러분도 인내심을 갖고 매일 연습하면 유창하게 말한다는 목표를 이룰 거예요. 언어 공부는 마법이 아니라 시간이 필요해요."
+     "ko": "And if you, our dear students, have patience and practice every day, you'll achieve your goal of speaking fluently. Learning a language isn't magic, it takes time."
     },
     {
      "t": 1113.9,
      "s": "C",
      "es": "Totalmente de acuerdo. Yo, por ejemplo, no tengo nada de paciencia cuando tengo hambre. Es la peor combinación. Pero para estudiar español, sí tengo paciencia.",
-     "ko": "완전히 동의해요. 예를 들어 저는 배고플 때는 인내심이 전혀 없어요. 최악의 조합이죠. 그래도 스페인어 공부에는 인내심이 있어요."
+     "ko": "Totally agree. I, for example, have no patience at all when I'm hungry. It's the worst combination. But for studying Spanish, I do have patience."
     },
     {
      "t": 1127.0,
      "s": "C",
      "es": "Por cierto, chicos, si están disfrutando y aprendiendo en este episodio, no olviden suscribirse a Español Auténtico ahora mismo.",
-     "ko": "그건 그렇고 여러분, 이 에피소드가 즐겁고 도움이 된다면 지금 바로 Español Auténtico 구독 잊지 마세요."
+     "ko": "By the way, folks, if you're enjoying and learning from this episode, don't forget to subscribe to Español Auténtico right now."
     },
     {
      "t": 1136.0,
      "s": "S",
      "es": "Sí, por favor. Su me gusta, sus comentarios y su suscripción nos ayudan a crear más clases de español gratis para el mundo.",
-     "ko": "네, 부탁드려요. 여러분의 '좋아요', 댓글, 구독이 전 세계를 위한 무료 스페인어 수업을 더 만드는 데 도움이 돼요."
+     "ko": "Yes, please. Your likes, your comments, and your subscriptions help us create more free Spanish classes for the world."
     },
     {
      "t": 1144.7,
      "s": "S",
      "es": "Dígannos en los comentarios en qué situación ustedes no tienen paciencia. Queremos leerlos. Es una gran pregunta para practicar.",
-     "ko": "어떤 상황에서 인내심이 없어지는지 댓글로 알려 주세요. 읽고 싶어요. 연습하기 좋은 질문이에요."
+     "ko": "Tell us in the comments in what situation you have no patience. We want to read you. It's a great question for practice."
     },
     {
      "t": 1153.7,
      "s": "C",
      "es": "Bueno, Sofía, ya tenemos 14 frases superútiles.",
-     "ko": "자, 소피아, 벌써 아주 유용한 문장이 14개예요."
+     "ko": "Well, Sofía, we already have 14 super useful phrases."
     },
     {
      "t": 1157.0,
      "s": "C",
      "es": "¿Cuál es la última de nuestra lista de 15 de hoy?",
-     "ko": "오늘 15개 목록의 마지막은 뭐예요?"
+     "ko": "What's the last one on our list of 15 for today?"
     },
     {
      "t": 1160.9,
      "s": "S",
      "es": "Imagina que abres un restaurante, trabajas mucho, la comida es deliciosa y todos los días el local está lleno de personas muy felices.",
-     "ko": "당신이 식당을 열어서 열심히 일하고, 음식은 맛있고, 매일 가게가 행복한 사람들로 가득하다고 상상해 봐요."
+     "ko": "Imagine you open a restaurant, you work hard, the food is delicious, and every day the place is full of very happy people."
     },
     {
      "t": 1171.7,
      "s": "S",
      "es": "En esa situación tan positiva usamos otra frase esencial del vocabulario español. Tú dices: tener éxito. Tener éxito.",
-     "ko": "그렇게 긍정적인 상황에서는 또 다른 필수 표현을 써요. tener éxito(성공하다)라고 해요. Tener éxito."
+     "ko": "In that very positive situation we use another essential Spanish vocabulary phrase. You say: \"tener éxito.\" \"Tener éxito.\""
     },
     {
      "t": 1181.1,
      "s": "S",
      "es": "No decimos \"ser suceso\". Decimos que la persona tiene éxito en su proyecto o negocio.",
-     "ko": "\"ser suceso\"라고 하지 않아요. 그 사람이 프로젝트나 사업에서 tiene éxito(성공한다)라고 말해요."
+     "ko": "We don't say \"ser suceso.\" We say that the person is successful in their project or business."
     },
     {
      "t": 1188.0,
      "s": "C",
      "es": "Me encanta esa expresión.",
-     "ko": "그 표현 정말 좋아요."
+     "ko": "I love that expression."
     },
     {
      "t": 1190.0,
      "s": "C",
      "es": "Entonces, yo miro mi restaurante lleno y digo: \"Mi negocio es muy famoso. Tengo éxito\". Tengo éxito.",
-     "ko": "그럼 꽉 찬 제 식당을 보면서 \"내 가게가 아주 유명해. 나 성공했어\"라고 하는 거죠. Tengo éxito."
+     "ko": "So I look at my full restaurant and say: \"My business is very famous. I'm successful.\" I'm successful."
     },
     {
      "t": 1197.9,
      "s": "C",
      "es": "Es una frase muy motivadora para terminar nuestra lista.",
-     "ko": "목록을 마무리하기에 아주 힘이 나는 문장이네요."
+     "ko": "It's a very motivating phrase to end our list."
     },
     {
      "t": 1202.3,
      "s": "S",
      "es": "Así es, Carlos. Tener éxito. Tener éxito. Y estoy segura de que todos nuestros oyentes van a tener éxito con su aprendizaje.",
-     "ko": "맞아요, 카를로스. Tener éxito. Tener éxito. 그리고 청취자 여러분 모두 공부에서 성공할 거라고 확신해요."
+     "ko": "That's right, Carlos. \"Tener éxito.\" \"Tener éxito.\" And I'm sure all our listeners are going to be successful in their learning."
     },
     {
      "t": 1212.1,
      "s": "S",
      "es": "Ahora, como siempre, vamos a hacer la sección de análisis del vocabulario para repasar.",
-     "ko": "이제 늘 그렇듯 복습을 위해 어휘 분석 코너를 해 봐요."
+     "ko": "Now, as always, we're going to do the vocabulary analysis section to review."
     }
    ]
   },
   {
-   "title": "어휘 분석 ④",
+   "title": "Vocabulary analysis ④",
    "lines": [
     {
      "t": 1219.0,
      "s": "C",
      "es": "Perfecto. Esta es mi parte favorita para fijar en la memoria las palabras que escuchamos en nuestro Spanish podcast.",
-     "ko": "좋아요. 팟캐스트에서 들은 단어를 기억에 새기는, 제가 제일 좋아하는 부분이에요."
+     "ko": "Perfect. This is my favorite part for fixing in memory the words we hear on our Spanish podcast."
     },
     {
      "t": 1228.3,
      "s": "S",
      "es": "Vamos a analizar cinco expresiones y palabras clave de esta última parte.",
-     "ko": "이 마지막 부분의 핵심 표현과 단어 다섯 개를 분석해 봐요."
+     "ko": "We're going to analyze five key expressions and words from this last part."
     },
     {
      "t": 1234.1,
      "s": "S",
      "es": "Tener años. Usamos esta frase para expresar la edad de una persona, un animal o incluso un objeto antiguo. Siempre se usa con un número y la palabra años. Por ejemplo: \"Mi coche nuevo tiene 2 años\".",
-     "ko": "Tener años. 사람, 동물, 심지어 오래된 물건의 나이를 표현할 때 써요. 항상 숫자와 años를 함께 써요. 예를 들어 \"내 새 차는 2년 됐어.\""
+     "ko": "\"Tener años.\" We use this phrase to express the age of a person, an animal, or even an old object. It's always used with a number and the word \"años\". For example: \"My new car is 2 years old.\""
     },
     {
      "t": 1250.0,
      "s": "S",
      "es": "Tener paciencia es la capacidad de esperar con tranquilidad o de tolerar problemas sin enfadarse. En la vida moderna, con tanto estrés, es vital tener paciencia en el tráfico de la ciudad.",
-     "ko": "Tener paciencia는 차분하게 기다리거나 화내지 않고 문제를 견디는 능력이에요. 스트레스가 많은 현대 생활에서는 도시의 교통 체증 속에서 인내심을 갖는 게 꼭 필요하죠."
+     "ko": "\"Tener paciencia\" is the ability to wait calmly or to tolerate problems without getting angry. In modern life, with so much stress, it's vital to have patience in city traffic."
     },
     {
      "t": 1264.7,
      "s": "S",
      "es": "Tener éxito significa triunfar, lograr una meta difícil o conseguir un resultado muy positivo en una actividad.",
-     "ko": "Tener éxito는 성공하다, 어려운 목표를 이루다, 어떤 활동에서 아주 좋은 결과를 얻는다는 뜻이에요."
+     "ko": "\"Tener éxito\" means to triumph, to achieve a difficult goal, or to get a very positive result in an activity."
     },
     {
      "t": 1273.4,
      "s": "S",
      "es": "Todos los estudiantes aquí presentes van a tener éxito si practican un poco cada día.",
-     "ko": "여기 계신 학생 모두 매일 조금씩 연습하면 성공할 거예요."
+     "ko": "All the students here are going to be successful if they practice a little every day."
     },
     {
      "t": 1280.0,
      "s": "S",
      "es": "La edad es el sustantivo que usamos para hablar del tiempo que una persona o cosa ha vivido. Si no sabes cuántos años tiene alguien en una conversación, puedes preguntar directamente: \"¿Cuál es tu edad?\"",
-     "ko": "La edad(나이)는 사람이나 물건이 살아온 시간을 말할 때 쓰는 명사예요. 대화 중 누군가의 나이를 모르면 \"¿Cuál es tu edad?(나이가 어떻게 돼?)\"라고 바로 물어볼 수 있어요."
+     "ko": "\"La edad\" is the noun we use to talk about the time a person or thing has lived. If you don't know how old someone is in a conversation, you can ask directly: \"What is your age?\""
     },
     {
      "t": 1296.1,
      "s": "S",
      "es": "El triunfo es un sinónimo muy bonito y poderoso de éxito. Es la gran victoria después de un esfuerzo constante. Conseguir entender a los nativos será un triunfo enorme para todos ustedes.",
-     "ko": "El triunfo(승리)는 éxito의 아주 멋지고 강렬한 동의어예요. 꾸준한 노력 끝의 큰 승리죠. 원어민의 말을 알아듣게 되는 건 여러분 모두에게 엄청난 승리가 될 거예요."
+     "ko": "\"El triunfo\" is a very beautiful and powerful synonym of \"éxito\". It's the great victory after constant effort. Managing to understand native speakers will be a huge triumph for all of you."
     }
    ]
   },
   {
-   "title": "마무리 게임: 어떤 tener일까?",
+   "title": "Closing game: which \"tener\" is it?",
    "lines": [
     {
      "t": 1311.0,
      "s": "C",
      "es": "Sofía, me siento superpreparado con estas 15 frases. De verdad, son fundamentales.",
-     "ko": "소피아, 이 15개 문장으로 완전히 준비된 기분이에요. 정말 기본 중의 기본이네요."
+     "ko": "Sofía, I feel super prepared with these 15 phrases. Really, they're fundamental."
     },
     {
      "t": 1318.0,
      "s": "C",
      "es": "Pero ahora que hemos visto la teoría paso a paso, ¿cómo puedo estar seguro de que mi cerebro las recuerda todas? ¿Hay alguna forma divertida de poner a prueba a nuestra audiencia hoy antes de terminar?",
-     "ko": "그런데 이론을 차근차근 봤으니, 제 뇌가 전부 기억하는지 어떻게 확인하죠? 끝내기 전에 오늘 청취자들을 재미있게 시험해 볼 방법이 있을까요?"
+     "ko": "But now that we've seen the theory step by step, how can I be sure my brain remembers them all? Is there a fun way to test our audience today before we finish?"
     },
     {
      "t": 1335.2,
      "s": "S",
      "es": "Claro que sí, Carlos.",
-     "ko": "물론이죠, 카를로스."
+     "ko": "Of course, Carlos."
     },
     {
      "t": 1337.0,
      "s": "S",
      "es": "Para terminar esta clase de español para extranjeros de una manera muy dinámica, vamos a hacer un pequeño juego interactivo.",
-     "ko": "외국인을 위한 이 스페인어 수업을 아주 역동적으로 마무리하기 위해, 작은 참여형 게임을 해 볼게요."
+     "ko": "To finish this Spanish class for foreigners in a very dynamic way, we're going to play a little interactive game."
     },
     {
      "t": 1344.6,
      "s": "S",
      "es": "Yo voy a describir una situación, y tú, junto con nuestra audiencia, deben adivinar qué expresión con el verbo tener usamos.",
-     "ko": "제가 상황을 설명하면, 당신과 청취자 여러분이 tener를 쓴 어떤 표현인지 맞혀야 해요."
+     "ko": "I'm going to describe a situation, and you, together with our audience, have to guess which expression with the verb \"tener\" we use."
     },
     {
      "t": 1352.2,
      "s": "C",
      "es": "Me parece una idea genial. Es perfecto para nuestra Spanish comprehension practice. Chicos que nos escuchan, escriban sus respuestas en los comentarios mientras escuchan mis respuestas. Vamos a jugar.",
-     "ko": "아주 좋은 생각이에요. 이해력 연습에 딱이네요. 듣고 계신 여러분, 제 답을 들으면서 댓글에 여러분의 답을 써 주세요. 게임 시작해요."
+     "ko": "That sounds like a great idea. It's perfect for our Spanish comprehension practice. Folks who are listening, write your answers in the comments while you hear my answers. Let's play."
     },
     {
      "t": 1364.4,
      "s": "S",
      "es": "Muy bien.",
-     "ko": "좋아요."
+     "ko": "Very good."
     },
     {
      "t": 1365.0,
      "s": "S",
      "es": "Primera situación. Estás en el desierto del Sahara. El sol brilla superfuerte, el cielo es azul y el termómetro marca 45 grados. Has caminado por horas y no tienes tu botella de agua. ¿Qué tienes?",
-     "ko": "첫 번째 상황. 사하라 사막에 있어요. 해가 엄청 강하게 내리쬐고, 하늘은 파랗고, 온도계는 45도를 가리켜요. 몇 시간째 걸었는데 물병이 없어요. 어떤 상태예요?"
+     "ko": "First situation. You're in the Sahara Desert. The sun is shining super strong, the sky is blue, and the thermometer reads 45 degrees. You've been walking for hours and you don't have your water bottle. What do you have?"
     },
     {
      "t": 1382.2,
      "s": "C",
      "es": "Esa es muy fácil. Primero, tengo calor, y segundo, tengo sed. Tener calor y tener sed. Esas dos cosas siempre van juntas en el desierto.",
-     "ko": "그건 아주 쉬워요. 첫째, 더워요. 둘째, 목말라요. Tener calor와 tener sed. 사막에서는 이 둘이 늘 같이 오죠."
+     "ko": "That one is very easy. First, I'm hot, and second, I'm thirsty. \"Tener calor\" and \"tener sed.\" Those two things always go together in the desert."
     },
     {
      "t": 1394.1,
      "s": "S",
      "es": "Muy bien, Carlos. Tener calor y tener sed. Tener calor y tener sed.",
-     "ko": "아주 좋아요, 카를로스. Tener calor y tener sed."
+     "ko": "Very good, Carlos. \"Tener calor\" and \"tener sed.\" \"Tener calor\" and \"tener sed.\""
     },
     {
      "t": 1400.0,
      "s": "S",
      "es": "Vamos con la siguiente situación. Es medianoche. Estás completamente solo en casa. Estás viendo una película de terror y, de repente, la puerta se abre sola con un ruido muy fuerte.",
-     "ko": "다음 상황으로 가요. 자정이에요. 집에 완전히 혼자 있어요. 공포 영화를 보고 있는데 갑자기 문이 큰 소리를 내며 저절로 열려요."
+     "ko": "Let's go with the next situation. It's midnight. You're completely alone at home. You're watching a horror movie and suddenly the door opens by itself with a very loud noise."
     },
     {
      "t": 1415.1,
      "s": "C",
      "es": "Uy, no. En ese caso digo inmediatamente: tengo miedo. Tener miedo. Digo: \"Por favor, enciende todas las luces, porque tengo miedo\". Tengo miedo.",
-     "ko": "으, 안 돼. 그럴 땐 바로 \"무서워\"라고 해요. Tener miedo. \"제발 불 다 켜 줘, 무서워\"라고 하죠. Tengo miedo."
+     "ko": "Oh, no. In that case I immediately say: \"tengo miedo.\" \"Tener miedo.\" I say: \"Please turn on all the lights, because I'm scared.\" I'm scared."
     },
     {
      "t": 1427.2,
      "s": "S",
      "es": "Excelente respuesta. Tener miedo. Tener miedo.",
-     "ko": "훌륭한 답이에요. Tener miedo. Tener miedo."
+     "ko": "Excellent answer. \"Tener miedo.\" \"Tener miedo.\""
     },
     {
      "t": 1431.0,
      "s": "S",
      "es": "Tercera situación del juego. Vas a llegar muy tarde al aeropuerto. Tu vuelo internacional sale en 30 minutos y el taxi en el que viajas va extremadamente lento.",
-     "ko": "게임의 세 번째 상황. 공항에 아주 늦게 도착하게 생겼어요. 국제선이 30분 뒤에 출발하는데, 타고 있는 택시가 엄청 느리게 가요."
+     "ko": "Third situation of the game. You're going to arrive very late at the airport. Your international flight leaves in 30 minutes and the taxi you're riding in is going extremely slowly."
     },
     {
      "t": 1443.2,
      "s": "C",
      "es": "¡Qué estrés! Le digo al conductor: tengo prisa. Tener prisa. Digo: \"Señor, por favor, vaya más rápido, porque tengo mucha prisa y el avión se va\". Tengo prisa.",
-     "ko": "스트레스 받네요! 기사님께 \"급해요\"라고 말해요. Tener prisa. \"기사님, 제발 좀 더 빨리 가 주세요. 너무 급해요, 비행기가 떠나요\"라고 하죠. Tengo prisa."
+     "ko": "What stress! I tell the driver: \"tengo prisa.\" \"Tener prisa.\" I say: \"Sir, please go faster, because I'm in a big hurry and the plane is leaving.\" I'm in a hurry."
     },
     {
      "t": 1455.4,
      "s": "S",
      "es": "Perfecto, Carlos. Tener prisa. Tener prisa.",
-     "ko": "완벽해요, 카를로스. Tener prisa. Tener prisa."
+     "ko": "Perfect, Carlos. \"Tener prisa.\" \"Tener prisa.\""
     },
     {
      "t": 1458.6,
      "s": "S",
      "es": "Cuarta situación: son las 2 de la madrugada.",
-     "ko": "네 번째 상황. 새벽 2시예요."
+     "ko": "Fourth situation: it's 2 in the morning."
     },
     {
      "t": 1462.0,
      "s": "S",
      "es": "Has trabajado durante 15 horas seguidas. Estás frente a tu ordenador y tus ojos no pueden estar abiertos.",
-     "ko": "15시간 연속으로 일했어요. 컴퓨터 앞에 있는데 눈을 뜨고 있을 수가 없어요."
+     "ko": "You've worked for 15 hours straight. You're in front of your computer and your eyes can't stay open."
     },
     {
      "t": 1471.1,
      "s": "C",
      "es": "Ay, solo de pensarlo bostezo. Digo: tengo sueño. Tener sueño. Digo: \"Me voy a dormir ahora mismo. Apago el ordenador porque tengo sueño\". Tengo sueño.",
-     "ko": "아, 생각만 해도 하품이 나요. \"졸려\"라고 해요. Tener sueño. \"지금 바로 자러 갈래. 졸려서 컴퓨터 끌게\"라고 하죠. Tengo sueño."
+     "ko": "Oh, just thinking about it I yawn. I say: \"tengo sueño.\" \"Tener sueño.\" I say: \"I'm going to sleep right now. I'm turning off the computer because I'm sleepy.\" I'm sleepy."
     },
     {
      "t": 1484.0,
      "s": "S",
      "es": "Correcto, Carlos. Tener sueño. Tener sueño.",
-     "ko": "정답이에요, 카를로스. Tener sueño. Tener sueño."
+     "ko": "Correct, Carlos. \"Tener sueño.\" \"Tener sueño.\""
     },
     {
      "t": 1487.7,
      "s": "S",
      "es": "Ahora, la última situación del juego. Estás estudiando mucho.",
-     "ko": "이제 게임의 마지막 상황이에요. 공부를 아주 열심히 하고 있어요."
+     "ko": "Now, the last situation of the game. You're studying hard."
     },
     {
      "t": 1493.0,
      "s": "S",
      "es": "La gramática a veces es difícil y no entiendes todo al principio, pero tú decides no rendirte, respiras profundo y sigues practicando cada día para mejorar.",
-     "ko": "문법은 가끔 어렵고 처음엔 다 이해되지 않지만, 포기하지 않기로 하고 깊게 숨 쉰 다음 실력을 늘리려고 매일 연습을 계속해요."
+     "ko": "Grammar is sometimes difficult and you don't understand everything at first, but you decide not to give up, you breathe deeply, and you keep practicing every day to improve."
     },
     {
      "t": 1504.8,
      "s": "C",
      "es": "Ah, esa me encanta. En esa situación digo: tengo paciencia. Tener paciencia. Digo: \"No pasa nada. Voy a aprender a hablar español paso a paso, porque tengo paciencia\". Tengo paciencia.",
-     "ko": "아, 이거 정말 좋아요. 그럴 땐 \"인내심이 있어\"라고 해요. Tener paciencia. \"괜찮아. 나는 인내심이 있으니까 스페인어를 한 걸음씩 배울 거야\"라고 하죠. Tengo paciencia."
+     "ko": "Ah, I love that one. In that situation I say: \"tengo paciencia.\" \"Tener paciencia.\" I say: \"It's okay. I'm going to learn to speak Spanish step by step, because I have patience.\" I have patience."
     },
     {
      "t": 1518.8,
      "s": "S",
      "es": "Así se habla, Carlos. Tener paciencia. Tener paciencia.",
-     "ko": "바로 그거예요, 카를로스. Tener paciencia. Tener paciencia."
+     "ko": "Well said, Carlos. \"Tener paciencia.\" \"Tener paciencia.\""
     },
     {
      "t": 1523.0,
      "s": "S",
      "es": "Esa es la verdadera clave para aprender español con éxito.",
-     "ko": "그게 스페인어를 성공적으로 배우는 진짜 비결이에요."
+     "ko": "That's the true key to learning Spanish successfully."
     },
     {
      "t": 1526.7,
      "s": "C",
      "es": "Amigos, si les gustó este pequeño juego interactivo, por favor, dejen su me gusta en el video y, si todavía no lo han hecho, suscríbanse al canal ahora mismo. Es la mejor manera de apoyar estas clases de español gratuitas.",
-     "ko": "여러분, 이 작은 게임이 재미있으셨다면 영상에 '좋아요'를 눌러 주시고, 아직 안 하셨다면 지금 바로 구독해 주세요. 이 무료 스페인어 수업을 응원하는 가장 좋은 방법이에요."
+     "ko": "Friends, if you liked this little interactive game, please leave your like on the video and, if you haven't yet, subscribe to the channel right now. It's the best way to support these free Spanish classes."
     },
     {
      "t": 1541.1,
      "s": "S",
      "es": "Sí, por favor. Y escriban en los comentarios cuántas situaciones adivinaron correctamente antes de que yo dijera la respuesta. Nos encanta leer todos sus mensajes y responder sus dudas.",
-     "ko": "네, 부탁드려요. 그리고 제가 답을 말하기 전에 몇 개를 맞혔는지 댓글로 알려 주세요. 여러분의 메시지를 읽고 질문에 답하는 걸 정말 좋아해요."
+     "ko": "Yes, please. And write in the comments how many situations you guessed correctly before I said the answer. We love reading all your messages and answering your questions."
     }
    ]
   },
   {
-   "title": "어휘 분석 ⑤ & 마무리",
+   "title": "Vocabulary analysis ⑤ & wrap-up",
    "lines": [
     {
      "t": 1553.0,
      "s": "S",
      "es": "Muchas gracias a todos por participar. Ahora, para cerrar nuestro episodio con broche de oro, vamos a hacer nuestra última sección de análisis del vocabulario.",
-     "ko": "참여해 주신 모든 분께 감사해요. 이제 에피소드를 멋지게 마무리하기 위해 마지막 어휘 분석 코너를 해 볼게요."
+     "ko": "Thank you all very much for taking part. Now, to close our episode with a flourish, we're going to do our last vocabulary analysis section."
     },
     {
      "t": 1565.7,
      "s": "S",
      "es": "Vamos a repasar algunas palabras clave que usamos ahora mismo durante el juego.",
-     "ko": "방금 게임에서 쓴 핵심 단어 몇 개를 복습해 봐요."
+     "ko": "We're going to review some key words we used just now during the game."
     },
     {
      "t": 1571.9,
      "s": "C",
      "es": "Excelente idea, Sofía. Presten mucha atención en casa, porque este vocabulario es extraútil para sus conversaciones diarias y para entender mejor el español nativo.",
-     "ko": "아주 좋은 생각이에요, 소피아. 집에서 잘 들어 주세요. 이 어휘는 일상 대화와 원어민 스페인어를 더 잘 이해하는 데 아주 유용해요."
+     "ko": "Excellent idea, Sofía. Pay close attention at home, because this vocabulary is extremely useful for your daily conversations and for better understanding native Spanish."
     },
     {
      "t": 1585.0,
      "s": "S",
      "es": "Adivinar es descubrir algo oculto o encontrar la respuesta correcta en un juego sin saberla antes. Cuando no sabes una palabra en español, a veces puedes adivinar su significado por el contexto de la frase.",
-     "ko": "아디비나르(맞히다, 추측하다)는 숨겨진 걸 알아내거나, 미리 모르는 상태에서 게임의 정답을 찾는 거예요. 스페인어 단어를 모를 때 문장의 맥락으로 뜻을 추측할 수 있죠."
+     "ko": "\"Adivinar\" is to discover something hidden or to find the right answer in a game without knowing it beforehand. When you don't know a word in Spanish, you can sometimes guess its meaning from the context of the sentence."
     },
     {
      "t": 1597.9,
      "s": "S",
      "es": "El juego es una actividad divertida que hacemos para entretenernos o para aprender de forma relajada. Hacer un juego con el vocabulario es una técnica perfecta para mejorar tu Spanish listening sin aburrirte.",
-     "ko": "엘 후에고(게임, 놀이)는 즐기거나 편하게 배우려고 하는 재미있는 활동이에요. 어휘로 게임을 하는 건 지루하지 않게 듣기 실력을 키우는 완벽한 방법이에요."
+     "ko": "\"El juego\" is a fun activity we do to entertain ourselves or to learn in a relaxed way. Making a game out of vocabulary is a perfect technique to improve your Spanish listening without getting bored."
     },
     {
      "t": 1611.0,
      "s": "S",
      "es": "Rendirse significa abandonar un objetivo, dejar de intentar hacer algo porque parece muy difícil o imposible. En nuestro canal siempre les decimos a los estudiantes que, para hablar bien, nunca deben rendirse.",
-     "ko": "렌디르세(포기하다)는 너무 어렵거나 불가능해 보여서 목표를 버리고 시도를 그만두는 거예요. 저희 채널에서는 항상 학생들에게 잘 말하려면 절대 포기하지 말라고 해요."
+     "ko": "\"Rendirse\" means to abandon a goal, to stop trying to do something because it seems too difficult or impossible. On our channel we always tell students that, to speak well, they should never give up."
     },
     {
      "t": 1624.5,
      "s": "S",
      "es": "La clave es la solución a un gran problema o el secreto para conseguir algo importante en la vida. Por ejemplo, la clave para mejorar la pronunciación española es escuchar a las personas nativas todos los días.",
-     "ko": "라 클라베(핵심, 비결)는 큰 문제의 해결책이나 인생에서 중요한 걸 이루는 비밀이에요. 예를 들어 스페인어 발음을 좋게 하는 비결은 매일 원어민의 말을 듣는 거예요."
+     "ko": "\"La clave\" is the solution to a big problem or the secret to achieving something important in life. For example, the key to improving Spanish pronunciation is listening to native speakers every day."
     },
     {
      "t": 1638.0,
      "s": "S",
      "es": "El mensaje es la información escrita o hablada que enviamos de una persona a otra persona. A nosotros, en el podcast, nos hace muy felices recibir cada mensaje positivo que ustedes dejan en la sección de comentarios.",
-     "ko": "엘 멘사헤(메시지)는 한 사람이 다른 사람에게 보내는 글이나 말로 된 정보예요. 여러분이 댓글 창에 남겨 주시는 긍정적인 메시지 하나하나가 저희를 정말 행복하게 해요."
+     "ko": "\"El mensaje\" is the written or spoken information we send from one person to another. We at the podcast are very happy to receive every positive message you leave in the comments section."
     },
     {
      "t": 1653.5,
      "s": "C",
      "es": "¡Qué buen vocabulario! Ha sido una clase verdaderamente espectacular, Sofía.",
-     "ko": "정말 좋은 어휘네요! 정말 멋진 수업이었어요, 소피아."
+     "ko": "What great vocabulary! It's been a truly spectacular class, Sofía."
     },
     {
      "t": 1659.0,
      "s": "C",
      "es": "Hemos aprendido 15 frases maravillosas con el verbo tener. Hemos jugado y, lo más importante, hemos aprendido a usarlas en la vida real.",
-     "ko": "tener를 쓴 멋진 문장 15개를 배웠어요. 게임도 했고, 무엇보다 실생활에서 쓰는 법을 배웠죠."
+     "ko": "We've learned 15 wonderful phrases with the verb \"tener\". We've played and, most importantly, we've learned to use them in real life."
     },
     {
      "t": 1667.9,
      "s": "S",
      "es": "Gracias a ti, Carlos, y a todos los valientes estudiantes que nos escuchan desde casa, en el coche o caminando por el parque. Recuerden seguir practicando.",
-     "ko": "고마워요, 카를로스. 그리고 집에서, 차에서, 공원을 걸으며 듣고 계신 용감한 학생 여러분 모두 감사해요. 계속 연습하는 거 잊지 마세요."
+     "ko": "Thanks to you, Carlos, and to all the brave students listening from home, in the car, or walking through the park. Remember to keep practicing."
     },
     {
      "t": 1678.0,
      "s": "S",
      "es": "Nos escuchamos muy pronto en otro episodio de Español Auténtico. ¡Hasta la próxima, amigos!",
-     "ko": "곧 Español Auténtico의 다른 에피소드에서 만나요. 다음에 또 봐요, 여러분!"
+     "ko": "We'll hear from each other very soon in another episode of Español Auténtico. See you next time, friends!"
     },
     {
      "t": 1684.0,
      "s": "C",
      "es": "Sigan escuchando, sigan aprendiendo y nunca olviden tener mucha paciencia. ¡Adiós a todos!",
-     "ko": "계속 듣고, 계속 배우고, 인내심을 많이 갖는 걸 절대 잊지 마세요. 모두 안녕히!"
+     "ko": "Keep listening, keep learning, and never forget to have lots of patience. Goodbye, everyone!"
     }
    ]
   }
