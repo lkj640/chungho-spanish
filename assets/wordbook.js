@@ -4,6 +4,9 @@
 // 주소: wordbook.html(처음엔 단어 목록) · #review(오늘 복습) · #list(목록) · ?lesson=<강의id> 그 강의 단어만
 (async () => {
   const { esc, store, say, loadIndex } = U;
+  // 강세 표시 (강의 화면의 「강세 표시」 옵션과 같이 켜고 꺼져요)
+  const ES = U.esStress;
+  document.body.classList.toggle("no-st", !store.get("opt_st", true));
   const $ = id => document.getElementById(id);
   const lang = "es";
   const P = new URLSearchParams(location.search);
@@ -178,7 +181,7 @@
   };
   const tags = w => `<span class="tags">${w.pos.map(p => `<span class="chip">${esc(p)}</span>`).join("")}${w.lvl ? `<span class="chip yel"${w.est ? ` title="${w.est === "추정" ? "원본에 레벨이 없어 추정해 넣었어요" : "이 단어가 나온 강의의 수준이에요"}"` : ""}>${esc(w.lvl)}${w.est ? ` (${w.est})` : ""}</span>` : ""}${!w.book ? '<span class="chip red">강의</span>' : ""}</span>`;
   const lessonLinks = w => w.l.map(id => AW.link(id, titles)).join(" · ");
-  const exBlock = w => w.ex ? `<div class="x"><div lang="es">${esc(w.ex)} <button class="say" data-sayx="${w.i}" aria-label="예문 듣기">🔊</button></div><div class="ko">${esc(w.exKo || "")}</div>${w.l.length ? `<div class="src">📗 ${lessonLinks(w)}</div>` : ""}</div>`
+  const exBlock = w => w.ex ? `<div class="x"><div lang="es">${ES(w.ex)} <button class="say" data-sayx="${w.i}" aria-label="예문 듣기">🔊</button></div><div class="ko">${esc(w.exKo || "")}</div>${w.l.length ? `<div class="src">📗 ${lessonLinks(w)}</div>` : ""}</div>`
     : w.l.length ? `<div class="x"><div class="src">📗 ${lessonLinks(w)}</div></div>` : "";
   const meanHtml = (w, cls) => `<div class="${cls}">${esc(w.ko || w.en)}</div>${w.ko && w.en ? `<div class="en">${esc(w.en)}</div>` : ""}`;
   const ivl = i => i === 0 ? "곧 다시" : i < 30 ? `${i}일` : i < 365 ? `${Math.round(i / 30)}달` : `${(i / 365).toFixed(1)}년`;
@@ -192,7 +195,7 @@
       const s = getS(w), st = status(w);
       const srsTag = st === "learn" ? `<span class="chip">${s.d <= today ? "오늘 복습" : ivl(s.d - today) + " 뒤 복습"}</span>` : "";
       return `<div class="vcard${st === "known" ? " known" : ""}${open.has(w.i) ? " open" : ""}" data-i="${w.i}">
-        <div><span class="w" lang="es">${art(w)}${esc(w.w)}</span>
+        <div><span class="w" lang="es">${art(w)}${ES(w.w)}</span>
           <button class="say" data-say="${w.i}" aria-label="발음 듣기">🔊</button>${tags(w)}${srsTag}
           ${meanHtml(w, "m")}</div>
         <div class="acts">${w.cj ? `<button class="k cj" data-cj="${w.i}">활용 ${open.has(w.i) ? "▴" : "▾"}</button>` : ""}
@@ -265,7 +268,7 @@
     card = null; nextCard();
   }
   function nextCard() { card = queue.shift() || null; shown = false; show(); stats(); }
-  const fword = w => `<div class="fw" lang="es">${art(w)}${esc(w.w)}</div>`;
+  const fword = w => `<div class="fw" lang="es">${art(w)}${ES(w.w)}</div>`;
   function show() {
     const rv = $("rv");
     if (!card) {
@@ -283,7 +286,7 @@
       ${opt.dir === "f" ? fword(w) : meanHtml(w, "fk")}
       ${shown ? `<div class="fback">${opt.dir === "f" ? meanHtml(w, "fk") : fword(w)}
           <div><button class="say" data-say="${w.i}" aria-label="발음 듣기">🔊</button></div>
-          ${w.ex ? `<div class="x"><div lang="es">${esc(w.ex)} <button class="say" data-sayx="${w.i}" aria-label="예문 듣기">🔊</button></div><div class="ko">${esc(w.exKo || "")}</div></div>` : ""}
+          ${w.ex ? `<div class="x"><div lang="es">${ES(w.ex)} <button class="say" data-sayx="${w.i}" aria-label="예문 듣기">🔊</button></div><div class="ko">${esc(w.exKo || "")}</div></div>` : ""}
           ${w.l.length ? `<div class="src">📗 ${lessonLinks(w)}</div>` : ""}
           ${w.cj ? conjTable(w) : ""}</div>
         <div class="rate">

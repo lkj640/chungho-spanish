@@ -324,3 +324,7 @@ figure.secImg img { display: block; width: 100%; max-width: 560px; height: auto;
 .srcgrp { scroll-margin-top: 70px; }
 .month.srch { font-size: 15px; color: var(--fg); }
 .month.srch span { font-size: 12.5px; color: var(--mut); font-weight: 400; margin-left: 4px; }
+
+/* 스페인어 강세 음절 표시 */
+.st { text-decoration: underline 2px var(--yc); text-underline-offset: 3px; color: var(--yc); }
+body.no-st .st { text-decoration: none; color: inherit; }

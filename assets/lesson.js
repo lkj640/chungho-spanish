@@ -3,6 +3,8 @@
   const $ = id => document.getElementById(id);
   const fmt = t => { t = Math.max(0, t | 0); return (t / 60 | 0) + ":" + String(t % 60).padStart(2, "0"); };
   let lang = "es";
+  // 스페인어는 강세 음절을 표시해요 (보기 옵션 「강세 표시」로 끄고 켜요)
+  const ES = s => lang === "es" ? U.esStress(s) : esc(s);
   const sayBtn = text => `<button class="say" data-say="${esc(text)}" aria-label="발음 듣기">🔊</button>`;
   document.addEventListener("click", e => { const b = e.target.closest("[data-say]"); if (b) { e.stopPropagation(); say(b.dataset.say, lang); } });
 
@@ -32,7 +34,7 @@
   document.title = `${L.title} · ${fmtDate(L.date)} · 충호의 어학 열공 사이트`;
   $("ttl").textContent = `${LG.name} · ${fmtDate(L.date)} · ${L.channel || ""}`;
   $("hero").innerHTML = `<div class="chips"><span class="chip yel">${esc(L.channel || "")}</span><span class="chip">${esc(L.level || "")}</span>${L.duration ? `<span class="chip">⏱ ${esc(L.duration)}</span>` : ""}</div>
-    <h1>${esc(L.emoji || "")} ${esc(L.title)}</h1><div class="es" lang="${esc(lang)}">${esc(L.es || "")}</div>
+    <h1>${esc(L.emoji || "")} ${esc(L.title)}</h1><div class="es" lang="${esc(lang)}">${ES(L.es || "")}</div>
     ${L.summary ? `<p>${esc(L.summary)}</p>` : ""}
     ${Object.keys(who).length && !L.hideCast ? `<div class="cast">출연: ${Object.entries(who).map(([k, v], i) => `<b class="sp${i % 4}">${esc(v)}</b>`).join(" · ")}${L.castNote === false ? "" : ' <span class="ts">※ 화자 구분은 대화 맥락 기준</span>'}</div>` : ""}
     ${L.youtube ? `<p><a href="https://www.youtube.com/watch?v=${esc(L.youtube)}" target="_blank" rel="noopener">▶ 유튜브에서 원본 보기</a></p>` : ""}`;
@@ -72,7 +74,7 @@
     opts += `<option value="${si}">${fmt(t0)} · ${esc(s.title)}</option>`;
     for (const l of s.lines) {
       html += `<div class="line sp${Math.max(0, spk.indexOf(l.s)) % 4}" data-i="${n++}" data-t="${l.t}"><div class="who">${esc(who[l.s] || l.s)}<span class="ts">${fmt(l.t)}</span></div>
-        <div class="txt">${l.py && !l.rb ? `<div class="py">${esc(l.py)}</div>` : ""}<div class="es" lang="${esc(lang)}">${l.rb ? rubyHtml(l.rb) : esc(l.es)}</div><div class="ko">${esc(l.ko)}</div></div></div>`;
+        <div class="txt">${l.py && !l.rb ? `<div class="py">${esc(l.py)}</div>` : ""}<div class="es" lang="${esc(lang)}">${l.rb ? rubyHtml(l.rb) : ES(l.es)}</div><div class="ko">${esc(l.ko)}</div></div></div>`;
     }
   });
   $("lines").innerHTML = html;
@@ -91,6 +93,7 @@
     $("optPyWrap").lastChild.textContent = lang === "ja" ? " 후리가나 보기" : " 병음 보기";
     bindOpt("optPy", "opt_py", true, v => document.body.classList.toggle("no-py", !v));
   }
+  if (lang === "es") { $("optStWrap").hidden = false; bindOpt("optSt", "opt_st", true, v => document.body.classList.toggle("no-st", !v)); }
   bindOpt("optKo", "opt_ko", true, v => document.body.classList.toggle("no-ko", !v));
   $("hideLbl").textContent = `${LG.native} 가리기`;
   bindOpt("optHide", "opt_hide", false, v => document.body.classList.toggle("hide-es", v));
@@ -250,7 +253,7 @@
   const exRow = r => {
     if (!Array.isArray(r)) r = r && typeof r === "object" ? [r.es || r.text || "", r.ko || ""] : [String(r || ""), ""];
     const [src, a, b] = r, py = r.length > 2 ? a : "", ko = r.length > 2 ? b : a;
-    return `<div class="ex">${py ? `<div class="py">${esc(py)}</div>` : ""}<div class="es" lang="${esc(lang)}">${esc(src)} ${sayBtn(src)}</div><div class="ko">${esc(ko)}</div></div>`;
+    return `<div class="ex">${py ? `<div class="py">${esc(py)}</div>` : ""}<div class="es" lang="${esc(lang)}">${ES(src)} ${sayBtn(src)}</div><div class="ko">${esc(ko)}</div></div>`;
   };
   let g = "";
   if (L.pdf) {
@@ -291,9 +294,9 @@
     $("vgrid").innerHTML = rows.map(v => {
       const k = !!known[kkey(v)];
       return `<div class="vcard${k ? " known" : ""}" data-k="${esc(kkey(v))}">
-        <div>${v.py ? `<div class="py">${esc(v.py)}</div>` : ""}<span class="w" lang="${esc(lang)}">${esc(v.es)}</span> ${sayBtn(v.es)}<div class="m">${esc(v.ko)}</div></div>
+        <div>${v.py ? `<div class="py">${esc(v.py)}</div>` : ""}<span class="w" lang="${esc(lang)}">${ES(v.es)}</span> ${sayBtn(v.es)}<div class="m">${esc(v.ko)}</div></div>
         <div class="acts"><button class="k">${k ? "✓ 외웠어요" : "외웠어요"}</button></div>
-        ${v.ex ? `<div class="x"><div lang="${esc(lang)}">${esc(v.ex)} ${sayBtn(v.ex)}</div><div class="ko">${esc(v.exKo || "")}</div></div>` : ""}
+        ${v.ex ? `<div class="x"><div lang="${esc(lang)}">${ES(v.ex)} ${sayBtn(v.ex)}</div><div class="ko">${esc(v.exKo || "")}</div></div>` : ""}
       </div>`;
     }).join("") || '<p class="hint">해당하는 단어가 없어요.</p>';
     const kn = vocab.filter(v => known[kkey(v)]).length;

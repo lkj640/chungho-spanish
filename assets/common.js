@@ -39,6 +39,55 @@ const U = (() => {
     if (v) u.voice = v;
     speechSynthesis.speak(u);
   }
+  // 스페인어 강세: 2음절 이상 단어의 강세 음절을 <span class="st">로 감싸요
+  // 규칙: 악센트 부호(á é í ó ú)가 있으면 그 음절, 없으면 모음·n·s로 끝나면 끝에서 두 번째, 그 밖은 마지막 음절
+  const ES_V = "aeiouáéíóúü", ES_STRONG = "aeoáéíóú", ES_ACC = "áéíóú";
+  const ES_INSEP = new Set(["pr", "br", "tr", "dr", "cr", "kr", "gr", "fr", "pl", "bl", "cl", "kl", "gl", "fl", "tl"]);
+  function esSyllables(w) {
+    const l = w.toLowerCase(), n = l.length, isV = [];
+    for (let i = 0; i < n; i++) isV[i] = ES_V.includes(l[i]) || (l[i] === "y" && i === n - 1 && i > 0 && ES_V.includes(l[i - 1]));
+    // que·qui·gue·gui의 u는 소리 나지 않아요
+    for (let i = 1; i < n; i++) if (l[i] === "u" && (l[i - 1] === "q" || (l[i - 1] === "g" && "eiéí".includes(l[i + 1] || "")))) isV[i] = false;
+    const nuc = [];
+    for (let i = 0; i < n;) {
+      if (!isV[i]) { i++; continue; }
+      let e = i + 1;
+      while (e < n && isV[e] && !(ES_STRONG.includes(l[e - 1]) && ES_STRONG.includes(l[e]))) e++;
+      nuc.push([i, e]); i = e;
+    }
+    if (nuc.length < 2) return null;
+    const cuts = [0];
+    for (let k = 0; k < nuc.length - 1; k++) {
+      const a = nuc[k][1], b = nuc[k + 1][0], u = [];
+      for (let i = a; i < b;) { const d = l.slice(i, i + 2); if (d === "ch" || d === "ll" || d === "rr" || ((d === "qu" || d === "gu") && !isV[i + 1])) { u.push([i, d]); i += 2; } else { u.push([i, l[i]]); i++; } }
+      const m = u.length, pair = (x, y) => x[1].length === 1 && y[1].length === 1 && ES_INSEP.has(x[1] + y[1]);
+      const keep = m <= 1 ? 0 : m === 2 ? (pair(u[0], u[1]) ? 0 : 1) : m === 3 ? (pair(u[1], u[2]) ? 1 : 2) : m - 2;
+      cuts.push(keep < m ? u[keep][0] : b);
+    }
+    cuts.push(n);
+    const syl = [];
+    for (let k = 0; k < cuts.length - 1; k++) syl.push([cuts[k], cuts[k + 1]]);
+    return syl;
+  }
+  // 스페인어 문장 속 영어 이름(채널명 등)은 표시하지 않아요
+  const ES_SKIP = new Set(["easy", "spanish", "podcast", "learn", "with", "episode", "okay", "spain", "online", "email", "youtube", "instagram", "netflix", "whatsapp", "weekend", "selfie"]);
+  function esStressWord(w) {
+    const l = w.toLowerCase();
+    if (ES_SKIP.has(l)) return esc(w);
+    // -mente 부사는 앞부분(형용사)의 강세를 표시해요
+    if (l.length > 6 && l.endsWith("mente")) {
+      const stem = w.slice(0, -5), syl = esSyllables(stem);
+      if (!syl) return `<span class="st">${esc(stem)}</span>${esc(w.slice(-5))}`;
+      return esStressWord(stem) + esc(w.slice(-5));
+    }
+    const syl = esSyllables(w);
+    if (!syl) return esc(w);
+    let k = syl.findIndex(([a, b]) => [...l.slice(a, b)].some(c => ES_ACC.includes(c)));
+    if (k < 0) k = /[aeiouns]$/.test(l) ? syl.length - 2 : syl.length - 1;
+    const [a, b] = syl[k];
+    return esc(w.slice(0, a)) + `<span class="st">${esc(w.slice(a, b))}</span>` + esc(w.slice(b));
+  }
+  const esStress = text => String(text ?? "").split(/([A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)/).map((p, i) => i % 2 ? esStressWord(p) : esc(p)).join("");
   const loadIndex = () => fetch("lessons.json", { cache: "no-cache" }).then(r => r.json());
-  return { LANGS, esc, fmtDate, store, say, loadIndex, fixId };
+  return { LANGS, esc, fmtDate, store, say, loadIndex, fixId, esStress, esSyllables };
 })();
