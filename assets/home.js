@@ -96,12 +96,34 @@
       ${list.length > 4 ? '<input class="search" id="q" type="search" placeholder="제목·표현으로 찾기">' : ""}
       ${vocabCard(lang)}
       ${SRC[lang] ? '<div class="seg" id="vseg" style="margin:10px 0 4px"><button data-v="src">📂 출처별</button><button data-v="date">🗓 날짜순</button></div><nav class="langnav" id="srcnav"></nav>' : ""}
+      ${lang === "es" ? '<div class="seg" id="lvseg" style="margin:6px 0 4px"></div>' : ""}
       <div id="lst"></div>
       ${siteCards(lang)}`;
     let view = SRC[lang] ? store.get("list_view", "src") : "date";
+    // CEFR 수준 구분 (스페인어): "A2–B1"처럼 범위면 걸치는 수준마다 다 보여요
+    const CEFR = ["A1", "A2", "B1", "B2", "C1", "C2"];
+    const lvOf = l => {
+      const t = (String(l.level || "").toUpperCase().match(/[ABC][12]/g) || []).map(x => CEFR.indexOf(x));
+      if (!t.length) return [];
+      const out = [];
+      for (let i = Math.min(...t); i <= Math.max(...t); i++) out.push(CEFR[i]);
+      return out;
+    };
+    const LV = ["A1", "A2", "B1", "B2"];
+    let lv = lang === "es" ? store.get("list_level", "") : "";
+    if (lv && !LV.includes(lv)) lv = "";
+    const lvMatch = l => !lv || lvOf(l).includes(lv) || (lv === "B2" && lvOf(l).some(x => x === "C1" || x === "C2"));
+    const lvseg = document.getElementById("lvseg");
+    const drawLv = () => {
+      if (!lvseg) return;
+      lvseg.innerHTML = `<button data-l="">전체 <b>${list.length}</b></button>` + LV.map(x =>
+        `<button data-l="${x}">${x} <b>${list.filter(l => lvOf(l).includes(x) || (x === "B2" && lvOf(l).some(y => y === "C1" || y === "C2"))).length}</b></button>`).join("");
+      lvseg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === lv));
+    };
+    drawLv();
     const render = (f = "") => {
       f = f.trim().toLowerCase();
-      const rows = list.filter(l => !f || [l.title, l.es, l.channel, ...(l.topics || [])].join(" ").toLowerCase().includes(f));
+      const rows = list.filter(l => lvMatch(l) && (!f || [l.title, l.es, l.channel, ...(l.topics || [])].join(" ").toLowerCase().includes(f)));
       let out = "", month = "";
       const nav = document.getElementById("srcnav");
       if (view === "src") {
@@ -128,6 +150,7 @@
     const seg = document.getElementById("vseg");
     const setSeg = () => seg && seg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === view));
     if (seg) seg.onclick = e => { const b = e.target.closest("button"); if (!b) return; view = b.dataset.v; store.set("list_view", view); setSeg(); render(q ? q.value : ""); };
+    if (lvseg) lvseg.onclick = e => { const b = e.target.closest("button"); if (!b) return; lv = b.dataset.l; store.set("list_level", lv); drawLv(); render(q ? q.value : ""); };
     setSeg();
     render();
     if (q) q.oninput = () => render(q.value);
