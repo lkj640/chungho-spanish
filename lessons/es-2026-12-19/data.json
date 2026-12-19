@@ -1,0 +1,2951 @@
+{
+ "id": "es-2026-12-19",
+ "translation": "en",
+ "lang": "es",
+ "date": "2026-12-19",
+ "title": "습관이 정체성을 만든다 — 행동 하나하나가 한 표",
+ "es": "Cada acción que realizas es un voto para el tipo de persona en la que te quieres convertir.",
+ "emoji": "🗳️",
+ "level": "B1",
+ "channel": "Easy Spanish Podcast",
+ "videoTitle": "How habits shape your identity (B1) | Learn español with Podcast | episode 49 | Easy Spanish",
+ "youtube": "0ptI16P2lsQ",
+ "duration": "15:52",
+ "speakers": {
+  "M": "Mateo",
+  "S": "Sofía"
+ },
+ "hideCast": true,
+ "summary": "마테오와 소피아가 '습관(los hábitos)과 정체성(la identidad)'의 보이지 않는 연결을 이야기해요. 오늘 아침 알람이 울렸을 때 '열 시간 더 자고 싶은 사람'이 된 것 같았다는 소피아의 고백으로 시작해, 일어나자마자 20분 동안 휴대폰을 본 '즉각적 만족의 함정', 정체성이 돌에 새겨져 있다고 믿는 첫 번째 실수, 배고프지 않은데도 일하면서 과자를 먹는 자동 습관과 악순환, 스페인어 공부 대신 집 청소를 한 이야기가 이어져요. 마테오는 '모든 행동은 되고 싶은 사람에게 던지는 한 표'라며 완벽이 아니라 과반수만 얻으면 된다고 말해요. 늘 같은 시간에 일어나 같은 아침을 먹는 할머니, 습관이 아껴 주는 정신 에너지, 공부 시간을 고정하기, 'Estoy intentando aprender' 대신 'Soy una persona que se comunica en español'이라고 말하기, 콜롬비아 출신 새 이웃에게 자기소개를 한 경험, 영감을 기다리는 아마추어와 습관으로 일하는 프로, 나쁜 습관은 어렵게·좋은 습관은 쉽게 만들기(휴대폰은 다른 방에, 이어폰과 책은 전날 밤 책상 위에), 하루에 한 쪽만 읽기, 작은 씨앗에서 시작한 참나무, 습관이 뇌의 신경 연결을 바꾼다는 이야기까지 나눠요. 끝에는 '오늘 작은 행동 하나만 고르라'는 조언과 다섯 가지 요약(정체성은 고정되어 있지 않다, 완벽 대신 과반수, 좋은 습관은 쉽게·나쁜 습관은 어렵게, 현재형으로 말하기, 작게 시작하기)이 나와요. 단순과거와 불완료과거, 현재완료·과거완료, 접속법(espero que, para que, no dejes que), tú·ustedes 명령형, 조건법(me gustaría, debería, le diría que + 접속법), si 조건문과 단순미래, 감탄문과 비교 표현을 익히기 좋은 회화예요.",
+ "topics": [
+  "습관과 정체성: los hábitos · la identidad · grabada en piedra · el potencial de cambio · convertirse en",
+  "아침과 휴대폰: sonar el despertador · salir de la cama · mirar el móvil · la gratificación instantánea · el botón de posponer",
+  "자동 습관과 회피: automático · sin pensar · comer galletas · un círculo vicioso · evitar el esfuerzo mental · huir de la meta",
+  "투표의 비유: un voto · ganar las elecciones · la mayoría simple · la perfección · castigarse por un error · una fracasada",
+  "일과와 에너지: animales de costumbres · ahorrar energía mental · una hora fija · automatizar · ponerse las zapatillas",
+  "말과 행동의 증거: cómo nos hablamos · una afirmación de presente · presentarse · una prueba · la inspiración · los aficionados",
+  "쉽게·어렵게 만들기: el descanso pasivo · la dopamina rápida · poner obstáculos · dar pereza · por impulso · los auriculares",
+  "작게 시작하기와 문법: una página · una semilla · los robles · las conexiones neuronales / 단순과거 vs 불완료과거 · 현재완료·과거완료 · 접속법 · 명령형 · 조건법 · si 조건문·미래 · 감탄·비교"
+ ],
+ "grammar": [
+  {
+   "title": "① 단순과거 vs 불완료과거 — 오늘 아침 한 일과 예전의 생각",
+   "lead": "한 번 일어나고 끝난 일은 <b>단순과거</b>(sonó, me levanté, terminé), 그때의 상태·기분이나 예전에 되풀이하던 생각·습관은 <b>불완료과거</b>(me sentía, pensaba, decía)로 말해요. 소피아의 아침 이야기에 두 시제가 번갈아 나와요.",
+   "table": {
+    "head": [
+     "infinitivo",
+     "indefinido",
+     "imperfecto",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "sonar",
+      "sonó",
+      "sonaba",
+      "it rang / was ringing"
+     ],
+     [
+      "levantarse",
+      "me levanté",
+      "me levantaba",
+      "I got up / used to get up"
+     ],
+     [
+      "sentirse",
+      "me sentí",
+      "me sentía",
+      "I felt / was feeling"
+     ],
+     [
+      "pensar",
+      "pensé",
+      "pensaba",
+      "I thought / used to think"
+     ],
+     [
+      "decir",
+      "dije",
+      "decía",
+      "I said / used to say"
+     ],
+     [
+      "convertirse",
+      "se convirtió",
+      "se convertía",
+      "it turned into / would turn into"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Esta mañana, cuando sonó mi despertador, sentí que mi identidad era «persona que quiere dormir diez horas más» y no quería salir de la cama.",
+     "This morning, when my alarm went off, I felt that my identity was \"person who wants to sleep ten more hours,\" and I didn't want to get out of bed."
+    ],
+    [
+     "Me sentía cansada porque anoche me acosté tarde.",
+     "I was feeling tired because I went to bed late last night."
+    ],
+    [
+     "Antes de entender esto de los hábitos, yo pensaba que mi falta de energía era genética.",
+     "Before I understood this whole thing about habits, I used to think my lack of energy was genetic."
+    ],
+    [
+     "Entonces quería estudiar español por la tarde, pero terminé limpiando la casa para evitar el esfuerzo mental.",
+     "So I wanted to study Spanish in the afternoon, but I ended up cleaning the house to avoid the mental effort."
+    ],
+    [
+     "Si no tenía ganas de pintar, no pintaba.",
+     "If I didn't feel like painting, I didn't paint."
+    ],
+    [
+     "Pero ese día se convertía en una semana y luego en un mes de silencio.",
+     "But that day would turn into a week and then into a month of silence."
+    ]
+   ],
+   "tip": "esta mañana · ayer · anoche + 끝난 동작 → 단순과거, antes · siempre + 배경/습관 → 불완료과거. 'quería…, pero terminé + 현재분사'는 '하려던 것(배경) + 결국 한 일'이에요."
+  },
+  {
+   "title": "② 현재완료와 과거완료 — has ganado / habías huido",
+   "lead": "<b>haber 현재형 + 과거분사</b>는 지금까지 이어지는 결과(ha construido 만들어 냈다), <b>haber 불완료과거 + 과거분사</b>는 과거의 어느 시점보다 더 먼저 일어난 일(habías huido 도망쳤었다)을 말해요.",
+   "table": {
+    "head": [
+     "form",
+     "example",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "he + participio",
+      "he notado",
+      "I have noticed"
+     ],
+     [
+      "has + participio",
+      "has ganado",
+      "you have won"
+     ],
+     [
+      "ha + participio",
+      "ha decidido / ha construido / ha crecido / ha sido",
+      "it has decided / built / grown / been"
+     ],
+     [
+      "había + participio",
+      "no había dado",
+      "I hadn't given (cast)"
+     ],
+     [
+      "habías + participio",
+      "habías huido",
+      "you had run away"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Si hoy estudiaste diez minutos, has ganado el voto de hoy para ser bilingüe.",
+     "If you studied for ten minutes today, you've won today's vote for being bilingual."
+    ],
+    [
+     "No tiene que decidir qué hacer cada mañana porque su hábito ya ha decidido por ella.",
+     "She doesn't have to decide what to do every morning because her habit has already decided for her."
+    ],
+    [
+     "Este hábito semanal ha construido una parte de mí que antes no existía.",
+     "This weekly habit has built a part of me that didn't exist before."
+    ],
+    [
+     "¿Te sentiste productiva o sentiste que habías huido de tu meta?",
+     "Did you feel productive, or did you feel you had run away from your goal?"
+    ],
+    [
+     "Sentí que no había dado un voto por mi identidad de estudiante.",
+     "I felt I hadn't cast a vote for my identity as a student."
+    ]
+   ],
+   "tip": "과거분사는 -ar → -ado, -er/-ir → -ido예요(huir → huido, crecer → crecido). 'aún no lo ha logrado'처럼 목적어 대명사는 haber 앞에 와요."
+  },
+  {
+   "title": "③ 접속법 현재 — espero que, para que, no dejes que",
+   "lead": "바람(espero que, quiero que), 목적(para que), 허락·금지(no dejes que), 평가(es difícil que), 지시(hagan que) 뒤의 que절에는 <b>접속법</b>을 써요. 'tan… que no puedas'처럼 아직 정해지지 않은 대상을 꾸밀 때도 접속법이에요.",
+   "table": {
+    "head": [
+     "trigger",
+     "subjuntivo",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "espero que",
+      "sea / inspire",
+      "I hope it is / it inspires"
+     ],
+     [
+      "para que",
+      "nos dé pereza / se queden",
+      "so that we can't be bothered / so that they stay"
+     ],
+     [
+      "quiero que",
+      "esté orgullosa",
+      "I want her to be proud"
+     ],
+     [
+      "no dejes que",
+      "te robe",
+      "don't let it rob you"
+     ],
+     [
+      "es más difícil que",
+      "te los comas",
+      "it's harder for you to eat them"
+     ],
+     [
+      "hagan que",
+      "sean fáciles",
+      "make them be easy"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Espero que mi cerebro sea obediente.",
+     "I hope my brain is obedient."
+    ],
+    [
+     "¿Te refieres a poner obstáculos entre nosotros y nuestros malos hábitos para que nos dé pereza hacerlos?",
+     "Do you mean putting obstacles between us and our bad habits so that we can't be bothered to do them?"
+    ],
+    [
+     "Si no están en la cocina, es mucho más difícil que te los comas por impulso.",
+     "If they aren't in the kitchen, it's much harder for you to eat them on impulse."
+    ],
+    [
+     "No dejes que la comodidad de tu antigua identidad te robe esta oportunidad de crecer.",
+     "Don't let the comfort of your old identity rob you of this opportunity to grow."
+    ],
+    [
+     "Quiero que mi versión de mañana esté muy orgullosa de mí.",
+     "I want tomorrow's version of me to be very proud of me."
+    ],
+    [
+     "Punto número tres, hagan que los buenos hábitos sean fáciles y los malos sean difíciles.",
+     "Point number three: make good habits easy and bad ones hard."
+    ]
+   ],
+   "tip": "주어가 같으면 que절 대신 동사원형을 써요: Quiero levantarme a la primera(내가 일어나고 싶다) ↔ Quiero que mi versión de mañana esté orgullosa(다른 주어)."
+  },
+  {
+   "title": "④ 명령형 — tú(busca, deja, no busques)와 ustedes(elijan, no tengan)",
+   "lead": "마테오가 소피아에게는 <b>tú 명령형</b>, 청취자에게는 <b>ustedes 명령형</b>으로 말해요. 부정 명령과 ustedes 명령은 접속법 꼴을 쓰고, 대명사는 긍정 명령 뒤에 붙여요(ponle, cuéntanos, cuídense).",
+   "table": {
+    "head": [
+     "infinitivo",
+     "tú (+)",
+     "tú (−)",
+     "ustedes"
+    ],
+    "rows": [
+     [
+      "buscar",
+      "busca",
+      "no busques",
+      "busquen"
+     ],
+     [
+      "dejar",
+      "deja",
+      "no dejes",
+      "dejen"
+     ],
+     [
+      "tener",
+      "ten",
+      "no tengas",
+      "tengan"
+     ],
+     [
+      "poner",
+      "pon (ponle)",
+      "no pongas",
+      "pongan"
+     ],
+     [
+      "leer",
+      "lee",
+      "no leas",
+      "lean"
+     ],
+     [
+      "elegir",
+      "elige",
+      "no elijas",
+      "elijan"
+     ],
+     [
+      "seguir",
+      "sigue",
+      "no sigas",
+      "sigan"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "No busques el cien por cien de perfección.",
+     "Don't look for one hundred percent perfection."
+    ],
+    [
+     "Ponle una hora fija, Sofía.",
+     "Give it a fixed time, Sofía."
+    ],
+    [
+     "Ten los hábitos y el éxito llegará solo.",
+     "Have the habits, and success will come on its own."
+    ],
+    [
+     "Si quieres comer menos dulces, no los compres.",
+     "If you want to eat fewer sweets, don't buy them."
+    ],
+    [
+     "Elijan bien los colores y no tengan miedo de pintar.",
+     "Choose your colors well and don't be afraid to paint."
+    ],
+    [
+     "No desprecien los comienzos pequeños.",
+     "Don't look down on small beginnings."
+    ]
+   ],
+   "tip": "대명사 위치: 긍정 명령은 뒤에 붙여요(Ponle, Cuéntanos, Cuídense), 부정 명령은 앞에 둬요(no los compres). 'Hablemos de…'는 nosotros 명령형(~에 대해 이야기합시다)이에요."
+  },
+  {
+   "title": "⑤ 조건법 — me gustaría, debería, le diría que + 접속법",
+   "lead": "<b>조건법</b>(-ía)은 바람을 부드럽게 말하거나(me gustaría), 조언을 구하거나(¿qué debería decir?), 가정해서 말할 때(le diría) 써요. 'decir que + 접속법'은 '~하라고 말하다'예요.",
+   "table": {
+    "head": [
+     "infinitivo",
+     "condicional",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "gustar",
+      "me gustaría",
+      "I would like"
+     ],
+     [
+      "deber",
+      "debería",
+      "should"
+     ],
+     [
+      "dar",
+      "darías",
+      "you would give"
+     ],
+     [
+      "decir",
+      "diría",
+      "I would tell"
+     ],
+     [
+      "poder",
+      "no podría",
+      "I couldn't"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Me gustaría automatizar más mi estudio de español.",
+     "I'd like to automate my Spanish study more."
+    ],
+    [
+     "¿Y qué debería decir un estudiante de nivel B1 para fortalecer su identidad y su confianza hoy mismo?",
+     "And what should a B1-level student say to strengthen their identity and confidence this very day?"
+    ],
+    [
+     "Mateo, ¿qué consejo le darías a alguien que hoy siente que sus hábitos son un desastre y que su identidad es muy negativa?",
+     "Mateo, what advice would you give to someone who feels today that their habits are a disaster and that their identity is very negative?"
+    ],
+    [
+     "Le diría que no mire el pasado.",
+     "I'd tell them not to look at the past."
+    ],
+    [
+     "No podría haberlo dicho mejor, Sofía.",
+     "I couldn't have said it better, Sofía."
+    ]
+   ],
+   "tip": "decir, poder는 어간이 바뀌어요: dir-ía, podr-ía. 'Le diría que no mire… Que elija…'처럼 que + 접속법이 이어지면 '~하지 말라고, ~하라고 (말하겠다)'예요."
+  },
+  {
+   "title": "⑥ si 조건문과 단순미래 — Si estudiaste…, has ganado / llegará, tendrá, será",
+   "lead": "실현 가능한 조건은 <b>si + 직설법</b>(현재·과거)으로 말하고, 결과는 현재·현재완료·명령형·미래로 받아요. 앞일은 <b>단순미래</b>(-é, -ás, -á…)나 <b>ir a + 동사원형</b>으로 말해요.",
+   "table": {
+    "head": [
+     "infinitivo",
+     "futuro",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "llegar",
+      "llegará",
+      "it will come"
+     ],
+     [
+      "ver",
+      "verás / verán",
+      "you will see"
+     ],
+     [
+      "tener",
+      "tendrá",
+      "it will have"
+     ],
+     [
+      "ser",
+      "será / seremos",
+      "it will be / we will be"
+     ],
+     [
+      "dar",
+      "dará",
+      "it will give"
+     ],
+     [
+      "ir a + inf.",
+      "voy a preparar",
+      "I'm going to prepare"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "Significa que si tengo diez hábitos buenos y tres malos, mi identidad de persona saludable gana.",
+     "It means that if I have ten good habits and three bad ones, my identity as a healthy person wins."
+    ],
+    [
+     "Si tienes el hábito de ir al gimnasio a las ocho, no te preguntas: «¿Voy hoy o no voy?».",
+     "If you have the habit of going to the gym at eight, you don't ask yourself, \"Am I going today or not?\""
+    ],
+    [
+     "Verás que después de dos semanas tu cerebro ya no protesta, se convierte en parte de quién eres.",
+     "You'll see that after two weeks your brain no longer protests; it becomes part of who you are."
+    ],
+    [
+     "Así mañana mi cerebro perezoso no tendrá ninguna excusa para no empezar.",
+     "That way, tomorrow my lazy brain won't have any excuse not to start."
+    ],
+    [
+     "Ese pequeño acto de voluntad a las siete de la mañana te dará energía para el resto de tus retos diarios.",
+     "That small act of will at seven in the morning will give you energy for the rest of your daily challenges."
+    ],
+    [
+     "Si hoy fallaron, no pasa nada.",
+     "If you failed today, it's all right."
+    ]
+   ],
+   "tip": "si 바로 뒤에는 미래형을 쓰지 않아요: Si quieres…(O) / Si querrás…(X). tener → tendr-, decir → dir- 같은 불규칙 어간은 미래와 조건법에 똑같이 써요."
+  },
+  {
+   "title": "⑦ 감탄문과 비교 — ¡Qué… tan…! / más… que / tan… que / el mayor",
+   "lead": "<b>¡Qué + 명사 + tan + 형용사!</b>는 '참 ~한 …이네!', <b>más/menos… que</b>는 비교, <b>tan… que</b>는 '너무 ~해서 …하다', <b>el/la más…, el mayor, la mejor</b>는 최상급이에요.",
+   "table": {
+    "head": [
+     "pattern",
+     "example",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "¡Qué + n. + tan + adj.!",
+      "¡Qué frase tan real!",
+      "What a true phrase!"
+     ],
+     [
+      "¡Qué + adj.!",
+      "¡Qué inteligente!",
+      "How clever!"
+     ],
+     [
+      "más + adj. + que",
+      "más fácil … que",
+      "easier than"
+     ],
+     [
+      "mejor que",
+      "mejor que nada",
+      "better than nothing"
+     ],
+     [
+      "tan + adj. + que",
+      "tan pequeño que",
+      "so small that"
+     ],
+     [
+      "el/la + mayor / mejor",
+      "el mayor costo / la mejor gimnasia",
+      "the biggest cost / the best gymnastics"
+     ]
+    ]
+   },
+   "examples": [
+    [
+     "¡Qué hábito tan extraño!",
+     "What a strange habit!"
+    ],
+    [
+     "Es más fácil mirar fotos de amigos que levantarse a preparar un buen café, ¿verdad?",
+     "It's easier to look at friends' photos than to get up and make a good coffee, right?"
+    ],
+    [
+     "Las pruebas son mejores que las palabras.",
+     "Proof is better than words."
+    ],
+    [
+     "Por eso, el primer paso es empezar con algo tan pequeño que no puedas decir que no.",
+     "That's why the first step is to start with something so small that you can't say no."
+    ],
+    [
+     "Perder la confianza en uno mismo es el mayor costo de los malos hábitos.",
+     "Losing confidence in yourself is the biggest cost of bad habits."
+    ],
+    [
+     "Una página es mejor que un libro cerrado en la estantería.",
+     "One page is better than a closed book on the shelf."
+    ]
+   ],
+   "tip": "bueno → mejor, grande → mayor는 불규칙 비교급이에요. 'nos cansa más que el descanso activo'처럼 동사 뒤의 más que는 '~보다 더 (많이)'예요."
+  }
+ ],
+ "phrases": [
+  [
+   "Así es.",
+   "That's right."
+  ],
+  [
+   "Yo sé de qué hablas.",
+   "I know what you're talking about."
+  ],
+  [
+   "¿De verdad?",
+   "Really?"
+  ],
+  [
+   "Eso nos pasa a todos.",
+   "That happens to all of us."
+  ],
+  [
+   "Tienes razón.",
+   "You're right."
+  ],
+  [
+   "Y ya está.",
+   "And that's that."
+  ],
+  [
+   "¿Y tú qué piensas?",
+   "And what do you think?"
+  ],
+  [
+   "Esa es la clave.",
+   "That's the key."
+  ],
+  [
+   "Me encanta esa metáfora.",
+   "I love that metaphor."
+  ],
+  [
+   "¿Qué quieres decir con…?",
+   "What do you mean by…?"
+  ],
+  [
+   "Hablando en serio…",
+   "Seriously, though…"
+  ],
+  [
+   "O mejor aún…",
+   "Or better still…"
+  ],
+  [
+   "No al revés.",
+   "Not the other way around."
+  ],
+  [
+   "¿Te refieres a…?",
+   "Do you mean…?"
+  ],
+  [
+   "Lo voy a hacer hoy mismo.",
+   "I'm going to do it this very day."
+  ],
+  [
+   "No pasa nada.",
+   "It's all right. / No big deal."
+  ],
+  [
+   "¿Se puede saber?",
+   "May we know?"
+  ],
+  [
+   "No podría haberlo dicho mejor.",
+   "I couldn't have said it better."
+  ],
+  [
+   "Un minuto es mejor que nada.",
+   "One minute is better than nothing."
+  ],
+  [
+   "Cuídense mucho.",
+   "Take good care of yourselves."
+  ]
+ ],
+ "vocab": [
+  {
+   "es": "el hábito",
+   "ko": "habit",
+   "ex": "Vamos a hablar sobre los hábitos y la identidad, esa conexión invisible entre lo que hacemos cada mañana y quiénes somos como personas.",
+   "exKo": "We're going to talk about habits and identity, that invisible connection between what we do every morning and who we are as people."
+  },
+  {
+   "es": "la identidad",
+   "ko": "identity",
+   "ex": "Punto número uno, la identidad no es fija.",
+   "exKo": "Point number one: identity is not fixed."
+  },
+  {
+   "es": "el despertador",
+   "ko": "alarm clock",
+   "ex": "Esta mañana, cuando sonó mi despertador, sentí que mi identidad era «persona que quiere dormir diez horas más» y no quería salir de la cama.",
+   "exKo": "This morning, when my alarm went off, I felt that my identity was \"person who wants to sleep ten more hours,\" and I didn't want to get out of bed."
+  },
+  {
+   "es": "la rutina",
+   "ko": "routine",
+   "ex": "Cuéntanos, ¿cómo fue tu rutina de hoy antes de venir aquí al estudio?",
+   "exKo": "Tell us, what was your routine like today before coming here to the studio?"
+  },
+  {
+   "es": "acostarse",
+   "ko": "to go to bed",
+   "ex": "Me sentía cansada porque anoche me acosté tarde.",
+   "exKo": "I was feeling tired because I went to bed late last night."
+  },
+  {
+   "es": "la trampa",
+   "ko": "trap",
+   "ex": "Es la trampa de la gratificación instantánea.",
+   "exKo": "It's the trap of instant gratification."
+  },
+  {
+   "es": "la gratificación instantánea",
+   "ko": "instant gratification",
+   "ex": "Es la trampa de la gratificación instantánea.",
+   "exKo": "It's the trap of instant gratification."
+  },
+  {
+   "es": "la falta de energía",
+   "ko": "lack of energy",
+   "ex": "Antes de entender esto de los hábitos, yo pensaba que mi falta de energía era genética.",
+   "exKo": "Before I understood this whole thing about habits, I used to think my lack of energy was genetic."
+  },
+  {
+   "es": "grabado en piedra",
+   "ko": "set in stone",
+   "ex": "Ese es el primer error, creer que nuestra identidad está grabada en piedra, pensar que somos de una manera y que no podemos cambiar nuestras acciones.",
+   "exKo": "That's the first mistake: believing that our identity is set in stone, thinking that we are a certain way and can't change our actions."
+  },
+  {
+   "es": "el fallo",
+   "ko": "failure, mistake",
+   "ex": "¿Por qué crees que nos definimos por nuestros fallos en lugar de por nuestro potencial de cambio?",
+   "exKo": "Why do you think we define ourselves by our failures instead of by our potential for change?"
+  },
+  {
+   "es": "en lugar de",
+   "ko": "instead of",
+   "ex": "¿Y cómo te sentiste después de limpiar en lugar de estudiar, Sofía?",
+   "exKo": "And how did you feel after cleaning instead of studying, Sofía?"
+  },
+  {
+   "es": "automático",
+   "ko": "automatic",
+   "ex": "Creo que es porque los hábitos son automáticos.",
+   "exKo": "I think it's because habits are automatic."
+  },
+  {
+   "es": "darse cuenta de",
+   "ko": "to realize",
+   "ex": "Ayer me di cuenta de que como galletas mientras trabajo sin tener hambre.",
+   "exKo": "Yesterday I realized that I eat cookies while I work without being hungry."
+  },
+  {
+   "es": "la galleta",
+   "ko": "cookie, biscuit",
+   "ex": "Ayer me di cuenta de que como galletas mientras trabajo sin tener hambre.",
+   "exKo": "Yesterday I realized that I eat cookies while I work without being hungry."
+  },
+  {
+   "es": "la alimentación",
+   "ko": "diet, eating habits",
+   "ex": "Y al comer galletas cada día, tu cerebro empieza a creer la identidad de «persona que no cuida su alimentación».",
+   "exKo": "And by eating cookies every day, your brain starts to believe the identity of \"person who doesn't watch what they eat.\""
+  },
+  {
+   "es": "el círculo vicioso",
+   "ko": "vicious circle",
+   "ex": "Mi cerebro es el rey de los círculos viciosos.",
+   "exKo": "My brain is the king of vicious circles."
+  },
+  {
+   "es": "el esfuerzo mental",
+   "ko": "mental effort",
+   "ex": "Entonces quería estudiar español por la tarde, pero terminé limpiando la casa para evitar el esfuerzo mental.",
+   "exKo": "So I wanted to study Spanish in the afternoon, but I ended up cleaning the house to avoid the mental effort."
+  },
+  {
+   "es": "huir",
+   "ko": "to run away, to flee",
+   "ex": "¿Te sentiste productiva o sentiste que habías huido de tu meta?",
+   "exKo": "Did you feel productive, or did you feel you had run away from your goal?"
+  },
+  {
+   "es": "la meta",
+   "ko": "goal",
+   "ex": "Limpiar es bueno, pero mi verdadera meta es hablar español con fluidez.",
+   "exKo": "Cleaning is good, but my real goal is to speak Spanish fluently."
+  },
+  {
+   "es": "con fluidez",
+   "ko": "fluently",
+   "ex": "Limpiar es bueno, pero mi verdadera meta es hablar español con fluidez.",
+   "exKo": "Cleaning is good, but my real goal is to speak Spanish fluently."
+  },
+  {
+   "es": "el voto",
+   "ko": "vote",
+   "ex": "Cada acción que realizas es un voto para el tipo de persona en la que te quieres convertir.",
+   "exKo": "Every action you take is a vote for the type of person you want to become."
+  },
+  {
+   "es": "convertirse en",
+   "ko": "to become, to turn into",
+   "ex": "Cada acción que realizas es un voto para el tipo de persona en la que te quieres convertir.",
+   "exKo": "Every action you take is a vote for the type of person you want to become."
+  },
+  {
+   "es": "las elecciones",
+   "ko": "election(s)",
+   "ex": "No necesitas ser perfecto, solo ganar las elecciones.",
+   "exKo": "You don't need to be perfect, just win the election."
+  },
+  {
+   "es": "saludable",
+   "ko": "healthy",
+   "ex": "Significa que si tengo diez hábitos buenos y tres malos, mi identidad de persona saludable gana.",
+   "exKo": "It means that if I have ten good habits and three bad ones, my identity as a healthy person wins."
+  },
+  {
+   "es": "la mayoría simple",
+   "ko": "simple majority",
+   "ex": "Busca la mayoría simple.",
+   "exKo": "Look for a simple majority."
+  },
+  {
+   "es": "castigarse",
+   "ko": "to punish oneself",
+   "ex": "A veces nos castigamos mucho por un solo error.",
+   "exKo": "Sometimes we punish ourselves a lot for a single mistake."
+  },
+  {
+   "es": "el fracasado / la fracasada",
+   "ko": "failure (person)",
+   "ex": "Por ejemplo, ayer no hice ejercicio y me sentí como una fracasada.",
+   "exKo": "For example, yesterday I didn't exercise and I felt like a failure."
+  },
+  {
+   "es": "el milagro",
+   "ko": "miracle",
+   "ex": "Antes la gente pensaba que para cambiar de vida necesitabas un milagro o mucha suerte.",
+   "exKo": "People used to think that to change your life you needed a miracle or a lot of luck."
+  },
+  {
+   "es": "animal de costumbres",
+   "ko": "creature of habit",
+   "ex": "Mi abuela siempre dice que somos animales de costumbres.",
+   "exKo": "My grandmother always says that we are creatures of habit."
+  },
+  {
+   "es": "estar de buen humor",
+   "ko": "to be in a good mood",
+   "ex": "Ella se levanta a la misma hora, desayuna lo mismo y siempre está de buen humor.",
+   "exKo": "She gets up at the same time, has the same breakfast, and is always in a good mood."
+  },
+  {
+   "es": "sabio",
+   "ko": "wise",
+   "ex": "Tu abuela es muy sabia.",
+   "exKo": "Your grandmother is very wise."
+  },
+  {
+   "es": "ahorrar",
+   "ko": "to save",
+   "ex": "¿Que los hábitos nos ahorran energía mental porque no tenemos que elegir constantemente?",
+   "exKo": "That habits save us mental energy because we don't have to choose constantly?"
+  },
+  {
+   "es": "las zapatillas",
+   "ko": "sneakers, trainers",
+   "ex": "Simplemente te pones las zapatillas y vas.",
+   "exKo": "You simply put on your sneakers and go."
+  },
+  {
+   "es": "automatizar",
+   "ko": "to automate",
+   "ex": "Me gustaría automatizar más mi estudio de español.",
+   "exKo": "I'd like to automate my Spanish study more."
+  },
+  {
+   "es": "una hora fija",
+   "ko": "a fixed time",
+   "ex": "Ponle una hora fija, Sofía.",
+   "exKo": "Give it a fixed time, Sofía."
+  },
+  {
+   "es": "obediente",
+   "ko": "obedient",
+   "ex": "Espero que mi cerebro sea obediente.",
+   "exKo": "I hope my brain is obedient."
+  },
+  {
+   "es": "el fracaso",
+   "ko": "failure",
+   "ex": "Si dices: «Estoy intentando aprender español», dejas la puerta abierta al fracaso.",
+   "exKo": "If you say, \"I'm trying to learn Spanish,\" you leave the door open to failure."
+  },
+  {
+   "es": "lograr",
+   "ko": "to achieve, to manage to",
+   "ex": "Me puse muy nerviosa, pero logré presentarme.",
+   "exKo": "I got very nervous, but I managed to introduce myself."
+  },
+  {
+   "es": "fortalecer",
+   "ko": "to strengthen",
+   "ex": "¿Y qué debería decir un estudiante de nivel B1 para fortalecer su identidad y su confianza hoy mismo?",
+   "exKo": "And what should a B1-level student say to strengthen their identity and confidence this very day?"
+  },
+  {
+   "es": "la confianza",
+   "ko": "confidence, trust",
+   "ex": "Perder la confianza en uno mismo es el mayor costo de los malos hábitos.",
+   "exKo": "Losing confidence in yourself is the biggest cost of bad habits."
+  },
+  {
+   "es": "la afirmación",
+   "ko": "statement, affirmation",
+   "ex": "Es una afirmación de presente, no de futuro.",
+   "exKo": "It's a statement about the present, not the future."
+  },
+  {
+   "es": "el vecino",
+   "ko": "neighbor",
+   "ex": "Ayer hablé con un vecino nuevo que es de Colombia.",
+   "exKo": "Yesterday I talked with a new neighbor who is from Colombia."
+  },
+  {
+   "es": "ponerse nervioso",
+   "ko": "to get nervous",
+   "ex": "Me puse muy nerviosa, pero logré presentarme.",
+   "exKo": "I got very nervous, but I managed to introduce myself."
+  },
+  {
+   "es": "el hablante",
+   "ko": "speaker",
+   "ex": "Sentí que mi identidad de hablante de español creció.",
+   "exKo": "I felt that my identity as a Spanish speaker grew."
+  },
+  {
+   "es": "la prueba",
+   "ko": "proof, evidence",
+   "ex": "Cada vez que hablas le das una prueba a tu cerebro de que realmente eres esa persona.",
+   "exKo": "Every time you speak, you give your brain proof that you really are that person."
+  },
+  {
+   "es": "vacío",
+   "ko": "empty",
+   "ex": "Cuando alguien dice que quiere ser escritor, pero nunca escribe, se siente vacío.",
+   "exKo": "When someone says they want to be a writer but never writes, they feel empty."
+  },
+  {
+   "es": "al revés",
+   "ko": "the other way around",
+   "ex": "Dicen que la identidad es el resultado de tus hábitos, no al revés.",
+   "exKo": "They say that identity is the result of your habits, not the other way around."
+  },
+  {
+   "es": "exitoso",
+   "ko": "successful",
+   "ex": "No esperes a sentirte exitoso para tener buenos hábitos.",
+   "exKo": "Don't wait until you feel successful to have good habits."
+  },
+  {
+   "es": "el éxito",
+   "ko": "success",
+   "ex": "Ten los hábitos y el éxito llegará solo.",
+   "exKo": "Have the habits, and success will come on its own."
+  },
+  {
+   "es": "la inspiración",
+   "ko": "inspiration",
+   "ex": "Antes yo vivía esperando la inspiración.",
+   "exKo": "I used to live waiting for inspiration."
+  },
+  {
+   "es": "el aficionado",
+   "ko": "amateur",
+   "ex": "Sí, la gente espera estar inspirada para estudiar o para correr, pero la inspiración es para los aficionados.",
+   "exKo": "Yes, people wait to be inspired to study or to run, but inspiration is for amateurs."
+  },
+  {
+   "es": "tener ganas de",
+   "ko": "to feel like (doing)",
+   "ex": "Si no tenía ganas de pintar, no pintaba.",
+   "exKo": "If I didn't feel like painting, I didn't paint."
+  },
+  {
+   "es": "débil",
+   "ko": "weak",
+   "ex": "Mi identidad de artista era muy débil y frágil.",
+   "exKo": "My identity as an artist was very weak and fragile."
+  },
+  {
+   "es": "semanal",
+   "ko": "weekly",
+   "ex": "Este hábito semanal ha construido una parte de mí que antes no existía.",
+   "exKo": "This weekly habit has built a part of me that didn't exist before."
+  },
+  {
+   "es": "seguro",
+   "ko": "confident, sure",
+   "ex": "Me siento mucho más segura frente al micrófono ahora.",
+   "exKo": "I feel much more confident in front of the microphone now."
+  },
+  {
+   "es": "el hispanohablante",
+   "ko": "Spanish speaker",
+   "ex": "Si escuchan Easy Spanish cada día mientras van al trabajo, su identidad de hispanohablantes se fortalece.",
+   "exKo": "If they listen to Easy Spanish every day on their way to work, their identity as Spanish speakers gets stronger."
+  },
+  {
+   "es": "el tiempo libre",
+   "ko": "free time",
+   "ex": "Me gustaría cambiar mi relación con el tiempo libre.",
+   "exKo": "I'd like to change my relationship with free time."
+  },
+  {
+   "es": "el descanso",
+   "ko": "rest",
+   "ex": "Es normal, queremos descansar, pero a veces el descanso pasivo, mirar pantallas, nos cansa más que el descanso activo, caminar o leer.",
+   "exKo": "It's normal, we want to rest, but sometimes passive rest, looking at screens, tires us more than active rest, walking or reading."
+  },
+  {
+   "es": "la pantalla",
+   "ko": "screen",
+   "ex": "Es normal, queremos descansar, pero a veces el descanso pasivo, mirar pantallas, nos cansa más que el descanso activo, caminar o leer.",
+   "exKo": "It's normal, we want to rest, but sometimes passive rest, looking at screens, tires us more than active rest, walking or reading."
+  },
+  {
+   "es": "la distracción",
+   "ko": "distraction",
+   "ex": "Es una distracción.",
+   "exKo": "It's a distraction."
+  },
+  {
+   "es": "romper un hábito",
+   "ko": "to break a habit",
+   "ex": "Para romper ese hábito, tienes que hacerlo difícil.",
+   "exKo": "To break that habit, you have to make it difficult."
+  },
+  {
+   "es": "la habitación",
+   "ko": "room",
+   "ex": "Deja el móvil en otra habitación.",
+   "exKo": "Leave your phone in another room."
+  },
+  {
+   "es": "el obstáculo",
+   "ko": "obstacle",
+   "ex": "¿Te refieres a poner obstáculos entre nosotros y nuestros malos hábitos para que nos dé pereza hacerlos?",
+   "exKo": "Do you mean putting obstacles between us and our bad habits so that we can't be bothered to do them?"
+  },
+  {
+   "es": "dar pereza",
+   "ko": "to feel too lazy to, can't be bothered",
+   "ex": "¿Te refieres a poner obstáculos entre nosotros y nuestros malos hábitos para que nos dé pereza hacerlos?",
+   "exKo": "Do you mean putting obstacles between us and our bad habits so that we can't be bothered to do them?"
+  },
+  {
+   "es": "los dulces",
+   "ko": "sweets, candy",
+   "ex": "Si quieres comer menos dulces, no los compres.",
+   "exKo": "If you want to eat fewer sweets, don't buy them."
+  },
+  {
+   "es": "por impulso",
+   "ko": "on impulse",
+   "ex": "Si no están en la cocina, es mucho más difícil que te los comas por impulso.",
+   "exKo": "If they aren't in the kitchen, it's much harder for you to eat them on impulse."
+  },
+  {
+   "es": "los auriculares",
+   "ko": "headphones, earphones",
+   "ex": "Si quieres estudiar español por la mañana, deja tus auriculares y tu libro preparado sobre la mesa la noche anterior.",
+   "exKo": "If you want to study Spanish in the morning, leave your headphones and your book ready on the table the night before."
+  },
+  {
+   "es": "perezoso",
+   "ko": "lazy",
+   "ex": "Así mañana mi cerebro perezoso no tendrá ninguna excusa para no empezar.",
+   "exKo": "That way, tomorrow my lazy brain won't have any excuse not to start."
+  },
+  {
+   "es": "la excusa",
+   "ko": "excuse",
+   "ex": "Así mañana mi cerebro perezoso no tendrá ninguna excusa para no empezar.",
+   "exKo": "That way, tomorrow my lazy brain won't have any excuse not to start."
+  },
+  {
+   "es": "promedio",
+   "ko": "average",
+   "ex": "La gente promedio piensa que un solo día no importa.",
+   "exKo": "Average people think that a single day doesn't matter."
+  },
+  {
+   "es": "la pieza del puzle",
+   "ko": "piece of the puzzle",
+   "ex": "La gente extraordinaria sabe que cada día es una pieza del puzle.",
+   "exKo": "Extraordinary people know that each day is a piece of the puzzle."
+  },
+  {
+   "es": "cumplir una promesa",
+   "ko": "to keep a promise",
+   "ex": "Te dices a ti misma: «Soy alguien que no cumple sus promesas».",
+   "exKo": "You tell yourself, \"I'm someone who doesn't keep their promises.\""
+  },
+  {
+   "es": "doloroso",
+   "ko": "painful",
+   "ex": "Eso es lo más doloroso.",
+   "exKo": "That's the most painful part."
+  },
+  {
+   "es": "el costo",
+   "ko": "cost",
+   "ex": "Perder la confianza en uno mismo es el mayor costo de los malos hábitos.",
+   "exKo": "Losing confidence in yourself is the biggest cost of bad habits."
+  },
+  {
+   "es": "el chiste",
+   "ko": "joke",
+   "ex": "Parece casi un chiste.",
+   "exKo": "It almost sounds like a joke."
+  },
+  {
+   "es": "el lector / la lectora",
+   "ko": "reader",
+   "ex": "¿De verdad leer una página al día puede construir una identidad de lectora experta?",
+   "exKo": "Can reading one page a day really build an identity as an expert reader?"
+  },
+  {
+   "es": "la lectura",
+   "ko": "reading",
+   "ex": "Al principio lo importante no es la lectura, es el hábito de abrir el libro.",
+   "exKo": "At first, the important thing isn't the reading, it's the habit of opening the book."
+  },
+  {
+   "es": "el intercambio",
+   "ko": "exchange",
+   "ex": "Es un intercambio de energía maravilloso.",
+   "exKo": "It's a wonderful exchange of energy."
+  },
+  {
+   "es": "frustrarse",
+   "ko": "to get frustrated",
+   "ex": "Muchos oyentes se frustran porque quieren entender películas completas en español desde el primer mes.",
+   "exKo": "Many listeners get frustrated because they want to understand whole movies in Spanish from the first month."
+  },
+  {
+   "es": "la presión",
+   "ko": "pressure",
+   "ex": "Es demasiada presión.",
+   "exKo": "It's too much pressure."
+  },
+  {
+   "es": "despreciar",
+   "ko": "to look down on, to despise",
+   "ex": "No desprecien los comienzos pequeños.",
+   "exKo": "Don't look down on small beginnings."
+  },
+  {
+   "es": "el roble",
+   "ko": "oak",
+   "ex": "Los robles más gigantes del bosque empezaron siendo una semilla minúscula enterrada en el suelo.",
+   "exKo": "The most gigantic oaks in the forest started out as a tiny seed buried in the ground."
+  },
+  {
+   "es": "la semilla",
+   "ko": "seed",
+   "ex": "Los robles más gigantes del bosque empezaron siendo una semilla minúscula enterrada en el suelo.",
+   "exKo": "The most gigantic oaks in the forest started out as a tiny seed buried in the ground."
+  },
+  {
+   "es": "la conexión neuronal",
+   "ko": "neural connection",
+   "ex": "Creo que siempre queda un recuerdo, pero los hábitos nuevos crean nuevas conexiones neuronales.",
+   "exKo": "I think a memory always remains, but new habits create new neural connections."
+  },
+  {
+   "es": "remodelar",
+   "ko": "to reshape, to remodel",
+   "ex": "Es increíble pensar que tenemos el poder de remodelar nuestro cerebro a través de nuestras acciones diarias.",
+   "exKo": "It's incredible to think that we have the power to reshape our brain through our daily actions."
+  },
+  {
+   "es": "a través de",
+   "ko": "through",
+   "ex": "Es increíble pensar que tenemos el poder de remodelar nuestro cerebro a través de nuestras acciones diarias.",
+   "exKo": "It's incredible to think that we have the power to reshape our brain through our daily actions."
+  },
+  {
+   "es": "el regalo",
+   "ko": "gift",
+   "ex": "Es una responsabilidad y un regalo.",
+   "exKo": "It's a responsibility and a gift."
+  },
+  {
+   "es": "la gimnasia mental",
+   "ko": "mental gymnastics",
+   "ex": "Por eso, estudiar un idioma es la mejor gimnasia mental.",
+   "exKo": "That's why studying a language is the best mental gymnastics."
+  },
+  {
+   "es": "obligar",
+   "ko": "to force",
+   "ex": "Estás obligando a tu cerebro a ver el mundo de una forma nueva y diferente.",
+   "exKo": "You're forcing your brain to see the world in a new and different way."
+  },
+  {
+   "es": "la comodidad",
+   "ko": "comfort",
+   "ex": "No dejes que la comodidad de tu antigua identidad te robe esta oportunidad de crecer.",
+   "exKo": "Don't let the comfort of your old identity rob you of this opportunity to grow."
+  },
+  {
+   "es": "robar",
+   "ko": "to steal, to rob",
+   "ex": "No dejes que la comodidad de tu antigua identidad te robe esta oportunidad de crecer.",
+   "exKo": "Don't let the comfort of your old identity rob you of this opportunity to grow."
+  },
+  {
+   "es": "el consejo",
+   "ko": "advice",
+   "ex": "Me voy a aplicar ese consejo mañana.",
+   "exKo": "I'm going to apply that advice to myself tomorrow."
+  },
+  {
+   "es": "el desastre",
+   "ko": "disaster",
+   "ex": "Mateo, ¿qué consejo le darías a alguien que hoy siente que sus hábitos son un desastre y que su identidad es muy negativa?",
+   "exKo": "Mateo, what advice would you give to someone who feels today that their habits are a disaster and that their identity is very negative?"
+  },
+  {
+   "es": "el cuaderno",
+   "ko": "notebook",
+   "ex": "Puede ser escribir una sola frase en español en un cuaderno.",
+   "exKo": "It could be writing a single sentence in Spanish in a notebook."
+  },
+  {
+   "es": "juzgarse",
+   "ko": "to judge oneself",
+   "ex": "Voy a intentar no juzgarme por mis errores de la semana pasada y centrarme solo en mis éxitos de mañana.",
+   "exKo": "I'm going to try not to judge myself for last week's mistakes and to focus only on tomorrow's successes."
+  },
+  {
+   "es": "centrarse en",
+   "ko": "to focus on",
+   "ex": "Voy a intentar no juzgarme por mis errores de la semana pasada y centrarme solo en mis éxitos de mañana.",
+   "exKo": "I'm going to try not to judge myself for last week's mistakes and to focus only on tomorrow's successes."
+  },
+  {
+   "es": "el botón de posponer",
+   "ko": "snooze button",
+   "ex": "Quiero levantarme a la primera sin usar el botón de posponer del móvil.",
+   "exKo": "I want to get up at the first alarm without using the snooze button on my phone."
+  },
+  {
+   "es": "a la primera",
+   "ko": "at the first try, first time",
+   "ex": "Quiero levantarme a la primera sin usar el botón de posponer del móvil.",
+   "exKo": "I want to get up at the first alarm without using the snooze button on my phone."
+  },
+  {
+   "es": "la voluntad",
+   "ko": "will, willpower",
+   "ex": "Ese pequeño acto de voluntad a las siete de la mañana te dará energía para el resto de tus retos diarios.",
+   "exKo": "That small act of will at seven in the morning will give you energy for the rest of your daily challenges."
+  },
+  {
+   "es": "el reto",
+   "ko": "challenge",
+   "ex": "Ese pequeño acto de voluntad a las siete de la mañana te dará energía para el resto de tus retos diarios.",
+   "exKo": "That small act of will at seven in the morning will give you energy for the rest of your daily challenges."
+  },
+  {
+   "es": "la pincelada",
+   "ko": "brushstroke",
+   "ex": "Recuerden, queridos oyentes, sus hábitos son las pinceladas de su autorretrato.",
+   "exKo": "Remember, dear listeners, your habits are the brushstrokes of your self-portrait."
+  },
+  {
+   "es": "el autorretrato",
+   "ko": "self-portrait",
+   "ex": "Recuerden, queridos oyentes, sus hábitos son las pinceladas de su autorretrato.",
+   "exKo": "Remember, dear listeners, your habits are the brushstrokes of your self-portrait."
+  },
+  {
+   "es": "repasar",
+   "ko": "to review",
+   "ex": "Vamos a repasar por qué los hábitos son la base de quienes somos y de quienes seremos en el futuro.",
+   "exKo": "Let's review why habits are the foundation of who we are and who we will be in the future."
+  },
+  {
+   "es": "la constancia",
+   "ko": "consistency, perseverance",
+   "ex": "Un error no destruye una identidad, la constancia la construye.",
+   "exKo": "One mistake doesn't destroy an identity; consistency builds it."
+  },
+  {
+   "es": "el entorno",
+   "ko": "environment, surroundings",
+   "ex": "Diseñen su entorno para el éxito.",
+   "exKo": "Design your environment for success."
+  },
+  {
+   "es": "la estantería",
+   "ko": "shelf, bookcase",
+   "ex": "Una página es mejor que un libro cerrado en la estantería.",
+   "exKo": "One page is better than a closed book on the shelf."
+  },
+  {
+   "es": "el compromiso",
+   "ko": "commitment",
+   "ex": "Siento que mi compromiso con mi propia identidad ha crecido mucho en esta hora de conversación contigo, Mateo.",
+   "exKo": "I feel that my commitment to my own identity has grown a lot in this hour of conversation with you, Mateo."
+  },
+  {
+   "es": "la pereza",
+   "ko": "laziness",
+   "ex": "Todos estamos luchando nuestras propias batallas contra la pereza y la rutina aburrida.",
+   "exKo": "We are all fighting our own battles against laziness and boring routine."
+  },
+  {
+   "es": "orgulloso",
+   "ko": "proud",
+   "ex": "Quiero que mi versión de mañana esté muy orgullosa de mí.",
+   "exKo": "I want tomorrow's version of me to be very proud of me."
+  },
+  {
+   "es": "tener pendiente",
+   "ko": "to have (something) still to do",
+   "ex": "Y yo voy a leer ese libro que tengo pendiente con mucha ilusión.",
+   "exKo": "And I'm going to read that book I've been meaning to get to, with great excitement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "¿Cómo sentía Sofía su identidad esta mañana cuando sonó el despertador?",
+   "options": [
+    "Persona que quiere dormir diez horas más",
+    "Persona que se comunica en español",
+    "Persona que cuida su alimentación",
+    "Persona curiosa y global"
+   ],
+   "answer": 0,
+   "explain": "Sentí que mi identidad era «persona que quiere dormir diez horas más» y no quería salir de la cama. sonó는 sonar(울리다)의 단순과거, era·quería는 그때의 상태를 말하는 불완료과거예요."
+  },
+  {
+   "q": "¿Qué fue lo primero que hizo Sofía después de levantarse a las siete?",
+   "options": [
+    "Preparar un buen café",
+    "Limpiar la casa",
+    "Mirar el móvil durante veinte minutos",
+    "Hacer ejercicio"
+   ],
+   "answer": 2,
+   "explain": "Lo primero que hice fue mirar el móvil durante veinte minutos. 마테오는 이걸 'la trampa de la gratificación instantánea'(즉각적 만족의 함정)라고 해요. 집 청소는 스페인어 공부 대신 한 일이에요."
+  },
+  {
+   "q": "Según Mateo, ¿cuál es «el primer error»?",
+   "options": [
+    "Estudiar solo diez minutos",
+    "Creer que nuestra identidad está grabada en piedra",
+    "Mirar fotos de amigos",
+    "Acostarse tarde"
+   ],
+   "answer": 1,
+   "explain": "Ese es el primer error, creer que nuestra identidad está grabada en piedra. 'grabada en piedra'는 '돌에 새겨진', 곧 바꿀 수 없다는 뜻이에요. 과거분사 grabada가 여성 명사 identidad에 맞춰졌어요."
+  },
+  {
+   "q": "¿Qué hábito automático descubrió Sofía ayer?",
+   "options": [
+    "Come galletas mientras trabaja sin tener hambre",
+    "Bebe café por la noche",
+    "Mira videos mientras come",
+    "Llega tarde al estudio"
+   ],
+   "answer": 0,
+   "explain": "Ayer me di cuenta de que como galletas mientras trabajo sin tener hambre. darse cuenta de que는 '~라는 것을 깨닫다'예요. 여기 como는 '~처럼'이 아니라 comer(먹다)의 1인칭 현재형이에요."
+  },
+  {
+   "q": "Para Mateo, ¿qué es cada acción que realizas?",
+   "options": [
+    "Un milagro",
+    "Una excusa",
+    "Un obstáculo",
+    "Un voto para el tipo de persona en la que te quieres convertir"
+   ],
+   "answer": 3,
+   "explain": "Cada acción que realizas es un voto para el tipo de persona en la que te quieres convertir. No necesitas ser perfecto, solo ganar las elecciones — 완벽할 필요 없이 과반수(la mayoría simple)만 얻으면 돼요. convertirse en은 '~이 되다'예요."
+  },
+  {
+   "q": "¿Por qué la abuela de Sofía no tiene que decidir qué hacer cada mañana?",
+   "options": [
+    "Porque vive sola",
+    "Porque su hábito ya ha decidido por ella",
+    "Porque no trabaja",
+    "Porque Sofía la ayuda"
+   ],
+   "answer": 1,
+   "explain": "No tiene que decidir qué hacer cada mañana porque su hábito ya ha decidido por ella. ha decidido는 현재완료(haber + 과거분사)예요. 습관은 계속 고르지 않아도 되게 해서 정신 에너지를 아껴 줘요(nos ahorran energía mental)."
+  },
+  {
+   "q": "¿Qué frase recomienda Mateo en lugar de «Estoy intentando aprender español»?",
+   "options": [
+    "«Quiero aprender español algún día»",
+    "«No hablo español todavía»",
+    "«Soy una persona que se comunica en español»",
+    "«Voy a estudiar mañana»"
+   ],
+   "answer": 2,
+   "explain": "O mejor aún: «Soy una persona que se comunica en español». Es una afirmación de presente, no de futuro. 'Estoy intentando…'이라고 하면 실패에 문을 열어 두는 셈이라고(dejas la puerta abierta al fracaso) 해요."
+  },
+  {
+   "q": "¿Con quién habló Sofía ayer en español?",
+   "options": [
+    "Con su abuela",
+    "Con un escritor famoso",
+    "Con un profesor de México",
+    "Con un vecino nuevo que es de Colombia"
+   ],
+   "answer": 3,
+   "explain": "Ayer hablé con un vecino nuevo que es de Colombia. Me puse muy nerviosa, pero logré presentarme. ponerse + 형용사는 '~해지다', lograr + 동사원형은 '~해내다'예요."
+  },
+  {
+   "q": "Según Mateo, ¿para quiénes es la inspiración?",
+   "options": [
+    "Para los aficionados",
+    "Para los profesionales",
+    "Para los artistas",
+    "Para los oyentes"
+   ],
+   "answer": 0,
+   "explain": "La inspiración es para los aficionados. Los profesionales trabajan por hábito. 소피아도 예전에는 그리고 싶은 마음이 없으면 안 그렸다고(Si no tenía ganas de pintar, no pintaba) 해요 — 불완료과거로 예전의 습관을 말해요."
+  },
+  {
+   "q": "¿Qué aconseja Mateo para romper el hábito de mirar videos?",
+   "options": [
+    "Ver videos más cortos",
+    "Comprar otro móvil",
+    "Dejar el móvil en otra habitación",
+    "Estudiar por la noche"
+   ],
+   "answer": 2,
+   "explain": "Para romper ese hábito, tienes que hacerlo difícil. Deja el móvil en otra habitación. deja는 dejar의 tú 긍정 명령형이에요. 좋은 습관은 반대로 시작하기 쉽게(muy fáciles de empezar) 만들라고 해요."
+  },
+  {
+   "q": "¿Con qué puedes empezar si quieres leer, según Mateo?",
+   "options": [
+    "Con un libro al mes",
+    "Con solo una página",
+    "Con una hora al día",
+    "Con diez minutos de podcast"
+   ],
+   "answer": 1,
+   "explain": "¿Quieres leer? Lee solo una página. 처음에 중요한 건 읽기가 아니라 책을 펴는 습관이에요(es el hábito de abrir el libro). lee는 leer의 tú 명령형이에요."
+  },
+  {
+   "q": "¿Cuál es el primer éxito que Sofía quiere lograr mañana?",
+   "options": [
+    "Estudiar español a las seis",
+    "Ir al gimnasio a las ocho",
+    "Escribir una página",
+    "Levantarse a la primera sin usar el botón de posponer"
+   ],
+   "answer": 3,
+   "explain": "Quiero levantarme a la primera sin usar el botón de posponer del móvil. Quiero ser Sofía, la que se levanta cuando suena la música. a la primera는 '한 번에', querer + 동사원형은 '~하고 싶다'예요. 'a las seis'는 마테오가 제안한 공부 시간이에요."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Greetings and today's topic — habits and identity",
+   "lines": [
+    {
+     "t": 0.4,
+     "s": "M",
+     "es": "Bienvenidos a Easy Spanish Podcast.",
+     "ko": "Welcome to Easy Spanish Podcast."
+    },
+    {
+     "t": 3.8,
+     "s": "M",
+     "es": "Hola, hola a todos.",
+     "ko": "Hello, hello, everyone."
+    },
+    {
+     "t": 5.9,
+     "s": "M",
+     "es": "Bienvenidos a un nuevo y muy especial episodio de Easy Spanish Podcast.",
+     "ko": "Welcome to a new and very special episode of Easy Spanish Podcast."
+    },
+    {
+     "t": 12.4,
+     "s": "M",
+     "es": "Yo soy Mateo y estoy encantado de saludarlos hoy en este día tan bonito.",
+     "ko": "I'm Mateo, and I'm delighted to greet you today on such a lovely day."
+    },
+    {
+     "t": 18.2,
+     "s": "S",
+     "es": "Hola, Mateo.",
+     "ko": "Hi, Mateo."
+    },
+    {
+     "t": 19.2,
+     "s": "S",
+     "es": "Y por supuesto, hola a todos nuestros queridos oyentes en todo el mundo.",
+     "ko": "And of course, hello to all our dear listeners around the world."
+    },
+    {
+     "t": 24.6,
+     "s": "S",
+     "es": "Yo soy Sofía.",
+     "ko": "I'm Sofía."
+    },
+    {
+     "t": 25.6,
+     "s": "S",
+     "es": "Hoy vamos a hablar de un tema que realmente puede cambiar la forma en que ven su vida diaria.",
+     "ko": "Today we're going to talk about a topic that can really change the way you see your daily life."
+    },
+    {
+     "t": 31.5,
+     "s": "M",
+     "es": "Así es.",
+     "ko": "That's right."
+    },
+    {
+     "t": 32.1,
+     "s": "M",
+     "es": "Vamos a hablar sobre los hábitos y la identidad, esa conexión invisible entre lo que hacemos cada mañana y quiénes somos como personas.",
+     "ko": "We're going to talk about habits and identity, that invisible connection between what we do every morning and who we are as people."
+    }
+   ]
+  },
+  {
+   "title": "Sofía's morning — the trap of instant gratification",
+   "lines": [
+    {
+     "t": 42.0,
+     "s": "S",
+     "es": "¡Uf!",
+     "ko": "Phew!"
+    },
+    {
+     "t": 42.4,
+     "s": "S",
+     "es": "Yo sé de qué hablas, Mateo.",
+     "ko": "I know what you're talking about, Mateo."
+    },
+    {
+     "t": 44.4,
+     "s": "S",
+     "es": "Esta mañana, cuando sonó mi despertador, sentí que mi identidad era «persona que quiere dormir diez horas más» y no quería salir de la cama.",
+     "ko": "This morning, when my alarm went off, I felt that my identity was \"person who wants to sleep ten more hours,\" and I didn't want to get out of bed."
+    },
+    {
+     "t": 53.8,
+     "s": "M",
+     "es": "¿De verdad, Sofía?",
+     "ko": "Really, Sofía?"
+    },
+    {
+     "t": 55.0,
+     "s": "M",
+     "es": "Pero si tú siempre pareces tener mucha energía.",
+     "ko": "But you always seem to have so much energy."
+    },
+    {
+     "t": 58.4,
+     "s": "M",
+     "es": "Cuéntanos, ¿cómo fue tu rutina de hoy antes de venir aquí al estudio?",
+     "ko": "Tell us, what was your routine like today before coming here to the studio?"
+    },
+    {
+     "t": 62.9,
+     "s": "S",
+     "es": "Bueno, la verdad, me levanté a las siete.",
+     "ko": "Well, to be honest, I got up at seven."
+    },
+    {
+     "t": 65.2,
+     "s": "S",
+     "es": "Me sentía cansada porque anoche me acosté tarde.",
+     "ko": "I was feeling tired because I went to bed late last night."
+    },
+    {
+     "t": 68.4,
+     "s": "S",
+     "es": "Lo primero que hice fue mirar el móvil durante veinte minutos.",
+     "ko": "The first thing I did was look at my phone for twenty minutes."
+    },
+    {
+     "t": 72.5,
+     "s": "M",
+     "es": "Vaya, eso nos pasa a todos.",
+     "ko": "Wow, that happens to all of us."
+    },
+    {
+     "t": 74.7,
+     "s": "M",
+     "es": "Es la trampa de la gratificación instantánea.",
+     "ko": "It's the trap of instant gratification."
+    },
+    {
+     "t": 78.2,
+     "s": "M",
+     "es": "Es más fácil mirar fotos de amigos que levantarse a preparar un buen café, ¿verdad?",
+     "ko": "It's easier to look at friends' photos than to get up and make a good coffee, right?"
+    },
+    {
+     "t": 83.5,
+     "s": "S",
+     "es": "Tienes razón.",
+     "ko": "You're right."
+    },
+    {
+     "t": 84.4,
+     "s": "S",
+     "es": "Antes de entender esto de los hábitos, yo pensaba que mi falta de energía era genética.",
+     "ko": "Before I understood this whole thing about habits, I used to think my lack of energy was genetic."
+    },
+    {
+     "t": 90.4,
+     "s": "S",
+     "es": "Pensaba: «Bueno, soy una persona cansada y ya está».",
+     "ko": "I used to think, \"Well, I'm a tired person, and that's that.\""
+    }
+   ]
+  },
+  {
+   "title": "Identity is not set in stone — automatic habits",
+   "lines": [
+    {
+     "t": 94.1,
+     "s": "M",
+     "es": "Ese es el primer error, creer que nuestra identidad está grabada en piedra, pensar que somos de una manera y que no podemos cambiar nuestras acciones.",
+     "ko": "That's the first mistake: believing that our identity is set in stone, thinking that we are a certain way and can't change our actions."
+    },
+    {
+     "t": 103.5,
+     "s": "S",
+     "es": "¿Y tú qué piensas, Mateo?",
+     "ko": "And what do you think, Mateo?"
+    },
+    {
+     "t": 105.0,
+     "s": "S",
+     "es": "¿Por qué crees que nos definimos por nuestros fallos en lugar de por nuestro potencial de cambio?",
+     "ko": "Why do you think we define ourselves by our failures instead of by our potential for change?"
+    },
+    {
+     "t": 110.9,
+     "s": "M",
+     "es": "Creo que es porque los hábitos son automáticos.",
+     "ko": "I think it's because habits are automatic."
+    },
+    {
+     "t": 113.8,
+     "s": "M",
+     "es": "Hacemos el noventa por ciento de las cosas sin pensar.",
+     "ko": "We do ninety percent of things without thinking."
+    },
+    {
+     "t": 117.0,
+     "s": "M",
+     "es": "Por eso sentimos que somos así, sin control.",
+     "ko": "That's why we feel that's just how we are, with no control."
+    },
+    {
+     "t": 120.9,
+     "s": "S",
+     "es": "Hacer cosas sin pensar.",
+     "ko": "Doing things without thinking."
+    },
+    {
+     "t": 123.1,
+     "s": "S",
+     "es": "¡Qué frase tan real!",
+     "ko": "What a true phrase!"
+    },
+    {
+     "t": 124.3,
+     "s": "S",
+     "es": "Ayer me di cuenta de que como galletas mientras trabajo sin tener hambre.",
+     "ko": "Yesterday I realized that I eat cookies while I work without being hungry."
+    },
+    {
+     "t": 129.0,
+     "s": "S",
+     "es": "Es un hábito totalmente automático.",
+     "ko": "It's a totally automatic habit."
+    },
+    {
+     "t": 131.5,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 132.0,
+     "s": "M",
+     "es": "Y al comer galletas cada día, tu cerebro empieza a creer la identidad de «persona que no cuida su alimentación».",
+     "ko": "And by eating cookies every day, your brain starts to believe the identity of \"person who doesn't watch what they eat.\""
+    },
+    {
+     "t": 139.4,
+     "s": "M",
+     "es": "Es un círculo vicioso.",
+     "ko": "It's a vicious circle."
+    },
+    {
+     "t": 140.8,
+     "s": "S",
+     "es": "Mi cerebro es el rey de los círculos viciosos.",
+     "ko": "My brain is the king of vicious circles."
+    },
+    {
+     "t": 143.7,
+     "s": "S",
+     "es": "Entonces quería estudiar español por la tarde, pero terminé limpiando la casa para evitar el esfuerzo mental.",
+     "ko": "So I wanted to study Spanish in the afternoon, but I ended up cleaning the house to avoid the mental effort."
+    },
+    {
+     "t": 150.0,
+     "s": "M",
+     "es": "¿Y cómo te sentiste después de limpiar en lugar de estudiar, Sofía?",
+     "ko": "And how did you feel after cleaning instead of studying, Sofía?"
+    },
+    {
+     "t": 154.2,
+     "s": "M",
+     "es": "¿Te sentiste productiva o sentiste que habías huido de tu meta?",
+     "ko": "Did you feel productive, or did you feel you had run away from your goal?"
+    },
+    {
+     "t": 158.4,
+     "s": "S",
+     "es": "Me sentí un poco frustrada.",
+     "ko": "I felt a bit frustrated."
+    },
+    {
+     "t": 160.2,
+     "s": "S",
+     "es": "Limpiar es bueno, pero mi verdadera meta es hablar español con fluidez.",
+     "ko": "Cleaning is good, but my real goal is to speak Spanish fluently."
+    },
+    {
+     "t": 164.5,
+     "s": "S",
+     "es": "Sentí que no había dado un voto por mi identidad de estudiante.",
+     "ko": "I felt I hadn't cast a vote for my identity as a student."
+    }
+   ]
+  },
+  {
+   "title": "Every action is a vote — winning the election",
+   "lines": [
+    {
+     "t": 168.7,
+     "s": "M",
+     "es": "Esa es la clave.",
+     "ko": "That's the key."
+    },
+    {
+     "t": 169.8,
+     "s": "M",
+     "es": "Cada acción que realizas es un voto para el tipo de persona en la que te quieres convertir.",
+     "ko": "Every action you take is a vote for the type of person you want to become."
+    },
+    {
+     "t": 175.6,
+     "s": "M",
+     "es": "No necesitas ser perfecto, solo ganar las elecciones.",
+     "ko": "You don't need to be perfect, just win the election."
+    },
+    {
+     "t": 179.2,
+     "s": "S",
+     "es": "Ganar las elecciones.",
+     "ko": "Win the election."
+    },
+    {
+     "t": 180.8,
+     "s": "S",
+     "es": "Me encanta esa metáfora, Mateo.",
+     "ko": "I love that metaphor, Mateo."
+    },
+    {
+     "t": 183.1,
+     "s": "S",
+     "es": "Significa que si tengo diez hábitos buenos y tres malos, mi identidad de persona saludable gana.",
+     "ko": "It means that if I have ten good habits and three bad ones, my identity as a healthy person wins."
+    },
+    {
+     "t": 190.7,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 191.4,
+     "s": "M",
+     "es": "No busques el cien por cien de perfección.",
+     "ko": "Don't look for one hundred percent perfection."
+    },
+    {
+     "t": 193.9,
+     "s": "M",
+     "es": "Busca la mayoría simple.",
+     "ko": "Look for a simple majority."
+    },
+    {
+     "t": 195.8,
+     "s": "M",
+     "es": "Si hoy estudiaste diez minutos, has ganado el voto de hoy para ser bilingüe.",
+     "ko": "If you studied for ten minutes today, you've won today's vote for being bilingual."
+    },
+    {
+     "t": 201.1,
+     "s": "S",
+     "es": "Es muy motivador pensarlo así.",
+     "ko": "It's very motivating to think of it that way."
+    },
+    {
+     "t": 203.2,
+     "s": "S",
+     "es": "A veces nos castigamos mucho por un solo error.",
+     "ko": "Sometimes we punish ourselves a lot for a single mistake."
+    },
+    {
+     "t": 206.6,
+     "s": "S",
+     "es": "Por ejemplo, ayer no hice ejercicio y me sentí como una fracasada.",
+     "ko": "For example, yesterday I didn't exercise and I felt like a failure."
+    },
+    {
+     "t": 211.4,
+     "s": "M",
+     "es": "Antes la gente pensaba que para cambiar de vida necesitabas un milagro o mucha suerte.",
+     "ko": "People used to think that to change your life you needed a miracle or a lot of luck."
+    },
+    {
+     "t": 217.3,
+     "s": "M",
+     "es": "Ahora sabemos que solo necesitas cambiar tus rutinas pequeñas.",
+     "ko": "Now we know that you only need to change your small routines."
+    }
+   ]
+  },
+  {
+   "title": "Grandma's routine — habits save mental energy",
+   "lines": [
+    {
+     "t": 221.3,
+     "s": "S",
+     "es": "Mi abuela siempre dice que somos animales de costumbres.",
+     "ko": "My grandmother always says that we are creatures of habit."
+    },
+    {
+     "t": 225.0,
+     "s": "S",
+     "es": "Ella se levanta a la misma hora, desayuna lo mismo y siempre está de buen humor.",
+     "ko": "She gets up at the same time, has the same breakfast, and is always in a good mood."
+    },
+    {
+     "t": 230.0,
+     "s": "M",
+     "es": "Tu abuela es muy sabia.",
+     "ko": "Your grandmother is very wise."
+    },
+    {
+     "t": 231.5,
+     "s": "M",
+     "es": "Ella tiene una identidad muy sólida.",
+     "ko": "She has a very solid identity."
+    },
+    {
+     "t": 233.9,
+     "s": "M",
+     "es": "No tiene que decidir qué hacer cada mañana porque su hábito ya ha decidido por ella.",
+     "ko": "She doesn't have to decide what to do every morning because her habit has already decided for her."
+    },
+    {
+     "t": 239.4,
+     "s": "S",
+     "es": "¿Qué quieres decir con «decidir por ella»?",
+     "ko": "What do you mean by \"decided for her\"?"
+    },
+    {
+     "t": 242.1,
+     "s": "S",
+     "es": "¿Que los hábitos nos ahorran energía mental porque no tenemos que elegir constantemente?",
+     "ko": "That habits save us mental energy because we don't have to choose constantly?"
+    },
+    {
+     "t": 247.8,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 248.1,
+     "s": "M",
+     "es": "Si tienes el hábito de ir al gimnasio a las ocho, no te preguntas: «¿Voy hoy o no voy?».",
+     "ko": "If you have the habit of going to the gym at eight, you don't ask yourself, \"Am I going today or not?\""
+    },
+    {
+     "t": 254.0,
+     "s": "M",
+     "es": "Simplemente te pones las zapatillas y vas.",
+     "ko": "You simply put on your sneakers and go."
+    },
+    {
+     "t": 257.0,
+     "s": "S",
+     "es": "Me gustaría automatizar más mi estudio de español.",
+     "ko": "I'd like to automate my Spanish study more."
+    },
+    {
+     "t": 260.5,
+     "s": "S",
+     "es": "A veces pierdo mucha energía pensando si es mejor estudiar ahora o después de cenar.",
+     "ko": "Sometimes I waste a lot of energy thinking about whether it's better to study now or after dinner."
+    },
+    {
+     "t": 265.9,
+     "s": "M",
+     "es": "Ponle una hora fija, Sofía.",
+     "ko": "Give it a fixed time, Sofía."
+    },
+    {
+     "t": 267.7,
+     "s": "M",
+     "es": "Verás que después de dos semanas tu cerebro ya no protesta, se convierte en parte de quién eres.",
+     "ko": "You'll see that after two weeks your brain no longer protests; it becomes part of who you are."
+    },
+    {
+     "t": 273.8,
+     "s": "M",
+     "es": "Sofía, la que estudia a las seis.",
+     "ko": "Sofía, the one who studies at six."
+    }
+   ]
+  },
+  {
+   "title": "How we talk to ourselves — \"I am\" instead of \"I'm trying\"",
+   "lines": [
+    {
+     "t": 275.9,
+     "s": "S",
+     "es": "Espero que mi cerebro sea obediente.",
+     "ko": "I hope my brain is obedient."
+    },
+    {
+     "t": 278.5,
+     "s": "S",
+     "es": "Pero hablando en serio, Mateo, la identidad también viene de cómo nos hablamos, ¿no?",
+     "ko": "But seriously, Mateo, identity also comes from how we talk to ourselves, doesn't it?"
+    },
+    {
+     "t": 284.9,
+     "s": "M",
+     "es": "Influye muchísimo.",
+     "ko": "It has a huge influence."
+    },
+    {
+     "t": 286.3,
+     "s": "M",
+     "es": "Si dices: «Estoy intentando aprender español», dejas la puerta abierta al fracaso.",
+     "ko": "If you say, \"I'm trying to learn Spanish,\" you leave the door open to failure."
+    },
+    {
+     "t": 291.5,
+     "s": "M",
+     "es": "Te defines como alguien que aún no lo ha logrado.",
+     "ko": "You define yourself as someone who hasn't achieved it yet."
+    },
+    {
+     "t": 294.8,
+     "s": "S",
+     "es": "¿Y qué debería decir un estudiante de nivel B1 para fortalecer su identidad y su confianza hoy mismo?",
+     "ko": "And what should a B1-level student say to strengthen their identity and confidence this very day?"
+    },
+    {
+     "t": 302.4,
+     "s": "S",
+     "es": "¿Debería decir: «Soy un estudiante de español»?",
+     "ko": "Should they say, \"I am a student of Spanish\"?"
+    },
+    {
+     "t": 306.4,
+     "s": "M",
+     "es": "O mejor aún: «Soy una persona que se comunica en español».",
+     "ko": "Or better still: \"I am a person who communicates in Spanish.\""
+    },
+    {
+     "t": 310.8,
+     "s": "M",
+     "es": "Es una afirmación de presente, no de futuro.",
+     "ko": "It's a statement about the present, not the future."
+    },
+    {
+     "t": 314.3,
+     "s": "S",
+     "es": "Ayer hablé con un vecino nuevo que es de Colombia.",
+     "ko": "Yesterday I talked with a new neighbor who is from Colombia."
+    },
+    {
+     "t": 318.1,
+     "s": "S",
+     "es": "Me puse muy nerviosa, pero logré presentarme.",
+     "ko": "I got very nervous, but I managed to introduce myself."
+    },
+    {
+     "t": 321.5,
+     "s": "S",
+     "es": "Sentí que mi identidad de hablante de español creció.",
+     "ko": "I felt that my identity as a Spanish speaker grew."
+    },
+    {
+     "t": 325.7,
+     "s": "M",
+     "es": "Ese es el poder de la acción.",
+     "ko": "That's the power of action."
+    },
+    {
+     "t": 328.1,
+     "s": "M",
+     "es": "Cada vez que hablas le das una prueba a tu cerebro de que realmente eres esa persona.",
+     "ko": "Every time you speak, you give your brain proof that you really are that person."
+    },
+    {
+     "t": 334.1,
+     "s": "M",
+     "es": "Las pruebas son mejores que las palabras.",
+     "ko": "Proof is better than words."
+    },
+    {
+     "t": 337.0,
+     "s": "S",
+     "es": "He notado eso.",
+     "ko": "I've noticed that."
+    },
+    {
+     "t": 338.2,
+     "s": "S",
+     "es": "Cuando alguien dice que quiere ser escritor, pero nunca escribe, se siente vacío.",
+     "ko": "When someone says they want to be a writer but never writes, they feel empty."
+    },
+    {
+     "t": 344.7,
+     "s": "S",
+     "es": "Pero el que escribe una página al día se siente escritor de verdad.",
+     "ko": "But the one who writes a page a day feels like a real writer."
+    }
+   ]
+  },
+  {
+   "title": "Don't wait for inspiration — professionals work by habit",
+   "lines": [
+    {
+     "t": 349.8,
+     "s": "M",
+     "es": "Dicen que la identidad es el resultado de tus hábitos, no al revés.",
+     "ko": "They say that identity is the result of your habits, not the other way around."
+    },
+    {
+     "t": 354.7,
+     "s": "M",
+     "es": "No esperes a sentirte exitoso para tener buenos hábitos.",
+     "ko": "Don't wait until you feel successful to have good habits."
+    },
+    {
+     "t": 359.0,
+     "s": "M",
+     "es": "Ten los hábitos y el éxito llegará solo.",
+     "ko": "Have the habits, and success will come on its own."
+    },
+    {
+     "t": 362.3,
+     "s": "S",
+     "es": "¿Qué quieres decir con «sentirse exitoso»?",
+     "ko": "What do you mean by \"feeling successful\"?"
+    },
+    {
+     "t": 365.6,
+     "s": "S",
+     "es": "¿Que mucha gente espera a tener motivación para empezar a cambiar su rutina diaria?",
+     "ko": "That many people wait until they have motivation to start changing their daily routine?"
+    },
+    {
+     "t": 372.0,
+     "s": "M",
+     "es": "Sí, la gente espera estar inspirada para estudiar o para correr, pero la inspiración es para los aficionados.",
+     "ko": "Yes, people wait to be inspired to study or to run, but inspiration is for amateurs."
+    },
+    {
+     "t": 379.8,
+     "s": "M",
+     "es": "Los profesionales trabajan por hábito.",
+     "ko": "Professionals work out of habit."
+    },
+    {
+     "t": 382.6,
+     "s": "S",
+     "es": "Antes yo vivía esperando la inspiración.",
+     "ko": "I used to live waiting for inspiration."
+    },
+    {
+     "t": 385.7,
+     "s": "S",
+     "es": "Si no tenía ganas de pintar, no pintaba.",
+     "ko": "If I didn't feel like painting, I didn't paint."
+    },
+    {
+     "t": 388.9,
+     "s": "S",
+     "es": "Mi identidad de artista era muy débil y frágil.",
+     "ko": "My identity as an artist was very weak and fragile."
+    },
+    {
+     "t": 392.7,
+     "s": "M",
+     "es": "Ahora que grabamos este podcast cada semana, tu identidad de comunicadora es muy fuerte.",
+     "ko": "Now that we record this podcast every week, your identity as a communicator is very strong."
+    },
+    {
+     "t": 399.5,
+     "s": "M",
+     "es": "No importa si tienes un día malo, vienes y grabas.",
+     "ko": "It doesn't matter if you're having a bad day; you come and record."
+    },
+    {
+     "t": 403.3,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 404.2,
+     "s": "S",
+     "es": "Este hábito semanal ha construido una parte de mí que antes no existía.",
+     "ko": "This weekly habit has built a part of me that didn't exist before."
+    },
+    {
+     "t": 410.1,
+     "s": "S",
+     "es": "Me siento mucho más segura frente al micrófono ahora.",
+     "ko": "I feel much more confident in front of the microphone now."
+    },
+    {
+     "t": 414.7,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 415.4,
+     "s": "M",
+     "es": "Y lo mismo pasa con nuestros oyentes.",
+     "ko": "And the same thing happens with our listeners."
+    },
+    {
+     "t": 418.2,
+     "s": "M",
+     "es": "Si escuchan Easy Spanish cada día mientras van al trabajo, su identidad de hispanohablantes se fortalece.",
+     "ko": "If they listen to Easy Spanish every day on their way to work, their identity as Spanish speakers gets stronger."
+    }
+   ]
+  },
+  {
+   "title": "Free time — make bad habits hard and good habits easy",
+   "lines": [
+    {
+     "t": 426.0,
+     "s": "S",
+     "es": "Me gustaría cambiar mi relación con el tiempo libre.",
+     "ko": "I'd like to change my relationship with free time."
+    },
+    {
+     "t": 430.1,
+     "s": "S",
+     "es": "A veces uso mi tiempo libre para hábitos que no me ayudan a ser quien quiero ser.",
+     "ko": "Sometimes I use my free time for habits that don't help me be who I want to be."
+    },
+    {
+     "t": 435.8,
+     "s": "M",
+     "es": "Es normal, queremos descansar, pero a veces el descanso pasivo, mirar pantallas, nos cansa más que el descanso activo, caminar o leer.",
+     "ko": "It's normal, we want to rest, but sometimes passive rest, looking at screens, tires us more than active rest, walking or reading."
+    },
+    {
+     "t": 446.0,
+     "s": "S",
+     "es": "Ayer pasé dos horas mirando videos de casas que nunca voy a comprar.",
+     "ko": "Yesterday I spent two hours watching videos of houses I'm never going to buy."
+    },
+    {
+     "t": 451.7,
+     "s": "S",
+     "es": "Me sentí cansada y un poco triste al terminar.",
+     "ko": "I felt tired and a little sad when I finished."
+    },
+    {
+     "t": 455.6,
+     "s": "S",
+     "es": "¡Qué hábito tan extraño!",
+     "ko": "What a strange habit!"
+    },
+    {
+     "t": 457.6,
+     "s": "M",
+     "es": "Es una distracción.",
+     "ko": "It's a distraction."
+    },
+    {
+     "t": 459.3,
+     "s": "M",
+     "es": "El cerebro busca dopamina rápida.",
+     "ko": "The brain is looking for quick dopamine."
+    },
+    {
+     "t": 461.9,
+     "s": "M",
+     "es": "Para romper ese hábito, tienes que hacerlo difícil.",
+     "ko": "To break that habit, you have to make it difficult."
+    },
+    {
+     "t": 465.7,
+     "s": "M",
+     "es": "Deja el móvil en otra habitación.",
+     "ko": "Leave your phone in another room."
+    },
+    {
+     "t": 468.3,
+     "s": "S",
+     "es": "Hacerlo difícil.",
+     "ko": "Make it difficult."
+    },
+    {
+     "t": 469.5,
+     "s": "S",
+     "es": "¿Te refieres a poner obstáculos entre nosotros y nuestros malos hábitos para que nos dé pereza hacerlos?",
+     "ko": "Do you mean putting obstacles between us and our bad habits so that we can't be bothered to do them?"
+    },
+    {
+     "t": 477.5,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 478.6,
+     "s": "M",
+     "es": "Si quieres comer menos dulces, no los compres.",
+     "ko": "If you want to eat fewer sweets, don't buy them."
+    },
+    {
+     "t": 482.4,
+     "s": "M",
+     "es": "Si no están en la cocina, es mucho más difícil que te los comas por impulso.",
+     "ko": "If they aren't in the kitchen, it's much harder for you to eat them on impulse."
+    },
+    {
+     "t": 488.2,
+     "s": "S",
+     "es": "¡Qué inteligente!",
+     "ko": "How clever!"
+    },
+    {
+     "t": 489.6,
+     "s": "S",
+     "es": "Y para los hábitos buenos, supongo que es al revés.",
+     "ko": "And for good habits, I suppose it's the other way around."
+    },
+    {
+     "t": 493.5,
+     "s": "S",
+     "es": "Hay que hacerlos muy fáciles de empezar, ¿verdad?",
+     "ko": "You have to make them very easy to start, right?"
+    },
+    {
+     "t": 497.2,
+     "s": "M",
+     "es": "Sí.",
+     "ko": "Yes."
+    },
+    {
+     "t": 497.5,
+     "s": "M",
+     "es": "Si quieres estudiar español por la mañana, deja tus auriculares y tu libro preparado sobre la mesa la noche anterior.",
+     "ko": "If you want to study Spanish in the morning, leave your headphones and your book ready on the table the night before."
+    },
+    {
+     "t": 506.1,
+     "s": "S",
+     "es": "Lo voy a hacer hoy mismo.",
+     "ko": "I'm going to do it this very day."
+    },
+    {
+     "t": 508.3,
+     "s": "S",
+     "es": "Voy a preparar mi estación de español.",
+     "ko": "I'm going to set up my Spanish station."
+    },
+    {
+     "t": 511.6,
+     "s": "S",
+     "es": "Así mañana mi cerebro perezoso no tendrá ninguna excusa para no empezar.",
+     "ko": "That way, tomorrow my lazy brain won't have any excuse not to start."
+    }
+   ]
+  },
+  {
+   "title": "Small decisions — one day matters, start with one page",
+   "lines": [
+    {
+     "t": 517.0,
+     "s": "M",
+     "es": "Hablemos de las decisiones pequeñas.",
+     "ko": "Let's talk about small decisions."
+    },
+    {
+     "t": 519.7,
+     "s": "M",
+     "es": "La gente promedio piensa que un solo día no importa.",
+     "ko": "Average people think that a single day doesn't matter."
+    },
+    {
+     "t": 523.4,
+     "s": "M",
+     "es": "La gente extraordinaria sabe que cada día es una pieza del puzle.",
+     "ko": "Extraordinary people know that each day is a piece of the puzzle."
+    },
+    {
+     "t": 528.5,
+     "s": "S",
+     "es": "Yo antes decía: «Por un día que no estudie no pasa nada».",
+     "ko": "I used to say, \"Nothing will happen if I don't study for one day.\""
+    },
+    {
+     "t": 533.4,
+     "s": "S",
+     "es": "Pero ese día se convertía en una semana y luego en un mes de silencio.",
+     "ko": "But that day would turn into a week and then into a month of silence."
+    },
+    {
+     "t": 539.3,
+     "s": "M",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 540.0,
+     "s": "M",
+     "es": "Porque no solo pierdes el conocimiento, pierdes la confianza en tu identidad.",
+     "ko": "Because you don't just lose the knowledge, you lose confidence in your identity."
+    },
+    {
+     "t": 545.4,
+     "s": "M",
+     "es": "Te dices a ti misma: «Soy alguien que no cumple sus promesas».",
+     "ko": "You tell yourself, \"I'm someone who doesn't keep their promises.\""
+    },
+    {
+     "t": 550.2,
+     "s": "S",
+     "es": "Eso es lo más doloroso.",
+     "ko": "That's the most painful part."
+    },
+    {
+     "t": 552.1,
+     "s": "S",
+     "es": "Perder la confianza en uno mismo es el mayor costo de los malos hábitos.",
+     "ko": "Losing confidence in yourself is the biggest cost of bad habits."
+    },
+    {
+     "t": 558.0,
+     "s": "S",
+     "es": "Te sientes pequeña y sin poder real.",
+     "ko": "You feel small and without any real power."
+    },
+    {
+     "t": 561.0,
+     "s": "M",
+     "es": "Por eso, el primer paso es empezar con algo tan pequeño que no puedas decir que no.",
+     "ko": "That's why the first step is to start with something so small that you can't say no."
+    },
+    {
+     "t": 567.5,
+     "s": "M",
+     "es": "¿Quieres leer?",
+     "ko": "Do you want to read?"
+    },
+    {
+     "t": 568.7,
+     "s": "M",
+     "es": "Lee solo una página.",
+     "ko": "Read just one page."
+    },
+    {
+     "t": 570.2,
+     "s": "S",
+     "es": "¿Una página?",
+     "ko": "One page?"
+    },
+    {
+     "t": 571.1,
+     "s": "S",
+     "es": "Parece casi un chiste.",
+     "ko": "It almost sounds like a joke."
+    },
+    {
+     "t": 572.9,
+     "s": "S",
+     "es": "¿De verdad leer una página al día puede construir una identidad de lectora experta?",
+     "ko": "Can reading one page a day really build an identity as an expert reader?"
+    },
+    {
+     "t": 579.1,
+     "s": "M",
+     "es": "Al principio lo importante no es la lectura, es el hábito de abrir el libro.",
+     "ko": "At first, the important thing isn't the reading, it's the habit of opening the book."
+    },
+    {
+     "t": 584.4,
+     "s": "M",
+     "es": "Una vez que eres la persona que abre el libro cada día, lo demás es fácil.",
+     "ko": "Once you are the person who opens the book every day, the rest is easy."
+    },
+    {
+     "t": 589.4,
+     "s": "S",
+     "es": "Me gusta esa idea.",
+     "ko": "I like that idea."
+    },
+    {
+     "t": 591.0,
+     "s": "S",
+     "es": "Primero construyes el hábito y luego el hábito te construye a ti.",
+     "ko": "First you build the habit, and then the habit builds you."
+    },
+    {
+     "t": 596.4,
+     "s": "S",
+     "es": "Es un intercambio de energía maravilloso.",
+     "ko": "It's a wonderful exchange of energy."
+    },
+    {
+     "t": 599.5,
+     "s": "M",
+     "es": "Exactamente.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 600.5,
+     "s": "M",
+     "es": "Muchos oyentes se frustran porque quieren entender películas completas en español desde el primer mes.",
+     "ko": "Many listeners get frustrated because they want to understand whole movies in Spanish from the first month."
+    },
+    {
+     "t": 608.0,
+     "s": "M",
+     "es": "Es demasiada presión.",
+     "ko": "It's too much pressure."
+    },
+    {
+     "t": 609.6,
+     "s": "M",
+     "es": "Tienen que empezar por entender un minuto de este podcast.",
+     "ko": "They have to start by understanding one minute of this podcast."
+    },
+    {
+     "t": 614.1,
+     "s": "S",
+     "es": "Ese minuto es su victoria de hoy.",
+     "ko": "That minute is their victory for today."
+    },
+    {
+     "t": 616.9,
+     "s": "S",
+     "es": "Es su voto ganado para su nueva identidad cultural.",
+     "ko": "It's their vote won for their new cultural identity."
+    },
+    {
+     "t": 621.1,
+     "s": "M",
+     "es": "Así es.",
+     "ko": "That's right."
+    },
+    {
+     "t": 621.8,
+     "s": "M",
+     "es": "No desprecien los comienzos pequeños.",
+     "ko": "Don't look down on small beginnings."
+    },
+    {
+     "t": 625.0,
+     "s": "M",
+     "es": "Los robles más gigantes del bosque empezaron siendo una semilla minúscula enterrada en el suelo.",
+     "ko": "The most gigantic oaks in the forest started out as a tiny seed buried in the ground."
+    }
+   ]
+  },
+  {
+   "title": "Can identity change completely? — reshaping the brain",
+   "lines": [
+    {
+     "t": 631.9,
+     "s": "S",
+     "es": "¿Crees que nuestra identidad puede cambiar completamente o siempre queda algo de nuestra versión antigua y perezosa?",
+     "ko": "Do you think our identity can change completely, or does something of our old, lazy version always remain?"
+    },
+    {
+     "t": 640.8,
+     "s": "M",
+     "es": "Creo que siempre queda un recuerdo, pero los hábitos nuevos crean nuevas conexiones neuronales.",
+     "ko": "I think a memory always remains, but new habits create new neural connections."
+    },
+    {
+     "t": 647.0,
+     "s": "M",
+     "es": "Tu cerebro físicamente cambia cuando cambias tu rutina.",
+     "ko": "Your brain physically changes when you change your routine."
+    },
+    {
+     "t": 651.5,
+     "s": "S",
+     "es": "Es increíble pensar que tenemos el poder de remodelar nuestro cerebro a través de nuestras acciones diarias.",
+     "ko": "It's incredible to think that we have the power to reshape our brain through our daily actions."
+    },
+    {
+     "t": 659.5,
+     "s": "S",
+     "es": "Es una responsabilidad y un regalo.",
+     "ko": "It's a responsibility and a gift."
+    },
+    {
+     "t": 662.4,
+     "s": "M",
+     "es": "Totalmente.",
+     "ko": "Totally."
+    },
+    {
+     "t": 663.4,
+     "s": "M",
+     "es": "Por eso, estudiar un idioma es la mejor gimnasia mental.",
+     "ko": "That's why studying a language is the best mental gymnastics."
+    },
+    {
+     "t": 668.2,
+     "s": "M",
+     "es": "Estás obligando a tu cerebro a ver el mundo de una forma nueva y diferente.",
+     "ko": "You're forcing your brain to see the world in a new and different way."
+    },
+    {
+     "t": 673.7,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 674.5,
+     "s": "S",
+     "es": "Ahora, cuando veo un árbol, a veces pienso «árbol» antes que en mi propio idioma.",
+     "ko": "Now, when I see a tree, I sometimes think \"árbol\" before I think of it in my own language."
+    },
+    {
+     "t": 680.8,
+     "s": "S",
+     "es": "Mi identidad está cambiando de verdad.",
+     "ko": "My identity really is changing."
+    },
+    {
+     "t": 683.7,
+     "s": "M",
+     "es": "Tienes un mundo nuevo dentro de ti.",
+     "ko": "You have a new world inside you."
+    },
+    {
+     "t": 686.2,
+     "s": "M",
+     "es": "No dejes que la comodidad de tu antigua identidad te robe esta oportunidad de crecer.",
+     "ko": "Don't let the comfort of your old identity rob you of this opportunity to grow."
+    }
+   ]
+  },
+  {
+   "title": "Advice — one small action today",
+   "lines": [
+    {
+     "t": 692.3,
+     "s": "S",
+     "es": "Mateo, ¿qué consejo le darías a alguien que hoy siente que sus hábitos son un desastre y que su identidad es muy negativa?",
+     "ko": "Mateo, what advice would you give to someone who feels today that their habits are a disaster and that their identity is very negative?"
+    },
+    {
+     "t": 701.1,
+     "s": "M",
+     "es": "Le diría que no mire el pasado.",
+     "ko": "I'd tell them not to look at the past."
+    },
+    {
+     "t": 703.6,
+     "s": "M",
+     "es": "El pasado ya no existe.",
+     "ko": "The past no longer exists."
+    },
+    {
+     "t": 705.6,
+     "s": "M",
+     "es": "Que elija una sola acción pequeña para hoy.",
+     "ko": "To choose a single small action for today."
+    },
+    {
+     "t": 709.3,
+     "s": "M",
+     "es": "Una sola.",
+     "ko": "Just one."
+    },
+    {
+     "t": 710.2,
+     "s": "M",
+     "es": "Beber un vaso de agua o sonreír.",
+     "ko": "Drinking a glass of water, or smiling."
+    },
+    {
+     "t": 712.9,
+     "s": "S",
+     "es": "Puede ser escribir una sola frase en español en un cuaderno.",
+     "ko": "It could be writing a single sentence in Spanish in a notebook."
+    },
+    {
+     "t": 718.1,
+     "s": "S",
+     "es": "Una frase bonita sobre su día o sobre sus sueños futuros.",
+     "ko": "A nice sentence about their day or about their future dreams."
+    },
+    {
+     "t": 722.6,
+     "s": "M",
+     "es": "Sí, la identidad se construye con el ahora.",
+     "ko": "Yes, identity is built with the now."
+    },
+    {
+     "t": 726.0,
+     "s": "M",
+     "es": "No eres lo que fuiste ayer.",
+     "ko": "You are not what you were yesterday."
+    },
+    {
+     "t": 728.0,
+     "s": "M",
+     "es": "Eres lo que decides hacer en este preciso momento de tu vida.",
+     "ko": "You are what you decide to do at this precise moment of your life."
+    },
+    {
+     "t": 732.8,
+     "s": "S",
+     "es": "Me voy a aplicar ese consejo mañana.",
+     "ko": "I'm going to apply that advice to myself tomorrow."
+    },
+    {
+     "t": 735.6,
+     "s": "S",
+     "es": "Voy a intentar no juzgarme por mis errores de la semana pasada y centrarme solo en mis éxitos de mañana.",
+     "ko": "I'm going to try not to judge myself for last week's mistakes and to focus only on tomorrow's successes."
+    },
+    {
+     "t": 743.6,
+     "s": "M",
+     "es": "¿Y cuál será tu primer éxito de mañana, Sofía?",
+     "ko": "And what will your first success tomorrow be, Sofía?"
+    },
+    {
+     "t": 747.1,
+     "s": "M",
+     "es": "¿Se puede saber o es un secreto para tu propia motivación?",
+     "ko": "May we know, or is it a secret for your own motivation?"
+    },
+    {
+     "t": 752.3,
+     "s": "S",
+     "es": "Se puede saber.",
+     "ko": "You may know."
+    },
+    {
+     "t": 753.7,
+     "s": "S",
+     "es": "Quiero levantarme a la primera sin usar el botón de posponer del móvil.",
+     "ko": "I want to get up at the first alarm without using the snooze button on my phone."
+    },
+    {
+     "t": 759.3,
+     "s": "S",
+     "es": "Quiero ser Sofía, la que se levanta cuando suena la música.",
+     "ko": "I want to be Sofía, the one who gets up when the music plays."
+    },
+    {
+     "t": 764.0,
+     "s": "S",
+     "es": "Quiero levantarme a la primera sin usar el botón de posponer del móvil.",
+     "ko": "I want to get up at the first alarm without using the snooze button on my phone."
+    },
+    {
+     "t": 769.7,
+     "s": "S",
+     "es": "Quiero ser Sofía, la que se levanta cuando suena la música.",
+     "ko": "I want to be Sofía, the one who gets up when the music plays."
+    },
+    {
+     "t": 774.7,
+     "s": "M",
+     "es": "Eso es identidad pura.",
+     "ko": "That is pure identity."
+    },
+    {
+     "t": 776.6,
+     "s": "M",
+     "es": "Ese pequeño acto de voluntad a las siete de la mañana te dará energía para el resto de tus retos diarios.",
+     "ko": "That small act of will at seven in the morning will give you energy for the rest of your daily challenges."
+    },
+    {
+     "t": 782.6,
+     "s": "S",
+     "es": "Gracias, Mateo.",
+     "ko": "Thank you, Mateo."
+    },
+    {
+     "t": 783.6,
+     "s": "S",
+     "es": "Me siento con mucha más fuerza para ser la arquitecta de mi propia vida y de mi propio carácter.",
+     "ko": "I feel much stronger, ready to be the architect of my own life and my own character."
+    },
+    {
+     "t": 790.2,
+     "s": "M",
+     "es": "Recuerden, queridos oyentes, sus hábitos son las pinceladas de su autorretrato.",
+     "ko": "Remember, dear listeners, your habits are the brushstrokes of your self-portrait."
+    },
+    {
+     "t": 796.1,
+     "s": "M",
+     "es": "Elijan bien los colores y no tengan miedo de pintar.",
+     "ko": "Choose your colors well and don't be afraid to paint."
+    }
+   ]
+  },
+  {
+   "title": "Final summary — five points",
+   "lines": [
+    {
+     "t": 799.1,
+     "s": "S",
+     "es": "Vamos a hacer nuestro pequeño resumen final para que estas ideas se queden en nuestro vocabulario y en nuestra alma para siempre.",
+     "ko": "Let's do our little final summary so that these ideas stay in our vocabulary and in our soul forever."
+    },
+    {
+     "t": 807.6,
+     "s": "M",
+     "es": "Perfecto.",
+     "ko": "Perfect."
+    },
+    {
+     "t": 808.1,
+     "s": "M",
+     "es": "Vamos a repasar por qué los hábitos son la base de quienes somos y de quienes seremos en el futuro.",
+     "ko": "Let's review why habits are the foundation of who we are and who we will be in the future."
+    },
+    {
+     "t": 815.0,
+     "s": "S",
+     "es": "Punto número uno, la identidad no es fija.",
+     "ko": "Point number one: identity is not fixed."
+    },
+    {
+     "t": 818.7,
+     "s": "S",
+     "es": "Cambia con cada acción pequeña que realizamos de forma repetida.",
+     "ko": "It changes with every small action we carry out repeatedly."
+    },
+    {
+     "t": 823.7,
+     "s": "M",
+     "es": "Punto número dos, no busquen la perfección, busquen la mayoría de votos.",
+     "ko": "Point number two: don't look for perfection, look for the majority of votes."
+    },
+    {
+     "t": 828.8,
+     "s": "M",
+     "es": "Un error no destruye una identidad, la constancia la construye.",
+     "ko": "One mistake doesn't destroy an identity; consistency builds it."
+    },
+    {
+     "t": 834.7,
+     "s": "S",
+     "es": "Punto número tres, hagan que los buenos hábitos sean fáciles y los malos sean difíciles.",
+     "ko": "Point number three: make good habits easy and bad ones hard."
+    },
+    {
+     "t": 841.6,
+     "s": "S",
+     "es": "Diseñen su entorno para el éxito.",
+     "ko": "Design your environment for success."
+    },
+    {
+     "t": 844.2,
+     "s": "M",
+     "es": "Punto número cuatro, hablen en presente.",
+     "ko": "Point number four: speak in the present."
+    },
+    {
+     "t": 847.5,
+     "s": "M",
+     "es": "Digan: «Soy estudiante», no «Estoy intentando aprender».",
+     "ko": "Say \"I am a student,\" not \"I'm trying to learn.\""
+    },
+    {
+     "t": 851.7,
+     "s": "M",
+     "es": "La palabra crea la realidad.",
+     "ko": "Words create reality."
+    },
+    {
+     "t": 854.2,
+     "s": "S",
+     "es": "Y punto número cinco, empiecen en pequeño.",
+     "ko": "And point number five: start small."
+    },
+    {
+     "t": 857.8,
+     "s": "S",
+     "es": "Un minuto es mejor que nada.",
+     "ko": "One minute is better than nothing."
+    },
+    {
+     "t": 860.0,
+     "s": "S",
+     "es": "Una página es mejor que un libro cerrado en la estantería.",
+     "ko": "One page is better than a closed book on the shelf."
+    }
+   ]
+  },
+  {
+   "title": "Closing and goodbyes",
+   "lines": [
+    {
+     "t": 863.6,
+     "s": "M",
+     "es": "No podría haberlo dicho mejor, Sofía.",
+     "ko": "I couldn't have said it better, Sofía."
+    },
+    {
+     "t": 865.9,
+     "s": "M",
+     "es": "Ha sido una charla muy profunda y espero que inspire a muchísima gente hoy en sus casas.",
+     "ko": "It has been a very deep conversation, and I hope it inspires a great many people in their homes today."
+    },
+    {
+     "t": 871.0,
+     "s": "S",
+     "es": "Para mí también.",
+     "ko": "For me too."
+    },
+    {
+     "t": 872.1,
+     "s": "S",
+     "es": "Siento que mi compromiso con mi propia identidad ha crecido mucho en esta hora de conversación contigo, Mateo.",
+     "ko": "I feel that my commitment to my own identity has grown a lot in this hour of conversation with you, Mateo."
+    },
+    {
+     "t": 879.2,
+     "s": "M",
+     "es": "No están solos en este camino de mejora.",
+     "ko": "You are not alone on this path of improvement."
+    },
+    {
+     "t": 881.7,
+     "s": "M",
+     "es": "Todos estamos luchando nuestras propias batallas contra la pereza y la rutina aburrida.",
+     "ko": "We are all fighting our own battles against laziness and boring routine."
+    },
+    {
+     "t": 887.2,
+     "s": "S",
+     "es": "Es verdad.",
+     "ko": "That's true."
+    },
+    {
+     "t": 887.9,
+     "s": "S",
+     "es": "Cada vez que escuchan este podcast están confirmando su identidad de personas curiosas y globales.",
+     "ko": "Every time you listen to this podcast, you are confirming your identity as curious, global people."
+    },
+    {
+     "t": 894.8,
+     "s": "S",
+     "es": "¡Felicidades por eso!",
+     "ko": "Congratulations on that!"
+    },
+    {
+     "t": 896.0,
+     "s": "M",
+     "es": "Muchas gracias de corazón por su tiempo.",
+     "ko": "Thank you from the bottom of my heart for your time."
+    },
+    {
+     "t": 898.5,
+     "s": "M",
+     "es": "Practiquen su español, cuiden sus hábitos y, sobre todo, vivan con mucha intención y alegría.",
+     "ko": "Practice your Spanish, take care of your habits and, above all, live with great intention and joy."
+    },
+    {
+     "t": 905.0,
+     "s": "S",
+     "es": "Queridos amigos, intenten aplicar un solo cambio hoy, uno pequeño.",
+     "ko": "Dear friends, try to apply just one change today, a small one."
+    },
+    {
+     "t": 909.7,
+     "s": "S",
+     "es": "Verán que su propia percepción de sí mismos cambia de repente.",
+     "ko": "You'll see that your own perception of yourselves suddenly changes."
+    },
+    {
+     "t": 914.1,
+     "s": "M",
+     "es": "Mañana es una nueva oportunidad para ser quienes quieran ser.",
+     "ko": "Tomorrow is a new opportunity to be whoever you want to be."
+    },
+    {
+     "t": 918.0,
+     "s": "M",
+     "es": "Si hoy fallaron, no pasa nada.",
+     "ko": "If you failed today, it's all right."
+    },
+    {
+     "t": 919.9,
+     "s": "M",
+     "es": "El sol vuelve a salir para todos.",
+     "ko": "The sun rises again for everyone."
+    },
+    {
+     "t": 922.2,
+     "s": "S",
+     "es": "Exacto.",
+     "ko": "Exactly."
+    },
+    {
+     "t": 922.8,
+     "s": "S",
+     "es": "Bueno, Mateo, me voy a preparar mis cosas para mañana.",
+     "ko": "Well, Mateo, I'm off to get my things ready for tomorrow."
+    },
+    {
+     "t": 926.8,
+     "s": "S",
+     "es": "Quiero que mi versión de mañana esté muy orgullosa de mí.",
+     "ko": "I want tomorrow's version of me to be very proud of me."
+    },
+    {
+     "t": 930.4,
+     "s": "M",
+     "es": "Y yo voy a leer ese libro que tengo pendiente con mucha ilusión.",
+     "ko": "And I'm going to read that book I've been meaning to get to, with great excitement."
+    },
+    {
+     "t": 934.2,
+     "s": "M",
+     "es": "Muchas gracias a todos por acompañarnos en Easy Spanish Podcast.",
+     "ko": "Thank you all very much for joining us on Easy Spanish Podcast."
+    },
+    {
+     "t": 938.2,
+     "s": "S",
+     "es": "Hasta el próximo episodio.",
+     "ko": "Until the next episode."
+    },
+    {
+     "t": 940.0,
+     "s": "S",
+     "es": "Sigan aprendiendo español y sigan construyendo esa identidad extraordinaria que tienen dentro.",
+     "ko": "Keep learning Spanish and keep building that extraordinary identity you have inside."
+    },
+    {
+     "t": 946.5,
+     "s": "M",
+     "es": "Un abrazo.",
+     "ko": "A big hug."
+    },
+    {
+     "t": 947.3,
+     "s": "M",
+     "es": "Chao, chao.",
+     "ko": "Bye-bye."
+    },
+    {
+     "t": 948.2,
+     "s": "S",
+     "es": "Nos vemos pronto.",
+     "ko": "See you soon."
+    },
+    {
+     "t": 949.6,
+     "s": "S",
+     "es": "Cuídense mucho.",
+     "ko": "Take good care of yourselves."
+    },
+    {
+     "t": 950.8,
+     "s": "S",
+     "es": "Adiós a todos.",
+     "ko": "Goodbye, everyone."
+    }
+   ]
+  }
+ ]
+}
